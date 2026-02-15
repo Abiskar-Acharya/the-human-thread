@@ -1,0 +1,1478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chronicle — 7 Million Years of Human History</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-void: #06060b;
+            --bg-deep: #0a0a12;
+            --bg-surface: #0f0f1a;
+            --bg-card: rgba(255,255,255,0.025);
+            --bg-card-hover: rgba(255,255,255,0.06);
+            --text-bright: #f0f0f5;
+            --text-main: #c8c8d4;
+            --text-muted: #7a7a8e;
+            --text-dim: #4a4a5e;
+            --border-subtle: rgba(255,255,255,0.06);
+            --border-active: rgba(255,255,255,0.15);
+            --gold: #d4a853;
+            --serif: 'Playfair Display', Georgia, serif;
+            --sans: 'DM Sans', -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', 'Courier New', monospace;
+            --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+            --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--bg-void);
+            color: var(--text-main);
+            font-family: var(--sans);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        /* ─── NOISE TEXTURE OVERLAY ─── */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        /* ─── HERO / HEADER ─── */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 60px 24px;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse 80% 60% at 50% 30%, rgba(212,168,83,0.06) 0%, transparent 70%),
+                radial-gradient(ellipse 60% 50% at 20% 80%, rgba(100,60,180,0.04) 0%, transparent 60%),
+                radial-gradient(ellipse 50% 40% at 80% 70%, rgba(60,120,200,0.03) 0%, transparent 60%);
+            z-index: 0;
+        }
+
+        .hero-content { position: relative; z-index: 1; max-width: 800px; }
+
+        .hero-eyebrow {
+            font-family: var(--mono);
+            font-size: 0.7rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 24px;
+            opacity: 0;
+            animation: fadeSlideUp 1s var(--ease-out) 0.2s forwards;
+        }
+
+        .hero h1 {
+            font-family: var(--serif);
+            font-size: clamp(3rem, 8vw, 6.5rem);
+            font-weight: 900;
+            line-height: 1.05;
+            letter-spacing: -0.02em;
+            color: var(--text-bright);
+            margin-bottom: 24px;
+            opacity: 0;
+            animation: fadeSlideUp 1s var(--ease-out) 0.4s forwards;
+        }
+
+        .hero h1 em {
+            font-style: italic;
+            color: var(--gold);
+            -webkit-text-fill-color: var(--gold);
+        }
+
+        .hero-sub {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            max-width: 550px;
+            margin: 0 auto 40px;
+            opacity: 0;
+            animation: fadeSlideUp 1s var(--ease-out) 0.6s forwards;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 48px;
+            justify-content: center;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fadeSlideUp 1s var(--ease-out) 0.8s forwards;
+        }
+
+        .stat-item { text-align: center; }
+        .stat-num {
+            font-family: var(--serif);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-bright);
+        }
+        .stat-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-dim);
+            margin-top: 4px;
+        }
+
+        .scroll-hint {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-dim);
+            font-size: 0.7rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        .scroll-hint .arrow {
+            width: 1px;
+            height: 40px;
+            background: linear-gradient(to bottom, var(--text-dim), transparent);
+        }
+
+        /* ─── ERA NAV ─── */
+        .era-nav {
+            position: sticky;
+            top: 0;
+            z-index: 500;
+            background: rgba(6,6,11,0.92);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border-subtle);
+            padding: 0;
+            transition: box-shadow 0.3s;
+        }
+        .era-nav.scrolled { box-shadow: 0 8px 40px rgba(0,0,0,0.5); }
+
+        .nav-inner {
+            max-width: 1600px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 0;
+        }
+
+        .nav-brand {
+            padding: 16px 24px;
+            font-family: var(--serif);
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--text-bright);
+            white-space: nowrap;
+            border-right: 1px solid var(--border-subtle);
+            flex-shrink: 0;
+        }
+
+        .nav-scroll-wrap {
+            flex: 1;
+            overflow-x: auto;
+            scrollbar-width: none;
+        }
+        .nav-scroll-wrap::-webkit-scrollbar { display: none; }
+
+        .nav-scroll {
+            display: flex;
+            padding: 8px 12px;
+            gap: 4px;
+        }
+
+        .nav-btn {
+            flex: 0 0 auto;
+            padding: 10px 14px;
+            border-radius: 6px;
+            border: none;
+            background: transparent;
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: all 0.25s var(--ease-out);
+            font-family: var(--sans);
+            font-size: 0.78rem;
+            font-weight: 500;
+            white-space: nowrap;
+            position: relative;
+        }
+        .nav-btn:hover { color: var(--text-bright); background: rgba(255,255,255,0.05); }
+        .nav-btn.active {
+            color: var(--text-bright);
+            background: rgba(255,255,255,0.08);
+        }
+        .nav-btn.active::after {
+            content: '';
+            position: absolute;
+            bottom: 2px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 2px;
+            border-radius: 1px;
+        }
+
+        .nav-progress {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold), #e8b86d);
+            transition: width 0.4s var(--ease-out);
+            z-index: 10;
+        }
+
+        /* ─── SEARCH BAR ─── */
+        .search-bar {
+            max-width: 900px;
+            margin: 40px auto 0;
+            padding: 0 24px;
+        }
+        .search-input-wrap {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+        .search-icon {
+            position: absolute;
+            left: 16px;
+            color: var(--text-dim);
+            font-size: 1rem;
+        }
+        .search-input {
+            width: 100%;
+            padding: 14px 16px 14px 44px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 10px;
+            color: var(--text-bright);
+            font-family: var(--sans);
+            font-size: 0.95rem;
+            outline: none;
+            transition: all 0.3s;
+        }
+        .search-input::placeholder { color: var(--text-dim); }
+        .search-input:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(212,168,83,0.1);
+        }
+        .search-count {
+            position: absolute;
+            right: 16px;
+            font-size: 0.75rem;
+            color: var(--text-dim);
+            font-family: var(--mono);
+        }
+
+        /* ─── MAIN TIMELINE ─── */
+        .timeline-wrapper {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 60px 24px 100px;
+            position: relative;
+        }
+
+        .timeline-rail {
+            position: absolute;
+            left: 44px;
+            top: 0;
+            bottom: 0;
+            width: 1px;
+            background: linear-gradient(to bottom,
+                transparent 0%,
+                var(--border-subtle) 5%,
+                var(--border-subtle) 95%,
+                transparent 100%
+            );
+        }
+
+        /* ─── ERA SECTION ─── */
+        .era-block {
+            margin-bottom: 100px;
+            position: relative;
+        }
+
+        .era-anchor {
+            position: absolute;
+            top: -80px;
+        }
+
+        .era-head {
+            display: flex;
+            align-items: flex-start;
+            gap: 24px;
+            margin-bottom: 12px;
+            padding-left: 8px;
+        }
+
+        .era-marker {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--mono);
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #fff;
+            flex-shrink: 0;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+        }
+
+        .era-head-text { padding-top: 4px; }
+
+        .era-head-text h2 {
+            font-family: var(--serif);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text-bright);
+            line-height: 1.2;
+            margin-bottom: 4px;
+        }
+
+        .era-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .era-period {
+            font-family: var(--mono);
+            font-size: 0.78rem;
+            padding: 3px 10px;
+            border-radius: 4px;
+            background: rgba(255,255,255,0.05);
+        }
+        .era-tagline {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        .era-narrative {
+            margin: 16px 0 28px 76px;
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            line-height: 1.75;
+            max-width: 700px;
+            border-left: 2px solid var(--border-subtle);
+            padding-left: 20px;
+        }
+
+        .era-stats-row {
+            display: flex;
+            gap: 24px;
+            margin: 0 0 28px 76px;
+            flex-wrap: wrap;
+        }
+        .era-stat {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 12px 18px;
+            min-width: 130px;
+        }
+        .era-stat-val {
+            font-family: var(--serif);
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--text-bright);
+        }
+        .era-stat-lbl {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-dim);
+            margin-top: 2px;
+        }
+
+        /* ─── EVENT CARDS ─── */
+        .events-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-left: 76px;
+        }
+
+        .ev-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.35s var(--ease-out);
+            position: relative;
+        }
+        .ev-card:hover {
+            background: var(--bg-card-hover);
+            border-color: var(--border-active);
+            transform: translateX(4px);
+        }
+
+        .ev-card-header {
+            display: grid;
+            grid-template-columns: 110px 1fr auto;
+            gap: 16px;
+            align-items: center;
+            padding: 16px 20px;
+        }
+
+        .ev-date {
+            font-family: var(--mono);
+            font-size: 0.78rem;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        .ev-title {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-bright);
+        }
+        .ev-brief {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        .ev-toggle {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.65rem;
+            color: var(--text-muted);
+            transition: all 0.35s var(--ease-out);
+            flex-shrink: 0;
+        }
+        .ev-card.open .ev-toggle {
+            transform: rotate(180deg);
+            background: rgba(255,255,255,0.1);
+        }
+
+        .ev-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s var(--ease-out);
+        }
+        .ev-card.open .ev-body { max-height: 800px; }
+
+        .ev-body-inner {
+            padding: 0 20px 20px 20px;
+            border-top: 1px solid var(--border-subtle);
+            margin-top: 0;
+            padding-top: 16px;
+        }
+
+        .ev-detail {
+            font-size: 0.9rem;
+            color: var(--text-main);
+            line-height: 1.8;
+            margin-bottom: 14px;
+        }
+
+        .ev-facts {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .ev-fact-chip {
+            font-size: 0.72rem;
+            padding: 4px 10px;
+            border-radius: 4px;
+            background: rgba(255,255,255,0.04);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-muted);
+            font-family: var(--mono);
+        }
+
+        .ev-source {
+            margin-top: 12px;
+            font-size: 0.72rem;
+            color: var(--text-dim);
+            font-style: italic;
+        }
+        .ev-source a { color: var(--gold); text-decoration: none; }
+        .ev-source a:hover { text-decoration: underline; }
+
+        /* ─── CONNECTORS ─── */
+        .ev-connector {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 2px 0 2px 76px;
+            padding-left: 44px;
+            color: var(--text-dim);
+            font-family: var(--mono);
+            font-size: 0.68rem;
+        }
+        .ev-connector .line { flex: 0 0 20px; height: 1px; background: var(--border-subtle); }
+
+        /* ─── FOOTER ─── */
+        .site-footer {
+            text-align: center;
+            padding: 80px 24px;
+            border-top: 1px solid var(--border-subtle);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .site-footer h3 {
+            font-family: var(--serif);
+            font-size: 1.5rem;
+            color: var(--text-bright);
+            margin-bottom: 16px;
+        }
+        .site-footer p { color: var(--text-muted); font-size: 0.88rem; line-height: 1.7; }
+        .source-list {
+            margin-top: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+        }
+        .source-chip {
+            font-size: 0.72rem;
+            padding: 5px 12px;
+            border-radius: 5px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-muted);
+        }
+
+        /* ─── ANIMATIONS ─── */
+        @keyframes fadeSlideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 0.4; }
+            50% { opacity: 1; }
+        }
+
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s var(--ease-out); }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 768px) {
+            .timeline-rail { left: 24px; }
+            .era-head { padding-left: 0; gap: 14px; }
+            .era-marker { width: 40px; height: 40px; font-size: 0.65rem; border-radius: 10px; }
+            .era-narrative, .events-grid, .era-stats-row, .ev-connector { margin-left: 54px; }
+            .ev-card-header { grid-template-columns: 1fr; gap: 4px; }
+            .ev-card-header .ev-toggle { position: absolute; top: 16px; right: 16px; }
+            .nav-brand { display: none; }
+            .hero h1 { font-size: clamp(2.2rem, 8vw, 4rem); }
+            .hero-stats { gap: 24px; }
+            .stat-num { font-size: 1.8rem; }
+        }
+
+        /* ─── BACK TO TOP ─── */
+        .back-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 400;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.3s;
+            font-size: 1.2rem;
+            backdrop-filter: blur(10px);
+        }
+        .back-top.show { opacity: 1; transform: translateY(0); }
+        .back-top:hover { background: rgba(255,255,255,0.15); color: var(--text-bright); }
+
+        /* Hidden state for search filter */
+        .ev-card.hidden-search, .ev-connector.hidden-search, .era-block.hidden-search {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+        <div class="hero-eyebrow">An Interactive Chronicle</div>
+        <h1>Seven Million Years of <em>Human History</em></h1>
+        <p class="hero-sub">From the first bipedal apes in Africa's Rift Valley to the age of artificial intelligence — every pivotal moment that made us who we are.</p>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-num">13</div>
+                <div class="stat-label">Eras</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">120+</div>
+                <div class="stat-label">Events</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">7M</div>
+                <div class="stat-label">Years</div>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-hint">
+        <span>Explore</span>
+        <div class="arrow"></div>
+    </div>
+</section>
+
+<!-- ═══════════════ NAV ═══════════════ -->
+<nav class="era-nav" id="eraNav">
+    <div class="nav-progress" id="navProgress"></div>
+    <div class="nav-inner">
+        <div class="nav-brand">Chronicle</div>
+        <div class="nav-scroll-wrap">
+            <div class="nav-scroll" id="navScroll"></div>
+        </div>
+    </div>
+</nav>
+
+<!-- ═══════════════ SEARCH ═══════════════ -->
+<div class="search-bar">
+    <div class="search-input-wrap">
+        <span class="search-icon">⌕</span>
+        <input type="text" class="search-input" id="searchInput" placeholder="Search events, dates, people…">
+        <span class="search-count" id="searchCount"></span>
+    </div>
+</div>
+
+<!-- ═══════════════ TIMELINE ═══════════════ -->
+<div class="timeline-wrapper">
+    <div class="timeline-rail"></div>
+    <div id="timelineMount"></div>
+</div>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="site-footer">
+    <h3>Sources & References</h3>
+    <p>This timeline was compiled from peer-reviewed academic sources, museum databases, and authoritative historical references.</p>
+    <div class="source-list" id="sourceList"></div>
+    <p style="margin-top:30px; color: var(--text-dim); font-size: 0.78rem;">
+        Chronicle — built as an interactive infographic, Feb 2026.<br>
+        Dates marked with ~ are approximate, based on current scientific consensus.
+    </p>
+</footer>
+
+<!-- ═══════════════ BACK TO TOP ═══════════════ -->
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+// ═══════════════════════════════════════════════════
+//  FULL DATASET — 13 ERAS, 120+ EVENTS
+// ═══════════════════════════════════════════════════
+const DATA = [
+{
+    id: "origins", era: "The Deep Origins", color: "#8B5E3C", accent: "#D4A853",
+    period: "~7 MYA – 300,000 YA", tagline: "From apes to the first recognizable humans",
+    narrative: "Over millions of years in Africa, a lineage of primates began walking upright, crafting stone tools, mastering fire, and developing ever-larger brains. This long journey from forest-dwelling ape to Homo sapiens is the foundation of everything that follows.",
+    stats: [
+        { val: "~6.7M yrs", lbl: "Duration" },
+        { val: "400→1400cc", lbl: "Brain Growth" },
+        { val: "Africa", lbl: "Origin" }
+    ],
+    events: [
+        { date: "~7 MYA", title: "Sahelanthropus tchadensis", brief: "Earliest known proto-human ancestor",
+          detail: "Discovered in Chad in 2001, this species had a combination of ape-like and human-like features. The skull shows a relatively flat face and a foramen magnum positioned more towards the base — suggesting possible bipedalism. It pushes back the divergence between the human and chimpanzee lineages to at least 7 million years ago.",
+          facts: ["Found in Djurab Desert", "Mixed ape-human traits", "Nickname: 'Toumaï'"],
+          source: "Brunet et al. (2002), Nature 418" },
+        { date: "~5.8 MYA", title: "Orrorin tugenensis", brief: "Early biped from Kenya",
+          detail: "Femur fragments from the Tugen Hills in Kenya suggest this species was already walking upright, making it one of the earliest direct evidences of bipedalism. It lived in a forested environment, hinting that upright walking may have evolved in the trees, not just on open savannahs.",
+          facts: ["Tugen Hills, Kenya", "Bipedal femur evidence", "'Original Man'"],
+          source: "Senut et al. (2001), Comptes Rendus" },
+        { date: "~4.4 MYA", title: "Ardipithecus ramidus", brief: "Bipedal yet still arboreal",
+          detail: "The famous 'Ardi' skeleton, discovered in Ethiopia, reveals a creature that walked upright on the ground but still had an opposable big toe for climbing trees. This mosaic of traits challenges the idea that bipedalism evolved solely on the savannah and suggests early humans were comfortable in both worlds.",
+          facts: ["Ethiopia, Afar region", "'Ardi' skeleton", "Opposable big toe"],
+          source: "White et al. (2009), Science 326" },
+        { date: "~3.9 MYA", title: "Australopithecus afarensis", brief: "'Lucy' — key evolutionary link",
+          detail: "The most famous early hominin, 'Lucy' was discovered in 1974 in Ethiopia. Standing just over 1m tall with a brain ~400cc (one-third of ours), she walked fully upright. The Laetoli footprints in Tanzania, dated to 3.6 MYA, confirmed that her species walked on two legs just as we do — 3.6 million years before the first cities.",
+          facts: ["Ethiopia, 1974", "~400cc brain", "Laetoli footprints 3.6 MYA"],
+          source: "Johanson & Taieb (1976), Nature 260" },
+        { date: "~2.6 MYA", title: "First Stone Tools (Oldowan)", brief: "The birth of technology",
+          detail: "At Gona, Ethiopia, the earliest known stone tools were crafted by striking one rock against another to create sharp flakes. These simple 'Oldowan' choppers mark the birth of technology — the moment a primate first deliberately modified its environment. Some evidence from Lomekwi, Kenya suggests tool use may date back to 3.3 MYA.",
+          facts: ["Gona, Ethiopia", "Simple flaked choppers", "Possibly 3.3 MYA at Lomekwi"],
+          source: "Semaw et al. (1997), J. Archaeological Science" },
+        { date: "~2.3 MYA", title: "Homo habilis", brief: "'Handy Man' — first of our genus",
+          detail: "With a brain roughly 50% larger than Australopithecus (~600cc), Homo habilis is considered the first member of the Homo genus. Found at Olduvai Gorge in Tanzania by Louis and Mary Leakey, this species was likely the primary maker of Oldowan tools, and represents a critical leap in cognitive ability.",
+          facts: ["~600cc brain", "Olduvai Gorge", "Leakey discovery"],
+          source: "Leakey et al. (1964), Nature 202" },
+        { date: "~1.9 MYA", title: "Homo erectus Emerges", brief: "Taller, bigger-brained, and a traveler",
+          detail: "Homo erectus was a game-changer: taller (up to 1.8m), with a brain up to ~1000cc, and the first hominin to leave Africa. The 'Turkana Boy' skeleton shows a nearly modern body plan. Erectus invented Acheulean hand axes, likely controlled fire, and may have persisted in parts of Southeast Asia until as recently as ~100,000 years ago.",
+          facts: ["First out of Africa", "Acheulean tools", "Up to ~1000cc brain"],
+          source: "Walker & Leakey (1993), The Nariokotome Skeleton" },
+        { date: "~1 MYA", title: "Control of Fire", brief: "Evidence at Wonderwerk Cave, South Africa",
+          detail: "Fire transformed human evolution. Evidence from Wonderwerk Cave in South Africa (~1 MYA) and Gesher Benot Ya'aqov in Israel (~790,000 YA) shows controlled fire use. Cooking made nutrients more accessible, fueling brain growth. Fire provided warmth, protection from predators, and a social focal point that may have catalyzed language development.",
+          facts: ["Wonderwerk Cave ~1 MYA", "Cooking fueled brain growth", "Social catalyst"],
+          source: "Berna et al. (2012), PNAS 109" },
+        { date: "~300,000 YA", title: "Homo sapiens Appears", brief: "Anatomically modern humans emerge in Africa",
+          detail: "Fossils from Jebel Irhoud, Morocco (dated ~300,000 YA) pushed back the origin of our species by 100,000 years. These early sapiens had modern faces but slightly elongated braincases. Combined with evidence from Florisbad (South Africa) and Omo (Ethiopia), the picture is of a pan-African emergence rather than a single 'Garden of Eden'.",
+          facts: ["Jebel Irhoud, Morocco", "Pan-African origin", "~1400cc brain capacity"],
+          source: "Hublin et al. (2017), Nature 546" }
+    ]
+},
+{
+    id: "neanderthals", era: "Age of Neanderthals & Cousins", color: "#3B5E3B", accent: "#7EBF8E",
+    period: "~400,000 – 30,000 YA", tagline: "Multiple human species coexisted and interbred",
+    narrative: "We were never alone. For hundreds of thousands of years, Earth hosted multiple human species — Neanderthals in Europe and western Asia, Denisovans in the east, and several others. They buried their dead, made art, and ultimately interbred with Homo sapiens before vanishing.",
+    stats: [
+        { val: "2–4%", lbl: "Neanderthal DNA in Non-Africans" },
+        { val: "5+ species", lbl: "Coexisting Hominins" },
+        { val: "Eurasia", lbl: "Range" }
+    ],
+    events: [
+        { date: "~400,000 YA", title: "Neanderthals Emerge in Europe", brief: "Homo neanderthalensis adapts to cold climates",
+          detail: "Neanderthals evolved from Homo heidelbergensis in Ice Age Europe. With barrel chests, short limbs for heat retention, and brains averaging ~1500cc (larger than ours!), they were superbly adapted to glacial conditions. They hunted mammoths, made complex tools (Mousterian), and buried their dead — sometimes with grave goods.",
+          facts: ["~1500cc avg brain", "Cold-adapted physiology", "Mousterian tools"],
+          source: "Hublin (2009), PNAS 106" },
+        { date: "~300,000 YA", title: "Homo heidelbergensis", brief: "Likely common ancestor of sapiens and Neanderthals",
+          detail: "This species, found across Africa and Europe, is considered the last common ancestor before the sapiens-Neanderthal split. They used wooden spears (Schöningen, Germany, ~300,000 YA) and hunted cooperatively, suggesting advanced social organization.",
+          facts: ["Schöningen spears", "Africa & Europe", "Bridge species"],
+          source: "Rightmire (1998), Evolutionary Anthropology" },
+        { date: "~160,000 YA", title: "Denisovans Identified", brief: "A mysterious sister group in Asia",
+          detail: "Known primarily from a finger bone and molar found in Denisova Cave, Siberia, DNA analysis revealed an entirely distinct human lineage. Denisovan DNA persists at 3–6% in Melanesian and Aboriginal Australian populations, contributing genes for high-altitude adaptation in Tibetans (the EPAS1 gene).",
+          facts: ["Denisova Cave, Siberia", "3-6% DNA in Melanesians", "Altitude genes in Tibetans"],
+          source: "Reich et al. (2010), Nature 468" },
+        { date: "~100,000 YA", title: "Early Sapiens Migrations", brief: "First forays out of Africa that ultimately failed",
+          detail: "Fossils from Skhul and Qafzeh caves in Israel show sapiens reached the Levant ~100,000 YA, but this early expansion apparently didn't persist. It would take another 30,000 years before the successful 'Out of Africa' migration that populated the globe.",
+          facts: ["Skhul & Qafzeh caves", "Levantine corridor", "Ultimately unsuccessful"],
+          source: "Grün et al. (2005), J. Human Evolution" },
+        { date: "~70,000 YA", title: "Cognitive Revolution & Out of Africa", brief: "Language, abstract thought, global expansion",
+          detail: "Something changed around 70,000 YA — Homo sapiens began creating symbolic art, jewelry (shell beads from Blombos Cave), and more sophisticated tools. Yuval Harari calls this the 'Cognitive Revolution.' With new linguistic and social capabilities, small bands crossed the Red Sea into Arabia and eventually spread to every continent.",
+          facts: ["Blombos Cave beads", "Symbolic thought emerges", "Global diaspora begins"],
+          source: "Henshilwood et al. (2004), J. Human Evolution; Harari (2015)" },
+        { date: "~45,000 YA", title: "Sapiens Reach Europe", brief: "Direct encounter with Neanderthals begins",
+          detail: "Modern humans arrived in Europe carrying Aurignacian tool culture. For roughly 5,000 years they coexisted with Neanderthals in the same landscapes. Genetic evidence confirms interbreeding — all non-African humans carry 1.5–2.1% Neanderthal DNA.",
+          facts: ["Aurignacian culture", "5,000 yr coexistence", "Interbreeding confirmed"],
+          source: "Benazzi et al. (2011), Nature 479" },
+        { date: "~40,000 YA", title: "Neanderthals Go Extinct", brief: "Competition, climate, and absorption",
+          detail: "The final Neanderthals retreated to refugia in southern Iberia, with the last known population at Gorham's Cave, Gibraltar, ~28,000 YA. Their extinction was likely caused by a combination of climate fluctuations, competition with sapiens, lower reproductive rates, and genetic absorption through interbreeding.",
+          facts: ["Last refuge: Gibraltar", "Multiple causes", "Genetic absorption"],
+          source: "Finlayson et al. (2006), Nature 443" }
+    ]
+},
+{
+    id: "huntergatherer", era: "Hunter-Gatherer Apex", color: "#2A5A5A", accent: "#6DC8C8",
+    period: "~50,000 – 12,000 YA", tagline: "Art, migration, megafauna extinction, and the foraging world",
+    narrative: "With all rival human species gone, Homo sapiens was Earth's last standing hominin. In this era, humans painted cathedral-like cave art, crossed into the Americas, and witnessed the extinction of megafauna — the mammoths, giant sloths, and saber-toothed cats that had roamed the planet for millions of years.",
+    stats: [
+        { val: "~5–8M", lbl: "Est. Global Population" },
+        { val: "6 continents", lbl: "Colonized" },
+        { val: "~150", lbl: "Avg. Band Size" }
+    ],
+    events: [
+        { date: "~50,000 YA", title: "Behavioral Modernity", brief: "Symbolic art, jewelry, music, ritual burial",
+          detail: "Across Africa and then globally, humans began consistently producing evidence of symbolic thought: ochre pigments, shell beads, carved figurines, bone flutes. The Lion Man of Hohlenstein-Stadel (~40,000 YA) — a half-human, half-lion ivory carving — suggests the capacity for mythological thinking.",
+          facts: ["Lion Man figurine", "Bone flutes, Germany", "Ochre pigments"],
+          source: "McBrearty & Brooks (2000), J. Human Evolution" },
+        { date: "~36,000 YA", title: "Cave Art Flourishes", brief: "Chauvet, Lascaux, Altamira masterpieces",
+          detail: "Chauvet Cave in France (~36,000 YA) contains some of humanity's earliest masterworks — dynamic depictions of horses, lions, and rhinoceroses rendered with sophisticated perspective and shading. Lascaux (~17,000 YA) and Altamira (~15,000 YA) followed. In Sulawesi, Indonesia, cave art dates to ~45,500 YA.",
+          facts: ["Chauvet ~36,000 YA", "Sulawesi ~45,500 YA", "Sophisticated perspective"],
+          source: "Clottes (2003), Chauvet Cave; Brumm et al. (2021), Nature" },
+        { date: "~26,000 YA", title: "Last Glacial Maximum", brief: "Ice sheets 3km thick cover the northern hemisphere",
+          detail: "Global temperatures dropped 5–8°C below present levels. Ice sheets up to 3km thick covered much of North America and northern Europe, locking up so much water that sea levels fell ~125m. The Bering land bridge connected Asia to the Americas, and Sundaland connected Southeast Asian islands.",
+          facts: ["Sea levels −125m", "3km thick ice sheets", "Bering land bridge exposed"],
+          source: "Clark et al. (2009), Science 325" },
+        { date: "~20,000 YA", title: "Humans Reach Australia", brief: "Seafaring migration across Wallace's Line",
+          detail: "Aboriginal Australians are among the oldest continuous cultures on Earth, with arrival dates now pushed back to at least 65,000 YA at Madjedbebe rock shelter. They crossed open ocean — a remarkable feat of navigation — and quickly adapted to diverse environments from tropical forests to deserts.",
+          facts: ["65,000 YA at Madjedbebe", "Open ocean crossing", "Oldest continuous culture"],
+          source: "Clarkson et al. (2017), Nature 547" },
+        { date: "~16,000 YA", title: "Humans Reach the Americas", brief: "Migration via Beringia and possibly coastal routes",
+          detail: "People crossed from Siberia to Alaska via the Bering land bridge and/or coastal routes, spreading rapidly southward. Monte Verde in Chile (~14,500 YA) and the Clovis culture (~13,000 YA) mark early New World settlements. Recent evidence from White Sands, NM suggests human footprints dating to ~23,000 YA.",
+          facts: ["White Sands footprints ~23,000 YA", "Monte Verde, Chile", "Clovis culture"],
+          source: "Bennett et al. (2021), Science 373" },
+        { date: "~13,000 YA", title: "Megafauna Extinction", brief: "Mammoths, saber-tooths, giant sloths vanish",
+          detail: "A devastating wave of extinctions wiped out most large land mammals across the Americas, Australia, and Eurasia. Woolly mammoths, saber-toothed cats (Smilodon), giant ground sloths, and many others disappeared. The causes remain debated: human overhunting (the 'Blitzkrieg' hypothesis), climate change, or a combination of both.",
+          facts: ["~80% of large mammals lost", "Overhunting vs. climate debate", "Last mammoths: Wrangel Island ~4,000 YA"],
+          source: "Barnosky et al. (2004), Science 306" },
+        { date: "~12,800 YA", title: "Younger Dryas Cold Snap", brief: "Sudden 1,200-year freeze interrupts warming",
+          detail: "Just as the world was warming from the Ice Age, temperatures plunged back to near-glacial conditions for ~1,200 years. This cold snap, possibly triggered by a freshwater influx into the North Atlantic disrupting ocean circulation, may have pressured foragers in the Fertile Crescent toward proto-agricultural strategies.",
+          facts: ["~1,200 years long", "Possible comet impact theory", "Pressured toward farming"],
+          source: "Alley (2000), The Two-Mile Time Machine" }
+    ]
+},
+{
+    id: "agriculture", era: "Agricultural Revolution", color: "#9E7E2D", accent: "#E8C55A",
+    period: "~12,000 – 5,000 YA", tagline: "Farming, settlements, hierarchy, surplus, and civilization's seed",
+    narrative: "The shift from foraging to farming was arguably the most consequential change in human history. It created food surplus, population growth, permanent settlements, social hierarchies, property, and eventually states. Yuval Harari called it 'history's biggest fraud' — it made us more numerous but arguably less healthy and free.",
+    stats: [
+        { val: "~5–10M→50M", lbl: "Population Boom" },
+        { val: "8+", lbl: "Independent Origins" },
+        { val: "~9,000 yrs", lbl: "Duration" }
+    ],
+    events: [
+        { date: "~10,000 BCE", title: "Natufian Semi-Permanent Settlements", brief: "The first villages before farming",
+          detail: "In the Levant, the Natufian culture built stone-walled villages, stored wild grains, and lived semi-sedentary lives — before anyone planted a seed. Sites like Ain Mallaha show communal storage, burial grounds, and even pet dogs (the earliest known domestication). This sedentism paved the way for agriculture.",
+          facts: ["Ain Mallaha, Israel", "First pet dogs", "Pre-agricultural villages"],
+          source: "Bar-Yosef (1998), Evolutionary Anthropology" },
+        { date: "~9,500 BCE", title: "Göbekli Tepe", brief: "Monumental temple built before farming",
+          detail: "In southeastern Turkey, hunter-gatherers erected massive carved stone pillars weighing up to 20 tons — the world's oldest known monumental architecture. Göbekli Tepe challenges the assumption that agriculture preceded organized religion; here, the desire to gather for ritual may have driven the invention of farming.",
+          facts: ["~20-ton pillars", "Pre-agricultural temple", "Challenges farming-first theory"],
+          source: "Schmidt (2010), Göbekli Tepe: A Stone Age Sanctuary" },
+        { date: "~8,500 BCE", title: "Wheat & Barley Domesticated", brief: "Fertile Crescent becomes humanity's breadbasket",
+          detail: "In the hills flanking the Tigris and Euphrates rivers, wild einkorn wheat and barley were selectively cultivated, gradually producing larger, non-shattering seeds that depended on human planting. This single innovation in the Fertile Crescent would transform the entire trajectory of human civilization.",
+          facts: ["Einkorn wheat first", "Fertile Crescent", "Non-shattering mutation selected"],
+          source: "Zeder (2011), PNAS 108" },
+        { date: "~8,000 BCE", title: "Animal Domestication Begins", brief: "Sheep, goats, then cattle and pigs",
+          detail: "Sheep and goats were domesticated in the Zagros Mountains (Iran/Iraq), followed by cattle (~8,000 BCE) and pigs (~7,000 BCE). Animals provided not just meat but milk, wool, leather, manure for fields, and eventually transport power — a revolutionary multiplier for agricultural productivity.",
+          facts: ["Zagros Mountains origin", "Sheep & goats first", "Cattle ~8,000 BCE"],
+          source: "Zeder (2008), Ann. Rev. Anthropology 37" },
+        { date: "~7,000 BCE", title: "Çatalhöyük — One of the First Towns", brief: "Population ~5,000–8,000 in central Turkey",
+          detail: "This densely packed settlement in Anatolia housed thousands of people in mud-brick homes accessed through rooftop entrances. There were no streets — people walked across rooftops. Wall paintings, bull skulls, and elaborate burial practices reveal a rich spiritual life. Remarkably, there's little evidence of social hierarchy.",
+          facts: ["Rooftop access only", "~5,000-8,000 people", "Minimal hierarchy"],
+          source: "Hodder (2006), The Leopard's Tale" },
+        { date: "~5,500 BCE", title: "Rice Cultivation in China", brief: "Yangtze River delta transforms Asian civilizations",
+          detail: "Independently from the Fertile Crescent, communities along the Yangtze River domesticated rice, creating the agricultural foundation for East Asian civilization. Sites like Hemudu and Kuahuqiao show sophisticated paddy-field agriculture.",
+          facts: ["Yangtze River delta", "Independent invention", "Hemudu culture"],
+          source: "Fuller et al. (2009), Science 323" },
+        { date: "~5,000 BCE", title: "Maize Domesticated in Americas", brief: "Teosinte transformed into corn over millennia",
+          detail: "In the Balsas River valley of Mexico, ancient farmers gradually transformed teosinte — a scraggly grass with tiny kernels — into maize (corn), which would become the staple crop of all major American civilizations from the Olmec to the Aztec to the Inca.",
+          facts: ["Balsas River, Mexico", "Teosinte ancestor", "9,000 years of selection"],
+          source: "Matsuoka et al. (2002), PNAS 99" },
+        { date: "~4,500 BCE", title: "The Wheel Invented", brief: "First wheels in Mesopotamia — initially for pottery",
+          detail: "The first wheels weren't for transport — they were potter's wheels. Wheeled vehicles appeared ~3,500 BCE in the Pontic Steppe and Mesopotamia. Combined with animal domestication, the wheel revolutionized agriculture, trade, and warfare. The concept seems to have been invented independently only once.",
+          facts: ["Potter's wheel first", "Transport ~3,500 BCE", "Single invention"],
+          source: "Anthony (2007), The Horse, the Wheel, and Language" },
+        { date: "~4,000 BCE", title: "Horse Domestication", brief: "Transformed transport, warfare, and empire",
+          detail: "Horses were first domesticated on the Pontic-Caspian steppe (modern Ukraine/Kazakhstan) around 4,000 BCE. Initially raised for milk and meat, they were later ridden and harnessed to chariots. The horse would become the most militarily significant animal in history, enabling nomadic empires from the Scythians to the Mongols.",
+          facts: ["Pontic-Caspian steppe", "Botai culture, Kazakhstan", "Changed warfare forever"],
+          source: "Outram et al. (2009), Science 323" }
+    ]
+},
+{
+    id: "ancient", era: "Ancient Civilizations", color: "#A07D2B", accent: "#FFD700",
+    period: "~3500 – 500 BCE", tagline: "Writing, empires, law, monumental architecture, philosophy",
+    narrative: "With farming surplus came specialization, cities, kings, priests, soldiers, and scribes. Writing was invented to track grain stores and evolved into literature. Empires rose and fell in Mesopotamia, Egypt, the Indus Valley, and China. The Bronze Age connected them in trade, and its collapse plunged the world into a dark age before iron tools and new ideas emerged.",
+    stats: [
+        { val: "~50–100M", lbl: "World Population" },
+        { val: "4", lbl: "Independent Writing Systems" },
+        { val: "3,000 yrs", lbl: "Duration" }
+    ],
+    events: [
+        { date: "~3500 BCE", title: "Cuneiform Writing Invented (Sumer)", brief: "First writing system — born from accounting",
+          detail: "In Uruk, Mesopotamia, scribes pressing wedge-shaped reeds into clay tablets created cuneiform — initially to record grain transactions and livestock counts. Over centuries, it evolved to express poetry (the Epic of Gilgamesh, ~2100 BCE), laws, letters, and astronomical observations. Writing made cumulative cultural knowledge possible.",
+          facts: ["Uruk, Mesopotamia", "Initially for accounting", "Epic of Gilgamesh ~2100 BCE"],
+          source: "Schmandt-Besserat (1996), How Writing Came About" },
+        { date: "~3100 BCE", title: "Ancient Egypt Unifies", brief: "King Narmer unites Upper and Lower Egypt",
+          detail: "The Narmer Palette commemorates the unification of Egypt under a single pharaoh, creating a civilization that would endure for 3,000 years. Egypt developed hieroglyphic writing independently, built monumental tombs, and created an elaborate theology centered on the afterlife.",
+          facts: ["Narmer Palette", "3,000-year civilization", "Independent hieroglyphics"],
+          source: "Shaw (2003), The Oxford History of Ancient Egypt" },
+        { date: "~2600 BCE", title: "Great Pyramid of Giza", brief: "Built for Pharaoh Khufu — tallest structure for 3,800 years",
+          detail: "The Great Pyramid contains roughly 2.3 million stone blocks averaging 2.5 tons each, assembled with extraordinary precision over ~20 years by a workforce of ~20,000–30,000 paid laborers (not slaves, as once believed). At 146m tall, it remained the tallest human-made structure until Lincoln Cathedral's spire in 1311 CE.",
+          facts: ["2.3 million blocks", "146m tall", "~20 years to build"],
+          source: "Lehner (1997), The Complete Pyramids" },
+        { date: "~2200 BCE", title: "Indus Valley Civilization Peak", brief: "Mohenjo-daro — the world's most planned ancient city",
+          detail: "At its height, the Indus Valley (Harappan) civilization encompassed ~5 million people across 1,500+ settlements. Mohenjo-daro featured grid-planned streets, sophisticated drainage and sewage systems, standardized weights, and public baths — urban planning not matched in Europe for 2,000 years.",
+          facts: ["~5 million people", "Grid-planned streets", "Advanced sewage system"],
+          source: "Possehl (2002), The Indus Civilization" },
+        { date: "~1800 BCE", title: "Code of Hammurabi", brief: "282 laws carved in stone — early rule of law",
+          detail: "Babylon's King Hammurabi had 282 laws carved onto a basalt stele, covering everything from trade disputes to medical malpractice to family law. While not the first law code (Ur-Nammu's code preceded it by ~300 years), it is the most complete surviving example of ancient jurisprudence.",
+          facts: ["282 laws", "Basalt stele, now in Louvre", "Eye-for-an-eye principle"],
+          source: "Roth (1997), Law Collections from Mesopotamia" },
+        { date: "~1600 BCE", title: "Bronze Age Empires Peak", brief: "Hittites, Mycenaeans, New Kingdom Egypt interconnect",
+          detail: "The Late Bronze Age saw a remarkable international system: Hittite Anatolia, Mycenaean Greece, New Kingdom Egypt, Kassite Babylon, and Assyria exchanged ambassadors, traded goods (copper from Cyprus, tin from Afghanistan), and fought wars. The Amarna Letters (~1350 BCE) reveal this diplomatic network in extraordinary detail.",
+          facts: ["International diplomacy", "Amarna Letters", "Copper-tin trade networks"],
+          source: "Cline (2014), 1177 B.C." },
+        { date: "~1200 BCE", title: "Bronze Age Collapse", brief: "Multiple civilizations fall within decades",
+          detail: "Between ~1200–1150 BCE, nearly every major Eastern Mediterranean civilization collapsed or was severely weakened. The Hittite Empire was destroyed, Mycenaean Greece fell, Ugarit was sacked, and Egypt barely survived. Causes likely included climate change (drought), 'Sea Peoples' invasions, earthquakes, systems collapse, and trade network disruption.",
+          facts: ["'Sea Peoples' attacks", "Systemic collapse", "Only Egypt partially survived"],
+          source: "Cline (2014), 1177 B.C.: The Year Civilization Collapsed" },
+        { date: "~800 BCE", title: "Iron Age & the Alphabet", brief: "Iron tools and literacy spread to the masses",
+          detail: "Iron ore was far more abundant than copper and tin, making iron tools and weapons accessible to common farmers and soldiers — democratizing both agriculture and warfare. Meanwhile, the Phoenician alphabet (~1050 BCE) was adopted and adapted by Greeks, Etruscans, and eventually Romans, creating the basis for most modern writing systems.",
+          facts: ["Phoenician alphabet ~1050 BCE", "Iron democratizes warfare", "Greek adaptation"],
+          source: "Snodgrass (1980), Archaic Greece" },
+        { date: "~500 BCE", title: "The Axial Age", brief: "Buddha, Confucius, Socrates, Zoroaster — a global awakening",
+          detail: "Philosopher Karl Jaspers coined 'Axial Age' for this extraordinary period when, independently across the world, thinkers posed fundamental questions about human existence. The Buddha in India, Confucius and Laozi in China, Zoroaster in Persia, Hebrew prophets in Israel, and Socrates in Greece all emerged within a few centuries of each other.",
+          facts: ["Karl Jaspers' concept", "Independent global emergence", "Foundational philosophies"],
+          source: "Jaspers (1953), The Origin and Goal of History" }
+    ]
+},
+{
+    id: "classical", era: "Classical World", color: "#8B1A1A", accent: "#E85555",
+    period: "500 BCE – 500 CE", tagline: "Greece, Rome, Han China, Gupta India — the foundations",
+    narrative: "Four great civilizations defined the classical era: the Greek city-states birthed democracy and philosophy; Rome built an empire of law and infrastructure; Han China unified East Asia; and the Gupta Empire presided over India's golden age. Their legacies — democracy, republicanism, philosophy, engineering, paper, gunpowder — still shape our world.",
+    stats: [
+        { val: "~200–300M", lbl: "World Population" },
+        { val: "~60M", lbl: "Roman Empire Pop." },
+        { val: "1,000 yrs", lbl: "Duration" }
+    ],
+    events: [
+        { date: "508 BCE", title: "Athenian Democracy", brief: "Cleisthenes establishes citizen voting",
+          detail: "Cleisthenes reformed Athens into a direct democracy where all male citizens (~30,000 of ~300,000 residents) could vote in the Assembly. While limited by today's standards (excluding women, slaves, and foreigners), it was a revolutionary experiment in self-governance that would inspire revolutions 2,300 years later.",
+          facts: ["~30,000 eligible voters", "Direct democracy", "Excluded women & slaves"],
+          source: "Ober (2015), The Rise and Fall of Classical Greece" },
+        { date: "334 BCE", title: "Alexander the Great's Conquests", brief: "Macedonian empire stretches to India",
+          detail: "In just 11 years, Alexander of Macedon conquered from Greece to Egypt to Persia to the borders of India, creating the largest empire the world had seen. His campaigns spread Greek culture (Hellenism) across Asia, founding cities like Alexandria that became centers of learning for centuries.",
+          facts: ["11-year campaign", "Empire: Greece to India", "Hellenistic culture spread"],
+          source: "Fox (2004), Alexander the Great" },
+        { date: "221 BCE", title: "Qin Unifies China", brief: "First Emperor standardizes writing, money, and law",
+          detail: "Qin Shi Huang conquered all rival states, becoming China's First Emperor. He standardized weights, measures, currency, and writing across China; built roads and canals; began the Great Wall; and was buried with the famous Terracotta Army of ~8,000 life-sized warriors. His dynasty lasted only 15 years, but unified China permanently.",
+          facts: ["Standardized writing", "Terracotta Army", "Great Wall begun"],
+          source: "Lewis (2007), The Early Chinese Empires" },
+        { date: "27 BCE", title: "Roman Empire Founded", brief: "Augustus becomes first Emperor",
+          detail: "After a century of civil wars, Octavian defeated Mark Antony and Cleopatra, becoming Augustus — Rome's first emperor. The 'Pax Romana' that followed (27 BCE – 180 CE) brought ~200 years of relative peace to the Mediterranean, enabling trade, urbanization, and cultural flourishing across an empire of ~60 million people.",
+          facts: ["Pax Romana: ~200 years", "~60 million people", "Mediterranean dominion"],
+          source: "Goldsworthy (2014), Augustus" },
+        { date: "~4 BCE", title: "Birth of Jesus of Nazareth", brief: "Christianity begins transforming the world",
+          detail: "Born in Roman-occupied Judea, Jesus' teachings of universal love, forgiveness, and the Kingdom of God — spread by apostles after his crucifixion (~30 CE) — would grow from a small Jewish sect into the world's largest religion, eventually reshaping European politics, art, philosophy, and law.",
+          facts: ["Roman Judea", "Crucifixion ~30 CE", "2.4 billion followers today"],
+          source: "Ehrman (2014), How Jesus Became God" },
+        { date: "105 CE", title: "Paper Invented in China", brief: "Cai Lun refines papermaking process",
+          detail: "While paper-like materials existed earlier, court official Cai Lun dramatically improved the process using bark, hemp, rags, and fishnets. Paper was cheaper than bamboo strips or silk, democratizing record-keeping. This Chinese invention wouldn't reach Europe until the 12th century, via the Islamic world.",
+          facts: ["Bark, hemp, rags, fishnets", "Reached Islamic world ~751 CE", "Europe ~12th century"],
+          source: "Tsien (1985), Paper and Printing (Needham vol. 5)" },
+        { date: "~320 CE", title: "Gupta Empire Golden Age", brief: "India's classical peak in science, art, and mathematics",
+          detail: "Under the Gupta dynasty, India experienced extraordinary advances: the concept of zero, the decimal number system (later transmitted to Europe via Arab scholars as 'Arabic numerals'), the works of Kalidasa in literature, and Aryabhata's calculation of π and the earth's circumference. Nalanda University attracted scholars from across Asia.",
+          facts: ["Concept of zero", "Decimal system", "Nalanda University"],
+          source: "Kulke & Rothermund (2004), A History of India" },
+        { date: "376 CE", title: "Barbarian Migrations Begin", brief: "Huns push Germanic tribes into Roman territory",
+          detail: "The Huns' westward movement pushed Gothic, Vandal, and other Germanic peoples across the Roman frontier. The Battle of Adrianople (378 CE) — where Goths killed Emperor Valens — demonstrated Rome's military vulnerability. These migrations would reshape Europe's ethnic, linguistic, and political map permanently.",
+          facts: ["Huns trigger chain reaction", "Battle of Adrianople 378 CE", "Reshapes European map"],
+          source: "Heather (2006), The Fall of the Roman Empire" },
+        { date: "476 CE", title: "Fall of Western Rome", brief: "Last emperor deposed — end of the ancient world",
+          detail: "When the Germanic chieftain Odoacer deposed the teenage Emperor Romulus Augustulus, it marked the symbolic end of the Western Roman Empire. The Eastern half (Byzantine Empire) would continue for another 977 years until 1453. The 'fall' was really a gradual transformation: Roman institutions, law, and language persisted through the church and successor kingdoms.",
+          facts: ["Odoacer deposes Romulus Augustulus", "Eastern Empire continues", "Gradual transformation"],
+          source: "Ward-Perkins (2005), The Fall of Rome" }
+    ]
+},
+{
+    id: "medieval", era: "Medieval World", color: "#3A1A6E", accent: "#A87BDB",
+    period: "500 – 1500 CE", tagline: "Feudalism, Islam's Golden Age, Mongols, the Black Death",
+    narrative: "Far from a 'Dark Age,' the medieval period saw the explosive spread of Islam and its golden age of science, the Viking expansion, the Crusades, the Mongol Empire (the largest contiguous land empire in history), the devastating Black Death, and the invention of the printing press — which would end the era by making knowledge unstoppable.",
+    stats: [
+        { val: "~300→400M", lbl: "World Population" },
+        { val: "33M km²", lbl: "Mongol Empire" },
+        { val: "~75M", lbl: "Black Death Toll" }
+    ],
+    events: [
+        { date: "622 CE", title: "Rise of Islam", brief: "Muhammad's Hijra to Medina — a civilization born",
+          detail: "Muhammad's migration (Hijra) from Mecca to Medina marks the start of the Islamic calendar and the founding of the first Muslim community. Within a century of his death (632 CE), Arab armies conquered from Spain to Central Asia. The resulting civilization produced unparalleled advances in mathematics (algebra), astronomy, medicine, and philosophy during the Islamic Golden Age.",
+          facts: ["Hijra: start of Islamic calendar", "Spain to Central Asia in 100 years", "Islamic Golden Age follows"],
+          source: "Hodgson (1974), The Venture of Islam" },
+        { date: "800 CE", title: "Charlemagne Crowned Emperor", brief: "Holy Roman Empire — Europe's first post-Roman unity",
+          detail: "On Christmas Day 800 CE, Pope Leo III crowned the Frankish King Charlemagne as Emperor of the Romans, symbolically reviving the Western Roman Empire. Charlemagne promoted literacy, standardized currency, and created a Carolingian Renaissance. His empire's division (Treaty of Verdun, 843) laid the foundations for France and Germany.",
+          facts: ["Christmas Day 800 CE", "Carolingian Renaissance", "Treaty of Verdun 843"],
+          source: "Collins (1998), Charlemagne" },
+        { date: "~1000 CE", title: "Vikings Reach the Americas", brief: "Leif Erikson lands in 'Vinland' — 500 years before Columbus",
+          detail: "Norse explorers from Greenland established a settlement at L'Anse aux Meadows, Newfoundland (~1000 CE) — the first confirmed European presence in the Americas. Viking expansion also connected Scandinavia to Constantinople, Baghdad, and beyond through trade networks spanning from the Arctic to the Mediterranean.",
+          facts: ["L'Anse aux Meadows", "500 years before Columbus", "Trade network to Baghdad"],
+          source: "Fitzhugh & Ward (2000), Vikings: The North Atlantic Saga" },
+        { date: "1040 CE", title: "Movable Type Invented (China)", brief: "Bi Sheng's ceramic type — printing revolution begins",
+          detail: "Chinese artisan Bi Sheng created the world's first movable type system using ceramic characters. While less revolutionary in China (due to the thousands of characters needed), the concept would later inspire Gutenberg in Europe, where the smaller Latin alphabet made it transformative.",
+          facts: ["Ceramic characters", "Bi Sheng, Song Dynasty", "Preceded Gutenberg by 400 yrs"],
+          source: "Tsien (1985), Paper and Printing" },
+        { date: "1095 CE", title: "First Crusade Launched", brief: "Pope Urban II calls for holy war",
+          detail: "Pope Urban II's call to reclaim Jerusalem from Muslim rule sparked two centuries of Crusades (1095–1291). The First Crusade succeeded in capturing Jerusalem (1099) in a notorious massacre. The Crusades intensified Christian-Muslim tensions but also increased trade, cultural exchange, and European awareness of the wider world.",
+          facts: ["Jerusalem captured 1099", "Two centuries of conflict", "Cultural exchange result"],
+          source: "Asbridge (2010), The Crusades" },
+        { date: "1206 CE", title: "Mongol Empire Founded", brief: "Genghis Khan unites the steppe — the largest land empire",
+          detail: "Temüjin united the Mongol tribes and took the title Genghis Khan ('Universal Ruler'). His empire and its successors would eventually stretch from Korea to Hungary — 33 million km², the largest contiguous land empire in history. The Mongols killed an estimated 40 million people but also created the 'Pax Mongolica,' enabling unprecedented Eurasian trade and cultural exchange.",
+          facts: ["33M km² — largest land empire", "~40 million killed", "Pax Mongolica trade era"],
+          source: "Weatherford (2004), Genghis Khan and the Making of the Modern World" },
+        { date: "1347 CE", title: "The Black Death", brief: "Bubonic plague kills 30–60% of Europe's population",
+          detail: "Arriving via Genoese trading ships from the Black Sea, the bacterium Yersinia pestis devastated Europe from 1347–1353, killing an estimated 75–200 million people worldwide. The massive death toll led to labor shortages that empowered surviving peasants, undermined feudalism, and arguably accelerated the end of the medieval order.",
+          facts: ["75-200 million dead", "30-60% of Europe", "Undermined feudalism"],
+          source: "Benedictow (2004), The Black Death 1346-1353" },
+        { date: "1440 CE", title: "Gutenberg's Printing Press", brief: "The information revolution that ended the Middle Ages",
+          detail: "Johannes Gutenberg's movable-type printing press, used to print the Gutenberg Bible (~1455), made books 80% cheaper within 50 years. By 1500, over 20 million volumes had been printed across Europe. This democratization of knowledge fueled the Renaissance, Reformation, and Scientific Revolution — making the modern world possible.",
+          facts: ["Gutenberg Bible ~1455", "20M volumes by 1500", "Books 80% cheaper"],
+          source: "Eisenstein (1979), The Printing Press as an Agent of Change" },
+        { date: "1453 CE", title: "Constantinople Falls to the Ottomans", brief: "End of the Byzantine/Eastern Roman Empire",
+          detail: "Sultan Mehmed II's Ottoman forces breached Constantinople's legendary walls using massive cannons — a new technology that rendered medieval fortifications obsolete. The fall ended the Byzantine Empire (the continuation of Rome for 977 years), sent Greek scholars fleeing west to Italy, and arguably helped trigger the Italian Renaissance.",
+          facts: ["Cannon warfare decisive", "977-year Byzantine Empire ends", "Greek scholars flee to Italy"],
+          source: "Runciman (1965), The Fall of Constantinople 1453" }
+    ]
+},
+{
+    id: "earlymodern", era: "Early Modern Era", color: "#1A6B3A", accent: "#4ADE80",
+    period: "1450 – 1750 CE", tagline: "Exploration, science, colonialism, and the Enlightenment",
+    narrative: "Europeans reached every continent, creating the first truly global connections — and global exploitation. The Scientific Revolution replaced faith-based cosmology with empirical observation. Colonialism and the slave trade inflicted enormous suffering while transforming economies worldwide. The Enlightenment planted seeds of liberty and reason.",
+    stats: [
+        { val: "~500→800M", lbl: "World Population" },
+        { val: "~90%", lbl: "Indigenous American Death Rate" },
+        { val: "300 yrs", lbl: "Duration" }
+    ],
+    events: [
+        { date: "1492", title: "Columbus Reaches the Americas", brief: "The Columbian Exchange transforms the world",
+          detail: "Christopher Columbus's arrival in the Caribbean initiated the Columbian Exchange — a massive transfer of plants, animals, culture, populations, and disease between the Old and New Worlds. Potatoes and tomatoes went to Europe; horses and cattle to the Americas. But smallpox, measles, and other diseases killed an estimated 90% of the Indigenous American population.",
+          facts: ["Columbian Exchange begins", "~90% Indigenous death rate", "Global ecology transformed"],
+          source: "Crosby (2003), The Columbian Exchange" },
+        { date: "1517", title: "Protestant Reformation", brief: "Luther's 95 Theses split Western Christianity",
+          detail: "Martin Luther's protest against Catholic indulgences fractured Western Christianity, leading to decades of religious wars (including the Thirty Years' War, 1618–1648, which killed ~8 million). The Reformation empowered individual conscience, promoted literacy (people needed to read the Bible), and permanently pluralized European religion and politics.",
+          facts: ["95 Theses, Wittenberg", "30 Years' War: ~8M dead", "Promoted mass literacy"],
+          source: "MacCulloch (2003), The Reformation" },
+        { date: "1543", title: "Copernican Revolution", brief: "The heliocentric model overturns 1,500 years of cosmology",
+          detail: "Nicolaus Copernicus's 'De revolutionibus' proposed that the Earth revolves around the Sun, overturning the Ptolemaic geocentric model that had dominated for 1,500 years. Published on his deathbed, this work launched the Scientific Revolution and fundamentally changed humanity's self-image — we were no longer the center of the universe.",
+          facts: ["De revolutionibus, 1543", "Published on deathbed", "End of geocentrism"],
+          source: "Kuhn (1957), The Copernican Revolution" },
+        { date: "1609", title: "Galileo's Telescope", brief: "Observes Jupiter's moons — empirical proof of Copernicus",
+          detail: "Galileo Galilei turned a newly invented telescope skyward and discovered four moons orbiting Jupiter — objects clearly not orbiting Earth. Combined with observations of Venus's phases and the Moon's craters, this provided powerful evidence for the Copernican model. The Catholic Church placed him under house arrest, but the scientific method was unstoppable.",
+          facts: ["Jupiter's 4 moons", "Church house arrest", "Scientific method triumphs"],
+          source: "Sobel (1999), Galileo's Daughter" },
+        { date: "1687", title: "Newton's Principia Mathematica", brief: "Laws of motion and universal gravitation",
+          detail: "Isaac Newton's Principia unified the physics of heaven and earth under three laws of motion and the law of universal gravitation. It demonstrated that the same force causing an apple to fall also keeps the Moon in orbit. This was the crowning achievement of the Scientific Revolution, revealing a universe governed by mathematical laws.",
+          facts: ["Three laws of motion", "Universal gravitation", "Mathematical universe"],
+          source: "Newton (1687), Philosophiæ Naturalis Principia Mathematica" },
+        { date: "1700s", title: "The Transatlantic Slave Trade", brief: "~12.5 million Africans forcibly transported",
+          detail: "Between 1500 and 1900, approximately 12.5 million Africans were forcibly transported across the Atlantic, with ~1.8 million dying during the voyage. The 18th century saw the trade at its peak, with ~6 million transported. This system of racialized chattel slavery was unprecedented in scale and brutality, and its economic, social, and psychological legacies endure today.",
+          facts: ["~12.5 million transported", "~1.8 million died en route", "Peak in 18th century"],
+          source: "Eltis & Richardson (2010), Atlas of the Transatlantic Slave Trade" },
+        { date: "1750s", title: "The Enlightenment", brief: "Reason, liberty, and the social contract",
+          detail: "Thinkers like Voltaire, Rousseau, Montesquieu, Locke, Hume, and Kant championed reason, individual rights, religious tolerance, and constitutional government. The Enlightenment's ideas directly inspired the American and French Revolutions and laid the intellectual foundations for modern democracy, human rights, and secular governance.",
+          facts: ["Voltaire, Rousseau, Locke", "Social contract theory", "Inspired revolutions"],
+          source: "Israel (2001), Radical Enlightenment" }
+    ]
+},
+{
+    id: "revolutions", era: "Age of Revolutions", color: "#A02020", accent: "#FF6B6B",
+    period: "1760 – 1900 CE", tagline: "Industry, political upheaval, and the birth of modernity",
+    narrative: "In less than 150 years, humanity leapt from horse-drawn plows to steam locomotives, from monarchies to republics, from candlelight to electric light. The Industrial Revolution replaced muscle with machine; political revolutions replaced divine-right kings with constitutions. Darwin revealed evolution, and the telegraph and telephone annihilated distance.",
+    stats: [
+        { val: "~800M→1.6B", lbl: "Population Doubles" },
+        { val: "10x", lbl: "Energy Use Increase" },
+        { val: "140 yrs", lbl: "Duration" }
+    ],
+    events: [
+        { date: "1760s", title: "Industrial Revolution Begins", brief: "Steam power transforms work, life, and the planet",
+          detail: "Beginning in Britain with textile mills and James Watt's improved steam engine (1769), the Industrial Revolution shifted humanity from agrarian to industrial economies. Factories, railways, and coal power created unprecedented wealth but also brutal working conditions, child labor, urbanization, pollution, and — we now know — the beginning of climate change.",
+          facts: ["Watt's steam engine 1769", "Britain first", "Climate change begins"],
+          source: "Allen (2009), The British Industrial Revolution" },
+        { date: "1776", title: "American Independence", brief: "Declaration of Independence — 'all men are created equal'",
+          detail: "Thomas Jefferson's Declaration of Independence proclaimed revolutionary Enlightenment principles: natural rights, government by consent, and the right of revolution. The resulting republic, however imperfect (slavery was maintained), became a model for democratic movements worldwide.",
+          facts: ["Jefferson's Declaration", "Enlightenment principles", "Slavery continued"],
+          source: "Wood (1992), The Radicalism of the American Revolution" },
+        { date: "1789", title: "French Revolution", brief: "Storming of the Bastille — monarchy overthrown",
+          detail: "The French Revolution toppled the Bourbon monarchy, proclaimed the 'Rights of Man and of the Citizen,' and abolished feudal privileges. It descended into the Terror (1793–94) and eventually Napoleon's dictatorship, but permanently established the principles of popular sovereignty, secularism, and citizen rights that define modern politics.",
+          facts: ["Bastille stormed July 14", "Rights of Man declared", "Led to Napoleon"],
+          source: "Schama (1989), Citizens" },
+        { date: "1798", title: "Jenner's Smallpox Vaccine", brief: "First vaccine — the beginning of immunology",
+          detail: "Edward Jenner demonstrated that inoculation with cowpox material provided immunity to smallpox — a disease that killed ~400,000 Europeans annually. This pioneering work launched the field of immunology. Smallpox would eventually be completely eradicated in 1980, the only human disease ever eliminated.",
+          facts: ["Cowpox inoculation", "~400,000 annual deaths prevented", "Smallpox eradicated 1980"],
+          source: "Riedel (2005), Baylor University Medical Center Proceedings" },
+        { date: "1831", title: "Faraday's Electromagnetic Induction", brief: "The principle behind all electric generators",
+          detail: "Michael Faraday discovered that a changing magnetic field produces an electric current — the principle underlying every electrical generator and transformer on Earth. Combined with Edison's and Tesla's later work, Faraday's discovery would eventually electrify civilization, powering everything from light bulbs to the internet.",
+          facts: ["Electromagnetic induction", "Basis of all generators", "Enabled electrification"],
+          source: "Williams (1965), Michael Faraday: A Biography" },
+        { date: "1859", title: "Darwin's Origin of Species", brief: "Natural selection explains the diversity of life",
+          detail: "Charles Darwin's On the Origin of Species proposed that species evolve through natural selection — those best adapted to their environment survive and reproduce. This elegant theory unified biology and fundamentally changed humanity's understanding of its place in nature, sparking debates that continue today.",
+          facts: ["Natural selection theory", "Unified biology", "Ongoing cultural impact"],
+          source: "Darwin (1859), On the Origin of Species" },
+        { date: "1865", title: "Slavery Abolished in the United States", brief: "13th Amendment ends Civil War and chattel slavery",
+          detail: "After a devastating civil war that killed ~620,000 soldiers, the 13th Amendment formally abolished slavery in the United States. The struggle for true equality, however, would continue through Reconstruction, Jim Crow, and the Civil Rights Movement — and remains ongoing.",
+          facts: ["13th Amendment", "~620,000 war dead", "Equality struggle continues"],
+          source: "Foner (2010), The Fiery Trial" },
+        { date: "1876", title: "Telephone Invented", brief: "Bell patents voice communication over wire",
+          detail: "Alexander Graham Bell's telephone patent inaugurated the era of real-time voice communication. Within decades, telephone networks connected cities and continents, fundamentally changing business, personal relationships, and the pace of information exchange.",
+          facts: ["Bell's patent, 1876", "Real-time voice communication", "Global networks by 1900s"],
+          source: "Fischer (1992), America Calling" },
+        { date: "1885", title: "Automobile Invented", brief: "Benz patents the first practical motorcar",
+          detail: "Karl Benz's Patent-Motorwagen was the first practical automobile powered by an internal combustion engine. Combined with Henry Ford's assembly line (1913), the automobile would reshape cities, create suburbs, drive oil economies, and ultimately contribute significantly to climate change.",
+          facts: ["Benz Patent-Motorwagen", "Ford assembly line 1913", "Reshaped cities"],
+          source: "Eckermann (2001), World History of the Automobile" }
+    ]
+},
+{
+    id: "worldwars", era: "World Wars & Atomic Age", color: "#2A2A2A", accent: "#FF7043",
+    period: "1900 – 1950 CE", tagline: "Total war, pandemic, genocide, and the bomb",
+    narrative: "The first half of the 20th century was among the most violent in human history. Two world wars killed ~100 million people, the Spanish Flu pandemic killed another 50–100 million, the Holocaust murdered 6 million Jews, and the atomic bomb introduced the possibility of human extinction. Yet this era also produced antibiotics, powered flight, and universal human rights.",
+    stats: [
+        { val: "~100M", lbl: "War Deaths" },
+        { val: "~50-100M", lbl: "Flu Pandemic Deaths" },
+        { val: "50 yrs", lbl: "Duration" }
+    ],
+    events: [
+        { date: "1903", title: "Wright Brothers Achieve Powered Flight", brief: "12 seconds that changed everything",
+          detail: "Orville and Wilbur Wright's first powered flight at Kitty Hawk lasted just 12 seconds and covered 36 meters. Within 66 years, humans would land on the Moon. Aviation would transform warfare, trade, travel, and global connectivity — shrinking the world from months of sailing to hours of flying.",
+          facts: ["12 seconds, 36 meters", "66 years to Moon landing", "Transformed warfare & trade"],
+          source: "Crouch (2003), The Bishop's Boys" },
+        { date: "1914–1918", title: "World War I", brief: "Trench warfare, empires collapse, 20 million dead",
+          detail: "Triggered by the assassination of Archduke Franz Ferdinand, WWI drew in every major power through a web of alliances. New technologies — machine guns, poison gas, tanks, aircraft — created unprecedented slaughter in the trenches of the Western Front. The war killed ~20 million, destroyed four empires (Ottoman, Austro-Hungarian, Russian, German), and set the stage for WWII.",
+          facts: ["~20 million dead", "4 empires destroyed", "Trench warfare horror"],
+          source: "Strachan (2003), The First World War" },
+        { date: "1918–1920", title: "Spanish Flu Pandemic", brief: "50–100 million dead — worst pandemic in modern history",
+          detail: "The H1N1 influenza virus infected ~500 million people (one-third of the world's population) and killed 50–100 million — more than WWI. Unusually, it disproportionately killed healthy young adults through a 'cytokine storm' immune overreaction. The pandemic was largely forgotten in public memory until COVID-19.",
+          facts: ["500 million infected", "50-100 million dead", "Killed healthy young adults"],
+          source: "Barry (2004), The Great Influenza" },
+        { date: "1928", title: "Penicillin Discovered", brief: "Alexander Fleming's accidental revolution in medicine",
+          detail: "Alexander Fleming noticed that a mold (Penicillium notatum) killed bacteria on his petri dishes. Developed into a mass-produced drug by Florey and Chain during WWII, penicillin saved countless lives and inaugurated the antibiotic era — one of the most important medical advances in history.",
+          facts: ["Accidental discovery", "Mass-produced for WWII", "Antibiotic era begins"],
+          source: "Lax (2004), The Mold in Dr. Florey's Coat" },
+        { date: "1929", title: "Great Depression", brief: "Wall Street crash triggers global economic catastrophe",
+          detail: "The stock market crash of October 1929 triggered a decade-long depression with unemployment reaching 25% in the US and similar levels globally. The economic despair fueled political extremism, contributing to the rise of Nazism in Germany and militarism in Japan — directly leading to WWII.",
+          facts: ["25% US unemployment", "Fueled political extremism", "Led to WWII"],
+          source: "Kindleberger (1973), The World in Depression" },
+        { date: "1939–1945", title: "World War II", brief: "70–85 million dead — the deadliest conflict in history",
+          detail: "WWII was fought across six continents, killing 70–85 million people including ~6 million Jews murdered in the Holocaust, millions of Soviet citizens, and hundreds of thousands in the Pacific theater. It ended with atomic bombs on Hiroshima and Nagasaki, ushering in the nuclear age.",
+          facts: ["70-85 million dead", "Holocaust: 6 million Jews", "Nuclear weapons used"],
+          source: "Weinberg (1994), A World at Arms" },
+        { date: "1945", title: "Atomic Bombs on Japan", brief: "Hiroshima & Nagasaki — humanity gains the power of self-destruction",
+          detail: "The US dropped atomic bombs on Hiroshima (Aug 6) and Nagasaki (Aug 9), killing ~200,000 people and demonstrating that humanity now possessed the means to destroy itself. The nuclear age that followed would define geopolitics for the next 80 years through the doctrine of Mutually Assured Destruction.",
+          facts: ["~200,000 killed", "Mutually Assured Destruction era", "Arms race begins"],
+          source: "Rhodes (1986), The Making of the Atomic Bomb" },
+        { date: "1948", title: "Universal Declaration of Human Rights", brief: "UN establishes global rights framework",
+          detail: "In the aftermath of WWII's horrors, the United Nations adopted the Universal Declaration of Human Rights, drafted by Eleanor Roosevelt's committee. Its 30 articles established fundamental rights — to life, liberty, education, and freedom from torture — as universal principles, though enforcement remains an ongoing challenge.",
+          facts: ["30 articles", "Eleanor Roosevelt chaired", "Universal principles"],
+          source: "Glendon (2001), A World Made New" }
+    ]
+},
+{
+    id: "coldwar", era: "Cold War & Space Age", color: "#0F1F5A", accent: "#60A5FA",
+    period: "1950 – 1991 CE", tagline: "Superpowers, civil rights, the Moon, and the microchip",
+    narrative: "The world split into two blocs — American-led capitalism and Soviet-led communism — locked in a nuclear standoff. Proxy wars raged across Asia, Africa, and Latin America. But this era also saw the Civil Rights Movement, decolonization, the Moon landing, DNA's discovery, the microprocessor, and the seeds of the digital revolution.",
+    stats: [
+        { val: "~2.5→5.3B", lbl: "Population Doubles" },
+        { val: "~70,000", lbl: "Peak Nuclear Warheads" },
+        { val: "41 yrs", lbl: "Duration" }
+    ],
+    events: [
+        { date: "1953", title: "DNA Structure Discovered", brief: "Watson & Crick reveal the double helix",
+          detail: "James Watson and Francis Crick, building on Rosalind Franklin's X-ray crystallography data, proposed the double-helix structure of DNA. This discovery unlocked the molecular basis of heredity, launching molecular biology and eventually leading to genome sequencing, gene therapy, and CRISPR gene editing.",
+          facts: ["Double helix model", "Rosalind Franklin's data", "Launched molecular biology"],
+          source: "Watson (1968), The Double Helix" },
+        { date: "1957", title: "Sputnik — Space Age Begins", brief: "Soviet satellite orbits Earth, triggering the Space Race",
+          detail: "The Soviet Union launched Sputnik 1, the first artificial satellite, on October 4, 1957. Its beeping radio signal, audible worldwide, shocked Americans and ignited the Space Race. This competition would drive massive investment in science education, rocketry, and computing — with spillover benefits that shaped the modern tech economy.",
+          facts: ["October 4, 1957", "Triggered Space Race", "Drove tech investment"],
+          source: "Dickson (2001), Sputnik: The Shock of the Century" },
+        { date: "1961", title: "First Human in Space", brief: "Yuri Gagarin orbits Earth",
+          detail: "Soviet cosmonaut Yuri Gagarin became the first human in space aboard Vostok 1, completing one orbit of Earth in 108 minutes. His flight demonstrated that humans could survive in space and intensified the US-Soviet Space Race that would culminate in the Moon landing eight years later.",
+          facts: ["Vostok 1", "108-minute orbit", "Intensified Space Race"],
+          source: "Doran & Bizony (2011), Starman" },
+        { date: "1963", title: "'I Have a Dream' Speech", brief: "Martin Luther King Jr. addresses 250,000 at the March on Washington",
+          detail: "Dr. Martin Luther King Jr.'s speech at the Lincoln Memorial became a defining moment of the American Civil Rights Movement. The movement's nonviolent campaigns led to the Civil Rights Act (1964) and Voting Rights Act (1965), dismantling legal segregation and inspiring rights movements worldwide.",
+          facts: ["250,000 attendees", "Civil Rights Act 1964", "Voting Rights Act 1965"],
+          source: "Branch (1988), Parting the Waters" },
+        { date: "1969", title: "Moon Landing", brief: "Apollo 11 — 'one small step for man'",
+          detail: "On July 20, 1969, Neil Armstrong and Buzz Aldrin became the first humans to walk on the Moon while Michael Collins orbited above. An estimated 600 million people watched live on television — the largest audience for any event in history up to that point. It remains the furthest humans have traveled from Earth.",
+          facts: ["July 20, 1969", "600 million watched live", "Farthest humans have traveled"],
+          source: "Chaikin (1994), A Man on the Moon" },
+        { date: "1971", title: "Microprocessor Invented", brief: "Intel 4004 — a computer on a chip",
+          detail: "The Intel 4004, designed by Federico Faggin, was the first commercial microprocessor — an entire CPU on a single chip. With just 2,300 transistors (vs. billions today), it launched the microprocessor revolution that would put computing power into everything from cars to washing machines to smartphones.",
+          facts: ["Intel 4004", "2,300 transistors", "Launched computing revolution"],
+          source: "Faggin (2009), IEEE Solid-State Circuits Magazine" },
+        { date: "1978", title: "First IVF Baby Born", brief: "Louise Brown — reproductive technology breakthrough",
+          detail: "Louise Brown, born on July 25, 1978, was the first baby conceived through in vitro fertilization, pioneered by Robert Edwards and Patrick Steptoe. IVF has since helped an estimated 10+ million babies be born worldwide, transforming reproductive medicine.",
+          facts: ["July 25, 1978", "Edwards & Steptoe", "10+ million IVF babies since"],
+          source: "Johnson (2011), Robert Edwards Nobel Prize Lecture" },
+        { date: "1989", title: "Fall of the Berlin Wall", brief: "The Cold War begins to end",
+          detail: "On November 9, 1989, East German authorities opened the Berlin Wall after weeks of mass protests. Jubilant crowds from both sides tore down the concrete barrier that had divided Berlin since 1961. The fall triggered the reunification of Germany (1990) and the collapse of communist regimes across Eastern Europe.",
+          facts: ["November 9, 1989", "Wall stood since 1961", "German reunification 1990"],
+          source: "Sarotte (2009), 1989" },
+        { date: "1991", title: "Soviet Union Dissolves", brief: "End of the Cold War — a unipolar moment",
+          detail: "On December 25, 1991, Mikhail Gorbachev resigned as President of the USSR, and the Soviet flag was lowered over the Kremlin for the last time. Fifteen independent nations emerged from the dissolution. The US became the world's sole superpower — a 'unipolar moment' that would last roughly two decades.",
+          facts: ["December 25, 1991", "15 new nations", "US sole superpower"],
+          source: "Zubok (2007), A Failed Empire" }
+    ]
+},
+{
+    id: "digital", era: "Digital & Information Age", color: "#0055AA", accent: "#38BDF8",
+    period: "1991 – 2020 CE", tagline: "Internet, smartphones, social media, genomics, crypto",
+    narrative: "The World Wide Web, born in 1991, transformed into the defining infrastructure of modern life. Smartphones put the internet in every pocket. Social media connected — and polarized — billions. The Human Genome Project mapped our DNA, Bitcoin challenged centralized finance, and CRISPR promised to edit the code of life itself.",
+    stats: [
+        { val: "~5.3→7.8B", lbl: "Population Growth" },
+        { val: "5.4B", lbl: "Internet Users (2020)" },
+        { val: "29 yrs", lbl: "Duration" }
+    ],
+    events: [
+        { date: "1991", title: "World Wide Web Goes Public", brief: "Tim Berners-Lee opens the internet to everyone",
+          detail: "Tim Berners-Lee at CERN created the World Wide Web — combining hypertext, URLs, and HTTP protocol — and made it freely available to the world. This decision to keep the web open and free (rather than patented) may be the most consequential act of generosity in modern history.",
+          facts: ["Tim Berners-Lee, CERN", "Free and open platform", "HTML, URLs, HTTP"],
+          source: "Berners-Lee (1999), Weaving the Web" },
+        { date: "1998", title: "Google Founded", brief: "PageRank algorithm transforms information access",
+          detail: "Larry Page and Sergey Brin founded Google based on the PageRank algorithm, which ranked web pages by the number and quality of links to them. Google's search engine quickly became the gateway to the internet, handling 8.5 billion searches per day by 2022.",
+          facts: ["PageRank algorithm", "8.5B searches/day (2022)", "Gateway to the internet"],
+          source: "Levy (2011), In the Plex" },
+        { date: "2001", title: "September 11 Attacks", brief: "3,000 killed — the world changes overnight",
+          detail: "Al-Qaeda's attacks on the World Trade Center and Pentagon killed ~3,000 people and launched the 'Global War on Terror' — including the invasions of Afghanistan (2001) and Iraq (2003). The aftermath reshaped global security, surveillance, immigration policy, and international relations for decades.",
+          facts: ["~3,000 killed", "Afghanistan & Iraq wars", "Global surveillance expansion"],
+          source: "National Commission (2004), The 9/11 Commission Report" },
+        { date: "2003", title: "Human Genome Project Completed", brief: "3 billion base pairs of human DNA mapped",
+          detail: "After 13 years and ~$3 billion, the Human Genome Project published the first complete map of the human genetic code — 3 billion base pairs across 20,000–25,000 genes. This achievement opened the door to personalized medicine, genetic testing, and our understanding of human evolution, disease, and diversity.",
+          facts: ["13 years, $3 billion", "3 billion base pairs", "20,000-25,000 genes"],
+          source: "NHGRI (2003), Nature 431" },
+        { date: "2007", title: "iPhone Launched", brief: "The smartphone revolution begins",
+          detail: "Apple's iPhone combined a phone, music player, and internet browser with a revolutionary touchscreen interface. It transformed daily life, creating the app economy, enabling ride-sharing and food delivery, and putting a powerful computer in billions of pockets. By 2024, there are ~6.8 billion smartphone users worldwide.",
+          facts: ["Revolutionary touchscreen", "App economy created", "~6.8B users by 2024"],
+          source: "Merchant (2017), The One Device" },
+        { date: "2008", title: "Global Financial Crisis", brief: "Lehman Brothers collapse triggers worldwide recession",
+          detail: "The collapse of Lehman Brothers on September 15, 2008 triggered the worst financial crisis since the Great Depression. Caused by reckless mortgage lending and complex financial instruments, the crisis wiped out ~$2 trillion in global economic output and eroded public trust in financial institutions and government oversight.",
+          facts: ["Lehman Brothers collapse", "~$2 trillion in losses", "Worst since Great Depression"],
+          source: "Tooze (2018), Crashed" },
+        { date: "2009", title: "Bitcoin Created", brief: "Satoshi Nakamoto launches cryptocurrency",
+          detail: "The pseudonymous Satoshi Nakamoto published the Bitcoin whitepaper and launched the first blockchain-based cryptocurrency. Bitcoin introduced the concept of decentralized, trustless digital money — challenging central banks and sparking an entire cryptocurrency and blockchain ecosystem now worth trillions.",
+          facts: ["Satoshi Nakamoto (pseudonym)", "Blockchain technology", "Decentralized money concept"],
+          source: "Nakamoto (2008), Bitcoin Whitepaper" },
+        { date: "2016", title: "CRISPR Gene Editing Advances", brief: "Precision editing of DNA becomes practical",
+          detail: "Jennifer Doudna and Emmanuelle Charpentier's CRISPR-Cas9 system (described in 2012, Nobel Prize 2020) made precise gene editing accessible and affordable. CRISPR enables targeted modification of any organism's DNA, promising cures for genetic diseases, agricultural improvements, and raising profound ethical questions about editing the human germline.",
+          facts: ["Doudna & Charpentier", "Nobel Prize 2020", "Edits any organism's DNA"],
+          source: "Doudna & Sternberg (2017), A Crack in Creation" },
+        { date: "2020", title: "COVID-19 Pandemic", brief: "Global lockdown — 7+ million dead",
+          detail: "The SARS-CoV-2 virus, first identified in Wuhan, China, caused a global pandemic that infected hundreds of millions and killed over 7 million people officially (likely far more). It triggered worldwide lockdowns, the fastest vaccine development in history (mRNA vaccines in under a year), and accelerated remote work, digital transformation, and geopolitical tensions.",
+          facts: ["7+ million official deaths", "mRNA vaccines in <1 year", "Global lockdowns"],
+          source: "WHO Coronavirus Dashboard; Lewis (2021), The Premonition" }
+    ]
+},
+{
+    id: "now", era: "The Present & Beyond", color: "#AA1465", accent: "#F472B6",
+    period: "2020 – 2026 CE", tagline: "AI revolution, climate crisis, geopolitical fracture",
+    narrative: "We stand at an inflection point. Artificial intelligence is advancing at breathtaking speed, promising to transform every industry. Climate change is no longer theoretical — record-breaking heat, fires, and storms are annual events. Geopolitical tensions between the US, China, and Russia are reshaping the global order. The choices made in this decade may determine the trajectory of the next century.",
+    stats: [
+        { val: "~8.1B", lbl: "World Population" },
+        { val: "1.5°C", lbl: "Warming Above Pre-Industrial" },
+        { val: "You", lbl: "Are Here" }
+    ],
+    events: [
+        { date: "2021", title: "James Webb Space Telescope", brief: "Deepest view of the cosmos ever captured",
+          detail: "Launched on December 25, 2021, NASA's JWST is the most powerful space telescope ever built, observing in infrared to see galaxies formed just 300 million years after the Big Bang. Its images of stellar nurseries, exoplanet atmospheres, and deep field views have already revolutionized our understanding of cosmic history.",
+          facts: ["Infrared telescope", "Sees 13.5 billion years back", "$10 billion project"],
+          source: "NASA JWST Mission Overview" },
+        { date: "2022", title: "ChatGPT & the AI Revolution", brief: "Large Language Models go mainstream",
+          detail: "OpenAI's ChatGPT reached 100 million users in just two months — the fastest-growing consumer application in history. Built on transformer architecture and trained on vast text datasets, LLMs demonstrated capabilities in writing, coding, analysis, and creative tasks that shocked researchers and the public alike, launching an AI arms race.",
+          facts: ["100M users in 2 months", "Transformer architecture", "AI arms race begins"],
+          source: "OpenAI (2022); Bubeck et al. (2023), Microsoft Research" },
+        { date: "2022", title: "Russia Invades Ukraine", brief: "Largest European war since 1945",
+          detail: "Russia's full-scale invasion of Ukraine on February 24, 2022 triggered the largest land war in Europe since WWII. The conflict has killed hundreds of thousands, displaced millions, disrupted global energy and food supplies, and fundamentally altered European security architecture with Finland and Sweden joining NATO.",
+          facts: ["February 24, 2022", "Millions displaced", "Finland & Sweden join NATO"],
+          source: "International Institute for Strategic Studies" },
+        { date: "2023", title: "Climate Records Shattered", brief: "Hottest year in 125,000 years of records",
+          detail: "2023 was confirmed as the hottest year in modern record-keeping, with global temperatures ~1.48°C above pre-industrial levels — approaching the 1.5°C Paris Agreement limit. Record-breaking wildfires (Canada, Hawaii), floods (Libya), and marine heatwaves demonstrated that climate change impacts are accelerating.",
+          facts: ["~1.48°C above pre-industrial", "Canadian wildfire crisis", "Approaching Paris limit"],
+          source: "Copernicus Climate Change Service (2024)" },
+        { date: "2024", title: "AI Agents & Multimodal Systems", brief: "AI that can see, hear, reason, and act",
+          detail: "AI systems evolved from text chatbots to multimodal agents capable of processing images, audio, and video, using tools, browsing the web, writing code, and taking autonomous actions. Companies raced to build AI assistants that could function as digital coworkers, raising questions about employment, creativity, and human agency.",
+          facts: ["Multimodal capabilities", "Autonomous tool use", "Employment implications"],
+          source: "Anthropic, OpenAI, Google DeepMind research publications" },
+        { date: "2025", title: "World Population ~8.1 Billion", brief: "Growth slowing as fertility rates decline globally",
+          detail: "While the global population continues to grow, the rate of growth is slowing dramatically. Fertility rates have fallen below replacement level in most developed nations and are declining rapidly in developing countries. Demographers project the world population may peak around 10.4 billion in the 2080s before declining — a historic demographic transition.",
+          facts: ["Below-replacement fertility widespread", "Peak ~10.4B projected ~2080s", "Historic demographic transition"],
+          source: "UN World Population Prospects (2024)" },
+        { date: "2026", title: "Today — You Are Here", brief: "Standing at the crossroads of the human story",
+          detail: "You are reading this in February 2026. Behind you stretches 7 million years of evolution, 12,000 years of civilization, and roughly 500 years of accelerating change. The next chapters — AI, climate, space, biotech, geopolitics — are being written now, by the choices of 8.1 billion people. Including you.",
+          facts: ["7 million years behind us", "8.1 billion alive today", "The future is unwritten"],
+          source: "You are the primary source." }
+    ]
+}
+];
+
+// ═══════════════════════════════════════════════════
+//  REFERENCE SOURCES
+// ═══════════════════════════════════════════════════
+const SOURCES = [
+    "Smithsonian Human Origins Program",
+    "Nature & Science journals",
+    "Oxford History series",
+    "UNESCO World Heritage",
+    "WHO / UN data",
+    "Harari — Sapiens (2015)",
+    "Cline — 1177 B.C. (2014)",
+    "Diamond — Guns, Germs, and Steel (1997)",
+    "Stringer — Lone Survivors (2012)",
+    "NASA / ESA archives",
+    "World Bank Open Data",
+    "Copernicus Climate Service",
+    "Peer-reviewed papers (cited per event)"
+];
+
+// ═══════════════════════════════════════════════════
+//  RENDER
+// ═══════════════════════════════════════════════════
+const mount = document.getElementById('timelineMount');
+const navScroll = document.getElementById('navScroll');
+const sourceList = document.getElementById('sourceList');
+
+// Render nav buttons
+DATA.forEach((era, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'nav-btn' + (i === 0 ? ' active' : '');
+    btn.textContent = era.era;
+    btn.style.setProperty('--era-color', era.accent);
+    btn.dataset.index = i;
+    btn.onclick = () => {
+        document.getElementById(`anchor-${era.id}`).scrollIntoView({ behavior: 'smooth' });
+    };
+    navScroll.appendChild(btn);
+});
+
+// Render era blocks
+DATA.forEach((era, eraIdx) => {
+    const block = document.createElement('div');
+    block.className = 'era-block reveal';
+    block.dataset.eraId = era.id;
+
+    let statsHtml = era.stats.map(s =>
+        `<div class="era-stat"><div class="era-stat-val" style="color:${era.accent}">${s.val}</div><div class="era-stat-lbl">${s.lbl}</div></div>`
+    ).join('');
+
+    let eventsHtml = era.events.map((ev, evIdx) => {
+        let factsHtml = (ev.facts || []).map(f => `<span class="ev-fact-chip">${f}</span>`).join('');
+        let sourceHtml = ev.source ? `<div class="ev-source">📖 ${ev.source}</div>` : '';
+        let connector = evIdx < era.events.length - 1
+            ? `<div class="ev-connector"><span class="line"></span></div>` : '';
+
+        return `
+        <div class="ev-card" data-search="${(ev.date + ' ' + ev.title + ' ' + ev.brief + ' ' + (ev.detail||'')).toLowerCase()}">
+            <div class="ev-card-header" onclick="this.parentElement.classList.toggle('open')">
+                <div class="ev-date" style="color:${era.accent}">${ev.date}</div>
+                <div>
+                    <div class="ev-title">${ev.title}</div>
+                    <div class="ev-brief">${ev.brief}</div>
+                </div>
+                <div class="ev-toggle">▼</div>
+            </div>
+            <div class="ev-body">
+                <div class="ev-body-inner">
+                    <div class="ev-detail">${ev.detail || ''}</div>
+                    <div class="ev-facts">${factsHtml}</div>
+                    ${sourceHtml}
+                </div>
+            </div>
+        </div>
+        ${connector}`;
+    }).join('');
+
+    block.innerHTML = `
+        <div class="era-anchor" id="anchor-${era.id}"></div>
+        <div class="era-head">
+            <div class="era-marker" style="background:${era.color}">${String(eraIdx + 1).padStart(2, '0')}</div>
+            <div class="era-head-text">
+                <h2 style="color:${era.accent}">${era.era}</h2>
+                <div class="era-meta">
+                    <span class="era-period" style="color:${era.accent}">${era.period}</span>
+                    <span class="era-tagline">${era.tagline}</span>
+                </div>
+            </div>
+        </div>
+        <div class="era-narrative">${era.narrative}</div>
+        <div class="era-stats-row">${statsHtml}</div>
+        <div class="events-grid">${eventsHtml}</div>
+    `;
+    mount.appendChild(block);
+});
+
+// Render sources
+SOURCES.forEach(s => {
+    const chip = document.createElement('span');
+    chip.className = 'source-chip';
+    chip.textContent = s;
+    sourceList.appendChild(chip);
+});
+
+// ═══════════════════════════════════════════════════
+//  INTERACTIVITY
+// ═══════════════════════════════════════════════════
+
+// Scroll spy for nav
+const eraBlocks = document.querySelectorAll('.era-block');
+const navBtns = document.querySelectorAll('.nav-btn');
+const navEl = document.getElementById('eraNav');
+const progressEl = document.getElementById('navProgress');
+const backTop = document.getElementById('backTop');
+
+function updateScrollState() {
+    const scrollY = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = Math.min(scrollY / docHeight, 1);
+    progressEl.style.width = (progress * 100) + '%';
+
+    // Nav shadow
+    navEl.classList.toggle('scrolled', scrollY > 100);
+    // Back to top
+    backTop.classList.toggle('show', scrollY > 600);
+
+    // Active era
+    let activeIdx = 0;
+    eraBlocks.forEach((block, i) => {
+        const rect = block.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.4) activeIdx = i;
+    });
+    navBtns.forEach((btn, i) => {
+        btn.classList.toggle('active', i === activeIdx);
+        if (i === activeIdx) {
+            btn.style.setProperty('color', DATA[i].accent);
+            const after = btn.querySelector('::after');
+        } else {
+            btn.style.removeProperty('color');
+        }
+    });
+    // Scroll active nav btn into view
+    const activeBtn = navBtns[activeIdx];
+    if (activeBtn) {
+        activeBtn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    }
+}
+
+// Reveal on scroll
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+window.addEventListener('scroll', updateScrollState, { passive: true });
+updateScrollState();
+
+// Search
+const searchInput = document.getElementById('searchInput');
+const searchCount = document.getElementById('searchCount');
+
+searchInput.addEventListener('input', () => {
+    const q = searchInput.value.toLowerCase().trim();
+    let visible = 0;
+    let total = 0;
+
+    eraBlocks.forEach(block => {
+        const cards = block.querySelectorAll('.ev-card');
+        const connectors = block.querySelectorAll('.ev-connector');
+        let eraHasVisible = false;
+
+        cards.forEach((card, i) => {
+            total++;
+            const match = !q || card.dataset.search.includes(q);
+            card.classList.toggle('hidden-search', !match);
+            if (i < connectors.length) connectors[i].classList.toggle('hidden-search', !match);
+            if (match) { visible++; eraHasVisible = true; }
+        });
+        block.classList.toggle('hidden-search', !eraHasVisible && q);
+    });
+
+    searchCount.textContent = q ? `${visible} of ${total}` : '';
+});
+</script>
+</body>
+</html>
