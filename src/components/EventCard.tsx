@@ -103,7 +103,8 @@ function highlightText(text: string, query?: string): ReactNode {
 }
 
 /* ------------------------------------------------------------------ */
-/*  Card hero visual — curated image, or the event's motion archetype */
+/*  Card hero visual — always the event's motion archetype            */
+/*  (curated photos live in the expanded detail, see EventPhoto)      */
 /* ------------------------------------------------------------------ */
 function CardHero({ event, era, accent }: { event: HistoricalEvent; era: Era; accent: string }) {
   // Viewport gate: mount the animation lazily and only play while near the
@@ -113,30 +114,7 @@ function CardHero({ event, era, accent }: { event: HistoricalEvent; era: Era; ac
   const hasMounted = useRef(false);
   if (inView) hasMounted.current = true;
 
-  // Curated real image (marquee events)
-  if (event.image) {
-    return (
-      <div className="relative h-44 overflow-hidden">
-        <Image
-          src={event.image}
-          alt={event.imageAlt || event.title}
-          fill
-          className="object-cover transition-transform duration-500 group-hover:scale-105"
-          sizes="420px"
-          loading="lazy"
-        />
-        {event.imageCredit && (
-          <span className="absolute bottom-2 right-2 text-[9px] font-mono text-white/60 bg-black/40 px-1.5 py-0.5 rounded backdrop-blur-sm">
-            {event.imageCredit}
-          </span>
-        )}
-        {/* Dark overlay for text legibility */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
-      </div>
-    );
-  }
-
-  // Default: derived motion archetype (explicit event.animation wins inside)
+  // Derived motion archetype (explicit event.animation wins inside)
   const category = deriveMotionCategory(era.id, event);
   return (
     <div
@@ -155,6 +133,31 @@ function CardHero({ event, era, accent }: { event: HistoricalEvent; era: Era; ac
         </motion.div>
       )}
     </div>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/*  Curated photo — shown inside the expanded detail when available   */
+/* ------------------------------------------------------------------ */
+function EventPhoto({ event }: { event: HistoricalEvent }) {
+  if (!event.image) return null;
+  return (
+    <figure className="relative h-52 rounded-lg overflow-hidden mb-4">
+      <Image
+        src={event.image}
+        alt={event.imageAlt || event.title}
+        fill
+        className="object-cover"
+        sizes="(max-width: 1024px) 90vw, 420px"
+        loading="lazy"
+      />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+      {event.imageCredit && (
+        <figcaption className="absolute bottom-2 right-2 text-[9px] font-mono text-white/70 bg-black/40 px-1.5 py-0.5 rounded backdrop-blur-sm">
+          {event.imageCredit}
+        </figcaption>
+      )}
+    </figure>
   );
 }
 
@@ -289,6 +292,9 @@ export default function EventCard({
                 <p className="text-sm leading-relaxed text-parchment/80 mt-4 mb-4 text-justify hyphens-auto">
                   {highlightText(event.detail, searchQuery)}
                 </p>
+
+                {/* Curated photo, when this event has one */}
+                <EventPhoto event={event} />
 
                 {/* 3D model viewer */}
                 {event.model3d && (
