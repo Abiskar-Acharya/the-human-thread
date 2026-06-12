@@ -16,10 +16,7 @@ export const era09Events: HistoricalEvent[] = [
       "The original Declaration contained a passage condemning slavery, which was removed to secure Southern support.",
       "John Adams and Thomas Jefferson both died on July 4, 1826 -- exactly 50 years after the Declaration was adopted."
     ],
-    "source": "Wood, G. S. (1992). The Radicalism of the American Revolution. Alfred A. Knopf.",
-    "image": "/images/events/era-09/declaration-of-independence.webp",
-    "imageAlt": "John Trumbull's painting of the presentation of the Declaration of Independence to Congress",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Wood, G. S. (1992). The Radicalism of the American Revolution. Alfred A. Knopf."
   },
   {
     "date": "1789 CE",
@@ -79,10 +76,7 @@ export const era09Events: HistoricalEvent[] = [
       "The first edition of On the Origin of Species never once uses the word \"evolution\" -- Darwin preferred \"descent with modification.\"",
       "Darwin and Wallace agreed to present their theories jointly in 1858, one of the most gentlemanly priority disputes in scientific history."
     ],
-    "source": "Browne, J. (2002). Charles Darwin: The Power of Place. Alfred A. Knopf.",
-    "image": "/images/events/era-09/darwin-origin-of-species.webp",
-    "imageAlt": "Title page of the first edition of Charles Darwin's On the Origin of Species, published 1859",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Browne, J. (2002). Charles Darwin: The Power of Place. Alfred A. Knopf."
   },
   {
     "date": "1861 - 1865 CE",
@@ -143,7 +137,7 @@ export const era09Events: HistoricalEvent[] = [
       "Napoleon was not actually short — at 5'7\", he was average height for his era. The myth came from British propaganda and confusion between French and English measurement systems."
     ],
     "source": "Roberts, A. (2014). Napoleon: A Life. Viking.",
-    "image": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison1.jpg",
+    "image": "/images/events/era-09/e11-napoleon-the-revolution-on-horseback.jpg",
     "imageAlt": "Napoleon Crossing the Alps by Jacques-Louis David, showing Napoleon on a rearing horse",
     "imageCredit": "Wikimedia Commons"
   },
@@ -157,10 +151,7 @@ export const era09Events: HistoricalEvent[] = [
       "Bolivar freed his own slaves and recruited formerly enslaved people into his army, but slavery persisted in many Latin American countries for decades after independence.",
       "On his deathbed, Bolivar reportedly declared: \"All who served the revolution have plowed the sea\" — expressing despair at the fragmentation of his continental vision."
     ],
-    "source": "Lynch, J. (2006). Simon Bolivar: A Life. Yale University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar_-_Arturo_Michelena.jpg",
-    "imageAlt": "Portrait painting of Simon Bolivar, the Liberator of South America",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Lynch, J. (2006). Simon Bolivar: A Life. Yale University Press."
   },
   {
     "date": "1848 CE",
@@ -173,7 +164,7 @@ export const era09Events: HistoricalEvent[] = [
       "Engels, Marx's co-author and lifelong financial supporter, was a wealthy factory owner — the ultimate irony for the authors of a manifesto against capitalism."
     ],
     "source": "Sperber, J. (2013). Karl Marx: A Nineteenth-Century Life. Liveright.",
-    "image": "https://commons.wikimedia.org/wiki/File:Karl_Marx.jpg",
+    "image": "/images/events/era-09/e13-marx-and-the-communist-manifesto-history-s-most-.jpg",
     "imageAlt": "Photograph portrait of Karl Marx with his distinctive beard, taken by John Jabez Edwin Mayall",
     "imageCredit": "Wikimedia Commons"
   },
@@ -188,7 +179,7 @@ export const era09Events: HistoricalEvent[] = [
       "The U.S. transcontinental railroad (completed 1869) reduced coast-to-coast travel from six months to six days and was built largely by Chinese and Irish immigrant laborers."
     ],
     "source": "Wolmar, C. (2009). Blood, Iron, and Gold: How the Railroads Transformed the World. PublicAffairs.",
-    "image": "https://commons.wikimedia.org/wiki/File:Stephenson%27s_Rocket_drawing.jpg",
+    "image": "/images/events/era-09/e14-railroads-the-iron-arteries-of-modernity.jpg",
     "imageAlt": "Technical drawing of Stephenson's Rocket, the pioneering steam locomotive",
     "imageCredit": "Wikimedia Commons"
   },
@@ -203,7 +194,7 @@ export const era09Events: HistoricalEvent[] = [
       "Mathew Brady's Civil War photographs brought images of dead soldiers directly to the American public for the first time, changing public perception of war permanently."
     ],
     "source": "Batchen, G. (1997). Burning with Desire: The Conception of Photography. MIT Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg",
+    "image": "/images/events/era-09/e15-photography-freezing-time-forever.jpg",
     "imageAlt": "Boulevard du Temple by Daguerre, one of the earliest daguerreotype photographs showing a Paris street",
     "imageCredit": "Wikimedia Commons"
   },
@@ -218,7 +209,7 @@ export const era09Events: HistoricalEvent[] = [
       "British and French soldiers looted and burned the Old Summer Palace in Beijing in 1860, destroying priceless art and architecture that Chinese scholars still mourn."
     ],
     "source": "Lovell, J. (2011). The Opium War: Drugs, Dreams, and the Making of Modern China. Picador.",
-    "image": "https://commons.wikimedia.org/wiki/File:Destroying_Chinese_war_junks,_by_E._Duncan_(1843).jpg",
+    "image": "/images/events/era-09/e16-the-opium-wars-when-britain-dealt-drugs-to-an-em.jpg",
     "imageAlt": "Painting showing British warships destroying Chinese war junks during the First Opium War",
     "imageCredit": "Wikimedia Commons"
   },
@@ -233,7 +224,7 @@ export const era09Events: HistoricalEvent[] = [
       "The Ottoman Sultan Abdulmecid wanted to send 10,000 pounds to famine relief but was asked to reduce it to 1,000 because Queen Victoria had only sent 2,000 and the sultan couldn't be seen to outdo her."
     ],
     "source": "Donnelly, J. S. (2001). The Great Irish Potato Famine. Sutton Publishing.",
-    "image": "https://commons.wikimedia.org/wiki/File:Irish_potato_famine_Bridget_O%27Donnel.jpg",
+    "image": "/images/events/era-09/e17-the-great-famine-ireland-s-catastrophe.jpg",
     "imageAlt": "Illustration from The Illustrated London News showing Bridget O'Donnel during the Irish potato famine",
     "imageCredit": "Wikimedia Commons"
   },
@@ -247,10 +238,7 @@ export const era09Events: HistoricalEvent[] = [
       "Metternich, the architect of conservative European order since 1815, was forced to flee Vienna disguised as a woman — he ended up in exile in London.",
       "The 1848 revolutions produced the first national assemblies in Germany and Austria, the first declarations of workers' rights, and inspired Marx's Communist Manifesto."
     ],
-    "source": "Rapport, M. (2008). 1848: Year of Revolution. Basic Books.",
-    "image": "https://commons.wikimedia.org/wiki/File:Barricade_18_March_1848_Berlin.jpg",
-    "imageAlt": "Revolutionary barricade on the streets of Berlin during the March 1848 revolution",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Rapport, M. (2008). 1848: Year of Revolution. Basic Books."
   },
   {
     "date": "1848–1855 CE",
@@ -263,7 +251,7 @@ export const era09Events: HistoricalEvent[] = [
       "The gold rush made Levi Strauss rich — not by mining, but by selling durable denim pants to miners. The \"Levi's\" brand still exists today."
     ],
     "source": "Brands, H. W. (2002). The Age of Gold: The California Gold Rush and the New American Dream. Doubleday.",
-    "image": "https://commons.wikimedia.org/wiki/File:California_Clipper_500.jpg",
+    "image": "/images/events/era-09/e19-the-gold-rush-when-california-went-mad.jpg",
     "imageAlt": "Advertisement poster for clipper ships heading to California during the Gold Rush",
     "imageCredit": "Wikimedia Commons"
   },
@@ -278,7 +266,7 @@ export const era09Events: HistoricalEvent[] = [
       "Snow was also a pioneer of anesthesia — he administered chloroform to Queen Victoria during childbirth, helping make pain relief during labor socially acceptable."
     ],
     "source": "Johnson, S. (2006). The Ghost Map: The Story of London's Most Terrifying Epidemic — and How It Changed Science, Cities, and the Modern World. Riverhead Books.",
-    "image": "https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg",
+    "image": "/images/events/era-09/e20-john-snow-and-the-cholera-map-data-saves-lives.jpg",
     "imageAlt": "John Snow's famous cholera map of the Broad Street outbreak in London, 1854",
     "imageCredit": "Wikimedia Commons"
   },
@@ -293,7 +281,7 @@ export const era09Events: HistoricalEvent[] = [
       "Koch identified the specific bacteria causing tuberculosis, cholera, and anthrax, winning the Nobel Prize in 1905 and saving an incalculable number of lives."
     ],
     "source": "Debré, P. (1998). Louis Pasteur. Johns Hopkins University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Louis_Pasteur.jpg",
+    "image": "/images/events/era-09/e21-germ-theory-the-invisible-killers-revealed.jpg",
     "imageAlt": "Photograph of Louis Pasteur, the French microbiologist who established germ theory",
     "imageCredit": "Wikimedia Commons"
   },
@@ -308,7 +296,7 @@ export const era09Events: HistoricalEvent[] = [
       "The Suez Canal reduced the sea voyage from London to Bombay from 12,000 miles to 7,250 miles — a 40% reduction that revolutionized global trade."
     ],
     "source": "Karabell, Z. (2003). Parting the Desert: The Creation of the Suez Canal. Alfred A. Knopf.",
-    "image": "https://commons.wikimedia.org/wiki/File:Suez_Canal_drawing_1881.jpg",
+    "image": "/images/events/era-09/e22-the-suez-canal-cutting-a-continent-in-two.jpg",
     "imageAlt": "Historical illustration of the Suez Canal showing ships passing through the waterway",
     "imageCredit": "Wikimedia Commons"
   },
@@ -323,7 +311,7 @@ export const era09Events: HistoricalEvent[] = [
       "Bismarck invented the modern welfare state, creating health insurance (1883), accident insurance (1884), and old-age pensions (1889) — not from compassion but to undercut socialist appeal."
     ],
     "source": "Steinberg, J. (2011). Bismarck: A Life. Oxford University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Wernerprokla.jpg",
+    "image": "/images/events/era-09/e23-blood-and-iron-germany-unifies.jpg",
     "imageAlt": "Anton von Werner's painting of the proclamation of the German Empire at Versailles in 1871",
     "imageCredit": "Wikimedia Commons"
   },
@@ -337,10 +325,7 @@ export const era09Events: HistoricalEvent[] = [
       "Garibaldi was so famous that Abraham Lincoln offered him a command in the Union Army during the American Civil War — Garibaldi declined, demanding the authority to abolish slavery.",
       "When Garibaldi met Victor Emmanuel II, he reportedly greeted the king simply with \"I salute the first King of Italy\" — then returned to his farm on the island of Caprera."
     ],
-    "source": "Riall, L. (2007). Garibaldi: Invention of a Hero. Yale University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Garibaldi_1861.jpg",
-    "imageAlt": "Photograph of Giuseppe Garibaldi in his signature red shirt, taken around 1861",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Riall, L. (2007). Garibaldi: Invention of a Hero. Yale University Press."
   },
   {
     "date": "1837–1901 CE",
@@ -353,7 +338,7 @@ export const era09Events: HistoricalEvent[] = [
       "Victorian London had an estimated 80,000 sex workers in a city of 2.5 million people — one woman in sixteen, despite the era's reputation for prudishness."
     ],
     "source": "Wilson, A. N. (2002). The Victorians. W. W. Norton.",
-    "image": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_1887.jpg",
+    "image": "/images/events/era-09/e25-the-victorian-era-when-britain-ruled-everything.jpg",
     "imageAlt": "Photograph of Queen Victoria during her Golden Jubilee in 1887",
     "imageCredit": "Wikimedia Commons"
   },
@@ -368,7 +353,7 @@ export const era09Events: HistoricalEvent[] = [
       "Morse was actually a professional portrait painter who turned to inventing after his wife died while he was away — he didn't learn of her death until days later, inspiring his obsession with fast communication."
     ],
     "source": "Standage, T. (1998). The Victorian Internet: The Remarkable Story of the Telegraph and the Nineteenth Century's On-line Pioneers. Walker & Company.",
-    "image": "https://commons.wikimedia.org/wiki/File:Morse_telegraph.jpg",
+    "image": "/images/events/era-09/e26-the-telegraph-lightning-tames-language.jpg",
     "imageAlt": "Samuel Morse's original telegraph machine used for long-distance communication",
     "imageCredit": "Wikimedia Commons"
   },
@@ -383,7 +368,7 @@ export const era09Events: HistoricalEvent[] = [
       "Mendeleev had such wild hair and beard that he only cut them once a year, regardless of any social occasion — including meetings with the Tsar."
     ],
     "source": "Gordin, M. D. (2004). A Well-Ordered Thing: Dmitrii Mendeleev and the Shadow of the Periodic Table. Basic Books.",
-    "image": "https://commons.wikimedia.org/wiki/File:Mendelejevs_periodiska_system_1871.png",
+    "image": "/images/events/era-09/e27-mendeleev-s-periodic-table-ordering-the-universe.png",
     "imageAlt": "Mendeleev's original 1871 periodic table with predicted elements marked by question marks",
     "imageCredit": "Wikimedia Commons"
   },
@@ -398,7 +383,7 @@ export const era09Events: HistoricalEvent[] = [
       "Only Ethiopia and Liberia remained independent throughout the scramble — Ethiopia defeated Italy at the Battle of Adwa (1896), one of the few African military victories against a European army."
     ],
     "source": "Pakenham, T. (1991). The Scramble for Africa: White Man's Conquest of the Dark Continent from 1876 to 1912. Random House.",
-    "image": "https://commons.wikimedia.org/wiki/File:Scramble-for-Africa-1880-1913.png",
+    "image": "/images/events/era-09/e28-the-scramble-for-africa-a-continent-carved-up.png",
     "imageAlt": "Map showing the European partition of Africa between 1880 and 1913",
     "imageCredit": "Wikimedia Commons"
   },
@@ -413,7 +398,7 @@ export const era09Events: HistoricalEvent[] = [
       "The word \"automobile\" was coined in 1897 by combining Greek \"auto\" (self) and French \"mobile\" (moving) — the hybrid etymology mirrors the technology's international origins."
     ],
     "source": "Eckermann, E. (2001). World History of the Automobile. SAE International.",
-    "image": "https://commons.wikimedia.org/wiki/File:1885Benz.jpg",
+    "image": "/images/events/era-09/e29-the-internal-combustion-engine-oil-eats-the-worl.jpg",
     "imageAlt": "The Benz Patent-Motorwagen, the first automobile powered by an internal combustion engine, built in 1885",
     "imageCredit": "Wikimedia Commons"
   },
@@ -428,7 +413,7 @@ export const era09Events: HistoricalEvent[] = [
       "The original Geneva Convention of 1864 was signed by 12 nations and contained just 10 articles — it has since expanded to four conventions with 196 state parties."
     ],
     "source": "Moorehead, C. (1998). Dunant's Dream: War, Switzerland, and the History of the Red Cross. Carroll & Graf.",
-    "image": "https://commons.wikimedia.org/wiki/File:Henry_Dunant-young.jpg",
+    "image": "/images/events/era-09/e30-the-red-cross-civilizing-war.jpg",
     "imageAlt": "Portrait photograph of Henry Dunant, founder of the Red Cross",
     "imageCredit": "Wikimedia Commons"
   },
@@ -443,7 +428,7 @@ export const era09Events: HistoricalEvent[] = [
       "The mouthwash brand Listerine was named after Joseph Lister in 1879 — originally marketed as a surgical antiseptic, then a floor cleaner, before becoming a mouthwash."
     ],
     "source": "Fitzharris, L. (2017). The Butchering Art: Joseph Lister's Quest to Transform the Grisly World of Victorian Medicine. Scientific American/Farrar, Straus and Giroux.",
-    "image": "https://commons.wikimedia.org/wiki/File:Joseph_Lister_1902.jpg",
+    "image": "/images/events/era-09/e31-antiseptic-surgery-lister-cleans-up.jpg",
     "imageAlt": "Photograph of Joseph Lister, the pioneer of antiseptic surgery",
     "imageCredit": "Wikimedia Commons"
   },
@@ -458,7 +443,7 @@ export const era09Events: HistoricalEvent[] = [
       "Tube paint (invented in 1841) made outdoor painting possible — before this, artists mixed pigments in the studio and couldn't easily transport them."
     ],
     "source": "Rewald, J. (1973). The History of Impressionism (Fourth Edition). Museum of Modern Art.",
-    "image": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Impression,_soleil_levant.jpg",
+    "image": "/images/events/era-09/e32-impressionism-painting-light-itself.jpg",
     "imageAlt": "Impression, Sunrise by Claude Monet, the painting that named the Impressionist movement",
     "imageCredit": "Wikimedia Commons"
   },
@@ -472,10 +457,7 @@ export const era09Events: HistoricalEvent[] = [
       "The match girls' strike of 1888 in London, led by women and girls who developed \"phossy jaw\" from toxic phosphorus, is considered a turning point in British labor history.",
       "The eight-hour workday, first proposed by Robert Owen in 1817 with the slogan \"Eight hours labour, eight hours recreation, eight hours rest,\" took over a century to become law."
     ],
-    "source": "Thompson, E. P. (1963). The Making of the English Working Class. Victor Gollancz.",
-    "image": "https://commons.wikimedia.org/wiki/File:Haymarket_affair.jpg",
-    "imageAlt": "Illustration of the Haymarket affair in Chicago, 1886, a pivotal moment in labor movement history",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Thompson, E. P. (1963). The Making of the English Working Class. Victor Gollancz."
   },
   {
     "date": "1884 CE",
@@ -488,7 +470,7 @@ export const era09Events: HistoricalEvent[] = [
       "The conference gave King Leopold II personal ownership of the Congo — an area 76 times the size of Belgium — as his private property, not a Belgian colony."
     ],
     "source": "Wesseling, H. L. (1996). Divide and Rule: The Partition of Africa, 1880-1914. Praeger.",
-    "image": "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
+    "image": "/images/events/era-09/e34-the-berlin-conference-carving-up-africa-over-din.jpg",
     "imageAlt": "Painting depicting the Berlin Conference of 1884-1885, where European powers partitioned Africa",
     "imageCredit": "Wikimedia Commons"
   },
@@ -503,7 +485,7 @@ export const era09Events: HistoricalEvent[] = [
       "The myth that names were changed at Ellis Island is largely false — immigration inspectors worked from ship manifests and rarely altered names; changes usually happened at embarkation."
     ],
     "source": "Cannato, V. J. (2009). American Passage: The History of Ellis Island. Harper.",
-    "image": "https://commons.wikimedia.org/wiki/File:Ellis_island_1902.jpg",
+    "image": "/images/events/era-09/e35-ellis-island-opens-the-gateway-to-america.jpg",
     "imageAlt": "Photograph of the Ellis Island immigration station in New York Harbor, circa 1902",
     "imageCredit": "Wikimedia Commons"
   },
@@ -518,7 +500,7 @@ export const era09Events: HistoricalEvent[] = [
       "The dangers of X-ray exposure weren't immediately understood — early researchers developed radiation burns, cancers, and amputations from unshielded experimentation."
     ],
     "source": "Glasser, O. (1993). Wilhelm Conrad Rontgen and the Early History of the Roentgen Rays. Norman Publishing.",
-    "image": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.gif",
+    "image": "/images/events/era-09/e36-x-rays-seeing-through-flesh.gif",
     "imageAlt": "The first medical X-ray photograph, showing the bones of Anna Rontgen's hand with her wedding ring visible",
     "imageCredit": "Wikimedia Commons"
   },
@@ -533,7 +515,7 @@ export const era09Events: HistoricalEvent[] = [
       "It took 72 years from Seneca Falls (1848) to the 19th Amendment (1920) — of the signers of the Declaration of Sentiments, only Charlotte Woodward lived to vote."
     ],
     "source": "Wellman, J. (2004). The Road to Seneca Falls: Elizabeth Cady Stanton and the First Woman's Rights Convention. University of Illinois Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Elizabeth_Cady_Stanton.jpg",
+    "image": "/images/events/era-09/e37-seneca-falls-the-beginning-of-women-s-rights.jpg",
     "imageAlt": "Photograph of Elizabeth Cady Stanton, organizer of the Seneca Falls Convention and pioneer of women's rights",
     "imageCredit": "Wikimedia Commons"
   },
@@ -548,7 +530,7 @@ export const era09Events: HistoricalEvent[] = [
       "Mary Seacole, a Jamaican-born nurse, also served in the Crimea at her own expense and ran a \"British Hotel\" near the front lines — she was largely forgotten until recently."
     ],
     "source": "Bostridge, M. (2008). Florence Nightingale: The Making of an Icon. Farrar, Straus and Giroux.",
-    "image": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_(H_Hering_NPG_x82368).jpg",
+    "image": "/images/events/era-09/e38-the-crimean-war-florence-nightingale-and-modern-.jpg",
     "imageAlt": "Photograph of Florence Nightingale, founder of modern nursing",
     "imageCredit": "Wikimedia Commons"
   },
@@ -563,7 +545,7 @@ export const era09Events: HistoricalEvent[] = [
       "Karl Marx's \"The Civil War in France\" analyzed the Commune as the first dictatorship of the proletariat — Lenin read it obsessively before the Russian Revolution."
     ],
     "source": "Merriman, J. (2014). Massacre: The Life and Death of the Paris Commune. Basic Books.",
-    "image": "https://commons.wikimedia.org/wiki/File:Barricade_Paris_1871_by_Pierre-Ambrose_Richebourg.jpg",
+    "image": "/images/events/era-09/e39-the-paris-commune-72-days-of-revolution.jpg",
     "imageAlt": "Photograph of a barricade during the Paris Commune of 1871",
     "imageCredit": "Wikimedia Commons"
   }

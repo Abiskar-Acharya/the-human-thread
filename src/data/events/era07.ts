@@ -76,10 +76,7 @@ export const era07Events: HistoricalEvent[] = [
       "Mongol warriors could travel 100 miles per day by rotating between multiple horses and eating dried meat and fermented mare's milk without stopping.",
       "Genghis Khan's tomb has never been found — legend says his funeral escort killed every living thing they encountered to preserve the secret of its location."
     ],
-    "source": "Weatherford, J. (2004). Genghis Khan and the Making of the Modern World. Crown Publishers.",
-    "image": "/images/events/era-07/genghis-khan-portrait.webp",
-    "imageAlt": "Historical portrait of Genghis Khan from a medieval Chinese manuscript",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Weatherford, J. (2004). Genghis Khan and the Making of the Modern World. Crown Publishers."
   },
   {
     "date": "1088 CE",
@@ -116,9 +113,6 @@ export const era07Events: HistoricalEvent[] = [
       "The plague struck so fast that the Italian writer Boccaccio reported victims \"ate lunch with their friends and dinner with their ancestors in paradise.\""
     ],
     "source": "Benedictow, O. J. (2004). The Black Death 1346-1353: The Complete History. Boydell Press.",
-    "image": "/images/events/era-07/black-death-manuscript.webp",
-    "imageAlt": "Medieval manuscript illustration depicting scenes from the Black Death plague in Europe",
-    "imageCredit": "Wikimedia Commons",
     "connections": [
       {
         "targetEraId": 8,
@@ -149,10 +143,7 @@ export const era07Events: HistoricalEvent[] = [
       "The Constitution of Medina established rules for coexistence between Muslims, Jews, and pagans — some scholars consider it an early example of a social contract.",
       "Muhammad escaped Mecca hidden in a cave on Mount Thawr — according to tradition, a spider spun a web across the entrance, convincing pursuers no one had entered."
     ],
-    "source": "Peters, F. E. (1994). Muhammad and the Origins of Islam. SUNY Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Masjid_Nabawi._Medina%2C_Saudi_Arabia.jpg",
-    "imageAlt": "The Prophet's Mosque (Al-Masjid an-Nabawi) in Medina, built on the site where Muhammad established the first Muslim community",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Peters, F. E. (1994). Muhammad and the Origins of Islam. SUNY Press."
   },
   {
     "date": "800 CE",
@@ -165,7 +156,7 @@ export const era07Events: HistoricalEvent[] = [
       "His empire fragmented within 30 years of his death — the Treaty of Verdun (843) divided it into territories that roughly prefigure modern France and Germany."
     ],
     "source": "McKitterick, R. (2008). Charlemagne: The Formation of a European Identity. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Charlemagne-by-Durer.jpg",
+    "image": "/images/events/era-07/e12-charlemagne-s-coronation-the-ghost-of-rome-retur.jpg",
     "imageAlt": "Albrecht Durer's idealized portrait of Charlemagne in imperial regalia",
     "imageCredit": "Wikimedia Commons"
   },
@@ -179,10 +170,7 @@ export const era07Events: HistoricalEvent[] = [
       "The Hagia Sophia was the world's largest cathedral for 916 years — from 537 CE until Seville Cathedral surpassed it in 1520.",
       "Over 10,000 workers completed the structure in just 5 years and 10 months — an extraordinary pace that reflected Justinian's immense resources and urgency."
     ],
-    "source": "Mainstone, R. J. (1988). Hagia Sophia: Architecture, Structure and Liturgy of Justinian's Great Church. Thames & Hudson.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Hagia_Sophia_Interior_2012.jpg",
-    "imageAlt": "The interior of the Hagia Sophia showing its massive floating dome and Byzantine mosaics",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Mainstone, R. J. (1988). Hagia Sophia: Architecture, Structure and Liturgy of Justinian's Great Church. Thames & Hudson."
   },
   {
     "date": "c. 850 CE",
@@ -195,7 +183,7 @@ export const era07Events: HistoricalEvent[] = [
       "The word \"Russia\" likely derives from \"Rus,\" the name given to Swedish Vikings who established trading posts along the Dnieper and Volga rivers."
     ],
     "source": "Winroth, A. (2014). The Age of the Vikings. Princeton University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Gokstadskipet1.jpg",
+    "image": "/images/events/era-07/e14-viking-expansion-traders-raiders-and-nation-buil.jpg",
     "imageAlt": "The Gokstad ship, a remarkably preserved Viking longship from the 9th century, in the Viking Ship Museum in Oslo",
     "imageCredit": "Wikimedia Commons"
   },
@@ -209,10 +197,7 @@ export const era07Events: HistoricalEvent[] = [
       "Cardinal Humbert placed the bull of excommunication on the altar of the Hagia Sophia during Saturday liturgy — a deliberately provocative act.",
       "The schism's effects are still visible in European alphabets: Catholic countries use the Latin alphabet, while many Orthodox countries use Cyrillic."
     ],
-    "source": "Runciman, S. (1955). The Eastern Schism: A Study of the Papacy and the Eastern Churches During the XIth and XIIth Centuries. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Humbert_and_Cerularius.jpg",
-    "imageAlt": "Medieval illustration of the confrontation between Cardinal Humbert and Patriarch Cerularius during the Great Schism of 1054",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Runciman, S. (1955). The Eastern Schism: A Study of the Papacy and the Eastern Churches During the XIth and XIIth Centuries. Oxford University Press."
   },
   {
     "date": "1096 CE",
@@ -225,7 +210,7 @@ export const era07Events: HistoricalEvent[] = [
       "The Assassins, a secretive Ismaili Muslim sect, conducted targeted killings of political leaders during the Crusades — their name gave English the word \"assassin.\""
     ],
     "source": "Asbridge, T. (2010). The Crusades: The Authoritative History of the War for the Holy Land. Ecco.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Counquest_of_Jeusalem_%281099%29.jpg",
+    "image": "/images/events/era-07/e16-the-first-crusade-when-europe-invaded-the-holy-l.jpg",
     "imageAlt": "Medieval illustration depicting the Crusader conquest of Jerusalem in 1099",
     "imageCredit": "Wikimedia Commons"
   },
@@ -240,7 +225,7 @@ export const era07Events: HistoricalEvent[] = [
       "The Bayeux Tapestry, which depicts the conquest, is not actually a tapestry but an embroidery — and is 70 meters long."
     ],
     "source": "Thomas, H. M. (2008). The Norman Conquest: England After William the Conqueror. Rowman & Littlefield.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Bayeux_Tapestry_scene57_Harold_death.jpg",
+    "image": "/images/events/era-07/e17-the-norman-conquest-the-battle-that-made-english.jpg",
     "imageAlt": "Scene from the Bayeux Tapestry depicting the death of King Harold at the Battle of Hastings in 1066",
     "imageCredit": "Wikimedia Commons"
   },
@@ -254,10 +239,7 @@ export const era07Events: HistoricalEvent[] = [
       "Chartres Cathedral contains 176 stained glass windows with over 4,000 individual figures — a visual encyclopedia of medieval Christianity.",
       "Cologne Cathedral took 632 years to complete (1248-1880), with a 400-year gap when construction halted — it was finally finished using medieval plans rediscovered in 1814."
     ],
-    "source": "Wilson, C. (1990). The Gothic Cathedral: The Architecture of the Great Church. Thames & Hudson.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Chartres_-_Cath%C3%A9drale_7.jpg",
-    "imageAlt": "The soaring Gothic interior of Chartres Cathedral showing ribbed vaulting and stained glass windows",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Wilson, C. (1990). The Gothic Cathedral: The Architecture of the Great Church. Thames & Hudson."
   },
   {
     "date": "c. 1150 CE",
@@ -270,7 +252,7 @@ export const era07Events: HistoricalEvent[] = [
       "LiDAR surveys in 2012 revealed that greater Angkor covered over 1,000 square kilometers — making it the largest pre-industrial city ever discovered."
     ],
     "source": "Higham, C. (2001). The Civilization of Angkor. University of California Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Angkor_Wat.jpg",
+    "image": "/images/events/era-07/e19-angkor-wat-the-largest-religious-monument-on-ear.jpg",
     "imageAlt": "Angkor Wat at sunrise with its iconic five towers reflected in the surrounding moat",
     "imageCredit": "Wikimedia Commons"
   },
@@ -285,7 +267,7 @@ export const era07Events: HistoricalEvent[] = [
       "The modern nation of Zimbabwe took its name from the ruins — a political statement reclaiming African heritage denied by colonial authorities."
     ],
     "source": "Pikirayi, I. (2001). The Zimbabwe Culture: Origins and Decline of Southern Zambezian States. AltaMira Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Great_Zimbabwe_Closeup.jpg",
+    "image": "/images/events/era-07/e20-great-zimbabwe-africa-s-medieval-masterpiece.jpg",
     "imageAlt": "The massive stone walls of the Great Enclosure at Great Zimbabwe, built without mortar",
     "imageCredit": "Wikimedia Commons"
   },
@@ -300,7 +282,7 @@ export const era07Events: HistoricalEvent[] = [
       "Song China's population exceeded 100 million, and its largest cities had over one million residents — London had only about 25,000 people at the same time."
     ],
     "source": "Needham, J. (1986). Science and Civilisation in China, Volume 5. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Jiao_zi.jpg",
+    "image": "/images/events/era-07/e21-song-dynasty-innovation-china-s-industrial-revol.jpg",
     "imageAlt": "A Song Dynasty jiaozi, the world's first paper banknote, from 11th century China",
     "imageCredit": "Wikimedia Commons"
   },
@@ -315,7 +297,7 @@ export const era07Events: HistoricalEvent[] = [
       "On his deathbed, when urged to retract his fantastic claims, Polo reportedly said: \"I have not told half of what I saw.\""
     ],
     "source": "Larner, J. (1999). Marco Polo and the Discovery of the World. Yale University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Marco_Polo_portrait.jpg",
+    "image": "/images/events/era-07/e22-marco-polo-s-journey-the-man-who-introduced-east.jpg",
     "imageAlt": "Historical portrait of Marco Polo, the Venetian merchant who traveled to the court of Kublai Khan",
     "imageCredit": "Wikimedia Commons"
   },
@@ -330,7 +312,7 @@ export const era07Events: HistoricalEvent[] = [
       "The League's London trading post, the Steelyard, operated as essentially sovereign territory where English law did not apply."
     ],
     "source": "Dollinger, P. (1970). The German Hansa. Stanford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Holstentor_Luebeck.jpg",
+    "image": "/images/events/era-07/e23-the-hanseatic-league-medieval-europe-s-trade-net.jpg",
     "imageAlt": "The Holstentor gate in Lubeck, one of the principal cities of the Hanseatic League",
     "imageCredit": "Wikimedia Commons"
   },
@@ -345,7 +327,7 @@ export const era07Events: HistoricalEvent[] = [
       "Seppuku (ritual disembowelment) was considered an honorable death — samurai who committed it were praised rather than stigmatized for suicide."
     ],
     "source": "Friday, K. F. (2004). Samurai, Warfare and the State in Early Medieval Japan. Routledge.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Samurai_with_sword.jpg",
+    "image": "/images/events/era-07/e24-japanese-samurai-culture-the-way-of-the-warrior.jpg",
     "imageAlt": "Historical photograph of a samurai in full armor with katana sword, late Edo period",
     "imageCredit": "Wikimedia Commons"
   },
@@ -359,10 +341,7 @@ export const era07Events: HistoricalEvent[] = [
       "The Korean Jikji (1377 CE) is the oldest surviving book printed with metal movable type — predating Gutenberg by 78 years.",
       "Chinese printing required sets of thousands of characters, making movable type less practical than for alphabetic languages with only 26 letters."
     ],
-    "source": "Tsien, T. (1985). Paper and Printing. In J. Needham (Ed.), Science and Civilisation in China, Volume 5, Part 1. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Chinese_movable_type_1702-2.jpg",
-    "imageAlt": "Chinese movable type characters arranged in a type case, demonstrating the technology invented by Bi Sheng",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Tsien, T. (1985). Paper and Printing. In J. Needham (Ed.), Science and Civilisation in China, Volume 5, Part 1. Cambridge University Press."
   },
   {
     "date": "c. 700 CE",
@@ -374,10 +353,7 @@ export const era07Events: HistoricalEvent[] = [
       "Ibn Sina's Canon of Medicine was used as a textbook at European universities including Montpellier and Leuven until the 1650s — over 600 years after its composition.",
       "Islamic astronomers corrected many of Ptolemy's calculations — Copernicus later used some of their mathematical techniques in his heliocentric model."
     ],
-    "source": "Al-Khalili, J. (2010). The House of Wisdom: How Arabic Science Saved Ancient Knowledge and Gave Us the Renaissance. Penguin.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Scholars_at_an_Abbasid_library_-_Maqamat_Hariri.jpg",
-    "imageAlt": "Scholars at an Abbasid library, from the Maqamat of al-Hariri, depicting Islamic scholarly culture",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Al-Khalili, J. (2010). The House of Wisdom: How Arabic Science Saved Ancient Knowledge and Gave Us the Renaissance. Penguin."
   },
   {
     "date": "c. 1000 CE",
@@ -390,7 +366,7 @@ export const era07Events: HistoricalEvent[] = [
       "The Chola Dynasty of India launched a naval invasion of the Srivijaya Empire in Southeast Asia in 1025 CE — one of the largest pre-modern naval expeditions."
     ],
     "source": "Chaudhuri, K. N. (1985). Trade and Civilisation in the Indian Ocean: An Economic History from the Rise of Islam to 1750. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Dhow.jpg",
+    "image": "/images/events/era-07/e27-indian-ocean-trade-the-original-global-economy.jpg",
     "imageAlt": "A traditional dhow sailing vessel of the type that plied the Indian Ocean trade routes for centuries",
     "imageCredit": "Wikimedia Commons"
   },
@@ -404,10 +380,7 @@ export const era07Events: HistoricalEvent[] = [
       "The rigid horse collar, imported from Central Asia, allowed horses to pull 50% more weight than the old throat-and-girth harness, which choked the animal.",
       "Water mills multiplied from a few hundred in Domesday England (1086) to over 5,000 by 1300 — mechanizing grain grinding on an unprecedented scale."
     ],
-    "source": "White, L. (1962). Medieval Technology and Social Change. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Peasants_at_work_on_a_feudal_estate.jpg",
-    "imageAlt": "Medieval illustration of peasants working in fields with a heavy plow, depicting the agricultural revolution",
-    "imageCredit": "Wikimedia Commons"
+    "source": "White, L. (1962). Medieval Technology and Social Change. Oxford University Press."
   },
   {
     "date": "c. 1100 CE",
@@ -419,10 +392,7 @@ export const era07Events: HistoricalEvent[] = [
       "Edward I spent approximately 80,000 pounds on Welsh castles — roughly equivalent to billions in modern currency — more than his annual tax revenue.",
       "The concentric design of Beaumaris Castle is considered the most technically perfect castle plan ever drawn, though it was never fully completed."
     ],
-    "source": "Liddiard, R. (2005). Castles in Context: Power, Symbolism and Landscape, 1066 to 1500. Windgather Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Harlech_Castle_-_geograph.org.uk_-_1215183.jpg",
-    "imageAlt": "Harlech Castle in Wales, one of Edward I's great concentric castles designed by Master James of Saint George",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Liddiard, R. (2005). Castles in Context: Power, Symbolism and Landscape, 1066 to 1500. Windgather Press."
   },
   {
     "date": "c. 1200 CE",
@@ -435,7 +405,7 @@ export const era07Events: HistoricalEvent[] = [
       "Inca skull surgery (trepanation) had a survival rate of over 80% — higher than during the American Civil War, conducted with metal instruments 350 years later."
     ],
     "source": "D'Altroy, T. N. (2002). The Incas. Blackwell.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Machu_Picchu%2C_Peru.jpg",
+    "image": "/images/events/era-07/e30-the-aztec-and-inca-emergence-empires-before-cont.jpg",
     "imageAlt": "Machu Picchu, the iconic Inca citadel perched high in the Andes mountains of Peru",
     "imageCredit": "Wikimedia Commons"
   },
@@ -450,7 +420,7 @@ export const era07Events: HistoricalEvent[] = [
       "Ethiopia claims to possess the original Ark of the Covenant — guarded by a single monk in a chapel in Aksum who may never leave the compound."
     ],
     "source": "Munro-Hay, S. (2002). Ethiopia, the Unknown Land: A Cultural and Historical Guide. I.B. Tauris.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bete_Giyorgis_03.jpg",
+    "image": "/images/events/era-07/e31-ethiopian-christianity-africa-s-ancient-church.jpg",
     "imageAlt": "The rock-hewn Church of St. George (Bete Giyorgis) at Lalibela, carved from solid rock in the shape of a cross",
     "imageCredit": "Wikimedia Commons"
   },
@@ -464,10 +434,7 @@ export const era07Events: HistoricalEvent[] = [
       "The Brihadeeswarar Temple's 80-ton granite capstone was reportedly raised to 66 meters using a 6-kilometer ramp — no crane technology could lift it directly.",
       "Chola Nataraja bronzes are considered among the finest metal sculptures ever created — one sold at auction in 2020 for over $4 million."
     ],
-    "source": "Kulke, H. & Rothermund, D. (2004). A History of India. Routledge.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Brihadeeswara_Temple%2C_Thanjavur.jpg",
-    "imageAlt": "The Brihadeeswarar Temple at Thanjavur, the crowning achievement of Chola Dynasty architecture",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Kulke, H. & Rothermund, D. (2004). A History of India. Routledge."
   },
   {
     "date": "c. 1100 CE",
@@ -480,7 +447,7 @@ export const era07Events: HistoricalEvent[] = [
       "Academic regalia (caps and gowns) originated as everyday clerical clothing worn by medieval scholars, most of whom were members of the clergy."
     ],
     "source": "Rashdall, H. (1895). The Universities of Europe in the Middle Ages. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Laurentius_de_Voltolina_001.jpg",
+    "image": "/images/events/era-07/e33-medieval-universities-where-free-thought-was-bor.jpg",
     "imageAlt": "Medieval illumination by Laurentius de Voltolina depicting a university lecture in 14th century Bologna",
     "imageCredit": "Wikimedia Commons"
   },
@@ -495,7 +462,7 @@ export const era07Events: HistoricalEvent[] = [
       "Urgent Yam messengers bound their torsos tightly to endure riding for days without rest — some reportedly rode until they died from exhaustion."
     ],
     "source": "Allsen, T. T. (2001). Culture and Conquest in Mongol Eurasia. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Mongol_Empire_map.gif",
+    "image": "/images/events/era-07/e34-the-mongol-yam-the-world-s-first-information-sup.gif",
     "imageAlt": "Map of the Mongol Empire at its greatest extent, showing the vast territory connected by the Yam postal system",
     "imageCredit": "Wikimedia Commons"
   },
@@ -509,10 +476,7 @@ export const era07Events: HistoricalEvent[] = [
       "He served as a qadi (Islamic judge) in the Maldives and in Delhi, where Sultan Muhammad bin Tughluq appointed him to prestigious positions.",
       "His account of the Mali Empire is one of only two surviving eyewitness descriptions of the medieval West African kingdom — the other is by al-Umari."
     ],
-    "source": "Dunn, R. E. (2005). The Adventures of Ibn Battuta: A Muslim Traveler of the 14th Century. University of California Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ibn_Battuta_Mall_-_panoramio.jpg",
-    "imageAlt": "Statue of Ibn Battuta, the 14th-century Moroccan traveler who journeyed 120,000 kilometers across the Islamic world",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Dunn, R. E. (2005). The Adventures of Ibn Battuta: A Muslim Traveler of the 14th Century. University of California Press."
   },
   {
     "date": "c. 500 CE",
@@ -524,10 +488,7 @@ export const era07Events: HistoricalEvent[] = [
       "The click consonants in some southern Bantu languages (like Zulu and Xhosa) were borrowed from Khoisan languages — evidence of peaceful cultural exchange.",
       "Genetic studies show that modern Bantu-speaking populations carry significant DNA from pre-existing populations, indicating absorption rather than replacement."
     ],
-    "source": "Vansina, J. (1990). Paths in the Rainforests: Toward a History of Political Tradition in Equatorial Africa. University of Wisconsin Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bantu_expansion.png",
-    "imageAlt": "Map showing the approximate routes and timeline of the Bantu expansion across sub-Saharan Africa",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Vansina, J. (1990). Paths in the Rainforests: Toward a History of Political Tradition in Equatorial Africa. University of Wisconsin Press."
   },
   {
     "date": "c. 1170 CE",
@@ -539,10 +500,7 @@ export const era07Events: HistoricalEvent[] = [
       "At least 20 known women troubadours (trobairitz) composed poetry, including the Countess of Dia, whose work is among the finest surviving troubadour verse.",
       "The word \"troubadour\" likely derives from the Occitan \"trobar\" (to find or compose) — the same root that gives English the word \"contrive.\""
     ],
-    "source": "Gaunt, S. & Kay, S. (1999). The Troubadours: An Introduction. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Bernart_de_Ventadorn_BnF_ms._12473_fol._14v_-_Miniature.jpg",
-    "imageAlt": "Medieval miniature of the troubadour Bernart de Ventadorn, one of the most celebrated poets of courtly love",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Gaunt, S. & Kay, S. (1999). The Troubadours: An Introduction. Cambridge University Press."
   },
   {
     "date": "618 CE",
@@ -555,7 +513,7 @@ export const era07Events: HistoricalEvent[] = [
       "Tang-era China had Zoroastrian, Christian (Nestorian), Manichaean, Islamic, Buddhist, and Daoist places of worship operating simultaneously in its capital."
     ],
     "source": "Lewis, M. E. (2009). China's Cosmopolitan Empire: The Tang Dynasty. Harvard University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Tang_dynasty1.PNG",
+    "image": "/images/events/era-07/e38-the-tang-dynasty-when-china-was-the-world.png",
     "imageAlt": "Map of the Tang Dynasty at its greatest territorial extent",
     "imageCredit": "Wikimedia Commons"
   },
@@ -570,7 +528,7 @@ export const era07Events: HistoricalEvent[] = [
       "Post-plague labor shortages led to the Peasants' Revolt of 1381 in England, when workers demanded fair wages — one of the first popular uprisings in European history."
     ],
     "source": "Benedictow, O. J. (2004). The Black Death, 1346-1353: The Complete History. Boydell Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Danse_macabre_by_Michael_Wolgemut.png",
+    "image": "/images/events/era-07/e39-the-black-death-the-pandemic-that-remade-the-wor.png",
     "imageAlt": "The Dance of Death (Danse Macabre) woodcut by Michael Wolgemut, reflecting the cultural impact of the Black Death",
     "imageCredit": "Wikimedia Commons"
   },
@@ -585,7 +543,7 @@ export const era07Events: HistoricalEvent[] = [
       "The last Abbasid Caliph was killed by being rolled in a carpet and trampled by horses — the Mongols believed shedding royal blood on bare earth was taboo."
     ],
     "source": "Frazier, I. (2005). Annals of the Mongols: Destroying Baghdad. The New Yorker.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bagdad1258.jpg",
+    "image": "/images/events/era-07/e40-the-sack-of-baghdad-when-the-mongols-destroyed-a.jpg",
     "imageAlt": "Medieval illustration depicting the Mongol siege and sack of Baghdad in 1258",
     "imageCredit": "Wikimedia Commons"
   },
@@ -599,10 +557,7 @@ export const era07Events: HistoricalEvent[] = [
       "Salt was so valuable in medieval West Africa that it was literally cut into blocks and used as currency — its weight in gold was a fair trade.",
       "The Mandinka griot tradition preserves the Sunjata epic, the founding narrative of the Mali Empire, through oral performance — it has been transmitted for 800 years."
     ],
-    "source": "Levtzion, N. (1973). Ancient Ghana and Mali. Methuen.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Djinguereber.jpg",
-    "imageAlt": "The Djinguereber Mosque in Timbuktu, built during the Mali Empire and still in use today",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Levtzion, N. (1973). Ancient Ghana and Mali. Methuen."
   },
   {
     "date": "c. 1250 CE",
@@ -615,7 +570,7 @@ export const era07Events: HistoricalEvent[] = [
       "His reconciliation of reason with faith gave theological legitimacy to empirical investigation — arguably creating the intellectual conditions for the Scientific Revolution."
     ],
     "source": "Davies, B. (2004). Thomas Aquinas's Summa Theologiae: A Guide and Commentary. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/St-thomas-aquinas.jpg",
+    "image": "/images/events/era-07/e42-thomas-aquinas-and-scholasticism-faith-meets-rea.jpg",
     "imageAlt": "Painting of Thomas Aquinas by Carlo Crivelli, showing the Dominican friar with his theological works",
     "imageCredit": "Wikimedia Commons"
   }

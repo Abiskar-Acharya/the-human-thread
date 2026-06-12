@@ -17,9 +17,6 @@ export const era05Events: HistoricalEvent[] = [
       "Cuneiform was used continuously for over 3,000 years, making it the longest-used writing system in human history."
     ],
     "source": "Schmandt-Besserat, D. (1996). How Writing Came About. University of Texas Press.",
-    "image": "/images/events/era-05/cuneiform-tablet.webp",
-    "imageAlt": "Ancient Sumerian clay tablet inscribed with cuneiform writing",
-    "imageCredit": "Wikimedia Commons",
     "animation": "cuneiform",
     "connections": [
       {
@@ -39,10 +36,7 @@ export const era05Events: HistoricalEvent[] = [
       "The pyramid was originally encased in polished white Tura limestone that would have blazed like a mirror in the desert sun.",
       "Workers' graffiti found inside the pyramid includes the gang name \"Friends of Khufu,\" revealing organized labor teams, not slave crews."
     ],
-    "source": "Lehner, M. (1997). The Complete Pyramids: Solving the Ancient Mysteries. Thames & Hudson.",
-    "image": "/images/events/era-05/great-pyramid-giza.webp",
-    "imageAlt": "The Great Pyramid of Giza against a clear sky, the last surviving Wonder of the Ancient World",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Lehner, M. (1997). The Complete Pyramids: Solving the Ancient Mysteries. Thames & Hudson."
   },
   {
     "date": "c. 2500 BCE",
@@ -152,7 +146,7 @@ export const era05Events: HistoricalEvent[] = [
       "Embalmers used over 400 meters of linen wrapping per mummy, with individual bandage strips up to 10 meters long."
     ],
     "source": "Ikram, S. & Dodson, A. (1998). The Mummy in Ancient Egypt: Equipping the Dead for Eternity. Thames & Hudson.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Mummy_at_British_Museum.jpg",
+    "image": "/images/events/era-05/e11-egyptian-mummification-cheating-death-with-chemi.jpg",
     "imageAlt": "Egyptian mummy with elaborate wrappings on display at the British Museum",
     "imageCredit": "Wikimedia Commons"
   },
@@ -167,7 +161,7 @@ export const era05Events: HistoricalEvent[] = [
       "The palace was destroyed and rebuilt at least three times, with the final destruction around 1375 BCE possibly linked to the catastrophic eruption of Thera."
     ],
     "source": "Castleden, R. (2012). Minoans: Life in Bronze Age Crete. Routledge.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Knossos_-_North_Portico_02.jpg",
+    "image": "/images/events/era-05/e12-the-palace-of-knossos-europe-s-first-great-civil.jpg",
     "imageAlt": "Reconstructed North Portico of the Palace of Knossos with red columns on Crete",
     "imageCredit": "Wikimedia Commons"
   },
@@ -182,7 +176,7 @@ export const era05Events: HistoricalEvent[] = [
       "Archaeologists found a bronze figurine of a dancing girl wearing only bangles, considered one of the finest artworks of the ancient world."
     ],
     "source": "Jansen, M. (1989). Water Supply and Sewage Disposal at Mohenjo-Daro. World Archaeology, 21(2), 177-192.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mohenjo-daro_Priesterk%C3%B6nig.jpeg",
+    "image": "/images/events/era-05/e13-mohenjo-daro-the-city-of-the-dead.jpg",
     "imageAlt": "The Priest-King sculpture from Mohenjo-daro showing a bearded figure with a decorated robe",
     "imageCredit": "Wikimedia Commons"
   },
@@ -197,7 +191,7 @@ export const era05Events: HistoricalEvent[] = [
       "The epic includes what may be history's first \"buddy story\" — the deep friendship between Gilgamesh and the wild man Enkidu."
     ],
     "source": "George, A. R. (2003). The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Tablet_V_of_the_Epic_of_Gilgamesh.jpg",
+    "image": "/images/events/era-05/e14-the-epic-of-gilgamesh-humanity-s-first-great-sto.jpg",
     "imageAlt": "Cuneiform tablet containing part of the Epic of Gilgamesh from the Sulaymaniyah Museum",
     "imageCredit": "Wikimedia Commons"
   },
@@ -212,7 +206,7 @@ export const era05Events: HistoricalEvent[] = [
       "Poorer Egyptians who could not afford custom scrolls bought pre-made versions with blank spaces where a scribe would fill in the purchaser's name."
     ],
     "source": "Faulkner, R. O. (1972). The Ancient Egyptian Book of the Dead. British Museum Publications.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/BD_Hunefer.jpg",
+    "image": "/images/events/era-05/e15-the-egyptian-book-of-the-dead-a-traveler-s-guide.jpg",
     "imageAlt": "The Weighing of the Heart scene from the Book of the Dead of Hunefer, showing Anubis and the scales",
     "imageCredit": "Wikimedia Commons"
   },
@@ -227,7 +221,7 @@ export const era05Events: HistoricalEvent[] = [
       "Babylonian students had to memorize multiplication tables up to 60 x 60 — vastly more demanding than our base-10 tables."
     ],
     "source": "Robson, E. (2008). Mathematics in Ancient Iraq: A Social History. Princeton University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Plimpton_322.jpg",
+    "image": "/images/events/era-05/e16-babylonian-mathematics-where-algebra-was-born.jpg",
     "imageAlt": "Plimpton 322, a Babylonian clay tablet containing a table of Pythagorean triples",
     "imageCredit": "Wikimedia Commons"
   },
@@ -242,7 +236,7 @@ export const era05Events: HistoricalEvent[] = [
       "The text describes using moldy bread on infected wounds — possibly the earliest recorded use of antibiotic properties, 3,500 years before penicillin."
     ],
     "source": "Breasted, J. H. (1930). The Edwin Smith Surgical Papyrus. University of Chicago Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Edwin_Smith_Papyrus_v2.jpg",
+    "image": "/images/events/era-05/e17-the-edwin-smith-papyrus-the-birth-of-scientific-.jpg",
     "imageAlt": "The Edwin Smith Papyrus, the oldest known surgical treatise, showing hieratic script on papyrus",
     "imageCredit": "Wikimedia Commons"
   },
@@ -257,7 +251,7 @@ export const era05Events: HistoricalEvent[] = [
       "The Hittite version of the battle, found in their capital Hattusa, tells a completely different story in which they won decisively."
     ],
     "source": "Murnane, W. J. (1990). The Road to Kadesh: A Historical Interpretation of the Battle Reliefs of King Sety I at Karnak. University of Chicago Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ramses_II_at_Kadesh.jpg",
+    "image": "/images/events/era-05/e18-the-battle-of-kadesh-history-s-first-recorded-ba.jpg",
     "imageAlt": "Ancient Egyptian temple relief depicting Ramesses II at the Battle of Kadesh in his war chariot",
     "imageCredit": "Wikimedia Commons"
   },
@@ -271,10 +265,7 @@ export const era05Events: HistoricalEvent[] = [
       "The Egyptian word for chariot, \"wrrt,\" is borrowed from Canaanite, confirming that Egypt imported the technology rather than inventing it.",
       "Chariot training manuals from the Hittite empire, written by a horse trainer named Kikkuli around 1400 BCE, describe a 214-day conditioning program for chariot horses."
     ],
-    "source": "Drews, R. (2004). Early Riders: The Beginnings of Mounted Warfare in Asia and Europe. Routledge.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ramesseum_chariot.jpg",
-    "imageAlt": "Egyptian chariot relief from the Ramesseum showing a war chariot in battle",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Drews, R. (2004). Early Riders: The Beginnings of Mounted Warfare in Asia and Europe. Routledge."
   },
   {
     "date": "c. 1353 BCE",
@@ -287,7 +278,7 @@ export const era05Events: HistoricalEvent[] = [
       "A Babylonian king complains that the gold Pharaoh sent him was so poor quality that when melted down, it yielded almost nothing."
     ],
     "source": "Moran, W. L. (1992). The Amarna Letters. Johns Hopkins University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Amarna_letter.jpg",
+    "image": "/images/events/era-05/e20-the-amarna-letters-the-bronze-age-s-diplomatic-e.jpg",
     "imageAlt": "One of the Amarna Letters, a cuneiform clay tablet recording diplomatic correspondence from the 14th century BCE",
     "imageCredit": "Wikimedia Commons"
   },
@@ -302,7 +293,7 @@ export const era05Events: HistoricalEvent[] = [
       "Hatshepsut's obelisk at Karnak weighs 323 tons — carved from a single piece of red granite quarried at Aswan, 200 kilometers upstream."
     ],
     "source": "Wilkinson, R. H. (2000). The Complete Temples of Ancient Egypt. Thames & Hudson.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Karnak_temple.jpg",
+    "image": "/images/events/era-05/e21-karnak-temple-the-greatest-religious-complex-eve.jpg",
     "imageAlt": "The massive columns of the Hypostyle Hall at the Temple of Karnak, Luxor, Egypt",
     "imageCredit": "Wikimedia Commons"
   },
@@ -317,7 +308,7 @@ export const era05Events: HistoricalEvent[] = [
       "The mysterious soma drink, central to Vedic ritual, has never been conclusively identified — candidates include ephedra, cannabis, and psychoactive mushrooms."
     ],
     "source": "Witzel, M. (2003). Vedas and Upanishads. In G. Flood (Ed.), The Blackwell Companion to Hinduism. Blackwell Publishing.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Rigveda_MS2097.jpg",
+    "image": "/images/events/era-05/e22-the-vedic-period-sacred-hymns-that-shaped-a-subc.jpg",
     "imageAlt": "Manuscript page of the Rigveda in Devanagari script",
     "imageCredit": "Wikimedia Commons"
   },
@@ -332,7 +323,7 @@ export const era05Events: HistoricalEvent[] = [
       "Chemical analysis of Shang bronzes reveals that metallurgists precisely controlled tin-to-copper ratios for different vessel types, varying from 5% to 20% tin."
     ],
     "source": "Bagley, R. (1987). Shang Ritual Bronzes in the Arthur M. Sackler Collections. Harvard University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Liu_Ding.jpg",
+    "image": "/images/events/era-05/e23-shang-dynasty-bronze-casting-art-that-required-a.jpg",
     "imageAlt": "An ornate Shang Dynasty bronze ritual vessel (ding) with intricate taotie designs",
     "imageCredit": "Wikimedia Commons"
   },
@@ -346,10 +337,7 @@ export const era05Events: HistoricalEvent[] = [
       "Sargon's birth legend — abandoned in a basket on a river, found and raised by a gardener — predates and closely parallels the biblical story of Moses.",
       "Naram-Sin was the first Mesopotamian king to declare himself divine during his lifetime, wearing the horned helmet previously reserved for gods."
     ],
-    "source": "Westenholz, J. G. (1997). Legends of the Kings of Akkade. Eisenbrauns.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Victory_stele_of_Naram-Sin.jpg",
-    "imageAlt": "The Victory Stele of Naram-Sin showing the Akkadian king triumphant over his enemies",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Westenholz, J. G. (1997). Legends of the Kings of Akkade. Eisenbrauns."
   },
   {
     "date": "c. 1450 BCE",
@@ -362,7 +350,7 @@ export const era05Events: HistoricalEvent[] = [
       "Some Mycenaean fortress walls used blocks weighing over 100 tons each, leading later Greeks to attribute their construction to the one-eyed giants, the Cyclopes."
     ],
     "source": "Dickinson, O. (2006). The Aegean from Bronze Age to Iron Age: Continuity and Change Between the Twelfth and Eighth Centuries BC. Routledge.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/MaskOfAgamemnon.jpg",
+    "image": "/images/events/era-05/e25-mycenaean-greece-the-warriors-behind-the-myths.jpg",
     "imageAlt": "The golden Mask of Agamemnon from the shaft graves at Mycenae",
     "imageCredit": "Wikimedia Commons"
   },
@@ -377,7 +365,7 @@ export const era05Events: HistoricalEvent[] = [
       "The word \"bronze\" itself may derive from the Persian word \"birinj,\" reflecting the eastern origins of much of the ancient tin trade."
     ],
     "source": "Muhly, J. D. (1985). Sources of Tin and the Beginnings of Bronze Metallurgy. American Journal of Archaeology, 89(2), 275-291.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Uluburun1.jpg",
+    "image": "/images/events/era-05/e26-the-tin-trade-globalization-before-history.jpg",
     "imageAlt": "Artifacts from the Uluburun shipwreck, one of the oldest known Bronze Age merchant vessels",
     "imageCredit": "Wikimedia Commons"
   },
@@ -391,10 +379,7 @@ export const era05Events: HistoricalEvent[] = [
       "Hattusa's archive of 30,000 tablets was written in eight languages, making it one of the most multilingual archives in the ancient world.",
       "The Hittites signed history's first known extradition treaty, requiring each party to return political fugitives to their home state."
     ],
-    "source": "Bryce, T. (2005). The Kingdom of the Hittites. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Hattusa_liongate.jpg",
-    "imageAlt": "The Lion Gate at Hattusa, capital of the Hittite Empire in modern Turkey",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Bryce, T. (2005). The Kingdom of the Hittites. Oxford University Press."
   },
   {
     "date": "c. 1550 BCE",
@@ -406,10 +391,7 @@ export const era05Events: HistoricalEvent[] = [
       "The oldest known glass recipe, found on a cuneiform tablet from 1700 BCE, calls for 60 parts sand, 180 parts plant ash, and 5 parts chalk.",
       "Glassblowing was not invented until c. 50 BCE in Syria — for 1,500 years, every glass vessel had to be shaped around a removable clay core."
     ],
-    "source": "Shortland, A. J. (2012). Lapis Lazuli from the Kiln: Glass and Glassmaking in the Late Bronze Age. Leuven University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Glass_fish_BM_1.jpg",
-    "imageAlt": "Core-formed glass fish vessel from ancient Egypt, demonstrating early glassmaking technique",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Shortland, A. J. (2012). Lapis Lazuli from the Kiln: Glass and Glassmaking in the Late Bronze Age. Leuven University Press."
   },
   {
     "date": "c. 1200 BCE",
@@ -421,10 +403,7 @@ export const era05Events: HistoricalEvent[] = [
       "DNA analysis of Philistine remains at Ashkelon confirmed European (Aegean) genetic ancestry, supporting the theory that at least some Sea Peoples came from Greece.",
       "The Sea Peoples invasion coincided with a documented drought, earthquakes, and widespread famine — suggesting a \"perfect storm\" of cascading catastrophes."
     ],
-    "source": "Cline, E. H. (2014). 1177 B.C.: The Year Civilization Collapsed. Princeton University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Medinet_Habu_Ramses_III._Tempel_Südwand_09.jpg",
-    "imageAlt": "Relief at Medinet Habu depicting Ramesses III battling the Sea Peoples in a naval engagement",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Cline, E. H. (2014). 1177 B.C.: The Year Civilization Collapsed. Princeton University Press."
   },
   {
     "date": "c. 900 BCE",
@@ -436,10 +415,7 @@ export const era05Events: HistoricalEvent[] = [
       "King Sennacherib's siege of Lachish in 701 BCE is depicted on 12 stone panels now in the British Museum — the most detailed visual record of an ancient battle.",
       "The Assyrian policy of mass deportation displaced an estimated 4.5 million people over three centuries — the most extensive forced migration program before modern times."
     ],
-    "source": "Oded, B. (1979). Mass Deportations and Deportees in the Neo-Assyrian Empire. Reichert.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Assyrian_attack_on_a_town_with_battering_rams.jpg",
-    "imageAlt": "Assyrian palace relief showing soldiers attacking a fortified town with siege engines and battering rams",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Oded, B. (1979). Mass Deportations and Deportees in the Neo-Assyrian Empire. Reichert."
   },
   {
     "date": "c. 2500 BCE",
@@ -451,10 +427,7 @@ export const era05Events: HistoricalEvent[] = [
       "Egypt built a chain of massive mud-brick fortresses along the Nile specifically to defend against Kerma — evidence of how seriously they viewed the Nubian threat.",
       "Kerma artisans produced the finest pottery in the ancient Nile Valley — thin-walled, polished vessels that were technically superior to contemporary Egyptian ceramics."
     ],
-    "source": "Bonnet, C. (2006). The Nubian Pharaohs: Black Kings on the Nile. American University in Cairo Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Western_Deffufa_in_Kerma.jpg",
-    "imageAlt": "The Western Deffufa, the massive mud-brick temple structure at the ancient city of Kerma in Sudan",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Bonnet, C. (2006). The Nubian Pharaohs: Black Kings on the Nile. American University in Cairo Press."
   },
   {
     "date": "c. 2700 BCE",
@@ -467,7 +440,7 @@ export const era05Events: HistoricalEvent[] = [
       "The ziggurat at Chogha Zanbil, built c. 1250 BCE, originally rose to five tiers and 53 meters — one of the best-preserved ancient ziggurats in the world."
     ],
     "source": "Potts, D. T. (1999). The Archaeology of Elam: Formation and Transformation of an Ancient Iranian State. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Choghazanbil2.jpg",
+    "image": "/images/events/era-05/e32-the-elamite-civilization-mesopotamia-s-eternal-r.jpg",
     "imageAlt": "The ancient ziggurat at Chogha Zanbil, built by the Elamite king Untash-Napirisha in Iran",
     "imageCredit": "Wikimedia Commons"
   },
@@ -481,10 +454,7 @@ export const era05Events: HistoricalEvent[] = [
       "The basalt was transported 80 kilometers from the Tuxtla Mountains without wheels or draft animals — likely dragged on log rollers and floated on rafts.",
       "Some colossal heads were carved from reused altar stones, visible in traces of the original carving beneath the portrait."
     ],
-    "source": "Diehl, R. A. (2004). The Olmecs: America's First Civilization. Thames & Hudson.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/San_Lorenzo_Monument_1.jpg",
-    "imageAlt": "An Olmec colossal head carved from basalt, showing the distinctive helmet-like headdress and realistic facial features",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Diehl, R. A. (2004). The Olmecs: America's First Civilization. Thames & Hudson."
   },
   {
     "date": "c. 1000 BCE",
@@ -496,10 +466,7 @@ export const era05Events: HistoricalEvent[] = [
       "The Mesha Stele records King Mesha of Moab boasting of defeating Israel — providing a non-biblical perspective on events described in 2 Kings.",
       "Archaeological surveys suggest 10th-century Jerusalem had a population of only about 1,000 people — far smaller than the grand capital described in scripture."
     ],
-    "source": "Finkelstein, I. & Silberman, N. A. (2001). The Bible Unearthed: Archaeology's New Vision of Ancient Israel. Free Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Tel_Dan_Stele.jpg",
-    "imageAlt": "The Tel Dan Stele bearing the first extra-biblical reference to the House of David",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Finkelstein, I. & Silberman, N. A. (2001). The Bible Unearthed: Archaeology's New Vision of Ancient Israel. Free Press."
   },
   {
     "date": "c. 1500 BCE",
@@ -511,10 +478,7 @@ export const era05Events: HistoricalEvent[] = [
       "Bronze Age ships could carry 10-20 tons of cargo and traveled at approximately 5 knots, making a journey from Crete to Egypt in about four days.",
       "Chemical analysis of Late Bronze Age ceramics shows some pottery traveled over 3,000 kilometers from its point of manufacture."
     ],
-    "source": "Broodbank, C. (2013). The Making of the Middle Sea: A History of the Mediterranean from the Beginning to the Emergence of the Classical World. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Uluburun_shipwreck_artifacts.jpg",
-    "imageAlt": "Bronze Age trade goods recovered from the Uluburun shipwreck off the coast of Turkey",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Broodbank, C. (2013). The Making of the Middle Sea: A History of the Mediterranean from the Beginning to the Emergence of the Classical World. Oxford University Press."
   },
   {
     "date": "c. 1550 BCE",
@@ -527,7 +491,7 @@ export const era05Events: HistoricalEvent[] = [
       "Ancient Egyptian prescriptions for contraception included crocodile dung pessaries — and modern analysis suggests the alkaline dung may have had some spermicidal effect."
     ],
     "source": "Nunn, J. F. (1996). Ancient Egyptian Medicine. University of Oklahoma Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Ebers7766.jpg",
+    "image": "/images/events/era-05/e36-the-ebers-papyrus-ancient-egypt-s-medical-encycl.jpg",
     "imageAlt": "A section of the Ebers Papyrus, the most extensive ancient Egyptian medical text",
     "imageCredit": "Wikimedia Commons"
   },
@@ -541,10 +505,7 @@ export const era05Events: HistoricalEvent[] = [
       "She commissioned over 200 statues of herself during her reign — more than any other pharaoh — yet most were systematically destroyed after her death.",
       "Her temple at Deir el-Bahari was designed by Senenmut, her chief architect and possible lover, who secretly carved his own image behind the temple doors."
     ],
-    "source": "Roehrig, C. H. (2005). Hatshepsut: From Queen to Pharaoh. Metropolitan Museum of Art.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Hatshepsut-CollossalGraniteSphinx01_MetropolitanMuseum.png",
-    "imageAlt": "Colossal granite sphinx with the face of Hatshepsut from the Metropolitan Museum of Art",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Roehrig, C. H. (2005). Hatshepsut: From Queen to Pharaoh. Metropolitan Museum of Art."
   },
   {
     "date": "c. 1800 BCE",
@@ -556,10 +517,7 @@ export const era05Events: HistoricalEvent[] = [
       "Our 12 zodiac signs descend directly from Babylonian constellation groupings — Gemini, Scorpio, and Leo are essentially the same designations used 3,000 years ago.",
       "A recently deciphered tablet shows Babylonians used a trapezoid method to calculate Jupiter's motion — a technique reinvented as integral calculus 2,000 years later."
     ],
-    "source": "Rochberg, F. (2004). The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Babylonioan_astronomy.jpg",
-    "imageAlt": "Babylonian astronomical tablet showing cuneiform records of celestial observations",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Rochberg, F. (2004). The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture. Cambridge University Press."
   },
   {
     "date": "c. 1350 BCE",
@@ -572,7 +530,7 @@ export const era05Events: HistoricalEvent[] = [
       "Akhenaten's new capital at Amarna was occupied for barely 15 years before being completely abandoned and systematically demolished."
     ],
     "source": "Montserrat, D. (2000). Akhenaten: History, Fantasy and Ancient Egypt. Routledge.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/GD-EG-Caire-Mus%C3%A9e061.JPG",
+    "image": "/images/events/era-05/e39-akhenaten-s-revolution-the-heretic-pharaoh.jpg",
     "imageAlt": "Colossal statue of Akhenaten in the distinctive elongated Amarna art style at the Cairo Museum",
     "imageCredit": "Wikimedia Commons"
   },
@@ -586,10 +544,7 @@ export const era05Events: HistoricalEvent[] = [
       "King Piye loved horses so much that when he conquered the city of Hermopolis, he was more angry about the starved horses in the stables than the human casualties.",
       "The Meroitic script, developed by the later Kushite kingdom, remains only partially deciphered — we can read the sounds but often cannot understand the words."
     ],
-    "source": "Török, L. (1997). The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization. Brill.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nubian_pyramids2.jpg",
-    "imageAlt": "The steep-sided pyramids of the Kushite kings at Meroe in Sudan",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Török, L. (1997). The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization. Brill."
   },
   {
     "date": "c. 1500 BCE",
@@ -602,7 +557,7 @@ export const era05Events: HistoricalEvent[] = [
       "Sulfur traces in Greenland ice cores have been linked to the Thera eruption, confirming its global climatic impact thousands of kilometers from the blast."
     ],
     "source": "Friedrich, W. L. (2009). Fire in the Sea: The Santorini Volcano: Natural History and the Legend of Atlantis. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Santorini_Caldera_Landsat.jpg",
+    "image": "/images/events/era-05/e41-the-minoan-eruption-the-day-a-civilization-ended.jpg",
     "imageAlt": "Satellite image of the Santorini caldera, formed by the catastrophic Minoan eruption",
     "imageCredit": "Wikimedia Commons"
   }

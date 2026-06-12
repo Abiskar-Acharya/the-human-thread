@@ -40,10 +40,7 @@ export const era03Events: HistoricalEvent[] = [
       "The cave contains the only known Ice Age depictions of hunting lions and was sealed by a rockfall roughly 20,000 years ago, preserving it perfectly.",
       "Some Chauvet paintings show sophisticated techniques like shading, perspective, and deliberate smudging to suggest movement."
     ],
-    "source": "Clottes, J. (2003). Chauvet Cave: The Art of Earliest Times. University of Utah Press.",
-    "image": "/images/events/era-03/chauvet-cave-paintings.webp",
-    "imageAlt": "Prehistoric cave paintings of horses and lions on the walls of Chauvet Cave in France",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Clottes, J. (2003). Chauvet Cave: The Art of Earliest Times. University of Utah Press."
   },
   {
     "date": "c. 30,000 – 25,000 BCE",
@@ -103,10 +100,7 @@ export const era03Events: HistoricalEvent[] = [
       "The site was deliberately buried around 8000 BCE — someone filled in the stone circles with rubble on purpose, preserving them for 10,000 years.",
       "Wild einkorn wheat genetically closest to the first domesticated variety grows on the hills within sight of Göbekli Tepe."
     ],
-    "source": "Schmidt, K. (2010). Göbekli Tepe – the Stone Age sanctuaries: New results of ongoing excavations with a special focus on sculptures and high reliefs. Documenta Praehistorica, 37, 239-256.",
-    "image": "/images/events/era-03/gobekli-tepe.webp",
-    "imageAlt": "Massive T-shaped stone pillars with animal carvings at Gobekli Tepe archaeological site in Turkey",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Schmidt, K. (2010). Göbekli Tepe – the Stone Age sanctuaries: New results of ongoing excavations with a special focus on sculptures and high reliefs. Documenta Praehistorica, 37, 239-256."
   },
   {
     "date": "c. 15,000 BCE",
@@ -142,10 +136,7 @@ export const era03Events: HistoricalEvent[] = [
       "Migrants reached Australia by 65,000 years ago and Europe by 45,000 years ago, moving with remarkable speed across diverse environments.",
       "The migration required crossing at least 90 km of open ocean to reach Australia — the earliest known deliberate sea voyage."
     ],
-    "source": "Pagani, L. et al. (2016). Genomic analyses inform on migration events during the peopling of Eurasia. Nature, 538(7624), 238-242.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Early_migrations_mercance.svg",
-    "imageAlt": "Map showing the major migration routes of Homo sapiens out of Africa",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Pagani, L. et al. (2016). Genomic analyses inform on migration events during the peopling of Eurasia. Nature, 538(7624), 238-242."
   },
   {
     "date": "c. 35,000 BCE",
@@ -158,7 +149,7 @@ export const era03Events: HistoricalEvent[] = [
       "The figure combines a human body with a cave lion head — evidence of cognitive fluidity and the capacity for imaginative thinking."
     ],
     "source": "Kind, C.-J. et al. (2014). The Smile of the Lion Man: Recent Excavations in Stadel Cave (Baden-Wurttemberg, southwestern Germany) and the Restoration of the Famous Upper Palaeolithic Figurine. Quartar, 61, 129-145.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Lion_man_photo.jpg",
+    "image": "/images/events/era-03/e12-the-lion-man-of-hohlenstein.jpg",
     "imageAlt": "The Lion Man of Hohlenstein-Stadel, a 40,000-year-old mammoth ivory figurine combining human and lion forms",
     "imageCredit": "Wikimedia Commons"
   },
@@ -172,10 +163,7 @@ export const era03Events: HistoricalEvent[] = [
       "The paintings were initially dismissed as forgeries — the scientific establishment refused to believe 'cavemen' could create such sophisticated art.",
       "The polychrome bison use the cave ceiling's natural bulges to create three-dimensional effects, showing advanced artistic technique."
     ],
-    "source": "Pike, A.W.G. et al. (2012). U-Series Dating of Paleolithic Art in 11 Caves in Spain. Science, 336(6087), 1409-1413.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/AltamiraBison.jpg",
-    "imageAlt": "The famous polychrome bison painted on the ceiling of Altamira Cave in Spain",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Pike, A.W.G. et al. (2012). U-Series Dating of Paleolithic Art in 11 Caves in Spain. Science, 336(6087), 1409-1413."
   },
   {
     "date": "c. 25,000 – 15,000 BCE",
@@ -187,10 +175,7 @@ export const era03Events: HistoricalEvent[] = [
       "The structures were up to 5 meters in diameter and were used as semi-permanent residences across multiple seasons.",
       "Storage pits inside the dwellings contained preserved meat and bones, suggesting planning for future food needs."
     ],
-    "source": "Gladkih, M.I., Kornietz, N.L. & Soffer, O. (1984). Mammoth-bone dwellings on the Russian Plain. Scientific American, 251(5), 164-175.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Mammoth_bone_hut.jpg",
-    "imageAlt": "Reconstruction of a mammoth bone dwelling from the Ukrainian steppe during the Ice Age",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Gladkih, M.I., Kornietz, N.L. & Soffer, O. (1984). Mammoth-bone dwellings on the Russian Plain. Scientific American, 251(5), 164-175."
   },
   {
     "date": "c. 13,500 – 13,000 BCE",
@@ -203,7 +188,7 @@ export const era03Events: HistoricalEvent[] = [
       "The 'Clovis First' model has been overturned by older sites, but Clovis remains the first pan-continental cultural tradition in the Americas."
     ],
     "source": "Waters, M.R. & Stafford, T.W. (2007). Redefining the Age of Clovis: Implications for the Peopling of the Americas. Science, 315(5815), 1122-1126.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Clovis_Point.jpg",
+    "image": "/images/events/era-03/e15-the-clovis-hunters.jpg",
     "imageAlt": "A Clovis fluted stone point, the distinctive tool type of North America's earliest widespread culture",
     "imageCredit": "Wikimedia Commons"
   },
@@ -217,10 +202,7 @@ export const era03Events: HistoricalEvent[] = [
       "Fitted, sewn clothing created a personal microclimate enabling survival in temperatures that would kill unclothed humans in hours.",
       "Without the needle, colonization of the Arctic and the Americas via the Bering land bridge would have been impossible."
     ],
-    "source": "Gilligan, I. (2019). Climate, Clothing, and Agriculture in Prehistory: Linking Evidence, Causes, and Effects. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Bone_needle_-_Mus%C3%A9e_d%27Arch%C3%A9ologie_Nationale.jpg",
-    "imageAlt": "Prehistoric bone needle with drilled eye from the Upper Paleolithic period",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Gilligan, I. (2019). Climate, Clothing, and Agriculture in Prehistory: Linking Evidence, Causes, and Effects. Cambridge University Press."
   },
   {
     "date": "c. 17,000 – 12,000 BCE",
@@ -232,10 +214,7 @@ export const era03Events: HistoricalEvent[] = [
       "Arrows can travel at over 50 meters per second, far exceeding the speed of a thrown spear and extending effective hunting range.",
       "The bow democratized hunting by reducing the physical strength advantage, allowing smaller or older individuals to hunt effectively."
     ],
-    "source": "Lombard, M. & Phillipson, L. (2010). Indications of bow and stone-tipped arrow use 64,000 years ago in KwaZulu-Natal, South Africa. Antiquity, 84(325), 635-648.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Arrow_heads_-_Mus%C3%A9e_d%27Arch%C3%A9ologie_nationale.jpg",
-    "imageAlt": "Prehistoric stone arrowheads from the Upper Paleolithic and Mesolithic periods",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Lombard, M. & Phillipson, L. (2010). Indications of bow and stone-tipped arrow use 64,000 years ago in KwaZulu-Natal, South Africa. Antiquity, 84(325), 635-648."
   },
   {
     "date": "c. 30,000 – 20,000 BCE",
@@ -247,10 +226,7 @@ export const era03Events: HistoricalEvent[] = [
       "Marine shells from the Mediterranean appear in graves in central Europe, proving long-distance exchange across the continent.",
       "Exchange networks served social purposes — alliance building, marriage exchange, risk insurance — beyond simple material acquisition."
     ],
-    "source": "Gamble, C. (1999). The Palaeolithic Societies of Europe. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Obsidian_arrowheads.jpg",
-    "imageAlt": "Obsidian arrowheads traded over long distances in the Upper Paleolithic period",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Gamble, C. (1999). The Palaeolithic Societies of Europe. Cambridge University Press."
   },
   {
     "date": "c. 40,000 – 10,000 BCE",
@@ -262,10 +238,7 @@ export const era03Events: HistoricalEvent[] = [
       "Some rock art depicts now-extinct megafauna, providing visual evidence of species that disappeared after human arrival.",
       "Rock art sites are not museums but living cultural spaces where ancestral beings and events remain spiritually present."
     ],
-    "source": "David, B. et al. (2017). Dating the origins of Nawarla Gabarnmang, a key site in Arnhem Land. In The Oxford Handbook of the Archaeology and Anthropology of Rock Art, Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Anbangbang_rock_art.jpg",
-    "imageAlt": "Aboriginal Australian rock art at Anbangbang in Kakadu National Park, showing ancient painting traditions",
-    "imageCredit": "Wikimedia Commons"
+    "source": "David, B. et al. (2017). Dating the origins of Nawarla Gabarnmang, a key site in Arnhem Land. In The Oxford Handbook of the Archaeology and Anthropology of Rock Art, Oxford University Press."
   },
   {
     "date": "c. 15,000 – 12,500 BCE",
@@ -278,7 +251,7 @@ export const era03Events: HistoricalEvent[] = [
       "Natufian burials include elaborate grave goods and ornaments, suggesting social differentiation within hunter-gatherer communities."
     ],
     "source": "Bar-Yosef, O. (1998). The Natufian culture in the Levant, threshold to the origins of agriculture. Evolutionary Anthropology, 6(5), 159-177.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Natufian-Burial-ElWad.jpg",
+    "image": "/images/events/era-03/e20-the-natufian-experiment.jpg",
     "imageAlt": "Natufian burial from El-Wad Cave in Israel, showing elaborate burial practices of settled hunter-gatherers",
     "imageCredit": "Wikimedia Commons"
   },
@@ -292,10 +265,7 @@ export const era03Events: HistoricalEvent[] = [
       "The leading cause hypothesis involves massive meltwater floods disrupting Atlantic Ocean circulation patterns.",
       "The Younger Dryas coincided with the transition to agriculture in the Levant, suggesting climate stress may have triggered farming."
     ],
-    "source": "Broecker, W.S. (2006). Was the Younger Dryas triggered by a flood? Science, 312(5777), 1146-1148.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Younger_Dryas_temperature_graph.png",
-    "imageAlt": "Temperature graph showing the dramatic cooling of the Younger Dryas period around 12,900 years ago",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Broecker, W.S. (2006). Was the Younger Dryas triggered by a flood? Science, 312(5777), 1146-1148."
   },
   {
     "date": "c. 14,500 BCE",
@@ -307,10 +277,7 @@ export const era03Events: HistoricalEvent[] = [
       "The bread was made from wild wheat, barley, and tubers, ground into flour using stone mortars found at the site.",
       "The discovery suggests that the desire for bread may have motivated cereal domestication, not the other way around."
     ],
-    "source": "Arranz-Otaegui, A. et al. (2018). Archaeobotanical evidence reveals the origins of bread 14,400 years ago in northeastern Jordan. Proceedings of the National Academy of Sciences, 115(31), 7925-7930.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Shubayqa_1_structure_1.jpg",
-    "imageAlt": "Excavation at Shubayqa 1 in Jordan where the world's oldest known bread remains were found",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Arranz-Otaegui, A. et al. (2018). Archaeobotanical evidence reveals the origins of bread 14,400 years ago in northeastern Jordan. Proceedings of the National Academy of Sciences, 115(31), 7925-7930."
   },
   {
     "date": "c. 40,000 – 12,000 BCE",
@@ -322,10 +289,7 @@ export const era03Events: HistoricalEvent[] = [
       "Upper Paleolithic instruments include flutes, bullroarers, rasps, whistles, and stalactite lithophones that ring when struck.",
       "Acoustic research suggests caves were immersive sensory environments combining visual art, music, and resonant sound."
     ],
-    "source": "Reznikoff, I. & Dauvois, M. (1988). La dimension sonore des grottes ornees. Bulletin de la Societe Prehistorique Francaise, 85(8), 238-246.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Flute_aurignacienne_Geissenklosterle.jpg",
-    "imageAlt": "Aurignacian bone flute from Geissenklosterle Cave, one of the oldest known musical instruments",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Reznikoff, I. & Dauvois, M. (1988). La dimension sonore des grottes ornees. Bulletin de la Societe Prehistorique Francaise, 85(8), 238-246."
   },
   {
     "date": "c. 40,000 – 20,000 BCE",
@@ -337,10 +301,7 @@ export const era03Events: HistoricalEvent[] = [
       "A kilogram of stone produces far more cutting edge as microliths than as large tools — a significant improvement in raw material efficiency.",
       "The modular design concept behind microliths — interchangeable parts in a system — anticipates modern manufacturing principles."
     ],
-    "source": "Hiscock, P. et al. (2011). Experimental evaluation of backing reduction strategies and insights into the transition from Middle to Later Stone Age in South Africa. Journal of Archaeological Science, 38(4), 974-983.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Microliths.jpg",
-    "imageAlt": "Collection of geometric microliths, tiny stone blades used as components in composite tools",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Hiscock, P. et al. (2011). Experimental evaluation of backing reduction strategies and insights into the transition from Middle to Later Stone Age in South Africa. Journal of Archaeological Science, 38(4), 974-983."
   },
   {
     "date": "c. 43,000 BCE",
@@ -352,10 +313,7 @@ export const era03Events: HistoricalEvent[] = [
       "The Sulawesi cave art is as old as or older than the famous European cave paintings at Chauvet and El Castillo.",
       "Therianthropic figures (human-animal hybrids) appear in both Sulawesi and European art, suggesting a shared cognitive capacity."
     ],
-    "source": "Brumm, A. et al. (2021). Oldest cave art found in Sulawesi. Science Advances, 7(3), eabd4648.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Pettakere_Cave_Art.jpg",
-    "imageAlt": "Ancient hand stencils on the walls of a cave in Maros-Pangkep, Sulawesi, Indonesia",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Brumm, A. et al. (2021). Oldest cave art found in Sulawesi. Science Advances, 7(3), eabd4648."
   },
   {
     "date": "c. 30,000 – 11,000 BCE",
@@ -367,10 +325,7 @@ export const era03Events: HistoricalEvent[] = [
       "Barbed bone harpoons from Katanda in the Congo date to 90,000 years ago — among the earliest specialized fishing tools.",
       "Fish provided omega-3 fatty acids essential for brain development, potentially sustaining the large brain sizes of late Pleistocene humans."
     ],
-    "source": "O'Connor, S., Ono, R. & Clarkson, C. (2011). Pelagic Fishing at 42,000 Years Before the Present and the Maritime Skills of Modern Humans. Science, 334(6059), 1117-1121.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Bone_harpoons.jpg",
-    "imageAlt": "Prehistoric barbed bone harpoons used for fishing and hunting aquatic animals",
-    "imageCredit": "Wikimedia Commons"
+    "source": "O'Connor, S., Ono, R. & Clarkson, C. (2011). Pelagic Fishing at 42,000 Years Before the Present and the Maritime Skills of Modern Humans. Science, 334(6059), 1117-1121."
   },
   {
     "date": "c. 25,000 – 20,000 BCE",
@@ -383,7 +338,7 @@ export const era03Events: HistoricalEvent[] = [
       "One theory suggests the proportions match the self-view of a pregnant woman looking down at her own body — a possible self-portrait."
     ],
     "source": "Antl-Weiser, W. (2009). The anthropomorphic figurines from Willendorf. Wissenschaftliche Mitteilungen aus dem Niederosterreichischen Landesmuseum, 19, 19-30.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Venus_von_Willendorf_01.jpg",
+    "image": "/images/events/era-03/e27-the-venus-of-willendorf.jpg",
     "imageAlt": "The Venus of Willendorf, an 11 cm limestone figurine dating to approximately 25,000 years ago",
     "imageCredit": "Wikimedia Commons"
   },
@@ -397,10 +352,7 @@ export const era03Events: HistoricalEvent[] = [
       "One Natufian burial placed an elderly woman's hand on a puppy — one of the earliest human-dog relationships preserved in death.",
       "Cemeteries reflect sedentism and territorial claims — burying ancestors in a place legitimizes the living community's right to that land."
     ],
-    "source": "Belfer-Cohen, A. (1995). Rethinking Social Stratification in the Natufian Culture: The Evidence from Burials. In The Archaeology of Death in the Ancient Near East (Campbell & Green, eds.), Oxbow, 9-16.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Natufian_burial_Ain_Mallaha.jpg",
-    "imageAlt": "Natufian burial at Ain Mallaha, one of the world's earliest formal cemeteries",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Belfer-Cohen, A. (1995). Rethinking Social Stratification in the Natufian Culture: The Evidence from Burials. In The Archaeology of Death in the Ancient Near East (Campbell & Green, eds.), Oxbow, 9-16."
   },
   {
     "date": "c. 23,000 – 18,000 BCE",
@@ -413,7 +365,7 @@ export const era03Events: HistoricalEvent[] = [
       "Human populations retreated to refugia in southern Europe and other favorable areas, creating genetic bottlenecks visible in modern DNA."
     ],
     "source": "Clark, P.U. et al. (2009). The Last Glacial Maximum. Science, 325(5941), 710-714.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Northern_icesheet_hg.png",
+    "image": "/images/events/era-03/e29-the-last-glacial-maximum.png",
     "imageAlt": "Map showing the maximum extent of ice sheets during the Last Glacial Maximum",
     "imageCredit": "Wikimedia Commons"
   },
@@ -427,10 +379,7 @@ export const era03Events: HistoricalEvent[] = [
       "The art depicts animals now absent from the Sahara — hippos, giraffes, crocodiles — proving the desert was once green savanna.",
       "The Saharan rock art tradition spans multiple periods from hunter-gatherer to pastoral to the arrival of horses and camels."
     ],
-    "source": "Holl, A.F.C. (2004). Saharan Rock Art: Archaeology of Tassilian Pastoralist Iconography. AltaMira Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Tassili_cave_art.jpg",
-    "imageAlt": "Rock art at Tassili n'Ajjer in Algeria depicting animals from when the Sahara was green savanna",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Holl, A.F.C. (2004). Saharan Rock Art: Archaeology of Tassilian Pastoralist Iconography. AltaMira Press."
   },
   {
     "date": "c. 11,500 BCE",
@@ -442,10 +391,7 @@ export const era03Events: HistoricalEvent[] = [
       "The Younger Dryas climate event appears in the record as a decline in wild cereals, coinciding with the first cultivated plants.",
       "The site now lies beneath Lake Assad — it was excavated just before the Tabqa Dam flooded the Euphrates valley in 1974."
     ],
-    "source": "Moore, A.M.T., Hillman, G.C. & Legge, A.J. (2000). Village on the Euphrates: From Foraging to Farming at Abu Hureyra. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Tell_Abu_Hureyra.jpg",
-    "imageAlt": "Tell Abu Hureyra archaeological site on the Euphrates River in Syria before flooding",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Moore, A.M.T., Hillman, G.C. & Legge, A.J. (2000). Village on the Euphrates: From Foraging to Farming at Abu Hureyra. Oxford University Press."
   },
   {
     "date": "c. 45,000 – 35,000 BCE",
@@ -457,10 +403,7 @@ export const era03Events: HistoricalEvent[] = [
       "Obsidian transported between New Britain and New Ireland proves regular inter-island voyaging by 35,000 years ago.",
       "These early seafarers possessed practical oceanographic knowledge — currents, winds, star navigation — not codified in Western science for millennia."
     ],
-    "source": "Leavesley, M. et al. (2002). Buang Merabak: Additional early radiocarbon evidence of the colonisation of the Bismarck Archipelago, Papua New Guinea. Antiquity, 76(294), 717-723.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Bismarck_Archipelago_map.png",
-    "imageAlt": "Map of the Bismarck Archipelago, where Pleistocene seafarers made open-ocean crossings over 40,000 years ago",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Leavesley, M. et al. (2002). Buang Merabak: Additional early radiocarbon evidence of the colonisation of the Bismarck Archipelago, Papua New Guinea. Antiquity, 76(294), 717-723."
   },
   {
     "date": "c. 40,000 – 30,000 BCE",
@@ -472,10 +415,7 @@ export const era03Events: HistoricalEvent[] = [
       "Complex tool manufacture, long-distance trade, art, and ritual all require the open-ended communication that only language provides.",
       "Some researchers argue language emerged gradually over 200,000+ years; others propose a later cognitive 'key innovation.'"
     ],
-    "source": "Tattersall, I. (2008). An evolutionary framework for the acquisition of symbolic cognition by Homo sapiens. Comparative Cognition & Behavior Reviews, 3, 99-114.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Hyoid_bone_-_animation01.gif",
-    "imageAlt": "Animation of the human hyoid bone, a key anatomical structure enabling speech",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Tattersall, I. (2008). An evolutionary framework for the acquisition of symbolic cognition by Homo sapiens. Comparative Cognition & Behavior Reviews, 3, 99-114."
   },
   {
     "date": "c. 13,000 – 10,000 BCE",
@@ -487,10 +427,7 @@ export const era03Events: HistoricalEvent[] = [
       "A trend toward longer site occupation in the late Kebaran foreshadows the sedentism of the subsequent Natufian culture.",
       "Increasing use of groundstone tools for seed processing signals a dietary shift toward plant foods that prefigured agriculture."
     ],
-    "source": "Bar-Yosef, O. (1970). Epi-Palaeolithic Cultures of Palestine. PhD dissertation, Hebrew University of Jerusalem.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Kebara_Cave.jpg",
-    "imageAlt": "Kebara Cave on Mount Carmel, Israel, type site of the Kebaran culture",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Bar-Yosef, O. (1970). Epi-Palaeolithic Cultures of Palestine. PhD dissertation, Hebrew University of Jerusalem."
   },
   {
     "date": "c. 25,000 – 15,000 BCE",
@@ -502,10 +439,7 @@ export const era03Events: HistoricalEvent[] = [
       "Beads functioned as ethnic markers — signaling group identity and social affiliation to others.",
       "Children's graves with beads suggest that social identity was assigned from birth, not earned through individual achievement."
     ],
-    "source": "Vanhaeren, M. & d'Errico, F. (2006). Aurignacian ethno-linguistic geography of Europe revealed by personal ornaments. Journal of Archaeological Science, 33(8), 1105-1128.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Aurignacian_beads.jpg",
-    "imageAlt": "Aurignacian beads and personal ornaments from the Upper Paleolithic of Europe",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Vanhaeren, M. & d'Errico, F. (2006). Aurignacian ethno-linguistic geography of Europe revealed by personal ornaments. Journal of Archaeological Science, 33(8), 1105-1128."
   },
   {
     "date": "c. 23,000 – 14,000 BCE",
@@ -517,10 +451,7 @@ export const era03Events: HistoricalEvent[] = [
       "Neanderthal dental calculus from Iraq and Belgium contains starch granules, pushing grain processing evidence to 40,000+ years ago.",
       "Wild cereal grains require extensive processing — grinding and cooking — to become digestible, explaining the need for groundstone tools."
     ],
-    "source": "Piperno, D.R., Weiss, E., Holst, I. & Nadel, D. (2004). Processing of wild cereal grains in the Upper Palaeolithic revealed by starch grain analysis. Nature, 430(7000), 670-673.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Grinding_stone_mortar.jpg",
-    "imageAlt": "Ancient grinding stone mortar used for processing wild cereal grains before agriculture",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Piperno, D.R., Weiss, E., Holst, I. & Nadel, D. (2004). Processing of wild cereal grains in the Upper Palaeolithic revealed by starch grain analysis. Nature, 430(7000), 670-673."
   },
   {
     "date": "c. 30,000 – 25,000 BCE",
@@ -532,10 +463,7 @@ export const era03Events: HistoricalEvent[] = [
       "The earliest known textile impressions date to the Gravettian period: woven cloth fragments preserved in fired clay at roughly 27,000 years ago.",
       "Elaborate triple burials at Dolni Vestonice suggest complex social structures and ritual practices in Gravettian communities."
     ],
-    "source": "& Klima, B. (1988). A triple burial from the Upper Paleolithic of Dolni Vestonice, Czechoslovakia. Journal of Human Evolution, 16(7-8), 831-835.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Dolni_Vestonice_Venus.jpg",
-    "imageAlt": "Gravettian Venus figurine from Dolni Vestonice, part of a continent-wide cultural tradition",
-    "imageCredit": "Wikimedia Commons"
+    "source": "& Klima, B. (1988). A triple burial from the Upper Paleolithic of Dolni Vestonice, Czechoslovakia. Journal of Human Evolution, 16(7-8), 831-835."
   },
   {
     "date": "c. 20,000 – 16,000 BCE",
@@ -547,10 +475,7 @@ export const era03Events: HistoricalEvent[] = [
       "The 'Paleo-Demographic Transition' shows increasing fertility and population growth beginning around 20,000-15,000 years ago.",
       "By the end of the Pleistocene, global population may have reached 5-10 million — the demographic base for the agricultural revolution."
     ],
-    "source": "Bocquet-Appel, J.-P. (2011). When the world's population took off: The springboard of the Neolithic Demographic Transition. Science, 333(6042), 560-561.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/World_population_growth_10000_BCE.svg",
-    "imageAlt": "Graph showing world population growth from prehistory, demonstrating the acceleration after the Pleistocene",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Bocquet-Appel, J.-P. (2011). When the world's population took off: The springboard of the Neolithic Demographic Transition. Science, 333(6042), 560-561."
   },
   {
     "date": "c. 30,000 – 20,000 BCE",
@@ -563,7 +488,7 @@ export const era03Events: HistoricalEvent[] = [
       "Controlled firing at 500-800 degrees C proves understanding of kiln technology 15,000 years before functional pottery appeared."
     ],
     "source": "Vandiver, P.B. et al. (1989). The Origins of Ceramic Technology at Dolni Vestonice, Czechoslovakia. Science, 246(4933), 1002-1008.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Venus_of_Dolni_Vestonice.png",
+    "image": "/images/events/era-03/e39-the-earliest-ceramics.png",
     "imageAlt": "The Venus of Dolni Vestonice, the oldest known fired ceramic figurine at approximately 29,000 years old",
     "imageCredit": "Wikimedia Commons"
   }

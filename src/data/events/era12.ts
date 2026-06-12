@@ -17,9 +17,6 @@ export const era12Events: HistoricalEvent[] = [
       "The first web browser was also a web editor -- Berners-Lee envisioned the web as a two-way medium from day one"
     ],
     "source": "Berners-Lee, T. (1999). Weaving the Web: The Original Design and Ultimate Destiny of the World Wide Web. HarperCollins.",
-    "image": "/images/events/era-12/first-web-server.webp",
-    "imageAlt": "Tim Berners-Lee's NeXT computer at CERN, the first web server, with its famous do-not-power-down label",
-    "imageCredit": "Wikimedia Commons",
     "connections": [
       {
         "targetEraId": 13,
@@ -62,10 +59,7 @@ export const era12Events: HistoricalEvent[] = [
       "Nokia's chief strategist reportedly laughed at the iPhone's lack of a physical keyboard and predicted it would fail",
       "By 2020, the average American checked their smartphone 96 times per day -- once every ten waking minutes"
     ],
-    "source": "Merchant, B. (2017). The One Device: The Secret History of the iPhone. Little, Brown and Company.",
-    "image": "/images/events/era-12/iphone-steve-jobs.webp",
-    "imageAlt": "Steve Jobs on stage at Macworld 2007 introducing the original iPhone to the world",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Merchant, B. (2017). The One Device: The Secret History of the iPhone. Little, Brown and Company."
   },
   {
     "date": "2011 CE",
@@ -150,7 +144,7 @@ export const era12Events: HistoricalEvent[] = [
       "When the Soviet Union dissolved, Kazakhstan briefly became the world's fourth-largest nuclear power by default, possessing 1,410 nuclear warheads — it voluntarily gave them all up by 1995"
     ],
     "source": "Plokhy, S. (2014). The Last Empire: The Final Days of the Soviet Union. Basic Books.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Soviet_Union_GDP_per_capita.gif",
+    "image": "/images/events/era-12/e11-the-soviet-union-dissolves-an-empire-vanishes-ov.gif",
     "imageAlt": "The Soviet Union's economic trajectory leading to its 1991 dissolution",
     "imageCredit": "Wikimedia Commons"
   },
@@ -164,10 +158,7 @@ export const era12Events: HistoricalEvent[] = [
       "The killing rate during the Rwandan genocide was five times faster than the Nazi Holocaust — an average of 8,000 murders per day for 100 consecutive days",
       "RTLM radio, known as \"Radio Machete,\" broadcast names and addresses of Tutsis to be killed, effectively weaponizing media as a tool of genocide"
     ],
-    "source": "Dallaire, R. (2003). Shake Hands with the Devil: The Failure of Humanity in Rwanda. Random House Canada.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Kigali_Genocide_Memorial_-_Pair_of_Skulls.jpg",
-    "imageAlt": "The Kigali Genocide Memorial in Rwanda, honoring victims of the 1994 genocide",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Dallaire, R. (2003). Shake Hands with the Devil: The Failure of Humanity in Rwanda. Random House Canada."
   },
   {
     "date": "1993 CE",
@@ -180,7 +171,7 @@ export const era12Events: HistoricalEvent[] = [
       "The euro, adopted in 1999 and circulated from 2002, is now the second most widely held reserve currency in the world after the U.S. dollar"
     ],
     "source": "Judt, T. (2005). Postwar: A History of Europe Since 1945. Penguin Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg",
+    "image": "/images/events/era-12/e13-the-european-union-is-born-a-continent-chooses-u.png",
     "imageAlt": "The flag of Europe, symbol of the European Union and European unity",
     "imageCredit": "Wikimedia Commons"
   },
@@ -195,7 +186,7 @@ export const era12Events: HistoricalEvent[] = [
       "Dolly developed arthritis at age five and progressive lung disease at age six, raising questions about whether cloned animals age prematurely — she was euthanized in 2003"
     ],
     "source": "Wilmut, I., Campbell, K., & Tudge, C. (2000). The Second Creation: Dolly and the Age of Biological Control. Farrar, Straus and Giroux.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Dolly_the_sheep_2016.JPG",
+    "image": "/images/events/era-12/e14-hello-dolly-the-clone-that-changed-everything.jpg",
     "imageAlt": "Dolly the sheep, the first mammal cloned from an adult cell, preserved at the National Museum of Scotland",
     "imageCredit": "Wikimedia Commons"
   },
@@ -210,7 +201,7 @@ export const era12Events: HistoricalEvent[] = [
       "The Tribute in Light — 88 searchlights arranged as two columns near Ground Zero — is visible from over 60 miles away and has been illuminated every September 11 since 2002"
     ],
     "source": "National Commission on Terrorist Attacks Upon the United States (2004). The 9/11 Commission Report. W. W. Norton & Company.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/UA_Flight_175_hits_WTC_south_tower_9-11_edit.jpeg",
+    "image": "/images/events/era-12/e15-9-11-the-day-the-world-changed.jpg",
     "imageAlt": "United Airlines Flight 175 approaching the South Tower of the World Trade Center on September 11, 2001",
     "imageCredit": "Wikimedia Commons"
   },
@@ -225,7 +216,7 @@ export const era12Events: HistoricalEvent[] = [
       "Snowden's revelations showed that the NSA had tapped the personal cellphone of German Chancellor Angela Merkel — she reportedly told Obama: \"Spying among friends is never acceptable\""
     ],
     "source": "Greenwald, G. (2014). No Place to Hide: Edward Snowden, the NSA, and the U.S. Surveillance State. Metropolitan Books.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg",
+    "image": "/images/events/era-12/e16-snowden-blows-the-whistle-big-brother-is-real.jpg",
     "imageAlt": "Edward Snowden, the NSA contractor who revealed mass surveillance programs in 2013",
     "imageCredit": "Wikimedia Commons"
   },
@@ -240,7 +231,7 @@ export const era12Events: HistoricalEvent[] = [
       "Laszlo Hanyecz's 2010 purchase of two pizzas for 10,000 Bitcoin is celebrated annually as \"Bitcoin Pizza Day\" — those coins would be worth hundreds of millions today"
     ],
     "source": "Vigna, P. & Casey, M. J. (2015). The Age of Cryptocurrency: How Bitcoin and the Blockchain Are Challenging the Global Economic Order. St. Martin's Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Bitcoin.svg",
+    "image": "/images/events/era-12/e17-bitcoin-money-without-masters.png",
     "imageAlt": "The Bitcoin logo, symbol of the first decentralized cryptocurrency",
     "imageCredit": "Wikimedia Commons"
   },
@@ -255,7 +246,7 @@ export const era12Events: HistoricalEvent[] = [
       "Hubble was serviced by astronauts five times between 1993 and 2009 — no other space telescope has ever been repaired in orbit"
     ],
     "source": "Zimmerman, R. (2008). The Universe in a Mirror: The Saga of the Hubble Space Telescope and the Visionaries Who Built It. Princeton University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/HST-SM4.jpeg",
+    "image": "/images/events/era-12/e18-hubble-opens-its-eyes-and-changes-how-we-see-the.jpg",
     "imageAlt": "The Hubble Space Telescope in orbit, photographed during a servicing mission",
     "imageCredit": "Wikimedia Commons"
   },
@@ -270,7 +261,7 @@ export const era12Events: HistoricalEvent[] = [
       "In 2017, DeepMind's AlphaZero taught itself chess from scratch with no human knowledge, played 44 million games against itself in 4 hours, then crushed the world's best chess engine"
     ],
     "source": "Newborn, M. (1997). Kasparov versus Deep Blue: Computer Chess Comes of Age. Springer.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Kasparov-29.jpg",
+    "image": "/images/events/era-12/e19-deep-blue-beats-kasparov-the-machine-wins.jpg",
     "imageAlt": "Garry Kasparov, the world chess champion who was defeated by IBM's Deep Blue in 1997",
     "imageCredit": "Wikimedia Commons"
   },
@@ -285,7 +276,7 @@ export const era12Events: HistoricalEvent[] = [
       "Einstein predicted gravitational waves in 1916 but believed they would never be detected — it took exactly 100 years to prove him both right about their existence and wrong about their detectability"
     ],
     "source": "Abbott, B. P., et al. (LIGO Scientific Collaboration and Virgo Collaboration) (2016). Observation of gravitational waves from a binary black hole merger. Physical Review Letters, 116(6), 061102.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/LIGO_measurement_of_gravitational_waves.svg",
+    "image": "/images/events/era-12/e20-ligo-hears-the-universe-gravitational-waves-dete.png",
     "imageAlt": "LIGO's measurement of gravitational waves from the merger of two black holes",
     "imageCredit": "Wikimedia Commons"
   },
@@ -299,10 +290,7 @@ export const era12Events: HistoricalEvent[] = [
       "Kenya's M-Pesa mobile money service processed more transactions per year than PayPal, transforming financial inclusion in Africa without traditional banking infrastructure",
       "The average smartphone in 2019 had more computing power than NASA's entire mission control system used during the Apollo 11 Moon landing"
     ],
-    "source": "Wu, T. (2016). The Attention Merchants: The Epic Scramble to Get Inside Our Heads. Alfred A. Knopf.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/IPhone_6s_Rose_Gold.png",
-    "imageAlt": "A modern smartphone, the device that transformed global communication and computing",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Wu, T. (2016). The Attention Merchants: The Epic Scramble to Get Inside Our Heads. Alfred A. Knopf."
   },
   {
     "date": "2016 CE",
@@ -314,10 +302,7 @@ export const era12Events: HistoricalEvent[] = [
       "Google Trends showed that the most searched question in the UK the morning after the vote was \"What is the EU?\" — suggesting many voters did not fully understand what they had voted on",
       "Scotland and Northern Ireland voted to Remain, while England and Wales voted to Leave — reviving debates about Scottish independence and Irish reunification"
     ],
-    "source": "Shipman, T. (2016). All Out War: The Full Story of How Brexit Sank Britain's Political Class. William Collins.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Brexit_Protestors.jpg",
-    "imageAlt": "Protesters demonstrating outside the Houses of Parliament during the Brexit debate",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Shipman, T. (2016). All Out War: The Full Story of How Brexit Sank Britain's Political Class. William Collins."
   },
   {
     "date": "2011 – 2020 CE",
@@ -329,10 +314,7 @@ export const era12Events: HistoricalEvent[] = [
       "Assad's regime used chemical weapons against civilians multiple times, including a sarin gas attack on Ghouta in 2013 that killed over 1,400 people, including hundreds of children",
       "Syria produced more refugees than any other country in the 21st century — by 2020, over 5.6 million Syrians had fled to neighboring countries and Europe"
     ],
-    "source": "Yassin-Kassab, R. & Al-Shami, L. (2016). Burning Country: Syrians in Revolution and War. Pluto Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Azaz_Syria_during_the_Syrian_Civil_War.jpg",
-    "imageAlt": "Destruction in Azaz, Syria, during the Syrian Civil War",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Yassin-Kassab, R. & Al-Shami, L. (2016). Burning Country: Syrians in Revolution and War. Pluto Press."
   },
   {
     "date": "2000 – 2020 CE",
@@ -345,7 +327,7 @@ export const era12Events: HistoricalEvent[] = [
       "China's high-speed rail network grew from zero in 2007 to over 42,000 kilometers by 2023 — longer than the rest of the world's high-speed rail combined"
     ],
     "source": "Economy, E. C. (2018). The Third Revolution: Xi Jinping and the New Chinese State. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Shanghai_skyline_from_the_bund.jpg",
+    "image": "/images/events/era-12/e24-china-s-rise-the-workshop-of-the-world-becomes-a.jpg",
     "imageAlt": "Shanghai's skyline, symbol of China's rapid economic transformation and modernization",
     "imageCredit": "Wikimedia Commons"
   },
@@ -360,7 +342,7 @@ export const era12Events: HistoricalEvent[] = [
       "By 2020, Google processed over 8.5 billion searches per day — more queries in a single day than the total number of searches conducted in all of 1998"
     ],
     "source": "Levy, S. (2011). In the Plex: How Google Thinks, Works, and Shapes Our Lives. Simon & Schuster.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg",
+    "image": "/images/events/era-12/e25-google-the-library-of-everything.png",
     "imageAlt": "The Google logo, representing the world's dominant search engine and information gateway",
     "imageCredit": "Wikimedia Commons"
   },
@@ -375,7 +357,7 @@ export const era12Events: HistoricalEvent[] = [
       "During the 2009 Iranian protests, the U.S. State Department asked Twitter to delay scheduled maintenance so that Iranian protesters could continue using the platform"
     ],
     "source": "Bilton, N. (2013). Hatching Twitter: A True Story of Money, Power, Friendship, and Betrayal. Portfolio.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_of_Twitter.svg",
+    "image": "/images/events/era-12/e26-twitter-the-world-s-town-square-for-better-and-w.png",
     "imageAlt": "The Twitter bird logo, symbol of the microblogging platform that reshaped global communication",
     "imageCredit": "Wikimedia Commons"
   },
@@ -390,7 +372,7 @@ export const era12Events: HistoricalEvent[] = [
       "Thunberg sailed across the Atlantic on a zero-emissions racing yacht to attend the UN Climate Action Summit, refusing to fly due to aviation's carbon emissions"
     ],
     "source": "Thunberg, G. (2019). No One Is Too Small to Make a Difference. Penguin.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Greta_Thunberg_7.jpg",
+    "image": "/images/events/era-12/e27-greta-thunberg-a-teenager-shames-the-world.jpg",
     "imageAlt": "Greta Thunberg, the Swedish climate activist who inspired a global youth movement",
     "imageCredit": "Wikimedia Commons"
   },
@@ -404,10 +386,7 @@ export const era12Events: HistoricalEvent[] = [
       "Between 15 and 26 million Americans participated in BLM protests in June 2020, making it the largest protest movement in U.S. history — exceeding the 1960s civil rights marches",
       "During the protests, statues were toppled worldwide — including those of Confederate generals, slave trader Edward Colston in Bristol, and King Leopold II in Belgium"
     ],
-    "source": "Lebron, C. J. (2017). The Making of Black Lives Matter: A Brief History of an Idea. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/George_Floyd_Memorial_June_21_2020.jpg",
-    "imageAlt": "The George Floyd memorial in Minneapolis, site of his murder on May 25, 2020",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Lebron, C. J. (2017). The Making of Black Lives Matter: A Brief History of an Idea. Oxford University Press."
   },
   {
     "date": "2011 CE",
@@ -420,7 +399,7 @@ export const era12Events: HistoricalEvent[] = [
       "Japan shut down all 54 of its nuclear reactors after Fukushima; by 2023, only 10 had been restarted, despite Japan having limited alternative energy sources"
     ],
     "source": "Lochbaum, D., Lyman, E., & Stranahan, S. Q. (2014). Fukushima: The Story of a Nuclear Disaster. The New Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Fukushima_I_by_Digital_Globe_crop.jpg",
+    "image": "/images/events/era-12/e29-fukushima-the-disaster-that-killed-nuclear-s-fut.jpg",
     "imageAlt": "Aerial view of the Fukushima Daiichi Nuclear Power Plant after the 2011 disaster",
     "imageCredit": "Wikimedia Commons"
   },
@@ -435,7 +414,7 @@ export const era12Events: HistoricalEvent[] = [
       "Perseverance carries a small piece of Martian meteorite that fell to Earth thousands of years ago — it is the first Mars sample to make a round trip"
     ],
     "source": "Squyres, S. (2005). Roving Mars: Spirit, Opportunity, and the Exploration of the Red Planet. Hyperion.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg",
+    "image": "/images/events/era-12/e30-mars-rovers-geology-on-another-world.jpg",
     "imageAlt": "NASA's Curiosity rover self-portrait on the surface of Mars",
     "imageCredit": "Wikimedia Commons"
   },
@@ -450,7 +429,7 @@ export const era12Events: HistoricalEvent[] = [
       "The word \"binge-watching\" was added to dictionaries in 2015, and Netflix reported that 61% of its users regularly watched 2-6 episodes of a show in one sitting"
     ],
     "source": "Keating, G. (2012). Netflixed: The Epic Battle for America's Eyeballs. Portfolio.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Netflix_2015_N_logo.svg",
+    "image": "/images/events/era-12/e31-streaming-kills-the-video-store-netflix-rewrites.png",
     "imageAlt": "The Netflix logo, representing the streaming revolution that transformed entertainment",
     "imageCredit": "Wikimedia Commons"
   },
@@ -465,7 +444,7 @@ export const era12Events: HistoricalEvent[] = [
       "Battery costs fell from over $1,100 per kWh in 2010 to $137 per kWh in 2020 — making electric vehicles and grid storage economically viable for the first time"
     ],
     "source": "Sivaram, V. (2018). Taming the Sun: Innovations to Harness Solar Energy and Power the Planet. MIT Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Photovoltaik_Dachanlage_Hannover_-_Schwarze_Heide_-_1_MW.jpg",
+    "image": "/images/events/era-12/e32-the-renewable-energy-revolution-begins.jpg",
     "imageAlt": "Large-scale solar panel installation, representing the renewable energy revolution",
     "imageCredit": "Wikimedia Commons"
   },
@@ -480,7 +459,7 @@ export const era12Events: HistoricalEvent[] = [
       "The Yazidi genocide by ISIS involved the murder of 5,000 Yazidi men and the enslavement of 7,000 Yazidi women and girls — recognized as genocide by multiple countries and the United Nations"
     ],
     "source": "Warrick, J. (2015). Black Flags: The Rise of ISIS. Doubleday.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Destroyed_neighborhood_in_Raqqa.png",
+    "image": "/images/events/era-12/e33-isis-declares-a-caliphate-and-terrorizes-the-wor.png",
     "imageAlt": "Destroyed buildings in Raqqa, Syria, following the battle to liberate the city from ISIS",
     "imageCredit": "Wikimedia Commons"
   },
@@ -495,7 +474,7 @@ export const era12Events: HistoricalEvent[] = [
       "After losing, Lee Sedol retired from professional Go, saying, \"Even if I become the number one, there is an entity that cannot be defeated\" — he was the only human to beat AlphaGo in a competitive game"
     ],
     "source": "Silver, D., Schrittwieser, J., Simonyan, K., et al. (2017). Mastering the game of Go without human knowledge. Nature, 550(7676), 354-359.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/FloorGoban.JPG",
+    "image": "/images/events/era-12/e34-alphago-the-machine-that-mastered-the-most-compl.jpg",
     "imageAlt": "A Go board, the ancient game mastered by DeepMind's AlphaGo artificial intelligence",
     "imageCredit": "Wikimedia Commons"
   },
@@ -510,7 +489,7 @@ export const era12Events: HistoricalEvent[] = [
       "The Iraq War cost the United States over $2 trillion and resulted in the deaths of over 4,400 American service members and an estimated 200,000+ Iraqi civilians"
     ],
     "source": "Ricks, T. E. (2006). Fiasco: The American Military Adventure in Iraq. Penguin Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Iraq_War_montage.png",
+    "image": "/images/events/era-12/e35-the-iraq-war-weapons-that-weren-t-there.png",
     "imageAlt": "Montage of images from the Iraq War showing military operations and their aftermath",
     "imageCredit": "Wikimedia Commons"
   },
@@ -525,7 +504,7 @@ export const era12Events: HistoricalEvent[] = [
       "Not a single senior Wall Street executive went to prison for the crisis — a fact that fueled the Occupy Wall Street movement and widespread public rage at financial institutions"
     ],
     "source": "Tooze, A. (2018). Crashed: How a Decade of Financial Crises Changed the World. Viking.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Lehman_Brothers_Times_Square_by_David_Shankbone.jpg",
+    "image": "/images/events/era-12/e36-the-great-recession-wall-street-breaks-the-world.jpg",
     "imageAlt": "The Lehman Brothers headquarters in New York City, whose collapse triggered the 2008 financial crisis",
     "imageCredit": "Wikimedia Commons"
   },
@@ -540,7 +519,7 @@ export const era12Events: HistoricalEvent[] = [
       "Despite the disaster, the number of deepwater drilling permits in the Gulf of Mexico has returned to pre-spill levels, raising concerns about whether lessons were truly learned"
     ],
     "source": "National Commission on the BP Deepwater Horizon Oil Spill and Offshore Drilling (2011). Deep Water: The Gulf Oil Disaster and the Future of Offshore Drilling. Government Printing Office.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg",
+    "image": "/images/events/era-12/e37-the-deepwater-horizon-the-gulf-bleeds-oil.jpg",
     "imageAlt": "The Deepwater Horizon oil rig on fire in the Gulf of Mexico, April 2010",
     "imageCredit": "Wikimedia Commons"
   },
@@ -555,7 +534,7 @@ export const era12Events: HistoricalEvent[] = [
       "Hydrothermal vents discovered on the ocean floor support entire ecosystems based on chemosynthesis rather than sunlight — challenging fundamental assumptions about where life can exist"
     ],
     "source": "Broad, W. J. (1997). The Universe Below: Discovering the Secrets of the Deep Sea. Simon & Schuster.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Elevation.jpg",
+    "image": "/images/events/era-12/e38-mapping-the-ocean-floor-earth-s-last-frontier.jpg",
     "imageAlt": "Bathymetric map showing the ocean floor topography and underwater mountain ranges",
     "imageCredit": "Wikimedia Commons"
   },
@@ -569,9 +548,6 @@ export const era12Events: HistoricalEvent[] = [
       "Quantum computers must operate at temperatures near absolute zero (-273C) — colder than outer space — because any thermal noise destroys the delicate quantum states",
       "A sufficiently powerful quantum computer could break RSA encryption, which secures most internet transactions — spurring a race to develop \"quantum-safe\" cryptography before it's too late"
     ],
-    "source": "Aaronson, S. (2013). Quantum Computing Since Democritus. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Google_Sycamore.jpg",
-    "imageAlt": "Google's Sycamore quantum processor, the chip that achieved quantum supremacy in 2019",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Aaronson, S. (2013). Quantum Computing Since Democritus. Cambridge University Press."
   }
 ];

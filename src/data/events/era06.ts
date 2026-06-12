@@ -17,9 +17,6 @@ export const era06Events: HistoricalEvent[] = [
       "Athens' democracy lasted about 180 years — longer than the United States has existed under its current constitution to date."
     ],
     "source": "Ober, J. (2008). Democracy and Knowledge: Innovation and Learning in Classical Athens. Princeton University Press.",
-    "image": "/images/events/era-06/parthenon-athens.webp",
-    "imageAlt": "The Parthenon atop the Acropolis in Athens, symbol of classical Greek democracy and culture",
-    "imageCredit": "Wikimedia Commons",
     "connections": [
       {
         "targetEraId": 9,
@@ -122,10 +119,7 @@ export const era06Events: HistoricalEvent[] = [
       "The Black Death likely traveled the Silk Road from Central Asia to Europe, carried by fleas on marmots traded for their fur.",
       "Ancient DNA from skeletons found along the Silk Road shows that cities like Samarkand had populations with mixed European and East Asian ancestry as early as 200 BCE."
     ],
-    "source": "Hansen, V. (2012). The Silk Road: A New History. Oxford University Press.",
-    "image": "/images/events/era-06/silk-road-caravan.webp",
-    "imageAlt": "Camel caravan traversing desert dunes along the ancient Silk Road trade route",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Hansen, V. (2012). The Silk Road: A New History. Oxford University Press."
   },
   {
     "date": "476 CE",
@@ -150,7 +144,7 @@ export const era06Events: HistoricalEvent[] = [
       "The Persian Royal Road stretched 2,700 kilometers, with relay stations where fresh horses waited — a message could traverse its length in just seven days."
     ],
     "source": "Briant, P. (2002). From Cyrus to Alexander: A History of the Persian Empire. Eisenbrauns.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Cyrus_Cylinder.jpg",
+    "image": "/images/events/era-06/e11-cyrus-the-great-the-conqueror-who-freed-the-slav.jpg",
     "imageAlt": "The Cyrus Cylinder, a clay barrel inscribed with the declaration of Cyrus the Great in Akkadian cuneiform",
     "imageCredit": "Wikimedia Commons"
   },
@@ -165,7 +159,7 @@ export const era06Events: HistoricalEvent[] = [
       "The 192 Athenian dead were cremated on the battlefield and buried under a mound (the Soros) that remains visible today."
     ],
     "source": "Krentz, P. (2010). The Battle of Marathon. Yale University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Battle_of_Marathon_Initial_Situation.png",
+    "image": "/images/events/era-06/e12-the-battle-of-marathon-the-run-that-saved-democr.png",
     "imageAlt": "Map depicting the initial positions of Greek and Persian forces at the Battle of Marathon",
     "imageCredit": "Wikimedia Commons"
   },
@@ -179,10 +173,7 @@ export const era06Events: HistoricalEvent[] = [
       "The Thespians who stayed with Leonidas at Thermopylae numbered 700 — more than double the Spartans — but are rarely mentioned in popular accounts.",
       "Themistocles tricked Xerxes into fighting at Salamis by sending a slave with a fake message saying the Greek fleet was about to scatter."
     ],
-    "source": "Holland, T. (2005). Persian Fire: The First World Empire and the Battle for the West. Doubleday.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Leonidas_at_Thermopylae_%28Jacques-Louis_David%29.PNG",
-    "imageAlt": "Jacques-Louis David's painting of Leonidas at Thermopylae, depicting the Spartan king before the final battle",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Holland, T. (2005). Persian Fire: The First World Empire and the Battle for the West. Doubleday."
   },
   {
     "date": "447 BCE",
@@ -195,7 +186,7 @@ export const era06Events: HistoricalEvent[] = [
       "The Parthenon survived as a temple, church, and mosque before a Venetian cannonball detonated Ottoman gunpowder stored inside in 1687."
     ],
     "source": "Hurwit, J. M. (2004). The Acropolis in the Age of Pericles. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/The_Parthenon_in_Athens.jpg",
+    "image": "/images/events/era-06/e14-the-parthenon-democracy-s-greatest-monument.jpg",
     "imageAlt": "The Parthenon atop the Acropolis in Athens, Greece, showing its iconic Doric columns",
     "imageCredit": "Wikimedia Commons"
   },
@@ -210,7 +201,7 @@ export const era06Events: HistoricalEvent[] = [
       "Socrates' final words were reportedly: \"Crito, we owe a rooster to Asclepius. Pay it and do not neglect it\" — scholars still debate what he meant."
     ],
     "source": "Waterfield, R. (2009). Why Socrates Died: Dispelling the Myths. W. W. Norton.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/David_-_The_Death_of_Socrates.jpg",
+    "image": "/images/events/era-06/e15-the-trial-of-socrates-philosophy-s-first-martyr.jpg",
     "imageAlt": "Jacques-Louis David's painting The Death of Socrates, showing Socrates reaching for the hemlock cup",
     "imageCredit": "Wikimedia Commons"
   },
@@ -225,7 +216,7 @@ export const era06Events: HistoricalEvent[] = [
       "The library confiscated original scrolls from visiting ships, returning copies — the originals were labeled \"from the ships\" in the catalog."
     ],
     "source": "Casson, L. (2001). Libraries in the Ancient World. Yale University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ancientlibraryalex.jpg",
+    "image": "/images/events/era-06/e16-the-library-of-alexandria-the-dream-of-universal.jpg",
     "imageAlt": "An artistic reconstruction of the Great Library of Alexandria showing scholars among scrolls and columns",
     "imageCredit": "Wikimedia Commons"
   },
@@ -240,7 +231,7 @@ export const era06Events: HistoricalEvent[] = [
       "The Qin Dynasty lasted only 15 years, but its concept of a unified China under one emperor endured for over 2,000 years."
     ],
     "source": "Portal, J. (2007). The First Emperor: China's Terracotta Army. British Museum Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Terracotta_Army%2C_View_of_Pit_1.jpg",
+    "image": "/images/events/era-06/e17-qin-shi-huang-the-emperor-who-unified-china.jpg",
     "imageAlt": "Rows of terracotta warriors standing in formation in Pit 1 near Xi'an, China",
     "imageCredit": "Wikimedia Commons"
   },
@@ -255,7 +246,7 @@ export const era06Events: HistoricalEvent[] = [
       "The story that Romans salted Carthage's fields is a modern myth — no ancient source mentions it, and the quantity of salt required would have been impossible."
     ],
     "source": "Goldsworthy, A. (2000). The Fall of Carthage: The Punic Wars 265-146 BC. Cassell.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Heinrich_Leutemann_-_Hannibals_%C3%9Cbergang_%C3%BCber_die_Alpen_%28cropped%29.jpg",
+    "image": "/images/events/era-06/e18-the-punic-wars-when-hannibal-brought-elephants-o.jpg",
     "imageAlt": "Painting depicting Hannibal's crossing of the Alps with his elephants and army",
     "imageCredit": "Wikimedia Commons"
   },
@@ -270,7 +261,7 @@ export const era06Events: HistoricalEvent[] = [
       "Modern reconstructions based on coins (the only verified portraits) suggest she was not conventionally beautiful but had a prominent nose and strong chin."
     ],
     "source": "Schiff, S. (2010). Cleopatra: A Life. Little, Brown and Company.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
+    "image": "/images/events/era-06/e19-cleopatra-vii-the-last-queen-of-an-ancient-world.jpg",
     "imageAlt": "Marble bust of Cleopatra VII from the Altes Museum in Berlin, showing her with a royal diadem",
     "imageCredit": "Wikimedia Commons"
   },
@@ -285,7 +276,7 @@ export const era06Events: HistoricalEvent[] = [
       "The month of August is named after him, as July was named after Julius Caesar — both calendar changes remain in universal use 2,000 years later."
     ],
     "source": "Goldsworthy, A. (2014). Augustus: First Emperor of Rome. Yale University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Augustus_Bevilacqua_Glyptothek_Munich_317.jpg",
+    "image": "/images/events/era-06/e20-augustus-and-the-pax-romana-200-years-of-relativ.jpg",
     "imageAlt": "Marble bust of Augustus Caesar from the Glyptothek in Munich, showing idealized youthful features",
     "imageCredit": "Wikimedia Commons"
   },
@@ -299,10 +290,7 @@ export const era06Events: HistoricalEvent[] = [
       "The eruption released 100,000 times the thermal energy of the Hiroshima bomb, and the pyroclastic surge reached temperatures of 300 degrees Celsius.",
       "Only about two-thirds of Pompeii has been excavated — a third remains buried, deliberately left for future archaeologists with better technology."
     ],
-    "source": "Beard, M. (2008). The Fires of Vesuvius: Pompeii Lost and Found. Harvard University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Pompeji_am_Golf_von_Neapel_-_Ruinen_mit_dem_Vesuv.jpg",
-    "imageAlt": "The ruins of Pompeii with Mount Vesuvius looming in the background",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Beard, M. (2008). The Fires of Vesuvius: Pompeii Lost and Found. Harvard University Press."
   },
   {
     "date": "c. 100 CE",
@@ -315,7 +303,7 @@ export const era06Events: HistoricalEvent[] = [
       "Roman concrete gets stronger with age when exposed to seawater — a self-healing property that modern materials scientists are studying to replicate."
     ],
     "source": "Lancaster, L. C. (2005). Concrete Vaulted Construction in Imperial Rome: Innovations in Context. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Pont_du_Gard_BLS.jpg",
+    "image": "/images/events/era-06/e22-roman-engineering-roads-aqueducts-and-concrete.jpg",
     "imageAlt": "The Pont du Gard, a Roman aqueduct bridge in southern France, demonstrating Roman engineering mastery",
     "imageCredit": "Wikimedia Commons"
   },
@@ -329,10 +317,7 @@ export const era06Events: HistoricalEvent[] = [
       "Paper was invented during the Han Dynasty around 105 CE by Cai Lun, though recent archaeology suggests cruder paper may have existed a century earlier.",
       "Emperor Wu's military expansion added more territory to China than any ruler until the Qing Dynasty, nearly 2,000 years later."
     ],
-    "source": "Loewe, M. (1986). The Cambridge History of China, Volume 1: The Ch'in and Han Empires. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Han_Tianma.jpg",
-    "imageAlt": "The famous \"Flying Horse of Gansu,\" a Han Dynasty bronze sculpture demonstrating artistic excellence",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Loewe, M. (1986). The Cambridge History of China, Volume 1: The Ch'in and Han Empires. Cambridge University Press."
   },
   {
     "date": "c. 320 CE",
@@ -345,7 +330,7 @@ export const era06Events: HistoricalEvent[] = [
       "The Iron Pillar of Delhi, dating to Gupta times, has resisted rust for 1,600 years due to an unusually high phosphorus content in the iron."
     ],
     "source": "Mookerji, R. K. (1997). The Gupta Empire. Motilal Banarsidass.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Ajanta_Padmapani.jpg",
+    "image": "/images/events/era-06/e24-the-gupta-empire-india-s-golden-age-of-discovery.jpg",
     "imageAlt": "The Padmapani bodhisattva painting from the Ajanta Caves, a masterpiece of Gupta-era art",
     "imageCredit": "Wikimedia Commons"
   },
@@ -359,10 +344,7 @@ export const era06Events: HistoricalEvent[] = [
       "Maya writing was not fully deciphered until the 1980s-1990s — for over a century, scholars assumed the glyphs were purely symbolic rather than phonetic.",
       "The Maya independently invented zero, representing it as a shell glyph — one of only three civilizations in history to develop this concept from scratch."
     ],
-    "source": "Sharer, R. J. & Traxler, L. P. (2006). The Ancient Maya. Stanford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Tikal_mbread.jpg",
-    "imageAlt": "The towering pyramids of Tikal rising above the Guatemalan jungle canopy",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Sharer, R. J. & Traxler, L. P. (2006). The Ancient Maya. Stanford University Press."
   },
   {
     "date": "c. 50 BCE",
@@ -375,7 +357,7 @@ export const era06Events: HistoricalEvent[] = [
       "The legal phrase \"habeas corpus\" (produce the body) derives from Roman legal procedure, though its modern form developed in medieval England."
     ],
     "source": "Crook, J. A. (1967). Law and Life of Rome, 90 B.C. - A.D. 212. Cornell University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Corpus_Iuris_Civilis_02.jpg",
+    "image": "/images/events/era-06/e26-roman-law-the-code-that-rules-the-modern-world.jpg",
     "imageAlt": "A medieval manuscript page from Justinian's Corpus Juris Civilis, the foundational codification of Roman law",
     "imageCredit": "Wikimedia Commons"
   },
@@ -389,10 +371,7 @@ export const era06Events: HistoricalEvent[] = [
       "The Council of Nicaea in 325 CE was attended by approximately 300 bishops — the first ecumenical council to establish binding Christian doctrine.",
       "Constantine moved the empire's capital to Constantinople, a city he modestly named after himself, which remained a capital for over 1,100 years."
     ],
-    "source": "Drake, H. A. (2000). Constantine and the Bishops: The Politics of Intolerance. Johns Hopkins University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Kopf_Konstantins_des_Gro%C3%9Fen.jpg",
-    "imageAlt": "The colossal marble head of Constantine the Great from the Basilica of Maxentius in Rome",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Drake, H. A. (2000). Constantine and the Bishops: The Politics of Intolerance. Johns Hopkins University Press."
   },
   {
     "date": "c. 100 CE",
@@ -405,7 +384,7 @@ export const era06Events: HistoricalEvent[] = [
       "Gladiators were expensive to train and maintain — most fights did not end in death, and surviving records show gladiators could win their freedom."
     ],
     "source": "Hopkins, K. & Beard, M. (2005). The Colosseum. Harvard University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Colosseo_2020.jpg",
+    "image": "/images/events/era-06/e28-the-colosseum-where-50-000-romans-watched-death-.jpg",
     "imageAlt": "The Colosseum in Rome, the largest amphitheater ever built, as seen today",
     "imageCredit": "Wikimedia Commons"
   },
@@ -420,7 +399,7 @@ export const era06Events: HistoricalEvent[] = [
       "The Hagia Sophia's dome spans 31 meters and rises 56 meters — it was the world's largest cathedral for nearly a thousand years."
     ],
     "source": "Harris, J. (2007). Constantinople: Capital of Byzantium. Continuum.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Hagia_Sophia_Mars_2013.jpg",
+    "image": "/images/events/era-06/e29-constantinople-the-city-that-guarded-civilizatio.jpg",
     "imageAlt": "The Hagia Sophia in Istanbul, originally built as a cathedral by Emperor Justinian in 537 CE",
     "imageCredit": "Wikimedia Commons"
   },
@@ -435,7 +414,7 @@ export const era06Events: HistoricalEvent[] = [
       "The Germanic rulers who replaced Roman authority mostly maintained Roman law, Latin administration, and the Catholic Church."
     ],
     "source": "Heather, P. (2006). The Fall of the Roman Empire: A New History of Rome and the Barbarians. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Sack_of_Rome_by_the_Visigoths_on_24_August_410_by_JN_Sylvestre_1890.jpg",
+    "image": "/images/events/era-06/e30-the-germanic-migrations-rome-s-slow-motion-invas.jpg",
     "imageAlt": "Painting depicting the sack of Rome by the Visigoths in 410 CE",
     "imageCredit": "Wikimedia Commons"
   },
@@ -450,7 +429,7 @@ export const era06Events: HistoricalEvent[] = [
       "Persian prophet Mani (3rd century CE) listed Aksum alongside Rome, Persia, and China as one of the four great empires of the world."
     ],
     "source": "Phillipson, D. W. (2012). Foundations of an African Civilisation: Aksum and the Northern Horn, 1000 BC - AD 1300. James Currey.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Stela_aksum.jpg",
+    "image": "/images/events/era-06/e31-the-kingdom-of-aksum-africa-s-forgotten-empire.jpg",
     "imageAlt": "The towering carved stelae of Aksum in Ethiopia, monuments of the ancient Aksumite kingdom",
     "imageCredit": "Wikimedia Commons"
   },
@@ -464,10 +443,7 @@ export const era06Events: HistoricalEvent[] = [
       "The Academy of Gondishapur combined Greek, Indian, and Persian medical traditions — many scholars consider it the world's first teaching hospital.",
       "The game of chess, originally called \"chatrang,\" was developed in Sassanid Persia — the word \"checkmate\" derives from the Persian \"shah mat\" (the king is dead)."
     ],
-    "source": "Daryaee, T. (2009). Sasanian Persia: The Rise and Fall of an Empire. I.B. Tauris.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Taq-e_Bostan_-_High-relief_of_Khosrau_II.jpg",
-    "imageAlt": "Rock relief at Taq-e Bostan showing a Sassanid king, demonstrating the monumental art of the empire",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Daryaee, T. (2009). Sasanian Persia: The Rise and Fall of an Empire. I.B. Tauris."
   },
   {
     "date": "c. 500 CE",
@@ -480,7 +456,7 @@ export const era06Events: HistoricalEvent[] = [
       "European resistance to \"Arabic\" (actually Indian) numerals lasted centuries — Florence banned them from financial records in 1299, fearing fraud."
     ],
     "source": "Kaplan, R. (1999). The Nothing That Is: A Natural History of Zero. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bakhshali_manuscript.jpg",
+    "image": "/images/events/era-06/e33-indian-mathematics-the-invention-of-zero.jpg",
     "imageAlt": "The Bakhshali manuscript, containing one of the earliest known uses of zero as a numerical symbol",
     "imageCredit": "Wikimedia Commons"
   },
@@ -495,7 +471,7 @@ export const era06Events: HistoricalEvent[] = [
       "Israeli soldiers once took their oath of service at Masada, declaring \"Masada shall not fall again\" — though this practice was discontinued."
     ],
     "source": "Yadin, Y. (1966). Masada: Herod's Fortress and the Zealots' Last Stand. Random House.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Israel-2013-Aerial_21-Masada.jpg",
+    "image": "/images/events/era-06/e34-masada-the-fortress-of-last-resort.jpg",
     "imageAlt": "Aerial view of the fortress of Masada perched on a mesa above the Dead Sea in Israel",
     "imageCredit": "Wikimedia Commons"
   },
@@ -510,7 +486,7 @@ export const era06Events: HistoricalEvent[] = [
       "Recent tunnel excavations beneath the Temple of the Feathered Serpent discovered liquid mercury, suggesting ritual use of this toxic element."
     ],
     "source": "Cowgill, G. L. (2015). Ancient Teotihuacan: Early Urbanism in Central Mexico. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Piramide_del_Sol.jpg",
+    "image": "/images/events/era-06/e35-teotihuacan-the-city-of-the-gods.jpg",
     "imageAlt": "The Pyramid of the Sun at Teotihuacan, one of the largest ancient pyramids in the world",
     "imageCredit": "Wikimedia Commons"
   },
@@ -524,10 +500,7 @@ export const era06Events: HistoricalEvent[] = [
       "Ostracism allowed citizens to exile anyone for 10 years — ostraka (pottery shards used as ballots) have been found with names like Themistocles and Aristides.",
       "Athens' democracy included approximately 30,000 eligible voters, but typical Assembly attendance was 6,000-8,000 — quorum was incentivized with pay."
     ],
-    "source": "Ober, J. (2008). Democracy and Knowledge: Innovation and Learning in Classical Athens. Princeton University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Ostracon_for_Themistocles_483_BCE.jpg",
-    "imageAlt": "Ancient Athenian ostraka (pottery shards) used for ostracism votes, bearing the names of citizens",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Ober, J. (2008). Democracy and Knowledge: Innovation and Learning in Classical Athens. Princeton University Press."
   },
   {
     "date": "268 BCE",
@@ -539,10 +512,7 @@ export const era06Events: HistoricalEvent[] = [
       "His edicts were carved in multiple scripts including Greek and Aramaic — some were only deciphered in the 19th century by James Prinsep.",
       "Ashoka sent Buddhist missionaries to the court of Greek king Antiochus II — making this possibly the first organized international missionary effort."
     ],
-    "source": "Thapar, R. (2012). Ashoka and the Decline of the Mauryas. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Ashoka_Pillar_at_Vaishali%2C_Bihar%2C_India.jpg",
-    "imageAlt": "Ashoka Pillar at Vaishali, Bihar, one of the Emperor's famous stone edicts",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Thapar, R. (2012). Ashoka and the Decline of the Mauryas. Oxford University Press."
   },
   {
     "date": "146 BCE",
@@ -555,7 +525,7 @@ export const era06Events: HistoricalEvent[] = [
       "Carthaginian explorer Hanno sailed down the West African coast around 500 BCE, possibly reaching modern Cameroon — the earliest known European exploration of sub-Saharan Africa."
     ],
     "source": "Miles, R. (2010). Carthage Must Be Destroyed: The Rise and Fall of an Ancient Civilization. Viking.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Tunisie_Carthage_Ruines_01.JPG",
+    "image": "/images/events/era-06/e38-the-destruction-of-carthage-the-end-of-an-altern.jpg",
     "imageAlt": "The ruins of ancient Carthage in modern Tunisia, showing remnants of the Roman city built atop the destroyed Phoenician one",
     "imageCredit": "Wikimedia Commons"
   },
@@ -570,7 +540,7 @@ export const era06Events: HistoricalEvent[] = [
       "The Eastern Roman (Byzantine) Empire survived the fall of the West by nearly a thousand years, finally falling to the Ottoman Turks in 1453."
     ],
     "source": "Ward-Perkins, B. (2005). The Fall of Rome and the End of Civilization. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Invasions_of_the_Roman_Empire_1.png",
+    "image": "/images/events/era-06/e39-the-decline-of-rome-death-by-a-thousand-cuts.png",
     "imageAlt": "Map showing the migration routes of Germanic peoples during the decline of the Western Roman Empire",
     "imageCredit": "Wikimedia Commons"
   },
@@ -585,7 +555,7 @@ export const era06Events: HistoricalEvent[] = [
       "Paul never met Jesus during his lifetime — his authority came entirely from his reported visionary encounter on the Damascus road."
     ],
     "source": "Sanders, E. P. (1991). Paul. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Bartolomeo_Montagna_-_Saint_Paul_-_Google_Art_Project.jpg",
+    "image": "/images/events/era-06/e40-paul-s-mission-how-a-tent-maker-spread-a-religio.jpg",
     "imageAlt": "Painting of Saint Paul by Bartolomeo Montagna, showing the apostle with his traditional attributes",
     "imageCredit": "Wikimedia Commons"
   },
@@ -600,7 +570,7 @@ export const era06Events: HistoricalEvent[] = [
       "The Ptolemaic dynasty practiced brother-sister marriage to maintain blood purity — Cleopatra VII's parents were likely brother and sister."
     ],
     "source": "Manning, J. G. (2010). The Last Pharaohs: Egypt Under the Ptolemies, 305-30 BC. Princeton University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Rosetta_Stone.JPG",
+    "image": "/images/events/era-06/e41-the-rosetta-stone-era-when-egypt-became-greek.jpg",
     "imageAlt": "The Rosetta Stone in the British Museum, inscribed with the decree of Ptolemy V in three scripts",
     "imageCredit": "Wikimedia Commons"
   },
@@ -615,7 +585,7 @@ export const era06Events: HistoricalEvent[] = [
       "The Silk Road transmitted bubonic plague from Central Asia to Constantinople in 541 CE, killing an estimated 25-50 million people."
     ],
     "source": "Hansen, V. (2012). The Silk Road: A New History. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Silk_Road_in_the_I_century_AD_-_en.svg",
+    "image": "/images/events/era-06/e42-the-silk-road-at-its-peak-from-china-to-rome.png",
     "imageAlt": "Map showing the major Silk Road trade routes connecting China, Central Asia, and the Roman Mediterranean",
     "imageCredit": "Wikimedia Commons"
   },
@@ -629,9 +599,6 @@ export const era06Events: HistoricalEvent[] = [
       "Roman military diplomas, granting citizenship to retiring soldiers, were inscribed on bronze tablets — thousands have survived and are valuable historical documents.",
       "The idea that citizenship should be based on legal status rather than ethnicity influenced the French Revolution, the American Constitution, and modern international law."
     ],
-    "source": "Ando, C. (2000). Imperial Ideology and Provincial Loyalty in the Roman Empire. University of California Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Military_diploma_of_auxiliary_soldier.jpg",
-    "imageAlt": "A Roman military diploma inscribed on bronze, granting citizenship to a retiring auxiliary soldier",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Ando, C. (2000). Imperial Ideology and Provincial Loyalty in the Roman Empire. University of California Press."
   }
 ];

@@ -40,10 +40,7 @@ export const era01Events: HistoricalEvent[] = [
       "In Ethiopia, Lucy is known as 'Dinkinesh,' which means 'you are marvelous' in Amharic.",
       "A 2016 study in Nature suggested Lucy may have died from injuries sustained in a fall from a tall tree, suggesting her species still climbed."
     ],
-    "source": "Johanson, D.C. & White, T.D. (1979). A systematic assessment of early African hominids. Science, 203(4378), 321-330.",
-    "image": "/images/events/era-01/lucy-skeleton.webp",
-    "imageAlt": "Reconstructed skeleton of Lucy (Australopithecus afarensis) displayed in a museum",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Johanson, D.C. & White, T.D. (1979). A systematic assessment of early African hominids. Science, 203(4378), 321-330."
   },
   {
     "date": "c. 3.3 MYA",
@@ -92,9 +89,6 @@ export const era01Events: HistoricalEvent[] = [
       "The human brain uses about 20% of the body's energy despite being only 2% of its mass — cooked food may have been essential to sustain it."
     ],
     "source": "Berna, F. et al. (2012). Microstratigraphic evidence of in situ fire in the Acheulean strata of Wonderwerk Cave, Northern Cape province, South Africa. Proceedings of the National Academy of Sciences, 109(20), E1215-E1220.",
-    "image": "/images/events/era-01/taming-fire.webp",
-    "imageAlt": "Ancient campfire burning in a cave, illuminating cave walls",
-    "imageCredit": "Wikimedia Commons",
     "animation": "fire",
     "connections": [
       {
@@ -156,7 +150,7 @@ export const era01Events: HistoricalEvent[] = [
       "A light rain cemented the volcanic ash shortly after the footprints were made, preserving them under subsequent ash layers for 3.7 million years."
     ],
     "source": "Leakey, M.D. & Hay, R.L. (1979). Pliocene footprints in the Laetoli Beds at Laetoli, northern Tanzania. Nature, 278(5702), 317-323.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Laetoli_footprints_replica.jpg",
+    "image": "/images/events/era-01/e11-footprints-in-the-ash.jpg",
     "imageAlt": "Replica of the Laetoli hominin footprints preserved in volcanic ash",
     "imageCredit": "Wikimedia Commons"
   },
@@ -171,7 +165,7 @@ export const era01Events: HistoricalEvent[] = [
       "The Oldowan tradition lasted from roughly 2.6 to 1.7 million years ago — nearly a million years of continuous use."
     ],
     "source": "Semaw, S. et al. (2003). 2.6-Million-year-old stone tools and associated bones from OGS-6 and OGS-7, Gona, Afar, Ethiopia. Journal of Human Evolution, 45(2), 169-177.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Olduvai_stone_chopping_tool.jpg",
+    "image": "/images/events/era-01/e12-the-oldowan-revolution.jpg",
     "imageAlt": "Oldowan stone chopping tool from Olduvai Gorge displayed at the British Museum",
     "imageCredit": "Wikimedia Commons"
   },
@@ -186,7 +180,7 @@ export const era01Events: HistoricalEvent[] = [
       "Some paleoanthropologists argue Homo habilis should be reclassified as Australopithecus habilis, questioning whether it truly belongs in our genus."
     ],
     "source": "Leakey, L.S.B., Tobias, P.V. & Napier, J.R. (1964). A new species of the genus Homo from Olduvai Gorge. Nature, 202(4927), 7-9.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Homo_habilis-KNM_ER_1813.jpg",
+    "image": "/images/events/era-01/e13-the-handy-man.jpg",
     "imageAlt": "Skull cast of Homo habilis specimen KNM-ER 1813 from Kenya",
     "imageCredit": "Wikimedia Commons"
   },
@@ -201,7 +195,7 @@ export const era01Events: HistoricalEvent[] = [
       "Paranthropus boisei coexisted with early Homo species for over a million years in East Africa before going extinct around 1.2 MYA."
     ],
     "source": "Ungar, P.S., Grine, F.E. & Teaford, M.F. (2008). Dental microwear and diet of the Plio-Pleistocene hominin Paranthropus boisei. PLoS ONE, 3(4), e2044.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Paranthropus-boisei-Nairobi.JPG",
+    "image": "/images/events/era-01/e14-the-nutcracker-man.jpg",
     "imageAlt": "Skull of Paranthropus boisei (Nutcracker Man) displayed in the Nairobi National Museum",
     "imageCredit": "Wikimedia Commons"
   },
@@ -215,10 +209,7 @@ export const era01Events: HistoricalEvent[] = [
       "The discovery showed that at least two distinct hominin species lived in East Africa 3.5 million years ago simultaneously.",
       "Some researchers believe the skull's distinctive flatness is the result of post-mortem crushing rather than a genuine anatomical feature."
     ],
-    "source": "Leakey, M.G. et al. (2001). New hominin genus from eastern Africa shows diverse middle Pliocene lineages. Nature, 410(6827), 433-440.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Kenyanthropus_platyops%2C_National_Museum_of_Natural_History%2C_Washington.jpg",
-    "imageAlt": "Skull cast of Kenyanthropus platyops at the National Museum of Natural History",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Leakey, M.G. et al. (2001). New hominin genus from eastern Africa shows diverse middle Pliocene lineages. Nature, 410(6827), 433-440."
   },
   {
     "date": "c. 1.6 MYA",
@@ -231,7 +222,7 @@ export const era01Events: HistoricalEvent[] = [
       "His narrow spinal canal suggests he may have lacked the breath control necessary for complex speech, though this interpretation is debated."
     ],
     "source": "Walker, A. & Leakey, R. (1993). The Nariokotome Homo erectus Skeleton. Harvard University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Turkana_Boy.jpg",
+    "image": "/images/events/era-01/e16-the-boy-who-would-have-been-tall.jpg",
     "imageAlt": "Skeleton of the Nariokotome Boy (Turkana Boy), the most complete Homo erectus specimen",
     "imageCredit": "Wikimedia Commons"
   },
@@ -245,10 +236,7 @@ export const era01Events: HistoricalEvent[] = [
       "Dubois became so frustrated by scientific criticism that he allegedly hid the Java Man fossils under his dining room floor for years.",
       "Java Man's brain capacity of about 900 cc was intermediate between apes (~400 cc) and modern humans (~1,400 cc), confirming it as transitional."
     ],
-    "source": "Dubois, E. (1894). Pithecanthropus erectus, eine menschenaehnliche Uebergangsform aus Java. Landesdruckerei.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Homo_erectus_-_Naturmuseum_Senckenberg_-_DSC02100.JPG",
-    "imageAlt": "Skull reconstruction of Homo erectus (Java Man) at the Senckenberg Museum",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Dubois, E. (1894). Pithecanthropus erectus, eine menschenaehnliche Uebergangsform aus Java. Landesdruckerei."
   },
   {
     "date": "c. 770,000 – 230,000 YA",
@@ -261,7 +249,7 @@ export const era01Events: HistoricalEvent[] = [
       "Evidence of fire use at Zhoukoudian includes ash layers, burned bones, and blackened stones, though some researchers debate whether the fires were deliberately controlled."
     ],
     "source": "Weidenreich, F. (1943). The skull of Sinanthropus pekinensis: A comparative study on a primitive hominid skull. Palaeontologia Sinica, New Series D, 10, 1-484.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Peking_Man_Skull_%28replica%29_presented_at_Paleozoological_Museum_of_China.jpg",
+    "image": "/images/events/era-01/e18-peking-man-and-the-lost-fossils.jpg",
     "imageAlt": "Replica of a Peking Man (Homo erectus) skull at the Paleozoological Museum of China",
     "imageCredit": "Wikimedia Commons"
   },
@@ -276,7 +264,7 @@ export const era01Events: HistoricalEvent[] = [
       "Lee Berger used Google Earth satellite imagery to identify unexplored cave sites in the Cradle of Humankind, leading to the discovery location."
     ],
     "source": "Berger, L.R. et al. (2010). Australopithecus sediba: A new species of Homo-like australopith from South Africa. Science, 328(5975), 195-204.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Australopithecus_sediba.JPG",
+    "image": "/images/events/era-01/e19-the-almost-human-of-malapa.jpg",
     "imageAlt": "Fossil skeleton of Australopithecus sediba from Malapa, South Africa",
     "imageCredit": "Wikimedia Commons"
   },
@@ -291,7 +279,7 @@ export const era01Events: HistoricalEvent[] = [
       "A pit at Atapuerca, Spain, containing remains of 28+ individuals may represent the earliest evidence of deliberate corpse disposal."
     ],
     "source": "Rightmire, G.P. (2008). Homo in the Middle Pleistocene: Hypodigms, variation, and species recognition. Evolutionary Anthropology, 17(1), 8-21.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Homo_heidelbergensis-Cranium_-5.jpg",
+    "image": "/images/events/era-01/e20-the-ancestor-in-the-middle.jpg",
     "imageAlt": "Skull of Homo heidelbergensis, possible last common ancestor of humans and Neanderthals",
     "imageCredit": "Wikimedia Commons"
   },
@@ -305,10 +293,7 @@ export const era01Events: HistoricalEvent[] = [
       "Cut marks on the bones indicate cannibalism — the earliest Europeans were eating each other, whether for ritual or nutrition.",
       "A juvenile specimen shows a surprisingly modern-looking face, leading some to propose antecessor as a common ancestor of Neanderthals and modern humans."
     ],
-    "source": "Bermudez de Castro, J.M. et al. (1997). A hominid from the Lower Pleistocene of Atapuerca, Spain: Possible ancestor to Neandertals and modern humans. Science, 276(5317), 1392-1395.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Homo_antecessor_boy.jpg/800px-Homo_antecessor_boy.jpg",
-    "imageAlt": "Reconstruction of a Homo antecessor boy based on fossils from Atapuerca, Spain",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Bermudez de Castro, J.M. et al. (1997). A hominid from the Lower Pleistocene of Atapuerca, Spain: Possible ancestor to Neandertals and modern humans. Science, 276(5317), 1392-1395."
   },
   {
     "date": "c. 300,000 YA",
@@ -320,10 +305,7 @@ export const era01Events: HistoricalEvent[] = [
       "They were found alongside butchered remains of at least ten horses, suggesting organized communal hunting rather than scavenging.",
       "At 300,000 years old, they are the oldest complete hunting weapons ever found — wooden artifacts this old almost never survive."
     ],
-    "source": "Thieme, H. (1997). Lower Palaeolithic hunting spears from Germany. Nature, 385(6619), 807-810.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Sch%C3%B6ningen_Spear.jpg",
-    "imageAlt": "One of the 300,000-year-old wooden hunting spears discovered at Schoningen, Germany",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Thieme, H. (1997). Lower Palaeolithic hunting spears from Germany. Nature, 385(6619), 807-810."
   },
   {
     "date": "c. 500,000 – 300,000 YA",
@@ -335,10 +317,7 @@ export const era01Events: HistoricalEvent[] = [
       "Ochre has practical uses (insect repellent, hide preservation, sunscreen) but its vivid red color also carries universal symbolic associations.",
       "At Twin Rivers Cave in Zambia, hundreds of pigment pieces in multiple colors were found, suggesting deliberate color selection 300,000 years ago."
     ],
-    "source": "Barham, L.S. (2002). Systematic pigment use in the Middle Pleistocene of south-central Africa. Current Anthropology, 43(1), 181-190.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ochre2.jpg",
-    "imageAlt": "Red ochre pigment, the earliest known coloring material used by hominins",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Barham, L.S. (2002). Systematic pigment use in the Middle Pleistocene of south-central Africa. Current Anthropology, 43(1), 181-190."
   },
   {
     "date": "c. 400,000 YA",
@@ -350,10 +329,7 @@ export const era01Events: HistoricalEvent[] = [
       "The site contained central hearths surrounded by post holes, suggesting huts up to 15 meters long — though interpretations remain debated.",
       "Other sites like Bilzingsleben in Germany show similar circular arrangements of bones and stones from the same period."
     ],
-    "source": "de Lumley, H. (1969). A Paleolithic camp at Nice. Scientific American, 220(5), 42-50.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Terra-Amata_Hut.jpg",
-    "imageAlt": "Reconstruction of an ancient hut at Terra Amata, one of the earliest known shelters",
-    "imageCredit": "Wikimedia Commons"
+    "source": "de Lumley, H. (1969). A Paleolithic camp at Nice. Scientific American, 220(5), 42-50."
   },
   {
     "date": "c. 2 MYA",
@@ -365,10 +341,7 @@ export const era01Events: HistoricalEvent[] = [
       "Percussion marks from hammerstone impacts show early Homo was cracking open long bones for nutrient-rich marrow at least 2 million years ago.",
       "'Confrontational scavenging' — driving predators from fresh kills — may have been a key strategy before true hunting developed."
     ],
-    "source": "Bunn, H.T. (2001). Hunting, power scavenging, and butchering by Hadza foragers and by Plio-Pleistocene Homo. In Meat-Eating and Human Evolution (Stanford & Bunn, eds.), Oxford University Press, 199-218.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Homo_erectus_hunting.jpg",
-    "imageAlt": "Artistic reconstruction of Homo erectus hunters working together",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Bunn, H.T. (2001). Hunting, power scavenging, and butchering by Hadza foragers and by Plio-Pleistocene Homo. In Meat-Eating and Human Evolution (Stanford & Bunn, eds.), Oxford University Press, 199-218."
   },
   {
     "date": "c. 6 – 5.5 MYA",
@@ -381,7 +354,7 @@ export const era01Events: HistoricalEvent[] = [
       "Femur fragments suggest bipedal locomotion, but the evidence remains debated because no pelvis or foot bones were recovered."
     ],
     "source": "Senut, B. et al. (2001). First hominid from the Miocene (Lukeino Formation, Kenya). Comptes Rendus de l'Academie des Sciences, 332(2), 137-144.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Orrorin_tugenensis.jpg",
+    "image": "/images/events/era-01/e26-walking-before-dawn.jpg",
     "imageAlt": "Fossil femur fragment of Orrorin tugenensis from the Tugen Hills, Kenya",
     "imageCredit": "Wikimedia Commons"
   },
@@ -395,10 +368,7 @@ export const era01Events: HistoricalEvent[] = [
       "The site FLK Zinj contained stone tools and bones from multiple animal species brought together from surrounding areas, suggesting a base camp.",
       "Mary Leakey's meticulous excavation methods at Olduvai established standards for archaeological practice still used today."
     ],
-    "source": "Leakey, M.D. (1971). Olduvai Gorge, Volume 3: Excavations in Beds I and II, 1960-1963. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Olduvai_Gorge_panorama.jpg",
-    "imageAlt": "Panoramic view of Olduvai Gorge, Tanzania, one of the most important paleoanthropological sites",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Leakey, M.D. (1971). Olduvai Gorge, Volume 3: Excavations in Beds I and II, 1960-1963. Cambridge University Press."
   },
   {
     "date": "c. 1.4 MYA",
@@ -410,10 +380,7 @@ export const era01Events: HistoricalEvent[] = [
       "Cleavers, hand axes, picks, scrapers, and retouched flakes were each designed for specific tasks like butchery, woodworking, or hide processing.",
       "The diversity of tools implies cultural learning — knowledge was being transmitted across generations, creating the first technological traditions."
     ],
-    "source": "Gowlett, J.A.J. (2006). The elements of design form in Acheulian bifaces: Modes, modalities, rules and language. In Axe Age: Acheulian Tool-Making from Quarry to Discard (Goren-Inbar & Sharon, eds.), Equinox, 203-221.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Acheulean_hand-axe_from_Egypt.jpg",
-    "imageAlt": "Acheulean hand-axe from Egypt showing the symmetrical bifacial flaking technique",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Gowlett, J.A.J. (2006). The elements of design form in Acheulian bifaces: Modes, modalities, rules and language. In Axe Age: Acheulian Tool-Making from Quarry to Discard (Goren-Inbar & Sharon, eds.), Equinox, 203-221."
   },
   {
     "date": "c. 2 – 1.5 MYA",
@@ -425,10 +392,7 @@ export const era01Events: HistoricalEvent[] = [
       "Brain tissue uses 20 times more energy per gram than muscle, making large brains extremely costly to maintain metabolically.",
       "The 'expensive tissue hypothesis' proposes that guts shrank as brains grew, funded by higher-quality diets including cooked food and meat."
     ],
-    "source": "Aiello, L.C. & Wheeler, P. (1995). The expensive-tissue hypothesis: The brain and the digestive system in human and primate evolution. Current Anthropology, 36(2), 199-221.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Hominin_brain_size_over_time.png",
-    "imageAlt": "Chart showing the dramatic increase in hominin brain size over evolutionary time",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Aiello, L.C. & Wheeler, P. (1995). The expensive-tissue hypothesis: The brain and the digestive system in human and primate evolution. Current Anthropology, 36(2), 199-221."
   },
   {
     "date": "c. 800,000 – 200,000 YA",
@@ -441,7 +405,7 @@ export const era01Events: HistoricalEvent[] = [
       "These early water crossings would have required some form of watercraft, though no physical evidence of boats from this period has survived."
     ],
     "source": "Strasser, T.F. et al. (2010). Stone Age seafaring in the Mediterranean: Evidence from the Plakias region for Lower Palaeolithic and Mesolithic habitation of Crete. Hesperia, 79(2), 145-190.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Crete_-_panoramio.jpg",
+    "image": "/images/events/era-01/e30-the-first-seafarers.jpg",
     "imageAlt": "Coastline of Crete, where stone tools suggest ancient hominins crossed the sea to reach the island",
     "imageCredit": "Wikimedia Commons"
   },
@@ -455,10 +419,7 @@ export const era01Events: HistoricalEvent[] = [
       "A complete 3.8-million-year-old skull discovered in 2019 revealed that anamensis and afarensis overlapped in time by at least 100,000 years.",
       "Thick tooth enamel suggests anamensis ate harder foods than earlier hominins, possibly including nuts, seeds, and tough tubers."
     ],
-    "source": "Leakey, M.G. et al. (1995). New four-million-year-old hominid species from Kanapoi and Allia Bay, Kenya. Nature, 376(6541), 565-571.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Australopithecus_anamensis_tibia_%28cast%29.jpg",
-    "imageAlt": "Cast of an Australopithecus anamensis tibia showing adaptations for bipedal walking",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Leakey, M.G. et al. (1995). New four-million-year-old hominid species from Kanapoi and Allia Bay, Kenya. Nature, 376(6541), 565-571."
   },
   {
     "date": "c. 2 MYA",
@@ -471,7 +432,7 @@ export const era01Events: HistoricalEvent[] = [
       "Early Homo species showed the most diverse microwear patterns, reflecting an omnivorous diet that may have been key to their success."
     ],
     "source": "Ungar, P.S. & Sponheimer, M. (2011). The diets of early hominins. Science, 334(6053), 190-193.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Paranthropus_boisei_skull.jpg",
+    "image": "/images/events/era-01/e32-the-dental-detective-story.jpg",
     "imageAlt": "Skull showing the massive teeth and jaw structure used in dental microwear studies",
     "imageCredit": "Wikimedia Commons"
   },
@@ -485,10 +446,7 @@ export const era01Events: HistoricalEvent[] = [
       "Cooperative breeding allowed shorter birth intervals, potentially doubling reproductive output compared to great apes.",
       "The theory suggests that empathy, theory of mind, and social intelligence evolved partly as adaptations for shared child-rearing."
     ],
-    "source": "Hrdy, S.B. (2009). Mothers and Others: The Evolutionary Origins of Mutual Understanding. Harvard University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Dmanisi_skulls.jpg",
-    "imageAlt": "Dmanisi hominin skulls suggesting social cooperation in early Homo populations",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Hrdy, S.B. (2009). Mothers and Others: The Evolutionary Origins of Mutual Understanding. Harvard University Press."
   },
   {
     "date": "c. 1.2 MYA",
@@ -500,10 +458,7 @@ export const era01Events: HistoricalEvent[] = [
       "The 'variability selection hypothesis' argues that constant environmental change, not any single habitat, drove human evolution.",
       "Specialist species like Paranthropus went extinct while generalist Homo species survived, supporting the adaptability model."
     ],
-    "source": "Potts, R. (1998). Variability selection in hominid evolution. Evolutionary Anthropology, 7(3), 81-96.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/East_African_Rift_Valley.jpg",
-    "imageAlt": "The East African Rift Valley, where climate variability shaped hominin evolution",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Potts, R. (1998). Variability selection in hominid evolution. Evolutionary Anthropology, 7(3), 81-96."
   },
   {
     "date": "c. 3.6 MYA",
@@ -515,10 +470,7 @@ export const era01Events: HistoricalEvent[] = [
       "CT scans revealed a hyoid bone more similar to apes than humans, suggesting limited vocal capabilities compared to modern humans.",
       "At 3.3 million years old, the specimen is actually about 100,000 years older than the famous Lucy skeleton."
     ],
-    "source": "Alemseged, Z. et al. (2006). A juvenile early hominin skeleton from Dikika, Ethiopia. Nature, 443(7109), 296-301.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Selam_%28Australopithecus%29.jpg",
-    "imageAlt": "The Dikika baby (Selam), a 3.3-million-year-old Australopithecus afarensis child skeleton",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Alemseged, Z. et al. (2006). A juvenile early hominin skeleton from Dikika, Ethiopia. Nature, 443(7109), 296-301."
   },
   {
     "date": "c. 1.76 MYA",
@@ -531,7 +483,7 @@ export const era01Events: HistoricalEvent[] = [
       "Kohn and Mithen proposed that over-refined hand axes served as fitness displays — the Paleolithic equivalent of a peacock's tail."
     ],
     "source": "Kohn, M. & Mithen, S. (1999). Handaxes: Products of sexual selection? Antiquity, 73(281), 518-526.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Biface_de_St_Acheul_MHNT.jpg",
+    "image": "/images/events/era-01/e36-the-first-aesthetic-sense.jpg",
     "imageAlt": "Beautifully symmetrical Acheulean hand axe from Saint-Acheul, France",
     "imageCredit": "Wikimedia Commons"
   },
@@ -546,7 +498,7 @@ export const era01Events: HistoricalEvent[] = [
       "A hominin tibia found at the site was gnawed by a large carnivore — likely a wolf — showing that early Europeans were sometimes prey."
     ],
     "source": "Roberts, M.B. & Parfitt, S.A. (1999). Boxgrove: A Middle Pleistocene Hominid Site at Eartham Quarry, Boxgrove, West Sussex. English Heritage.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Boxgrove_handaxe.jpg",
+    "image": "/images/events/era-01/e37-gathering-at-the-water-s-edge.jpg",
     "imageAlt": "Acheulean hand axe from Boxgrove, England, dating to approximately 500,000 years ago",
     "imageCredit": "Wikimedia Commons"
   },
@@ -560,10 +512,7 @@ export const era01Events: HistoricalEvent[] = [
       "The skeleton is more than 90% complete, making it the most complete Australopithecus ever found, exceeding even Lucy's 40% completeness.",
       "Ron Clarke first identified the specimen from four foot bones found in boxes of unsorted animal fossils in the cave's collection."
     ],
-    "source": "Clarke, R.J. (2019). Excavation, reconstruction and taphonomy of the StW 573 Australopithecus prometheus skeleton from Sterkfontein Caves, South Africa. Journal of Human Evolution, 127, 41-53.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Sterkfontein_Caves_01.jpg",
-    "imageAlt": "Sterkfontein Caves in South Africa where the Little Foot australopithecine skeleton was discovered",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Clarke, R.J. (2019). Excavation, reconstruction and taphonomy of the StW 573 Australopithecus prometheus skeleton from Sterkfontein Caves, South Africa. Journal of Human Evolution, 127, 41-53."
   },
   {
     "date": "c. 1.8 MYA",
@@ -575,9 +524,6 @@ export const era01Events: HistoricalEvent[] = [
       "At 1.8 million years old, this is among the earliest evidence of sustained care for a physically compromised individual in the hominin record.",
       "Survival without teeth in a pre-cooking era implies that others prepared soft food for this individual — evidence of active social support."
     ],
-    "source": "Lordkipanidze, D. et al. (2005). The earliest toothless hominin skull. Nature, 434(7034), 717-718.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Dmanisi_skull_D3444.jpg",
-    "imageAlt": "The toothless Dmanisi skull D3444, evidence of compassionate care in early Homo populations",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Lordkipanidze, D. et al. (2005). The earliest toothless hominin skull. Nature, 434(7034), 717-718."
   }
 ];

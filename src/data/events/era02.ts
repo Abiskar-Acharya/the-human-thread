@@ -16,10 +16,7 @@ export const era02Events: HistoricalEvent[] = [
       "The site was first discovered by miners quarrying for barite in 1960, who initially thought the skulls were recent burials.",
       "The fossils support a 'pan-African' model of human origins rather than a single East African birthplace."
     ],
-    "source": "Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens. Nature, 546(7657), 289-292.",
-    "image": "/images/events/era-02/jebel-irhoud-skull.webp",
-    "imageAlt": "Reconstructed skull from Jebel Irhoud, Morocco, one of the oldest Homo sapiens fossils",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Hublin, J.-J. et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens. Nature, 546(7657), 289-292."
   },
   {
     "date": "c. 130,000 YA",
@@ -43,10 +40,7 @@ export const era02Events: HistoricalEvent[] = [
       "Modern Tibetans carry a Denisovan gene (EPAS1) that helps them survive at high altitude by regulating hemoglobin levels.",
       "Denisovan DNA makes up 4-6% of the genome of some modern Melanesian and Aboriginal Australian populations."
     ],
-    "source": "Reich, D. et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. Nature, 468(7327), 1053-1060.",
-    "image": "/images/events/era-02/denisova-cave.webp",
-    "imageAlt": "Entrance to Denisova Cave in the Altai Mountains of Siberia where the Denisovan finger bone was found",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Reich, D. et al. (2010). Genetic history of an archaic hominin group from Denisova Cave in Siberia. Nature, 468(7327), 1053-1060."
   },
   {
     "date": "c. 100,000 YA",
@@ -143,7 +137,7 @@ export const era02Events: HistoricalEvent[] = [
       "Neanderthal DNA variants in modern humans have been linked to traits ranging from immune response to susceptibility to depression."
     ],
     "source": "Green, R.E. et al. (2010). A draft sequence of the Neandertal genome. Science, 328(5979), 710-722.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Homo_sapiens_neanderthalensis.jpg",
+    "image": "/images/events/era-02/e11-reading-the-neanderthal-genome.jpg",
     "imageAlt": "Reconstructed Neanderthal skull used in genome sequencing research",
     "imageCredit": "Wikimedia Commons"
   },
@@ -157,10 +151,7 @@ export const era02Events: HistoricalEvent[] = [
       "Multiple dating methods (uranium-thorium, electron spin resonance, thermoluminescence) independently confirmed the jaw's extraordinary age.",
       "These early sapiens in the Levant may represent a failed expansion — their genes may not survive in modern non-African populations."
     ],
-    "source": "Hershkovitz, I. et al. (2018). The earliest modern humans outside Africa. Science, 359(6374), 456-459.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Misliya_cave.jpg",
-    "imageAlt": "Misliya Cave on Mount Carmel, Israel, where the earliest Homo sapiens fossil outside Africa was found",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Hershkovitz, I. et al. (2018). The earliest modern humans outside Africa. Science, 359(6374), 456-459."
   },
   {
     "date": "c. 164,000 YA",
@@ -172,10 +163,7 @@ export const era02Events: HistoricalEvent[] = [
       "Pinnacle Point contains the oldest known evidence of systematic shellfish harvesting at 164,000 years ago.",
       "Coastal resources may have served as a refugium, providing stable food even when inland Africa dried out during glacial periods."
     ],
-    "source": "Marean, C.W. et al. (2007). Early human use of marine resources and pigment in South Africa during the Middle Pleistocene. Nature, 449(7164), 905-908.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Pinnacle_Point.jpg",
-    "imageAlt": "Pinnacle Point cave system on the South African coast, where early humans survived by eating shellfish",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Marean, C.W. et al. (2007). Early human use of marine resources and pigment in South Africa during the Middle Pleistocene. Nature, 449(7164), 905-908."
   },
   {
     "date": "c. 200,000 YA",
@@ -187,10 +175,7 @@ export const era02Events: HistoricalEvent[] = [
       "Multiple European Neanderthal sites have yielded birch tar, dating back at least 200,000 years.",
       "The tar was used to glue stone tool points onto wooden handles, creating composite weapons that were more effective than either component alone."
     ],
-    "source": "Kozowyk, P.R.B. et al. (2017). Experimental methods for the Palaeolithic dry distillation of birch bark: Implications for the origin and development of Neandertal adhesive technology. Scientific Reports, 7, 8033.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Birch_bark_tar.jpg",
-    "imageAlt": "Birch bark tar adhesive, a synthetic material produced by Neanderthals through dry distillation",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Kozowyk, P.R.B. et al. (2017). Experimental methods for the Palaeolithic dry distillation of birch bark: Implications for the origin and development of Neandertal adhesive technology. Scientific Reports, 7, 8033."
   },
   {
     "date": "c. 65,000 YA",
@@ -202,10 +187,7 @@ export const era02Events: HistoricalEvent[] = [
       "The art includes red lines, dots, and a hand stencil at three separate caves: La Pasiega, Maltravieso, and Ardales.",
       "If confirmed, this means Neanderthals independently invented symbolic art — it was not a uniquely Homo sapiens behavior."
     ],
-    "source": "Hoffmann, D.L. et al. (2018). U-Th dating of carbonate crusts reveals Neandertal origin of Iberian cave art. Science, 359(6378), 912-915.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Cueva_de_las_Manos_-_Santa_Cruz-Argentina.jpg",
-    "imageAlt": "Ancient hand stencils on cave walls, similar to those attributed to Neanderthals in Spain",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Hoffmann, D.L. et al. (2018). U-Th dating of carbonate crusts reveals Neandertal origin of Iberian cave art. Science, 359(6378), 912-915."
   },
   {
     "date": "c. 75,000 – 70,000 YA",
@@ -217,10 +199,7 @@ export const era02Events: HistoricalEvent[] = [
       "The 'Toba catastrophe theory' proposed that the eruption reduced humanity to as few as 3,000-10,000 individuals, creating a genetic bottleneck.",
       "Recent evidence from archaeological sites in Africa and India suggests human populations persisted through the eruption with less disruption than originally thought."
     ],
-    "source": "Ambrose, S.H. (1998). Late Pleistocene human population bottlenecks, volcanic winter, and differentiation of modern humans. Journal of Human Evolution, 34(6), 623-651.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Lake_Toba_2.jpg",
-    "imageAlt": "Lake Toba in Sumatra, the caldera left by the supervolcanic eruption 74,000 years ago",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Ambrose, S.H. (1998). Late Pleistocene human population bottlenecks, volcanic winter, and differentiation of modern humans. Journal of Human Evolution, 34(6), 623-651."
   },
   {
     "date": "c. 100,000 – 70,000 YA",
@@ -232,10 +211,7 @@ export const era02Events: HistoricalEvent[] = [
       "The tradition appeared suddenly across southern South Africa around 75,000 years ago and vanished within a few thousand years.",
       "Experimental replication by modern knappers confirms that Still Bay point manufacture requires expert-level skill and extensive training."
     ],
-    "source": "Henshilwood, C.S. et al. (2001). An early bone tool industry from the Middle Stone Age at Blombos Cave, South Africa: Implications for the origins of modern human behaviour, symbolism and language. Journal of Human Evolution, 41(6), 631-678.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Still_Bay_point.jpg",
-    "imageAlt": "Bifacially flaked Still Bay stone point from the Middle Stone Age of South Africa",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Henshilwood, C.S. et al. (2001). An early bone tool industry from the Middle Stone Age at Blombos Cave, South Africa: Implications for the origins of modern human behaviour, symbolism and language. Journal of Human Evolution, 41(6), 631-678."
   },
   {
     "date": "c. 71,000 YA",
@@ -247,10 +223,7 @@ export const era02Events: HistoricalEvent[] = [
       "The tradition appeared around 71,000 years ago and disappeared roughly 5,000 years later — an advanced technology that was lost.",
       "The disappearance of this technology may reflect population decline or the breakdown of social learning networks needed to sustain complex skills."
     ],
-    "source": "Wadley, L. (2010). Were snares and traps used in the Middle Stone Age and does it matter? A review and a case study from Sibudu, South Africa. Journal of Human Evolution, 58(2), 179-192.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Howiesons_Poort_segments.jpg",
-    "imageAlt": "Backed stone segments from the Howiesons Poort industry, designed as modular tool components",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Wadley, L. (2010). Were snares and traps used in the Middle Stone Age and does it matter? A review and a case study from Sibudu, South Africa. Journal of Human Evolution, 58(2), 179-192."
   },
   {
     "date": "c. 60,000 – 100,000 YA",
@@ -262,10 +235,7 @@ export const era02Events: HistoricalEvent[] = [
       "The same individual showed evidence of a painful dental abscess, suggesting the medicinal plant use was deliberate self-treatment.",
       "Analysis of dental calculus has become a revolutionary tool for reconstructing ancient diets, health, and even microbiome composition."
     ],
-    "source": "Weyrich, L.S. et al. (2017). Neanderthal behaviour, diet, and disease inferred from ancient DNA in dental calculus. Nature, 544(7650), 357-361.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/El_Sidron_1.jpg",
-    "imageAlt": "Neanderthal skull from El Sidron Cave, Spain, whose dental calculus revealed evidence of self-medication",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Weyrich, L.S. et al. (2017). Neanderthal behaviour, diet, and disease inferred from ancient DNA in dental calculus. Nature, 544(7650), 357-361."
   },
   {
     "date": "c. 250,000 – 200,000 YA",
@@ -277,10 +247,7 @@ export const era02Events: HistoricalEvent[] = [
       "Micromorphological analysis at Kebara Cave reveals hundreds of individual fire episodes layered over thousands of years of occupation.",
       "Neanderthals selected different fuels (wood versus bone) depending on availability, demonstrating flexible resource management."
     ],
-    "source": "Goldberg, P. et al. (2009). Bedding, hearths, and site maintenance in the Middle Stone Age of Sibudu Cave, KwaZulu-Natal, South Africa. Archaeological and Anthropological Sciences, 1(2), 95-122.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Abric_Roman%C3%AD_03.jpg",
-    "imageAlt": "Abric Romani rock shelter in Spain, containing evidence of Neanderthal structured hearths",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Goldberg, P. et al. (2009). Bedding, hearths, and site maintenance in the Middle Stone Age of Sibudu Cave, KwaZulu-Natal, South Africa. Archaeological and Anthropological Sciences, 1(2), 95-122."
   },
   {
     "date": "c. 150,000 – 75,000 YA",
@@ -292,10 +259,7 @@ export const era02Events: HistoricalEvent[] = [
       "Bone needles — required for fitted, sewn clothing — appear in the archaeological record around 61,000 years ago in Africa.",
       "Without clothing, survival during ice age winters at European latitudes would be impossible, with temperatures regularly below -20 degrees C."
     ],
-    "source": "Gilligan, I. (2019). Climate, Clothing, and Agriculture in Prehistory: Linking Evidence, Causes, and Effects. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Lissoir_Neanderthal_bone_tool.jpg",
-    "imageAlt": "Neanderthal bone lissoir (smoothing tool) used for processing animal hides",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Gilligan, I. (2019). Climate, Clothing, and Agriculture in Prehistory: Linking Evidence, Causes, and Effects. Cambridge University Press."
   },
   {
     "date": "c. 100,000 – 80,000 YA",
@@ -307,10 +271,7 @@ export const era02Events: HistoricalEvent[] = [
       "The recipe combined ochre, ground bone, charcoal, and a liquid binder — a multi-ingredient production process.",
       "The ochre was sourced from kilometers away and the bone was heat-treated before grinding, showing deliberate preparation."
     ],
-    "source": "Henshilwood, C.S. et al. (2011). A 100,000-year-old ochre-processing workshop at Blombos Cave, South Africa. Science, 334(6053), 219-222.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Blombos_Cave_exterior.jpg",
-    "imageAlt": "Exterior view of Blombos Cave on South Africa's coast, site of ancient ochre processing workshops",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Henshilwood, C.S. et al. (2011). A 100,000-year-old ochre-processing workshop at Blombos Cave, South Africa. Science, 334(6053), 219-222."
   },
   {
     "date": "c. 90,000 – 60,000 YA",
@@ -322,10 +283,7 @@ export const era02Events: HistoricalEvent[] = [
       "The Aterian tradition spanned from Morocco to Senegal, covering thousands of kilometers across North and West Africa.",
       "Shell beads from Aterian sites in Morocco date to roughly 82,000 years ago, among the oldest known personal ornaments."
     ],
-    "source": "Barton, R.N.E. et al. (2009). OSL dating of the Aterian levels at Dar es-Soltan I (Rabat, Morocco) and implications for the dispersal of modern Homo sapiens. Quaternary Science Reviews, 28(19-20), 1914-1931.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Aterian_tool.jpg",
-    "imageAlt": "Aterian tanged stone point from North Africa with characteristic narrowed base for hafting",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Barton, R.N.E. et al. (2009). OSL dating of the Aterian levels at Dar es-Soltan I (Rabat, Morocco) and implications for the dispersal of modern Homo sapiens. Quaternary Science Reviews, 28(19-20), 1914-1931."
   },
   {
     "date": "c. 100,000 – 60,000 YA",
@@ -337,10 +295,7 @@ export const era02Events: HistoricalEvent[] = [
       "Long-distance exchange of raw materials implies social networks spanning hundreds of kilometers, maintained through shared symbolic communication.",
       "The pan-African pattern suggests symbolic cognition emerged independently in multiple populations rather than spreading from a single origin point."
     ],
-    "source": "d'Errico, F. & Stringer, C.B. (2011). Evolution, revolution or saltation scenario for the emergence of modern cultures? Philosophical Transactions of the Royal Society B, 366(1567), 1060-1069.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nassarius_shell_beads.jpg",
-    "imageAlt": "Ancient Nassarius shell beads, among the earliest known personal ornaments in human history",
-    "imageCredit": "Wikimedia Commons"
+    "source": "d'Errico, F. & Stringer, C.B. (2011). Evolution, revolution or saltation scenario for the emergence of modern cultures? Philosophical Transactions of the Royal Society B, 366(1567), 1060-1069."
   },
   {
     "date": "c. 100,000 YA",
@@ -353,7 +308,7 @@ export const era02Events: HistoricalEvent[] = [
       "Despite tiny brains, Flores hominins produced stone tools and hunted juvenile Stegodon elephants, challenging brain size-behavior assumptions."
     ],
     "source": "Brown, P. et al. (2004). A new small-bodied hominin from the Late Pleistocene of Flores, Indonesia. Nature, 431(7012), 1055-1061.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Homo_floresiensis_cave.jpg",
+    "image": "/images/events/era-02/e25-the-hobbit-of-flores.jpg",
     "imageAlt": "Liang Bua cave on Flores, Indonesia, where the diminutive Homo floresiensis was discovered",
     "imageCredit": "Wikimedia Commons"
   },
@@ -367,10 +322,7 @@ export const era02Events: HistoricalEvent[] = [
       "Projectile weapons allowed hunting from 20+ meters, dramatically reducing the risk of injury from dangerous prey animals.",
       "The shift to distance hunting may have democratized meat acquisition, allowing smaller individuals to participate as effective hunters."
     ],
-    "source": "Lombard, M. & Phillipson, L. (2010). Indications of bow and stone-tipped arrow use 64,000 years ago in KwaZulu-Natal, South Africa. Antiquity, 84(325), 635-648.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Sibudu_Cave.jpg",
-    "imageAlt": "Sibudu Cave in South Africa, where evidence of the earliest projectile weapons was found",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Lombard, M. & Phillipson, L. (2010). Indications of bow and stone-tipped arrow use 64,000 years ago in KwaZulu-Natal, South Africa. Antiquity, 84(325), 635-648."
   },
   {
     "date": "c. 130,000 – 50,000 YA",
@@ -382,10 +334,7 @@ export const era02Events: HistoricalEvent[] = [
       "At Bruniquel Cave, Neanderthals constructed circular structures from broken stalagmites 336 meters deep inside the cave, dated to 176,000 years ago.",
       "The repeated spatial patterns across multiple occupation episodes suggest cultural norms about domestic space organization."
     ],
-    "source": "Jaubert, J. et al. (2016). Early Neanderthal constructions deep in Bruniquel Cave in southwestern France. Nature, 534(7605), 111-114.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Grotte_de_Bruniquel.jpg",
-    "imageAlt": "Interior of Bruniquel Cave where Neanderthals constructed enigmatic stalagmite structures",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Jaubert, J. et al. (2016). Early Neanderthal constructions deep in Bruniquel Cave in southwestern France. Nature, 534(7605), 111-114."
   },
   {
     "date": "c. 120,000 – 80,000 YA",
@@ -397,10 +346,7 @@ export const era02Events: HistoricalEvent[] = [
       "Eagle talon pendants from the Neanderthal site of Krapina, Croatia, date to roughly 130,000 years ago, showing Neanderthals also wore ornaments.",
       "The shells show wear marks from string suspension and traces of ochre, indicating they were strung and perhaps painted."
     ],
-    "source": "Radovcic, D. et al. (2015). Evidence for Neandertal jewelry: Modified white-tailed eagle claws at Krapina. PLoS ONE, 10(3), e0119802.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Nassarius_gibbosulus_shell_beads.jpg",
-    "imageAlt": "Perforated Nassarius shells used as the earliest known beads and personal ornaments",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Radovcic, D. et al. (2015). Evidence for Neandertal jewelry: Modified white-tailed eagle claws at Krapina. PLoS ONE, 10(3), e0119802."
   },
   {
     "date": "c. 250,000 – 200,000 YA",
@@ -412,10 +358,7 @@ export const era02Events: HistoricalEvent[] = [
       "Both Neanderthals and Homo sapiens independently used Levallois technology, implying shared cognitive capabilities from a common ancestor.",
       "The method has been compared to three-dimensional chess, requiring the toolmaker to visualize the final product and work backward through steps."
     ],
-    "source": "Boeda, E. (1995). Levallois: A volumetric construction, methods, a technique. In The Definition and Interpretation of Levallois Technology (Dibble & Bar-Yosef, eds.), Prehistory Press, 41-68.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Levallois_Flake.jpg",
-    "imageAlt": "Levallois stone flake showing the characteristic prepared-core technique of Middle Paleolithic toolmakers",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Boeda, E. (1995). Levallois: A volumetric construction, methods, a technique. In The Definition and Interpretation of Levallois Technology (Dibble & Bar-Yosef, eds.), Prehistory Press, 41-68."
   },
   {
     "date": "c. 170,000 – 80,000 YA",
@@ -427,10 +370,7 @@ export const era02Events: HistoricalEvent[] = [
       "Denisovan DNA comprises 4-6% of the genome of some modern Melanesian populations, suggesting widespread interbreeding across Asia.",
       "The Denisovan EPAS1 gene variant helps modern Tibetans survive at high altitudes by optimizing blood oxygen regulation."
     ],
-    "source": "Chen, F. et al. (2019). A late Middle Pleistocene Denisovan mandible from the Tibetan Plateau. Nature, 569(7756), 409-412.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Denisova_Cave_1.jpg",
-    "imageAlt": "Denisova Cave in the Altai Mountains of Siberia, type site for the Denisovan hominin species",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Chen, F. et al. (2019). A late Middle Pleistocene Denisovan mandible from the Tibetan Plateau. Nature, 569(7756), 409-412."
   },
   {
     "date": "c. 70,000 YA",
@@ -442,10 +382,7 @@ export const era02Events: HistoricalEvent[] = [
       "Critics argue there was no single revolution — African archaeological evidence shows gradual development of modern behaviors over 200,000+ years.",
       "An alternative explanation is demographic: larger populations preserved innovations that had previously been lost when small bands died out."
     ],
-    "source": "Sterelny, K. (2011). From hominins to humans: How sapiens became behaviourally modern. Philosophical Transactions of the Royal Society B, 366(1566), 809-822.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Sapiens_skull.jpg",
-    "imageAlt": "Modern Homo sapiens skull, the species whose cognitive abilities transformed the world",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Sterelny, K. (2011). From hominins to humans: How sapiens became behaviourally modern. Philosophical Transactions of the Royal Society B, 366(1566), 809-822."
   },
   {
     "date": "c. 300,000 – 200,000 YA",
@@ -457,10 +394,7 @@ export const era02Events: HistoricalEvent[] = [
       "MSA technologies emerged at different times in different regions, suggesting parallel innovation rather than diffusion from a single source.",
       "Regional diversity in MSA tools suggests emerging cultural identities — technology serving social as well as practical functions."
     ],
-    "source": "Brooks, A.S. et al. (2018). Long-distance stone transport and pigment use in the earliest Middle Stone Age. Science, 360(6384), 90-94.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Middle_Stone_Age_points.jpg",
-    "imageAlt": "Middle Stone Age stone points from Africa, showing refined prepared-core manufacturing techniques",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Brooks, A.S. et al. (2018). Long-distance stone transport and pigment use in the earliest Middle Stone Age. Science, 360(6384), 90-94."
   },
   {
     "date": "c. 130,000 – 100,000 YA",
@@ -472,10 +406,7 @@ export const era02Events: HistoricalEvent[] = [
       "These transfers cannot be explained by single-band wandering — they imply sustained inter-group relationships and exchange networks.",
       "Similar long-distance exchanges in modern hunter-gatherer societies serve social functions: alliance building, marriage exchange, and crisis insurance."
     ],
-    "source": "Brooks, A.S. et al. (2018). Long-distance stone transport and pigment use in the earliest Middle Stone Age. Science, 360(6384), 90-94.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Obsidian_from_Lake_Naivasha.jpg",
-    "imageAlt": "Obsidian volcanic glass from East Africa, traded over hundreds of kilometers in the Middle Stone Age",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Brooks, A.S. et al. (2018). Long-distance stone transport and pigment use in the earliest Middle Stone Age. Science, 360(6384), 90-94."
   },
   {
     "date": "c. 176,000 YA",
@@ -487,10 +418,7 @@ export const era02Events: HistoricalEvent[] = [
       "Located 336 meters inside the cave, construction required sustained artificial lighting — probably torches or fat lamps.",
       "At 176,500 years old, these are the oldest known constructed features inside a cave, predating comparable sapiens structures by over 100,000 years."
     ],
-    "source": "Jaubert, J. et al. (2016). Early Neanderthal constructions deep in Bruniquel Cave in southwestern France. Nature, 534(7605), 111-114.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Grotte_de_Bruniquel.jpg",
-    "imageAlt": "Stalagmite structures deep inside Bruniquel Cave, built by Neanderthals 176,000 years ago",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Jaubert, J. et al. (2016). Early Neanderthal constructions deep in Bruniquel Cave in southwestern France. Nature, 534(7605), 111-114."
   },
   {
     "date": "c. 250,000 – 50,000 YA",
@@ -502,10 +430,7 @@ export const era02Events: HistoricalEvent[] = [
       "Their average brain size of ~1,500 cc was slightly larger than the modern human average of ~1,350 cc.",
       "Neanderthal disappearance around 40,000 years ago coincided with Homo sapiens arrival in Europe, but the exact cause remains debated."
     ],
-    "source": "Hublin, J.-J. (2009). The origin of Neandertals. Proceedings of the National Academy of Sciences, 106(38), 16022-16027.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Homo_neanderthalensis_adult_male_-_head_model_-_Smithsonian_Museum_of_Natural_History_-_2012-05-17.jpg",
-    "imageAlt": "Reconstruction of an adult male Neanderthal at the Smithsonian Museum of Natural History",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Hublin, J.-J. (2009). The origin of Neandertals. Proceedings of the National Academy of Sciences, 106(38), 16022-16027."
   },
   {
     "date": "c. 73,000 YA",
@@ -517,10 +442,7 @@ export const era02Events: HistoricalEvent[] = [
       "The drawing's lines terminate at broken edges, indicating it was originally part of a larger composition on a bigger stone.",
       "Analysis confirmed the marks were drawn (pigment deposited) rather than engraved (material removed), making it a true drawing."
     ],
-    "source": "Henshilwood, C.S. et al. (2018). An abstract drawing from the 73,000-year-old levels at Blombos Cave, South Africa. Nature, 562(7725), 115-118.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Blombos_Cave_exterior.jpg",
-    "imageAlt": "Blombos Cave exterior, South Africa, where the world's oldest known drawing was discovered",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Henshilwood, C.S. et al. (2018). An abstract drawing from the 73,000-year-old levels at Blombos Cave, South Africa. Nature, 562(7725), 115-118."
   },
   {
     "date": "c. 120,000 – 90,000 YA",
@@ -532,10 +454,7 @@ export const era02Events: HistoricalEvent[] = [
       "Neanderthal burials have been found at dozens of sites across Europe and the Near East, spanning tens of thousands of years.",
       "Some burials include flexed body positions, ochre pigment, and possible grave goods — though interpretations remain debated."
     ],
-    "source": "Rendu, W. et al. (2014). Evidence supporting an intentional Neandertal burial at La Chapelle-aux-Saints. Proceedings of the National Academy of Sciences, 111(1), 81-86.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/La_Chapelle-aux-Saints_-_Homme_de_Neandertal.jpg",
-    "imageAlt": "Neanderthal skull from La Chapelle-aux-Saints, found in a deliberately excavated burial pit",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Rendu, W. et al. (2014). Evidence supporting an intentional Neandertal burial at La Chapelle-aux-Saints. Proceedings of the National Academy of Sciences, 111(1), 81-86."
   },
   {
     "date": "c. 200,000 – 50,000 YA",
@@ -547,10 +466,7 @@ export const era02Events: HistoricalEvent[] = [
       "Stone tools were deliberately heated to alter their crystalline structure, improving flaking qualities — a form of applied materials science.",
       "Comprehensive thermal management — fire, clothing, shelter positioning — was essential for surviving Pleistocene winters in Europe."
     ],
-    "source": "Roebroeks, W. & Villa, P. (2011). On the earliest evidence for habitual use of fire in Europe. Proceedings of the National Academy of Sciences, 108(13), 5209-5214.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Abri_Pataud_-_Dordogne.jpg",
-    "imageAlt": "Abri Pataud rock shelter in the Dordogne, showing the type of sheltered environment used by Paleolithic peoples",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Roebroeks, W. & Villa, P. (2011). On the earliest evidence for habitual use of fire in Europe. Proceedings of the National Academy of Sciences, 108(13), 5209-5214."
   },
   {
     "date": "c. 210,000 – 160,000 YA",
@@ -562,9 +478,6 @@ export const era02Events: HistoricalEvent[] = [
       "Modern African populations carry DNA from at least two deeply diverged lineages, suggesting long-term population structure.",
       "Saharan and forest expansion cycles repeatedly isolated and reconnected African populations, creating a 'braided stream' of evolution."
     ],
-    "source": "Scerri, E.M.L. et al. (2018). Did our species evolve in subdivided populations across Africa, and why does it matter? Trends in Ecology & Evolution, 33(8), 582-594.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Omo_skull.jpg",
-    "imageAlt": "Omo Kibish skull from Ethiopia, one of the earliest Homo sapiens fossils at 195,000 years old",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Scerri, E.M.L. et al. (2018). Did our species evolve in subdivided populations across Africa, and why does it matter? Trends in Ecology & Evolution, 33(8), 582-594."
   }
 ];

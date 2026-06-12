@@ -17,9 +17,6 @@ export const era04Events: HistoricalEvent[] = [
       "Domesticated wheat cannot reproduce without humans — its seeds do not shatter from the stalk, meaning they would rot in place without harvesting."
     ],
     "source": "Willcox, G., Fornite, S. & Herveux, L. (2008). Early Holocene cultivation before domestication in northern Syria. Vegetation History and Archaeobotany, 17(3), 313-325.",
-    "image": "/images/events/era-04/fertile-crescent-wheat.webp",
-    "imageAlt": "Golden wild emmer wheat growing in the hills of the Fertile Crescent",
-    "imageCredit": "Wikimedia Commons",
     "connections": [
       {
         "targetEraId": 5,
@@ -123,9 +120,6 @@ export const era04Events: HistoricalEvent[] = [
       "The Americas never independently invented the wheel for transportation — though small wheeled toys have been found in Mesoamerican sites."
     ],
     "source": "Anthony, D.W. (2007). The Horse, the Wheel, and Language: How Bronze-Age Riders from the Eurasian Steppes Shaped the Modern World. Princeton University Press.",
-    "image": "/images/events/era-04/ancient-wheel.webp",
-    "imageAlt": "Ancient Mesopotamian stone wheel artifact from the Bronze Age",
-    "imageCredit": "Wikimedia Commons",
     "animation": "wheel"
   },
   {
@@ -150,10 +144,7 @@ export const era04Events: HistoricalEvent[] = [
       "Plastered skulls with shell eyes found at Jericho suggest ancestor veneration — the dead were literally given new faces.",
       "The settlement may have housed 2,000-3,000 people, sustained by irrigated wheat and barley farming near a perennial spring."
     ],
-    "source": "Kenyon, K.M. (1957). Digging Up Jericho. Ernest Benn.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Tower_of_Jericho_DSCN2364.jpg",
-    "imageAlt": "The ancient stone tower of Jericho, the oldest known monumental structure in the world",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Kenyon, K.M. (1957). Digging Up Jericho. Ernest Benn."
   },
   {
     "date": "c. 7000 – 5500 BCE",
@@ -166,7 +157,7 @@ export const era04Events: HistoricalEvent[] = [
       "Domesticated maize cannot reproduce without human help — its kernels are sealed inside husks, preventing natural seed dispersal."
     ],
     "source": "Piperno, D.R. et al. (2009). Starch grain and phytolith evidence for early ninth millennium B.P. maize from the Central Balsas River Valley, Mexico. Proceedings of the National Academy of Sciences, 106(13), 5019-5024.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Teosinte.png",
+    "image": "/images/events/era-04/e12-maize-the-americas-greatest-invention.png",
     "imageAlt": "Comparison of teosinte (maize's wild ancestor) with modern domesticated corn",
     "imageCredit": "Wikimedia Commons"
   },
@@ -180,10 +171,7 @@ export const era04Events: HistoricalEvent[] = [
       "Loom weights, spindle whorls, and fabric impressions in clay provide indirect evidence of textiles even when fabric doesn't survive.",
       "Elizabeth Barber argued that textile production, overwhelmingly women's work, was one of the most important yet historically invisible economic activities."
     ],
-    "source": "Barber, E.J.W. (1991). Prehistoric Textiles: The Development of Cloth in the Neolithic and Bronze Ages. Princeton University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Neolithic_loom_weights.jpg",
-    "imageAlt": "Neolithic loom weights used for tensioning threads during textile weaving",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Barber, E.J.W. (1991). Prehistoric Textiles: The Development of Cloth in the Neolithic and Bronze Ages. Princeton University Press."
   },
   {
     "date": "c. 7000 – 4000 BCE",
@@ -195,10 +183,7 @@ export const era04Events: HistoricalEvent[] = [
       "Brewing requires knowledge that grain must be malted (sprouted) before fermentation — a multi-step biochemical process.",
       "Chemical analysis has identified fermented beverages combining rice, honey, and fruit at the Chinese site of Jiahu, dating to 7000 BCE."
     ],
-    "source": "McGovern, P.E. et al. (2004). Fermented beverages of pre- and proto-historic China. Proceedings of the National Academy of Sciences, 101(51), 17593-17598.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ancient_beer_jug.jpg",
-    "imageAlt": "Ancient ceramic vessel used for brewing and storing fermented grain beverages",
-    "imageCredit": "Wikimedia Commons"
+    "source": "McGovern, P.E. et al. (2004). Fermented beverages of pre- and proto-historic China. Proceedings of the National Academy of Sciences, 101(51), 17593-17598."
   },
   {
     "date": "c. 4500 – 4000 BCE",
@@ -210,10 +195,7 @@ export const era04Events: HistoricalEvent[] = [
       "The cemetery shows stark inequality: a few graves contain spectacular wealth while the majority have minimal grave goods.",
       "The gold required sophisticated metallurgy including smelting at over 1,000 degrees C, casting, and precision hammering."
     ],
-    "source": "Renfrew, C. (1986). Varna and the emergence of wealth in prehistoric Europe. In The Social Life of Things (Appadurai, ed.), Cambridge University Press, 141-168.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Varna_Gold_Treasure_-_Grave_43.jpg",
-    "imageAlt": "Gold artifacts from Grave 43 at the Varna Necropolis, the world's oldest known worked gold",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Renfrew, C. (1986). Varna and the emergence of wealth in prehistoric Europe. In The Social Life of Things (Appadurai, ed.), Cambridge University Press, 141-168."
   },
   {
     "date": "c. 5500 – 4500 BCE",
@@ -226,7 +208,7 @@ export const era04Events: HistoricalEvent[] = [
       "Debate continues over whether the symbols constitute proto-writing, potters' marks, ownership signs, or ritual notation."
     ],
     "source": "Winn, S.M.M. (1981). Pre-Writing in Southeastern Europe: The Sign System of the Vinca Culture ca. 4000 BC. Western Publishers.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Vinca_clay_figure_02.jpg",
+    "image": "/images/events/era-04/e16-the-vinca-signs-almost-writing.jpg",
     "imageAlt": "Vinca culture clay figurine bearing distinctive incised symbols from Neolithic Serbia",
     "imageCredit": "Wikimedia Commons"
   },
@@ -240,10 +222,7 @@ export const era04Events: HistoricalEvent[] = [
       "Horse domestication increased human travel speed from about 5 km/h on foot to 25+ km/h on horseback — a five-fold increase.",
       "Mare's milk residues in Botai pottery confirm horses were being milked — suggesting they were fully domesticated, not just hunted."
     ],
-    "source": "Anthony, D.W. (2007). The Horse, the Wheel, and Language: How Bronze-Age Riders from the Eurasian Steppes Shaped the Modern World. Princeton University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Przewalski%27s_horse_02.jpg",
-    "imageAlt": "Przewalski's horse, the closest living relative of the wild horses domesticated on the Central Asian steppe",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Anthony, D.W. (2007). The Horse, the Wheel, and Language: How Bronze-Age Riders from the Eurasian Steppes Shaped the Modern World. Princeton University Press."
   },
   {
     "date": "c. 3300 BCE",
@@ -255,10 +234,7 @@ export const era04Events: HistoricalEvent[] = [
       "His copper axe — made from Tuscan ore — shows long-distance trade networks existed in Copper Age Europe.",
       "DNA analysis revealed Otzi had brown eyes, blood type O, lactose intolerance, and a genetic predisposition to heart disease."
     ],
-    "source": "Muller, W. et al. (2003). Origin and migration of the Alpine Iceman. Science, 302(5646), 862-866.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/%C3%96tzi_the_Iceman_Reconstruction.jpg",
-    "imageAlt": "Reconstruction of Otzi the Iceman, the 5,300-year-old mummy found in the Alps",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Muller, W. et al. (2003). Origin and migration of the Alpine Iceman. Science, 302(5646), 862-866."
   },
   {
     "date": "c. 5000 – 4000 BCE",
@@ -270,10 +246,7 @@ export const era04Events: HistoricalEvent[] = [
       "Sherratt's 'Secondary Products Revolution' argues that using animals for traction, not just meat, was the key agricultural innovation.",
       "Plow agriculture may have shifted gender roles and contributed to patriarchal social structures in farming societies."
     ],
-    "source": "Sherratt, A. (1981). Plough and pastoralism: Aspects of the secondary products revolution. In Pattern of the Past (Hodder, Isaac & Hammond, eds.), Cambridge University Press, 261-305.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Plough_ancient_egypt.jpg",
-    "imageAlt": "Ancient Egyptian wall painting depicting ox-drawn plow agriculture",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Sherratt, A. (1981). Plough and pastoralism: Aspects of the secondary products revolution. In Pattern of the Past (Hodder, Isaac & Hammond, eds.), Cambridge University Press, 261-305."
   },
   {
     "date": "c. 7000 – 6000 BCE",
@@ -285,10 +258,7 @@ export const era04Events: HistoricalEvent[] = [
       "Sedentary farming life shortened birth intervals from 3-4 years to roughly 2 years, enabled by grain-based weaning foods.",
       "Global population grew roughly ten-fold — from ~5 million to ~50 million — in the first 5,000 years after agriculture's adoption."
     ],
-    "source": "Bocquet-Appel, J.-P. (2011). When the world's population took off: The springboard of the Neolithic Demographic Transition. Science, 333(6042), 560-561.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Neolithic_population_growth.png",
-    "imageAlt": "Graph showing the explosive population growth following the adoption of agriculture",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Bocquet-Appel, J.-P. (2011). When the world's population took off: The springboard of the Neolithic Demographic Transition. Science, 333(6042), 560-561."
   },
   {
     "date": "c. 6500 – 5500 BCE",
@@ -300,10 +270,7 @@ export const era04Events: HistoricalEvent[] = [
       "Skeletal evidence shows that early farmers were shorter, more anemic, and had worse dental health than contemporary hunter-gatherers.",
       "Epidemic diseases require large, dense populations to sustain transmission — conditions that only existed after agriculture created permanent villages."
     ],
-    "source": "Cohen, M.N. & Armelagos, G.J. (1984). Paleopathology at the Origins of Agriculture. Academic Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Catalhoyuk_after_the_first_excavations_by_James_Mellaart.jpg",
-    "imageAlt": "Catalhoyuk excavation showing densely packed Neolithic houses where diseases could spread easily",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Cohen, M.N. & Armelagos, G.J. (1984). Paleopathology at the Origins of Agriculture. Academic Press."
   },
   {
     "date": "c. 5000 – 3000 BCE",
@@ -315,10 +282,7 @@ export const era04Events: HistoricalEvent[] = [
       "The culture cultivated millet, not rice — millet was the staple grain of northern China before rice cultivation spread northward.",
       "Some Yangshao vessels bear painted marks that have been tentatively interpreted as proto-writing, though this remains debated."
     ],
-    "source": "Liu, L. (2004). The Chinese Neolithic: Trajectories to Early States. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Yangshao_culture_pot.jpg",
-    "imageAlt": "Yangshao culture painted pottery vessel with characteristic geometric designs from Neolithic China",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Liu, L. (2004). The Chinese Neolithic: Trajectories to Early States. Cambridge University Press."
   },
   {
     "date": "c. 3100 – 2900 BCE",
@@ -331,7 +295,7 @@ export const era04Events: HistoricalEvent[] = [
       "Grooved Ware pottery, first made at Orkney, subsequently spread across all of Britain — cultural influence flowing from periphery to center."
     ],
     "source": "Childe, V.G. (1931). Skara Brae: A Pictish Village in Orkney. Kegan Paul, Trench, Trubner.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Skara_Brae_12.jpg",
+    "image": "/images/events/era-04/e23-skara-brae-europe-s-pompeii-of-the-stone-age.jpg",
     "imageAlt": "Interior of a Neolithic dwelling at Skara Brae showing stone furniture including beds and a dresser",
     "imageCredit": "Wikimedia Commons"
   },
@@ -345,10 +309,7 @@ export const era04Events: HistoricalEvent[] = [
       "The largest stones were erected first and the smallest last — the opposite of what one might expect in a progressive building project.",
       "Despite extensive study, the purpose of the Carnac rows remains unknown — astronomical, ceremonial, and territorial hypotheses all have adherents."
     ],
-    "source": "Burl, A. (1993). From Carnac to Callanish: The Prehistoric Stone Rows and Avenues of Britain, Ireland, and Brittany. Yale University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Alignments_of_Carnac.jpg",
-    "imageAlt": "Standing stones at the Carnac alignments in Brittany, one of the largest megalithic monuments in the world",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Burl, A. (1993). From Carnac to Callanish: The Prehistoric Stone Rows and Avenues of Britain, Ireland, and Brittany. Yale University Press."
   },
   {
     "date": "c. 5500 – 4800 BCE",
@@ -360,10 +321,7 @@ export const era04Events: HistoricalEvent[] = [
       "Ubaid pottery spread from southern Iraq to the Persian Gulf, Arabia, and possibly the Indus Valley, showing extensive trade networks.",
       "Monumental buildings on raised platforms at Ubaid sites foreshadow the ziggurats that would define later Sumerian temple architecture."
     ],
-    "source": "Oates, J. (1960). Ur and Eridu, the Prehistory. Iraq, 22(1/2), 32-50.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Ubaid_figurine_Louvre.jpg",
-    "imageAlt": "Ubaid period clay figurine from southern Mesopotamia, predecessor culture to Sumer",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Oates, J. (1960). Ur and Eridu, the Prehistory. Iraq, 22(1/2), 32-50."
   },
   {
     "date": "c. 5000 – 3000 BCE",
@@ -375,10 +333,7 @@ export const era04Events: HistoricalEvent[] = [
       "One skull from Ensisheim, France, shows two separate trepanation holes that both healed, meaning the individual survived the procedure twice.",
       "Trepanation was performed using flint scrapers, obsidian blades, or boring tools — with no anesthesia or antiseptics."
     ],
-    "source": "Prioreschi, P. (2002). Possible reasons for Neolithic skull trephining. Perspectives in Biology and Medicine, 45(2), 323-329.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Trepanation_-_skull.jpg",
-    "imageAlt": "Neolithic skull showing a trepanation hole with healed bone growth, proving the patient survived",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Prioreschi, P. (2002). Possible reasons for Neolithic skull trephining. Perspectives in Biology and Medicine, 45(2), 323-329."
   },
   {
     "date": "c. 3800 – 3500 BCE",
@@ -390,10 +345,7 @@ export const era04Events: HistoricalEvent[] = [
       "Rammed-earth walls around Longshan settlements required organized labor forces, suggesting emerging political authority.",
       "Oracle bones used for divination at Longshan sites foreshadow the inscribed oracle bones of the Shang dynasty."
     ],
-    "source": "Liu, L. (2004). The Chinese Neolithic: Trajectories to Early States. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Longshan_eggshell_cup.jpg",
-    "imageAlt": "Longshan culture eggshell ware cup, extraordinarily thin black pottery from Neolithic China",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Liu, L. (2004). The Chinese Neolithic: Trajectories to Early States. Cambridge University Press."
   },
   {
     "date": "c. 3500 – 3000 BCE",
@@ -405,10 +357,7 @@ export const era04Events: HistoricalEvent[] = [
       "Waterlogged conditions preserved wooden structures, textiles, stored food, and even bread residues — extraordinary for 5,000-year-old sites.",
       "Dendrochronology of construction timbers provides year-by-year building histories — the most precise chronology possible for prehistoric sites."
     ],
-    "source": "Menotti, F. (2012). Wetland Archaeology and Beyond: Theory and Practice. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Pfahlbaumuseum_Unteruhldingen_Bild_2.jpg",
-    "imageAlt": "Reconstruction of Neolithic lake dwelling built on wooden piles at the Pfahlbaumuseum, Germany",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Menotti, F. (2012). Wetland Archaeology and Beyond: Theory and Practice. Oxford University Press."
   },
   {
     "date": "c. 3500 – 3200 BCE",
@@ -420,10 +369,7 @@ export const era04Events: HistoricalEvent[] = [
       "Early wheels were solid wooden disks — the spoked wheel would not appear until roughly 2000 BCE.",
       "An ox cart could carry 500 kg — roughly 10 times what an ox could carry as a pack animal, revolutionizing overland transport economics."
     ],
-    "source": "Bakker, J.A. et al. (1999). The earliest evidence of wheeled vehicles in Europe and the Near East. Antiquity, 73(282), 778-790.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Ljubljana_Marshes_Wheel.jpg",
-    "imageAlt": "The Ljubljana Marshes Wheel, one of the oldest known wooden wheels, from Slovenia circa 3150 BCE",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Bakker, J.A. et al. (1999). The earliest evidence of wheeled vehicles in Europe and the Near East. Antiquity, 73(282), 778-790."
   },
   {
     "date": "c. 3800 – 3400 BCE",
@@ -436,7 +382,7 @@ export const era04Events: HistoricalEvent[] = [
       "Tracking solstices provided Neolithic farmers with a reliable calendar for planting and harvesting — practical astronomy."
     ],
     "source": "Ruggles, C.L.N. (1999). Astronomy in Prehistoric Britain and Ireland. Yale University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Newgrange.JPG",
+    "image": "/images/events/era-04/e30-early-astronomical-observations.jpg",
     "imageAlt": "Newgrange passage tomb in Ireland, precisely aligned to the winter solstice sunrise",
     "imageCredit": "Wikimedia Commons"
   },
@@ -450,10 +396,7 @@ export const era04Events: HistoricalEvent[] = [
       "The economy was based on fishing and cotton cultivation (for nets), supplemented by squash, beans, and peppers.",
       "The site of Caral covers 66 hectares with six platform mounds, the largest 18 meters tall, dating to roughly 2600 BCE."
     ],
-    "source": "Shady Solis, R., Haas, J. & Creamer, W. (2001). Dating Caral, a Preceramic Site in the Supe Valley on the Central Coast of Peru. Science, 292(5517), 723-726.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Caral-supe-1.jpg",
-    "imageAlt": "The monumental platform mounds of Caral in Peru, center of the Norte Chico civilization",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Shady Solis, R., Haas, J. & Creamer, W. (2001). Dating Caral, a Preceramic Site in the Supe Valley on the Central Coast of Peru. Science, 292(5517), 723-726."
   },
   {
     "date": "c. 8000 – 7000 BCE",
@@ -465,10 +408,7 @@ export const era04Events: HistoricalEvent[] = [
       "In villages, conflicts could not be resolved by simply splitting the group — new dispute resolution mechanisms were needed.",
       "Catalhoyuk's lack of elite residences or public buildings suggests 2,000 years of deliberate social leveling before hierarchy emerged."
     ],
-    "source": "Kuijt, I. (2000). People and Space in Early Agricultural Villages: Exploring Daily Lives, Community Size, and Architecture in the Late Pre-Pottery Neolithic. Journal of Anthropological Archaeology, 19(1), 75-102.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Catalhoyuk_2013.jpg",
-    "imageAlt": "Excavations at Catalhoyuk showing the densely packed houses of this egalitarian Neolithic village",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Kuijt, I. (2000). People and Space in Early Agricultural Villages: Exploring Daily Lives, Community Size, and Architecture in the Late Pre-Pottery Neolithic. Journal of Anthropological Archaeology, 19(1), 75-102."
   },
   {
     "date": "c. 6500 BCE",
@@ -481,7 +421,7 @@ export const era04Events: HistoricalEvent[] = [
       "Goats can thrive on marginal land that would starve cattle and sheep, making them ideal for early farming on varied terrain."
     ],
     "source": "Zeder, M.A. & Hesse, B. (2000). The initial domestication of goats (Capra hircus) in the Zagros Mountains 10,000 years ago. Science, 287(5461), 2254-2257.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Hausziege_04.jpg",
+    "image": "/images/events/era-04/e33-the-goat-that-built-civilization.jpg",
     "imageAlt": "Domestic goat, descended from the bezoar ibex of the Zagros Mountains, one of the earliest domesticated animals",
     "imageCredit": "Wikimedia Commons"
   },
@@ -495,10 +435,7 @@ export const era04Events: HistoricalEvent[] = [
       "At Varna, the richest 5% of graves contained over 75% of all grave goods — a pattern recognizable in modern wealth distribution.",
       "Some communities maintained egalitarian practices for millennia after adopting farming, proving that inequality was a choice, not an inevitability."
     ],
-    "source": "Price, T.D. & Bar-Yosef, O. (2011). The origins of agriculture: New data, new ideas. Current Anthropology, 52(S4), S163-S174.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Varna_Necropolis_Grave_43.jpg",
-    "imageAlt": "Rich burial from Varna Necropolis showing gold artifacts and evidence of early social stratification",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Price, T.D. & Bar-Yosef, O. (2011). The origins of agriculture: New data, new ideas. Current Anthropology, 52(S4), S163-S174."
   },
   {
     "date": "c. 3500 – 3000 BCE",
@@ -510,10 +447,7 @@ export const era04Events: HistoricalEvent[] = [
       "The Nile provided a natural two-directional highway — wind for upstream travel, current for downstream — making sails especially effective.",
       "The sail remained the primary long-distance transport technology for over 5,000 years — the longest reign of any transport innovation."
     ],
-    "source": "Broodbank, C. (2006). The origins and early development of Mediterranean maritime activity. Journal of Mediterranean Archaeology, 19(2), 199-230.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ancient_Egyptian_boat.jpg",
-    "imageAlt": "Ancient Egyptian sailing vessel, among the earliest known ships to use wind power",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Broodbank, C. (2006). The origins and early development of Mediterranean maritime activity. Journal of Mediterranean Archaeology, 19(2), 199-230."
   },
   {
     "date": "c. 7000 – 6000 BCE",
@@ -526,7 +460,7 @@ export const era04Events: HistoricalEvent[] = [
       "Many figurines at Catalhoyuk were found in household refuse, sometimes broken or headless — suggesting they were not objects of reverence."
     ],
     "source": "Hodder, I. (2006). The Leopard's Tale: Revealing the Mysteries of Catalhoyuk. Thames & Hudson.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Museum_of_Anatolian_Civilizations_1320259_nevit.jpg",
+    "image": "/images/events/era-04/e36-the-mother-goddess-of-catalhoyuk.jpg",
     "imageAlt": "The 'mother goddess' figurine from Catalhoyuk, a seated female flanked by felines",
     "imageCredit": "Wikimedia Commons"
   },
@@ -540,10 +474,7 @@ export const era04Events: HistoricalEvent[] = [
       "The mythological association of smiths with lameness (Hephaestus) may reflect neurological damage from arsenic exposure during metalworking.",
       "Arsenical copper was widely used from roughly 4000-2000 BCE before tin bronze gradually replaced it."
     ],
-    "source": "Lechtman, H. (1996). Arsenic bronze: Dirty copper or chosen alloy? A view from the Americas. Journal of Field Archaeology, 23(4), 477-514.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Nahal_Mishmar_hoard.jpg",
-    "imageAlt": "Copper artifacts from the Nahal Mishmar hoard, made with arsenical copper technology around 4000 BCE",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Lechtman, H. (1996). Arsenic bronze: Dirty copper or chosen alloy? A view from the Americas. Journal of Field Archaeology, 23(4), 477-514."
   },
   {
     "date": "c. 5000 – 4000 BCE",
@@ -555,10 +486,7 @@ export const era04Events: HistoricalEvent[] = [
       "Settlements were systematically burned after occupation — a deliberate act whose ritual or practical purpose remains debated.",
       "The painted pottery of this culture features elaborate geometric designs in red, black, and white — among the finest Neolithic ceramics in Europe."
     ],
-    "source": "Chapman, J. (2000). Fragmentation in Archaeology: People, Places, and Broken Objects in the Prehistory of South-Eastern Europe. Routledge.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Cucuteni-Trypillian_culture_pottery.jpg",
-    "imageAlt": "Painted pottery of the Cucuteni-Trypillia culture with characteristic geometric designs",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Chapman, J. (2000). Fragmentation in Archaeology: People, Places, and Broken Objects in the Prehistory of South-Eastern Europe. Routledge."
   },
   {
     "date": "c. 4500 – 3000 BCE",
@@ -570,9 +498,6 @@ export const era04Events: HistoricalEvent[] = [
       "Dolmen capstones can weigh over 100 tons, requiring the coordinated labor of hundreds of people to quarry and position.",
       "Many tombs contained multiple burials accumulated over centuries — they were communal ossuaries for entire lineages, not individual graves."
     ],
-    "source": "Schulz Paulsson, B. (2019). Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe. Proceedings of the National Academy of Sciences, 116(9), 3460-3465.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Poulnabrone_dolmen_in_the_Burren.jpg",
-    "imageAlt": "Poulnabrone dolmen in the Burren, Ireland, a Neolithic megalithic tomb that has stood for over 5,000 years",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Schulz Paulsson, B. (2019). Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe. Proceedings of the National Academy of Sciences, 116(9), 3460-3465."
   }
 ];

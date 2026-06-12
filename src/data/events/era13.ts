@@ -28,10 +28,7 @@ export const era13Events: HistoricalEvent[] = [
       "The telescope operates at -233 degrees Celsius and is so sensitive it could detect the heat signature of a bumblebee on the Moon",
       "Webb discovered galaxies from just 300 million years after the Big Bang that were far more massive and mature than any theory predicted, creating a genuine crisis in cosmology"
     ],
-    "source": "Rigby, J. R., Perrin, M. D., McElwain, M. W., et al. (2023). The science performance of JWST as characterized in commissioning. Publications of the Astronomical Society of the Pacific, 135(1043), 048001.",
-    "image": "/images/events/era-13/webb-telescope-deep-field.webp",
-    "imageAlt": "Webb Space Telescope's first deep field image showing thousands of distant galaxies in unprecedented detail",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Rigby, J. R., Perrin, M. D., McElwain, M. W., et al. (2023). The science performance of JWST as characterized in commissioning. Publications of the Astronomical Society of the Pacific, 135(1043), 048001."
   },
   {
     "date": "2022 CE",
@@ -43,10 +40,7 @@ export const era13Events: HistoricalEvent[] = [
       "GPT-4, released four months later, scored in the 90th percentile on the bar exam after GPT-3.5 scored in the 10th percentile",
       "OpenAI was originally founded as a nonprofit in 2015 with a $1 billion pledge; by 2023 it was valued at over $80 billion"
     ],
-    "source": "Bubeck, S., Chandrasekaran, V., Eldan, R., et al. (2023). Sparks of artificial general intelligence: Early experiments with GPT-4. arXiv preprint arXiv:2303.12712.",
-    "image": "/images/events/era-13/chatgpt-interface.webp",
-    "imageAlt": "The ChatGPT conversational interface that became the fastest-growing consumer application in history",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Bubeck, S., Chandrasekaran, V., Eldan, R., et al. (2023). Sparks of artificial general intelligence: Early experiments with GPT-4. arXiv preprint arXiv:2303.12712."
   },
   {
     "date": "2022 CE",
@@ -142,10 +136,7 @@ export const era13Events: HistoricalEvent[] = [
       "SpaceX's Inspiration4 raised over $200 million for St. Jude Children's Research Hospital and sent the first person with a prosthetic limb to space",
       "A seat on Blue Origin's first crewed flight was auctioned for $28 million, though the winning bidder deferred their seat due to \"scheduling conflicts\""
     ],
-    "source": "Davenport, C. (2018). The Space Barons: Elon Musk, Jeff Bezos, and the Quest to Colonize the Cosmos. PublicAffairs.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Inspiration4_crew_portrait.jpg",
-    "imageAlt": "The Inspiration4 crew, the first all-civilian orbital spaceflight in 2021",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Davenport, C. (2018). The Space Barons: Elon Musk, Jeff Bezos, and the Quest to Colonize the Cosmos. PublicAffairs."
   },
   {
     "date": "2020 – 2022 CE",
@@ -157,10 +148,7 @@ export const era13Events: HistoricalEvent[] = [
       "The global semiconductor shortage forced automakers to cut production by an estimated 7.7 million vehicles in 2021 — some removed features like heated seats to conserve chip supply",
       "Shipping container costs surged from roughly $1,500 to over $20,000 for a standard 40-foot container between 2020 and 2021 — a 13-fold increase"
     ],
-    "source": "Shih, W. C. (2020). Global supply chains in a post-pandemic world. Harvard Business Review, 98(5), 82-89.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Container_ship_Ever_Given_stuck_in_Suez_Canal%2C_Egypt_-_March_2021.jpg",
-    "imageAlt": "The Ever Given container ship blocking the Suez Canal in March 2021",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Shih, W. C. (2020). Global supply chains in a post-pandemic world. Harvard Business Review, 98(5), 82-89."
   },
   {
     "date": "2021 – 2023 CE",
@@ -173,7 +161,7 @@ export const era13Events: HistoricalEvent[] = [
       "The price of eggs in the United States rose over 70% in 2022 due to a bird flu epidemic that killed 43 million poultry — egg prices became a symbol of the inflation crisis"
     ],
     "source": "Blanchard, O. (2023). Fiscal Policy Under Low Interest Rates. MIT Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/US_Consumer_Price_Index_Graph.svg",
+    "image": "/images/events/era-13/e13-the-inflation-storm-the-cost-of-everything-goes-.png",
     "imageAlt": "Graph showing the surge in U.S. consumer prices during the 2021-2023 inflation crisis",
     "imageCredit": "Wikimedia Commons"
   },
@@ -187,10 +175,7 @@ export const era13Events: HistoricalEvent[] = [
       "Russia's Luna 25, launched just days before Chandrayaan-3 with the same south pole target, crashed into the Moon — making India's success even more impressive by comparison",
       "An estimated 80 million Indians watched the Chandrayaan-3 landing live, making it one of the most-watched events in Indian broadcasting history"
     ],
-    "source": "Indian Space Research Organisation (2023). Chandrayaan-3: Mission Overview and Scientific Results. ISRO Technical Report.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Chandrayaan-3_Mission_Soft-landing_LIVE_Telecast.webm.jpg",
-    "imageAlt": "Celebration at ISRO mission control after the successful Chandrayaan-3 Moon landing",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Indian Space Research Organisation (2023). Chandrayaan-3: Mission Overview and Scientific Results. ISRO Technical Report."
   },
   {
     "date": "2022 CE",
@@ -202,10 +187,7 @@ export const era13Events: HistoricalEvent[] = [
       "While the reaction produced more energy than the lasers delivered, the lasers themselves consumed approximately 300 megajoules of electricity — highlighting the enormous engineering challenges remaining",
       "The fusion reaction lasted less than 100 trillionths of a second, briefly creating conditions hotter than the center of the Sun — over 100 million degrees Celsius"
     ],
-    "source": "Abu-Shawareb, H., et al. (2024). Achievement of target gain larger than unity in an inertial fusion experiment. Physical Review Letters, 132, 065102.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/NIF_Preamplifiers.jpg",
-    "imageAlt": "Laser preamplifiers at the National Ignition Facility, where fusion ignition was first achieved",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Abu-Shawareb, H., et al. (2024). Achievement of target gain larger than unity in an inertial fusion experiment. Physical Review Letters, 132, 065102."
   },
   {
     "date": "2022 – 2024 CE",
@@ -217,10 +199,7 @@ export const era13Events: HistoricalEvent[] = [
       "Stable Diffusion was trained on approximately 5.85 billion image-text pairs scraped from the internet, including millions of copyrighted artworks used without artist consent",
       "By 2024, AI image generators could produce photorealistic images of nonexistent people so convincing that detection tools struggled to distinguish them from real photographs"
     ],
-    "source": "Ramesh, A., Dhariwal, P., Nichol, A., et al. (2022). Hierarchical text-conditional image generation with CLIP latents. arXiv preprint arXiv:2204.06125.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Th%C3%A9%C3%A2tre_D%27op%C3%A9ra_Spatial.png",
-    "imageAlt": "Theatre D'opera Spatial, the AI-generated artwork that won a state fair art competition",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Ramesh, A., Dhariwal, P., Nichol, A., et al. (2022). Hierarchical text-conditional image generation with CLIP latents. arXiv preprint arXiv:2204.06125."
   },
   {
     "date": "2023 – 2025 CE",
@@ -233,7 +212,7 @@ export const era13Events: HistoricalEvent[] = [
       "China requires companies to register their AI algorithms with the government and label all AI-generated content — a regulatory approach that reflects state control priorities"
     ],
     "source": "Floridi, L. (2023). The Ethics of Artificial Intelligence: Principles, Challenges, and Opportunities. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
+    "image": "/images/events/era-13/e17-ai-regulation-the-world-tries-to-govern-intellig.jpg",
     "imageAlt": "The European Parliament, which passed the world's first comprehensive AI regulation in 2024",
     "imageCredit": "Wikimedia Commons"
   },
@@ -247,10 +226,7 @@ export const era13Events: HistoricalEvent[] = [
       "A deepfake audio clip of a school principal making racist comments went viral in 2024, nearly destroying his career before it was identified as AI-generated by a disgruntled employee",
       "Deepfake detection tools achieved accuracy rates of only 65-85% by 2024, and each improvement in detection was quickly countered by improvements in generation technology"
     ],
-    "source": "Chesney, R. & Citron, D. K. (2019). Deep fakes: A looming challenge for privacy, democracy, and national security. California Law Review, 107, 1753-1820.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Deepfake_example.gif",
-    "imageAlt": "Example of deepfake technology showing AI-generated facial manipulation",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Chesney, R. & Citron, D. K. (2019). Deep fakes: A looming challenge for privacy, democracy, and national security. California Law Review, 107, 1753-1820."
   },
   {
     "date": "2022 – 2024 CE",
@@ -262,10 +238,7 @@ export const era13Events: HistoricalEvent[] = [
       "Each SLS launch costs approximately $4.1 billion, compared to roughly $2 billion per launch for SpaceX's Starship — sparking fierce debate about the program's sustainability",
       "The Artemis program's Orion capsule traveled 1.4 million miles during its 25-day mission, the farthest any spacecraft designed to carry humans has ever traveled"
     ],
-    "source": "Smith, M. L., et al. (2023). Artemis I: A mission overview. Space Science Reviews, 219, 10.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Artemis_I_Launch_%28NHQ202211160002%29.jpg",
-    "imageAlt": "The Artemis I Space Launch System rocket lifting off from Kennedy Space Center",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Smith, M. L., et al. (2023). Artemis I: A mission overview. Space Science Reviews, 219, 10."
   },
   {
     "date": "2023 – 2025 CE",
@@ -278,7 +251,7 @@ export const era13Events: HistoricalEvent[] = [
       "The 2023-2024 El Nino event, combined with long-term warming trends, caused sea surface temperatures to reach levels not seen in at least 125,000 years according to paleoclimate data"
     ],
     "source": "Copernicus Climate Change Service (2024). Global Climate Highlights 2024. European Centre for Medium-Range Weather Forecasts.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Global_Temperature_Anomaly.svg",
+    "image": "/images/events/era-13/e20-heat-records-shattered-the-hottest-years-in-huma.png",
     "imageAlt": "Graph showing global temperature anomalies rising sharply in recent decades",
     "imageCredit": "Wikimedia Commons"
   },
@@ -293,7 +266,7 @@ export const era13Events: HistoricalEvent[] = [
       "AI-generated campaign content appeared in elections across India, Indonesia, and the United States, marking the first \"AI election cycle\" in democratic history"
     ],
     "source": "International IDEA (2024). The Global State of Democracy 2024: Strengthening the Authenticity of Democracy in a Digital Age. International IDEA.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Voting_United_States.jpg",
+    "image": "/images/events/era-13/e21-the-year-the-world-voted-democracy-s-biggest-tes.jpg",
     "imageAlt": "Voters at a polling station, representing the historic wave of global elections in 2024",
     "imageCredit": "Wikimedia Commons"
   },
@@ -307,10 +280,7 @@ export const era13Events: HistoricalEvent[] = [
       "Hemgenix, approved for hemophilia B in 2022, costs $3.5 million per dose — making it the most expensive single drug treatment in history",
       "Luxturna, which treats inherited retinal dystrophy, costs $850,000 for both eyes — some patients who were legally blind can now see well enough to drive"
     ],
-    "source": "High, K. A. & Roncarolo, M. G. (2019). Gene therapy. New England Journal of Medicine, 381(5), 455-464.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/CRISPR-Cas9-biologist.jpg",
-    "imageAlt": "A scientist working with CRISPR gene editing technology in a laboratory",
-    "imageCredit": "Wikimedia Commons"
+    "source": "High, K. A. & Roncarolo, M. G. (2019). Gene therapy. New England Journal of Medicine, 381(5), 455-464."
   },
   {
     "date": "2024 – 2025 CE",
@@ -322,10 +292,7 @@ export const era13Events: HistoricalEvent[] = [
       "Figure AI raised over $675 million in funding in early 2024, with investments from Amazon, Microsoft, and NVIDIA — valuing the humanoid robot startup at $2.6 billion",
       "China's Unitree H1 humanoid robot, priced at $90,000, could run at nearly 8 mph, making it one of the fastest and most affordable humanoid robots available"
     ],
-    "source": "Ford, M. (2015). Rise of the Robots: Technology and the Threat of a Jobless Future. Basic Books.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Atlas_from_Boston_Dynamics.jpg",
-    "imageAlt": "Boston Dynamics' Atlas humanoid robot demonstrating advanced mobility and balance",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Ford, M. (2015). Rise of the Robots: Technology and the Threat of a Jobless Future. Basic Books."
   },
   {
     "date": "2020 – 2025 CE",
@@ -338,7 +305,7 @@ export const era13Events: HistoricalEvent[] = [
       "Insect populations have declined by over 75% in some studied regions over the past 30 years — a phenomenon called the \"insect apocalypse\" that threatens pollination and food production"
     ],
     "source": "Kolbert, E. (2014). The Sixth Extinction: An Unnatural History. Henry Holt and Company.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Coral_reef_at_palmyra.jpg",
+    "image": "/images/events/era-13/e24-the-biodiversity-crisis-earth-s-sixth-mass-extin.jpg",
     "imageAlt": "A coral reef ecosystem, one of Earth's most biodiverse habitats now threatened by climate change",
     "imageCredit": "Wikimedia Commons"
   },
@@ -353,7 +320,7 @@ export const era13Events: HistoricalEvent[] = [
       "Antarctic sea ice reached its lowest extent ever recorded in February 2023 — losing an area of ice the size of Argentina compared to the average"
     ],
     "source": "Rignot, E., et al. (2019). Four decades of Antarctic Ice Sheet mass balance from 1979-2017. Proceedings of the National Academy of Sciences, 116(4), 1095-1103.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Thwaites_Glacier.jpg",
+    "image": "/images/events/era-13/e25-antarctic-ice-the-frozen-continent-starts-to-cra.jpg",
     "imageAlt": "The Thwaites \"Doomsday\" Glacier in Antarctica, showing massive ice cliffs",
     "imageCredit": "Wikimedia Commons"
   },
@@ -368,7 +335,7 @@ export const era13Events: HistoricalEvent[] = [
       "Helion Energy signed a power purchase agreement with Microsoft to provide fusion-generated electricity by 2028 — the first commercial fusion energy contract in history"
     ],
     "source": "Clery, D. (2013). A Piece of the Sun: The Quest for Fusion Energy. Overlook Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/ITER_Tokamak_and_Plant_Systems_%282016%29_%2841783636452%29.jpg",
+    "image": "/images/events/era-13/e26-nuclear-fusion-gets-serious-billions-pour-into-t.jpg",
     "imageAlt": "The ITER tokamak fusion reactor under construction in France",
     "imageCredit": "Wikimedia Commons"
   },
@@ -382,10 +349,7 @@ export const era13Events: HistoricalEvent[] = [
       "The U.S. National Institute of Standards and Technology (NIST) finalized post-quantum cryptography standards in 2024, anticipating that quantum computers could break current encryption within 10-15 years",
       "China invested over $15 billion in quantum technology research between 2020 and 2025, more than any other country, and launched the world's first quantum communication satellite"
     ],
-    "source": "Preskill, J. (2018). Quantum Computing in the NISQ era and beyond. Quantum, 2, 79.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/IBM_Q_System_One.jpg",
-    "imageAlt": "IBM Q System One quantum computer, a commercially available quantum computing system",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Preskill, J. (2018). Quantum Computing in the NISQ era and beyond. Quantum, 2, 79."
   },
   {
     "date": "2025 CE",
@@ -398,7 +362,7 @@ export const era13Events: HistoricalEvent[] = [
       "Radiation exposure during a round trip to Mars would exceed NASA's lifetime astronaut limits, making radiation shielding one of the most critical unsolved engineering challenges"
     ],
     "source": "Zubrin, R. (2021). The Case for Mars: The Plan to Settle the Red Planet and Why We Must (Updated Edition). Free Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg",
+    "image": "/images/events/era-13/e28-mars-mission-planning-the-red-planet-gets-closer.jpg",
     "imageAlt": "Mars as photographed from orbit, showing the planet's distinctive red surface features",
     "imageCredit": "Wikimedia Commons"
   },
@@ -413,7 +377,7 @@ export const era13Events: HistoricalEvent[] = [
       "Environmental DNA sampling can now detect hundreds of species from a single liter of seawater, revolutionizing how scientists survey ocean biodiversity"
     ],
     "source": "Earle, S. A. (2009). The World Is Blue: How Our Fate and the Ocean's Are One. National Geographic.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Champagne_vent_white_smokers.jpg",
+    "image": "/images/events/era-13/e29-ocean-exploration-discovering-earth-s-last-wilde.jpg",
     "imageAlt": "Deep-sea hydrothermal vent with mineral-rich fluid creating \"white smokers\" on the ocean floor",
     "imageCredit": "Wikimedia Commons"
   },
@@ -428,7 +392,7 @@ export const era13Events: HistoricalEvent[] = [
       "The EU's Digital Services Act allows fines of up to 6% of global annual revenue for platforms that fail to address illegal content — potentially billions for companies like Meta and Google"
     ],
     "source": "Haidt, J. (2024). The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness. Penguin Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png",
+    "image": "/images/events/era-13/e30-social-media-regulation-the-platform-reckoning-b.png",
     "imageAlt": "The Instagram logo, one of the social media platforms facing increased regulatory scrutiny",
     "imageCredit": "Wikimedia Commons"
   },
@@ -443,7 +407,7 @@ export const era13Events: HistoricalEvent[] = [
       "Meta's Horizon Worlds had fewer than 200,000 monthly active users at its peak in 2022, despite Meta having over 3 billion users across its other platforms"
     ],
     "source": "Ball, M. (2022). The Metaverse: And How It Will Revolutionize Everything. Liveright.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Meta_Platforms_Inc._logo.svg",
+    "image": "/images/events/era-13/e31-the-metaverse-bet-virtual-reality-s-second-chanc.png",
     "imageAlt": "The Meta logo, representing Facebook's bet on the metaverse and virtual reality",
     "imageCredit": "Wikimedia Commons"
   },
@@ -458,7 +422,7 @@ export const era13Events: HistoricalEvent[] = [
       "Solar electricity is now the cheapest source of electricity ever produced in human history — cheaper than coal, gas, nuclear, and even historical hydropower in most locations"
     ],
     "source": "International Energy Agency (2024). World Energy Outlook 2024. IEA Publications.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/SolarPowerPlantSerpa.jpg",
+    "image": "/images/events/era-13/e32-renewable-energy-reaches-escape-velocity.jpg",
     "imageAlt": "Large-scale solar power installation representing the global renewable energy transition",
     "imageCredit": "Wikimedia Commons"
   },
@@ -472,10 +436,7 @@ export const era13Events: HistoricalEvent[] = [
       "Huawei's Mate 60 Pro smartphone, released in 2023, contained a 7nm chip manufactured by SMIC using older DUV lithography — surprising analysts who thought export controls had blocked this capability",
       "TSMC's factories in Taiwan produce over 90% of the world's most advanced chips — making the island arguably the most strategically important piece of real estate on Earth"
     ],
-    "source": "Miller, C. (2022). Chip War: The Fight for the World's Most Critical Technology. Scribner.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/TSMC_Fab_12.jpg",
-    "imageAlt": "A TSMC semiconductor fabrication facility, the type of advanced factory at the center of the global chip war",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Miller, C. (2022). Chip War: The Fight for the World's Most Critical Technology. Scribner."
   },
   {
     "date": "2020 – 2024 CE",
@@ -487,10 +448,7 @@ export const era13Events: HistoricalEvent[] = [
       "Suicide attempts among teenage girls in the U.S. increased 51% between 2019 and 2021, according to CDC data — and emergency visits for self-harm doubled",
       "The average American teenager spent over 7 hours per day on screens (excluding schoolwork) in 2023 — more time than they spent sleeping"
     ],
-    "source": "Haidt, J. (2024). The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness. Penguin Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Teenage_girl_looking_at_her_phone.jpg",
-    "imageAlt": "A teenager looking at a smartphone, representing the digital generation facing a mental health crisis",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Haidt, J. (2024). The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness. Penguin Press."
   },
   {
     "date": "2022 – 2025 CE",
@@ -503,7 +461,7 @@ export const era13Events: HistoricalEvent[] = [
       "The average EV battery pack cost fell from $1,200 per kWh in 2010 to under $140 per kWh in 2024 — a decline that made EVs cost-competitive with gasoline cars without subsidies"
     ],
     "source": "International Energy Agency (2024). Global EV Outlook 2024. IEA Publications.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Tesla_Model_3_parked%2C_front_driver_side.jpg",
+    "image": "/images/events/era-13/e35-electric-vehicles-go-mainstream-the-end-of-the-g.jpg",
     "imageAlt": "A Tesla Model 3, one of the best-selling electric vehicles driving the EV revolution",
     "imageCredit": "Wikimedia Commons"
   },
@@ -518,7 +476,7 @@ export const era13Events: HistoricalEvent[] = [
       "McKinsey estimated that generative AI could automate 60-70% of current worker activities across the economy — the broadest potential labor disruption since the Industrial Revolution"
     ],
     "source": "Brynjolfsson, E. & McAfee, A. (2014). The Second Machine Age: Work, Progress, and Prosperity in a Time of Brilliant Technologies. W. W. Norton & Company.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg",
+    "image": "/images/events/era-13/e36-ai-agents-software-that-acts-on-its-own.png",
     "imageAlt": "The ChatGPT logo, representing the AI systems increasingly capable of autonomous action",
     "imageCredit": "Wikimedia Commons"
   },
@@ -532,10 +490,7 @@ export const era13Events: HistoricalEvent[] = [
       "Prigozhin's plane crashed exactly two months after the mutiny, on August 23, 2023 — all ten people aboard died, in what Western intelligence agencies widely attribute to assassination",
       "The mutiny revealed that Wagner Group had approximately 25,000 fighters in Russia at the time — a private army larger than the militaries of many European countries"
     ],
-    "source": "Galeotti, M. (2022). Putin's Wars: From Chechnya to Ukraine. Osprey Publishing.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Rostov-on-Don%2C_Wagner_Rebellion%2C_June_24%2C_2023.jpg",
-    "imageAlt": "Wagner Group military vehicles in Rostov-on-Don during the June 2023 mutiny against Russian military leadership",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Galeotti, M. (2022). Putin's Wars: From Chechnya to Ukraine. Osprey Publishing."
   },
   {
     "date": "2020 – 2025 CE",
@@ -548,7 +503,7 @@ export const era13Events: HistoricalEvent[] = [
       "Long COVID research has identified over 200 distinct symptoms affecting nearly every organ system — from cardiac inflammation to neurological damage to hair loss"
     ],
     "source": "Davis, H. E., McCorkell, L., Vogel, J. M., & Topol, E. J. (2023). Long COVID: major findings, mechanisms and recommendations. Nature Reviews Microbiology, 21(3), 133-146.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/SARS-CoV-2_without_background.png",
+    "image": "/images/events/era-13/e38-long-covid-the-pandemic-s-invisible-aftermath.png",
     "imageAlt": "SARS-CoV-2 virus particle, the cause of COVID-19 and Long COVID affecting millions worldwide",
     "imageCredit": "Wikimedia Commons"
   },
@@ -562,9 +517,6 @@ export const era13Events: HistoricalEvent[] = [
       "A 2023 survey of AI researchers found that roughly 50% believed there was at least a 10% chance that advanced AI could lead to human extinction — an extraordinary level of concern from the field's own practitioners",
       "The Bletchley Declaration, signed by 28 countries in November 2023, was the first international agreement acknowledging the potential for \"catastrophic\" risks from frontier AI systems"
     ],
-    "source": "Russell, S. (2019). Human Compatible: Artificial Intelligence and the Problem of Control. Viking.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Artificial_intelligence_prompt_completion_by_GPT-3.png",
-    "imageAlt": "AI language model text generation, representing the artificial intelligence systems at the center of the safety debate",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Russell, S. (2019). Human Compatible: Artificial Intelligence and the Problem of Control. Viking."
   }
 ];

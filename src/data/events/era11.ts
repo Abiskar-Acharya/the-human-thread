@@ -78,9 +78,6 @@ export const era11Events: HistoricalEvent[] = [
       "Armstrong had just 25 seconds of fuel left when he touched down -- he had manually piloted past a boulder field that the autopilot was aiming for."
     ],
     "source": "Chaikin, A. (1994). A Man on the Moon: The Voyages of the Apollo Astronauts. Viking.",
-    "image": "/images/events/era-11/moon-landing-aldrin.webp",
-    "imageAlt": "Buzz Aldrin standing on the lunar surface with Neil Armstrong reflected in his visor during Apollo 11",
-    "imageCredit": "Wikimedia Commons",
     "animation": "rocket"
   },
   {
@@ -130,10 +127,7 @@ export const era11Events: HistoricalEvent[] = [
       "At least 140 people were killed trying to cross the Berlin Wall; the last victim, Chris Gueffroy, was shot on February 6, 1989, just nine months before the wall fell.",
       "The Berlin Wall was 96 miles long in total, not just the famous city section, and included watchtowers, mine fields, and a \"death strip\" patrolled by guards with shoot-to-kill orders."
     ],
-    "source": "Sarotte, M. E. (2009). 1989: The Struggle to Create Post-Cold War Europe. Princeton University Press.",
-    "image": "/images/events/era-11/berlin-wall-fall.webp",
-    "imageAlt": "Jubilant crowds celebrating atop the Berlin Wall near the Brandenburg Gate on November 9, 1989",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Sarotte, M. E. (2009). 1989: The Struggle to Create Post-Cold War Europe. Princeton University Press."
   },
   {
     "date": "1961 CE",
@@ -146,7 +140,7 @@ export const era11Events: HistoricalEvent[] = [
       "An estimated 5,000 East Germans successfully escaped over, under, or through the Berlin Wall using tunnels, hot air balloons, zip lines, and even a converted car with a hidden compartment"
     ],
     "source": "Taylor, F. (2006). The Berlin Wall: A World Divided, 1961-1989. HarperCollins.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Berlinermauer.jpg",
+    "image": "/images/events/era-11/e11-a-wall-rises-overnight-and-a-city-holds-its-brea.jpg",
     "imageAlt": "The Berlin Wall separating East and West Berlin, with guard tower visible",
     "imageCredit": "Wikimedia Commons"
   },
@@ -160,10 +154,7 @@ export const era11Events: HistoricalEvent[] = [
       "Walter Cronkite's 1968 editorial declaring the war unwinnable prompted President Johnson to reportedly say, \"If I've lost Cronkite, I've lost Middle America\"",
       "The Vietnam Veterans Memorial in Washington, D.C., lists 58,220 names and was designed by Maya Lin, a 21-year-old Yale architecture student, in a competition entry"
     ],
-    "source": "Halberstam, D. (1972). The Best and the Brightest. Random House.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Huey_helicopter_vietnam.jpg",
-    "imageAlt": "UH-1 Huey helicopters during operations in the Vietnam War",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Halberstam, D. (1972). The Best and the Brightest. Random House."
   },
   {
     "date": "1966 – 1976 CE",
@@ -175,10 +166,7 @@ export const era11Events: HistoricalEvent[] = [
       "Teachers and professors were forced to wear dunce caps, crawl on broken glass, and publicly confess imaginary crimes in \"struggle sessions\" that often turned fatal",
       "The Chinese Communist Party's own 1981 resolution acknowledged the Cultural Revolution was \"responsible for the most severe setback and the heaviest losses\" since the founding of the People's Republic"
     ],
-    "source": "MacFarquhar, R. & Schoenhals, M. (2006). Mao's Last Revolution. Harvard University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Cultural_Revolution_poster.jpg",
-    "imageAlt": "Propaganda poster from China's Cultural Revolution era showing Red Guards with the Little Red Book",
-    "imageCredit": "Wikimedia Commons"
+    "source": "MacFarquhar, R. & Schoenhals, M. (2006). Mao's Last Revolution. Harvard University Press."
   },
   {
     "date": "1967 CE",
@@ -190,10 +178,7 @@ export const era11Events: HistoricalEvent[] = [
       "The war lasted exactly 132 hours and 30 minutes, making it one of the shortest decisive conflicts in modern history",
       "UN Resolution 242, passed after the war, called for Israeli withdrawal from occupied territories in exchange for peace — its ambiguous wording has been debated for decades"
     ],
-    "source": "Oren, M. B. (2002). Six Days of War: June 1967 and the Making of the Modern Middle East. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/IDF-paratroopers-western-wall-1967.jpg",
-    "imageAlt": "Israeli paratroopers at the Western Wall in Jerusalem during the Six-Day War, June 1967",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Oren, M. B. (2002). Six Days of War: June 1967 and the Making of the Modern Middle East. Oxford University Press."
   },
   {
     "date": "1968 CE",
@@ -205,10 +190,7 @@ export const era11Events: HistoricalEvent[] = [
       "Student Jan Palach set himself on fire in Wenceslas Square on January 16, 1969, to protest the Soviet occupation — his funeral drew hundreds of thousands",
       "Dubcek was demoted to a forestry inspector in Slovakia after the invasion and did not return to politics until the Velvet Revolution of 1989"
     ],
-    "source": "Williams, K. (1997). The Prague Spring and Its Aftermath: Czechoslovak Politics, 1968-1970. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Praga_Agosto_1968_sovietica.jpg",
-    "imageAlt": "Soviet tanks in the streets of Prague during the Warsaw Pact invasion of August 1968",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Williams, K. (1997). The Prague Spring and Its Aftermath: Czechoslovak Politics, 1968-1970. Cambridge University Press."
   },
   {
     "date": "1962 CE",
@@ -221,7 +203,7 @@ export const era11Events: HistoricalEvent[] = [
       "Before DDT was banned, peregrine falcon populations in the eastern United States had dropped to zero; after the ban, they recovered to over 3,000 breeding pairs"
     ],
     "source": "Lear, L. (1997). Rachel Carson: Witness for Nature. Henry Holt and Company.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Rachel-Carson.jpg",
+    "image": "/images/events/era-11/e16-silent-spring-the-book-that-launched-a-movement.jpg",
     "imageAlt": "Rachel Carson, marine biologist and author of Silent Spring",
     "imageCredit": "Wikimedia Commons"
   },
@@ -236,7 +218,7 @@ export const era11Events: HistoricalEvent[] = [
       "The 444-day hostage crisis destroyed Jimmy Carter's presidency; the hostages were released minutes after Ronald Reagan was sworn in as president"
     ],
     "source": "Abrahamian, E. (2008). A History of Modern Iran. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Imam_Khomeini_in_Mehrabad.jpg",
+    "image": "/images/events/era-11/e17-the-shah-falls-the-ayatollah-rises.jpg",
     "imageAlt": "Ayatollah Khomeini returning to Tehran during the Iranian Revolution of 1979",
     "imageCredit": "Wikimedia Commons"
   },
@@ -250,10 +232,7 @@ export const era11Events: HistoricalEvent[] = [
       "Sadat was assassinated on October 6, 1981, by soldiers within his own military parade — the date was chosen to coincide with the anniversary of the 1973 Yom Kippur War",
       "Begin and Sadat shared the 1978 Nobel Peace Prize, but Begin never fully accepted Palestinian statehood, a tension that haunts the region to this day"
     ],
-    "source": "Wright, L. (2014). Thirteen Days in September: Carter, Begin, and Sadat at Camp David. Alfred A. Knopf.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Camp_David%2C_Menachem_Begin%2C_Anwar_El_Sadat%2C_1978.jpg",
-    "imageAlt": "Menachem Begin and Anwar Sadat shaking hands at Camp David with Jimmy Carter in 1978",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Wright, L. (2014). Thirteen Days in September: Carter, Begin, and Sadat at Camp David. Alfred A. Knopf."
   },
   {
     "date": "1973 CE",
@@ -266,7 +245,7 @@ export const era11Events: HistoricalEvent[] = [
       "The crisis prompted the creation of the U.S. Strategic Petroleum Reserve, which can hold up to 714 million barrels of crude oil in underground salt caverns along the Gulf Coast"
     ],
     "source": "Yergin, D. (1991). The Prize: The Epic Quest for Oil, Money, and Power. Simon & Schuster.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Line_at_a_gas_station%2C_June_15%2C_1979.jpg",
+    "image": "/images/events/era-11/e19-the-oil-weapon-opec-shakes-the-world.jpg",
     "imageAlt": "Long lines of cars waiting at a gas station during the 1970s oil crisis",
     "imageCredit": "Wikimedia Commons"
   },
@@ -280,10 +259,7 @@ export const era11Events: HistoricalEvent[] = [
       "Pope John Paul II's 1979 visit to Poland — the first papal visit to a communist country — is widely credited with emboldening the movement that became Solidarity",
       "When martial law was declared, underground Solidarity printed newspapers, ran secret schools, and broadcast pirate radio — creating a parallel civil society within a police state"
     ],
-    "source": "Garton Ash, T. (1983). The Polish Revolution: Solidarity. Charles Scribner's Sons.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Lech_Walesa_-_Aug_1980.jpg",
-    "imageAlt": "Lech Walesa speaking to striking workers at the Lenin Shipyard in Gdansk, August 1980",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Garton Ash, T. (1983). The Polish Revolution: Solidarity. Charles Scribner's Sons."
   },
   {
     "date": "1948 – 1994 CE",
@@ -296,7 +272,7 @@ export const era11Events: HistoricalEvent[] = [
       "On election day in 1994, some voters waited in line for over 12 hours — many elderly Black South Africans wept as they cast a ballot for the first time in their lives"
     ],
     "source": "Mandela, N. (1994). Long Walk to Freedom: The Autobiography of Nelson Mandela. Little, Brown and Company.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Nelson_Mandela-2008_%28edit%29.jpg",
+    "image": "/images/events/era-11/e21-apartheid-and-the-long-walk-to-freedom.jpg",
     "imageAlt": "Nelson Mandela, anti-apartheid revolutionary and first Black president of South Africa",
     "imageCredit": "Wikimedia Commons"
   },
@@ -310,10 +286,7 @@ export const era11Events: HistoricalEvent[] = [
       "The Chinese government's censorship of the massacre is so thorough that many young Chinese citizens have never heard of it; searches for \"June 4\" are blocked on Chinese social media",
       "The protests were the largest pro-democracy movement in Chinese history, with estimates of up to one million people occupying Tiananmen Square at the movement's peak"
     ],
-    "source": "Lim, L. (2014). The People's Republic of Amnesia: Tiananmen Revisited. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Tianasquare.jpg",
-    "imageAlt": "Protesters gathered in Tiananmen Square, Beijing, during the 1989 pro-democracy demonstrations",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Lim, L. (2014). The People's Republic of Amnesia: Tiananmen Revisited. Oxford University Press."
   },
   {
     "date": "1981 – 1990 CE",
@@ -325,10 +298,7 @@ export const era11Events: HistoricalEvent[] = [
       "ACT UP's slogan \"Silence = Death\" became one of the most recognizable symbols in activist history, and their tactics directly accelerated FDA drug approval processes",
       "The AIDS Memorial Quilt, first displayed on the National Mall in 1987, eventually grew to 48,000 panels covering over 1.3 million square feet — the largest community art project in the world"
     ],
-    "source": "Shilts, R. (1987). And the Band Played On: Politics, People, and the AIDS Epidemic. St. Martin's Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/AIDS_Quilt.jpg",
-    "imageAlt": "The AIDS Memorial Quilt displayed on the National Mall in Washington, D.C.",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Shilts, R. (1987). And the Band Played On: Politics, People, and the AIDS Epidemic. St. Martin's Press."
   },
   {
     "date": "1965 – 1985 CE",
@@ -341,7 +311,7 @@ export const era11Events: HistoricalEvent[] = [
       "The Green Revolution reduced global crop genetic diversity dangerously: by the 1990s, 75% of the world's food came from just twelve plant species and five animal species"
     ],
     "source": "Hesser, L. (2006). The Man Who Fed the World: Nobel Peace Prize Laureate Norman Borlaug and His Battle to End World Hunger. Durban House.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Norman_Borlaug.jpg",
+    "image": "/images/events/era-11/e24-the-green-revolution-feeding-a-planet.jpg",
     "imageAlt": "Norman Borlaug, father of the Green Revolution, in a wheat field",
     "imageCredit": "Wikimedia Commons"
   },
@@ -355,10 +325,7 @@ export const era11Events: HistoricalEvent[] = [
       "Stinger missiles, provided to the mujahideen starting in 1986, shot down an estimated 269 Soviet aircraft and fundamentally changed the war's dynamics",
       "Many of the mujahideen fighters armed and trained by the CIA during the 1980s later joined the Taliban or al-Qaeda — a textbook case of blowback"
     ],
-    "source": "Coll, S. (2004). Ghost Wars: The Secret History of the CIA, Afghanistan, and Bin Laden, from the Soviet Invasion to September 10, 2001. Penguin Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Evstafiev-afghan-apc-702.jpg",
-    "imageAlt": "Soviet armored vehicle in Afghanistan during the Soviet-Afghan War",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Coll, S. (2004). Ghost Wars: The Secret History of the CIA, Afghanistan, and Bin Laden, from the Soviet Invasion to September 10, 2001. Penguin Press."
   },
   {
     "date": "1989 CE",
@@ -370,10 +337,7 @@ export const era11Events: HistoricalEvent[] = [
       "Protesters jangled their keys in unison, a symbol meaning \"your time is up\" that became the sonic signature of the Velvet Revolution",
       "The \"Velvet Divorce\" — Czechoslovakia's peaceful split into the Czech Republic and Slovakia on January 1, 1993 — was conducted without a referendum and remains controversial"
     ],
-    "source": "Havel, V. (1990). Disturbing the Peace: A Conversation with Karel Hvizdala. Alfred A. Knopf.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Havlov%C3%A9_n%C3%A1m%C4%9Bst%C3%AD%2C_Praha_1%2C_Prague%2C_Czech_Republic_-_panoramio.jpg",
-    "imageAlt": "Crowds gathering in Prague during the Velvet Revolution of 1989",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Havel, V. (1990). Disturbing the Peace: A Conversation with Karel Hvizdala. Alfred A. Knopf."
   },
   {
     "date": "1960 – 1970 CE",
@@ -386,7 +350,7 @@ export const era11Events: HistoricalEvent[] = [
       "Most African borders were drawn at the 1884 Berlin Conference by European powers who had never visited the territories — these borders split over 177 ethnic groups across multiple countries"
     ],
     "source": "Cooper, F. (2002). Africa Since 1940: The Past of the Present. Cambridge University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Kwame_Nkrumah_%28JFKWHP-AR6409-A%29.jpg",
+    "image": "/images/events/era-11/e27-the-year-africa-broke-free-decolonization-sweeps.jpg",
     "imageAlt": "Kwame Nkrumah, first president of Ghana and pan-African independence leader",
     "imageCredit": "Wikimedia Commons"
   },
@@ -401,7 +365,7 @@ export const era11Events: HistoricalEvent[] = [
       "The Equal Rights Amendment, first proposed in 1923, passed Congress in 1972 but fell three states short of ratification — it has never been added to the Constitution"
     ],
     "source": "Friedan, B. (1963). The Feminine Mystique. W. W. Norton & Company.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Betty_Friedan_1960.jpg",
+    "image": "/images/events/era-11/e28-the-women-s-liberation-movement-the-personal-bec.jpg",
     "imageAlt": "Betty Friedan, author of The Feminine Mystique and founder of the modern feminist movement",
     "imageCredit": "Wikimedia Commons"
   },
@@ -415,10 +379,7 @@ export const era11Events: HistoricalEvent[] = [
       "The Falklands' population of roughly 1,800 people was vastly outnumbered by its sheep population of approximately 500,000",
       "Argentina's defeat directly led to the fall of the military junta and the return of democracy — General Galtieri was later convicted of human rights abuses"
     ],
-    "source": "Hastings, M. & Jenkins, S. (1983). The Battle for the Falklands. W. W. Norton & Company.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Falklands%2C_Jason_Islands-2.jpg",
-    "imageAlt": "The Falkland Islands landscape, the remote territory at the center of the 1982 war",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Hastings, M. & Jenkins, S. (1983). The Battle for the Falklands. W. W. Norton & Company."
   },
   {
     "date": "1970 CE",
@@ -431,7 +392,7 @@ export const era11Events: HistoricalEvent[] = [
       "The EPA was created by Republican President Nixon eight months after the first Earth Day — environmental protection was a bipartisan issue in the 1970s"
     ],
     "source": "Rome, A. (2013). The Genius of Earth Day: How a 1970 Teach-In Unexpectedly Made the First Green Generation. Hill and Wang.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Earth_Day_Flag.png",
+    "image": "/images/events/era-11/e30-earth-day-twenty-million-americans-discover-the-.png",
     "imageAlt": "The Earth Day flag, symbol of the environmental movement launched on April 22, 1970",
     "imageCredit": "Wikimedia Commons"
   },
@@ -445,10 +406,7 @@ export const era11Events: HistoricalEvent[] = [
       "When he landed in a farm field, the first people he encountered were a woman and her granddaughter who were terrified by his orange spacesuit — he assured them: \"I am a friend\"",
       "Gagarin's achievement so alarmed President Kennedy that within six weeks he committed the United States to landing a man on the Moon before the end of the decade"
     ],
-    "source": "Jenks, A. (2012). The Cosmonaut Who Couldn't Stop Smiling: The Life and Legend of Yuri Gagarin. Northern Illinois University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Vostok-1_patch.svg",
-    "imageAlt": "Vostok 1 mission insignia commemorating Yuri Gagarin's first human spaceflight",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Jenks, A. (2012). The Cosmonaut Who Couldn't Stop Smiling: The Life and Legend of Yuri Gagarin. Northern Illinois University Press."
   },
   {
     "date": "1950s – 1970s CE",
@@ -461,7 +419,7 @@ export const era11Events: HistoricalEvent[] = [
       "Intel's 4004 microprocessor in 1971 had 2,300 transistors; by 2024, cutting-edge chips contained over 100 billion — a 40-million-fold increase in 53 years"
     ],
     "source": "Isaacson, W. (2014). The Innovators: How a Group of Hackers, Geniuses, and Geeks Created the Digital Revolution. Simon & Schuster.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Intel_C4004.jpg",
+    "image": "/images/events/era-11/e32-the-semiconductor-revolution-sand-becomes-though.jpg",
     "imageAlt": "Intel 4004 microprocessor, the first commercial single-chip microprocessor",
     "imageCredit": "Wikimedia Commons"
   },
@@ -475,10 +433,7 @@ export const era11Events: HistoricalEvent[] = [
       "The Sex Pistols' \"God Save the Queen\" reached number two on the UK charts during Queen Elizabeth's Silver Jubilee in 1977 — many believe it actually reached number one but was suppressed",
       "Grandmaster Flash and the Furious Five's \"The Message\" (1982) was the first hip-hop track inducted into the Grammy Hall of Fame and is considered one of the most important songs in music history"
     ],
-    "source": "Chang, J. (2005). Can't Stop Won't Stop: A History of the Hip-Hop Generation. St. Martin's Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Graffiti_in_Shoreditch%2C_London_-_Zabou_%2813820937345%29.jpg",
-    "imageAlt": "Street art and graffiti culture, one of the pillars of the hip-hop movement",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Chang, J. (2005). Can't Stop Won't Stop: A History of the Hip-Hop Generation. St. Martin's Press."
   },
   {
     "date": "1977 CE",
@@ -491,7 +446,7 @@ export const era11Events: HistoricalEvent[] = [
       "Both Voyagers are still transmitting data from over 15 billion miles away, powered by plutonium-238 generators producing about 250 watts — less than a household light bulb"
     ],
     "source": "Sagan, C. (1994). Pale Blue Dot: A Vision of the Human Future in Space. Random House.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Voyager.jpg",
+    "image": "/images/events/era-11/e34-voyager-launches-humanity-s-message-in-a-bottle.jpg",
     "imageAlt": "Voyager spacecraft with its distinctive golden record and antenna dish",
     "imageCredit": "Wikimedia Commons"
   },
@@ -505,10 +460,7 @@ export const era11Events: HistoricalEvent[] = [
       "The Greensboro Four who launched the sit-in movement were 17- and 18-year-old college freshmen — within two months, sit-ins had spread to 55 cities in 13 states",
       "Freedom Riders were so severely beaten in Anniston, Alabama, that their bus was firebombed — yet riders continued to board buses throughout the summer of 1961"
     ],
-    "source": "Branch, T. (1988). Parting the Waters: America in the King Years, 1954-63. Simon & Schuster.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Greensboro_sit-in_02.jpg",
-    "imageAlt": "Participants in the Greensboro sit-in at the Woolworth's lunch counter, 1960",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Branch, T. (1988). Parting the Waters: America in the King Years, 1954-63. Simon & Schuster."
   },
   {
     "date": "1970s – 1980s CE",
@@ -521,7 +473,7 @@ export const era11Events: HistoricalEvent[] = [
       "Charles Kao was diagnosed with Alzheimer's disease before receiving his 2009 Nobel Prize and was unable to deliver the traditional Nobel lecture"
     ],
     "source": "Hecht, J. (1999). City of Light: The Story of Fiber Optics. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Fibreoptic.jpg",
+    "image": "/images/events/era-11/e36-fiber-optics-light-becomes-the-nervous-system-of.jpg",
     "imageAlt": "Fiber optic cables illuminated, showing the glass strands that carry the world's data",
     "imageCredit": "Wikimedia Commons"
   },
@@ -535,10 +487,7 @@ export const era11Events: HistoricalEvent[] = [
       "The 1954 polio vaccine trial involved 1.8 million children — the largest medical experiment in history, with results announced on the 10th anniversary of FDR's death",
       "At the peak of polio epidemics, some cities banned children from movie theaters, swimming pools, and public gatherings — the terror was comparable to COVID-19 for parents of the 1950s"
     ],
-    "source": "Oshinsky, D. M. (2005). Polio: An American Story. Oxford University Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/SalijkAtPitt.jpg",
-    "imageAlt": "Jonas Salk administering the polio vaccine he developed at the University of Pittsburgh",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Oshinsky, D. M. (2005). Polio: An American Story. Oxford University Press."
   },
   {
     "date": "1973 CE",
@@ -551,7 +500,7 @@ export const era11Events: HistoricalEvent[] = [
       "Herbert Boyer co-founded Genentech in 1976 with a $500 investment; by its IPO in 1980, it was worth $500 million — the first biotech company to go public"
     ],
     "source": "Hughes, S. S. (2011). Genentech: The Beginnings of Biotech. University of Chicago Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Plasmid_%28english%29.svg",
+    "image": "/images/events/era-11/e38-the-first-genetic-engineering-playing-god-with-d.png",
     "imageAlt": "Diagram of a bacterial plasmid, the vector used in the first genetic engineering experiments",
     "imageCredit": "Wikimedia Commons"
   },
@@ -566,7 +515,7 @@ export const era11Events: HistoricalEvent[] = [
       "ARPANET was designed to survive nuclear attack by routing data through multiple paths — this military requirement accidentally created the resilient, decentralized architecture that makes the internet so robust"
     ],
     "source": "Abbate, J. (1999). Inventing the Internet. MIT Press.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Arpanet_logical_map%2C_march_1977.png",
+    "image": "/images/events/era-11/e39-the-internet-is-born-arpanet-adopts-tcp-ip.png",
     "imageAlt": "Logical map of ARPANET, the precursor network that became the internet",
     "imageCredit": "Wikimedia Commons"
   },
@@ -580,9 +529,6 @@ export const era11Events: HistoricalEvent[] = [
       "The case was actually five consolidated cases from Kansas, Delaware, South Carolina, Virginia, and Washington, D.C. — Brown was listed first alphabetically",
       "Virginia's \"Massive Resistance\" included closing public schools in several counties for up to five years rather than integrating them — some children received no education at all"
     ],
-    "source": "Kluger, R. (1975). Simple Justice: The History of Brown v. Board of Education and Black America's Struggle for Equality. Alfred A. Knopf.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Thurgood_Marshall_-_Oyez.jpg",
-    "imageAlt": "Thurgood Marshall, the attorney who argued Brown v. Board of Education before the Supreme Court",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Kluger, R. (1975). Simple Justice: The History of Brown v. Board of Education and Black America's Struggle for Equality. Alfred A. Knopf."
   }
 ];

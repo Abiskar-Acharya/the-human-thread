@@ -17,9 +17,6 @@ export const era10Events: HistoricalEvent[] = [
       "The Wright Flyer was damaged beyond repair by a gust of wind after its fourth flight that same day and never flew again."
     ],
     "source": "McCullough, D. (2015). The Wright Brothers. Simon & Schuster.",
-    "image": "/images/events/era-10/wright-brothers-first-flight.webp",
-    "imageAlt": "The Wright Flyer lifting off at Kill Devil Hills with Orville piloting and Wilbur running alongside",
-    "imageCredit": "Wikimedia Commons",
     "animation": "flight"
   },
   {
@@ -124,9 +121,6 @@ export const era10Events: HistoricalEvent[] = [
       "Nagasaki was not the primary target on August 9 -- the city of Kokura was, but cloud cover forced the crew to divert to their secondary target."
     ],
     "source": "Rhodes, R. (1986). The Making of the Atomic Bomb. Simon & Schuster.",
-    "image": "/images/events/era-10/atomic-bomb-mushroom-cloud.webp",
-    "imageAlt": "Mushroom cloud rising over Hiroshima after the detonation of the atomic bomb on August 6, 1945",
-    "imageCredit": "Wikimedia Commons",
     "animation": "atom"
   },
   {
@@ -152,7 +146,7 @@ export const era10Events: HistoricalEvent[] = [
       "Einstein's first wife, Mileva Maric, was a gifted physicist herself — the extent of her contribution to the 1905 papers remains debated among historians."
     ],
     "source": "Isaacson, W. (2007). Einstein: His Life and Universe. Simon & Schuster.",
-    "image": "https://commons.wikimedia.org/wiki/File:Einstein_patentoffice.jpg",
+    "image": "/images/events/era-10/e11-einstein-s-miracle-year-four-papers-that-rewrote.jpg",
     "imageAlt": "Photograph of Albert Einstein as a young patent clerk in Bern, Switzerland, circa 1905",
     "imageCredit": "Wikimedia Commons"
   },
@@ -167,7 +161,7 @@ export const era10Events: HistoricalEvent[] = [
       "Pancho Villa was so famous that he signed a contract with a Hollywood film company to film his battles — the first time a war was staged partly for the cameras."
     ],
     "source": "Knight, A. (1986). The Mexican Revolution (2 vols.). Cambridge University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Emiliano_Zapata4.jpg",
+    "image": "/images/events/era-10/e12-the-mexican-revolution-when-the-farmers-fought-b.jpg",
     "imageAlt": "Photograph of Emiliano Zapata, revolutionary leader and champion of agrarian reform in Mexico",
     "imageCredit": "Wikimedia Commons"
   },
@@ -182,7 +176,7 @@ export const era10Events: HistoricalEvent[] = [
       "Turkey officially denies the Armenian Genocide to this day, making it one of the most contentious questions in modern diplomatic relations."
     ],
     "source": "Akçam, T. (2006). A Shameful Act: The Armenian Genocide and the Question of Turkish Responsibility. Metropolitan Books.",
-    "image": "https://commons.wikimedia.org/wiki/File:Morgenthau336.jpg",
+    "image": "/images/events/era-10/e13-the-armenian-genocide-the-crime-that-named-a-cri.jpg",
     "imageAlt": "Photograph of Armenian deportees during the genocide, documented by Ambassador Henry Morgenthau",
     "imageCredit": "Wikimedia Commons"
   },
@@ -197,7 +191,7 @@ export const era10Events: HistoricalEvent[] = [
       "The \"Sacred Way\" — the only road supplying French forces at Verdun — carried 3,500 trucks per day, one every 14 seconds, for 10 months straight."
     ],
     "source": "Ousby, I. (2002). The Road to Verdun: World War I's Most Momentous Battle and the Folly of Nationalism. Doubleday.",
-    "image": "https://commons.wikimedia.org/wiki/File:French_87th_Regiment_Cote_34_Verdun_1916.jpg",
+    "image": "/images/events/era-10/e14-the-battle-of-verdun-hell-on-earth.jpg",
     "imageAlt": "French soldiers of the 87th Regiment in a trench at Verdun, 1916",
     "imageCredit": "Wikimedia Commons"
   },
@@ -212,7 +206,7 @@ export const era10Events: HistoricalEvent[] = [
       "The 1918 pandemic killed healthy young adults disproportionately — a medical mystery explained decades later as a \"cytokine storm\" where strong immune systems overreacted."
     ],
     "source": "Barry, J. M. (2004). The Great Influenza: The Story of the Deadliest Pandemic in History. Viking.",
-    "image": "https://commons.wikimedia.org/wiki/File:Emergency_hospital_during_Influenza_epidemic,_Camp_Funston,_Kansas_-_NCP_1603.jpg",
+    "image": "/images/events/era-10/e15-the-spanish-flu-the-pandemic-that-killed-more-th.jpg",
     "imageAlt": "Emergency hospital ward at Camp Funston, Kansas during the 1918 Spanish flu pandemic",
     "imageCredit": "Wikimedia Commons"
   },
@@ -227,7 +221,7 @@ export const era10Events: HistoricalEvent[] = [
       "John Maynard Keynes predicted in 1919 that the treaty would destabilize Germany and lead to another war — his bestselling book made him the most famous economist in the world."
     ],
     "source": "MacMillan, M. (2001). Paris 1919: Six Months That Changed the World. Random House.",
-    "image": "https://commons.wikimedia.org/wiki/File:Treaty_of_Versailles_Signing,_Hall_of_Mirrors.jpg",
+    "image": "/images/events/era-10/e16-the-treaty-of-versailles-the-peace-that-failed.jpg",
     "imageAlt": "The signing of the Treaty of Versailles in the Hall of Mirrors, June 28, 1919",
     "imageCredit": "Wikimedia Commons"
   },
@@ -241,10 +235,7 @@ export const era10Events: HistoricalEvent[] = [
       "The Harlem Renaissance was arguably the most concentrated creative explosion in American history — Langston Hughes, Zora Neale Hurston, Duke Ellington, and Louis Armstrong all rose to prominence in the same neighborhood.",
       "Radio went from a hobbyist curiosity to a mass medium in five years — by 1930, 40% of American homes had a radio, creating the first truly national audience."
     ],
-    "source": "Dumenil, L. (1995). The Modern Temper: American Culture and Society in the 1920s. Hill and Wang.",
-    "image": "https://commons.wikimedia.org/wiki/File:LouisArmstrong-restored.jpg",
-    "imageAlt": "Portrait photograph of Louis Armstrong, the iconic jazz musician who defined the sound of the 1920s",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Dumenil, L. (1995). The Modern Temper: American Culture and Society in the 1920s. Hill and Wang."
   },
   {
     "date": "1919–1948 CE",
@@ -257,7 +248,7 @@ export const era10Events: HistoricalEvent[] = [
       "Martin Luther King Jr. directly credited Gandhi as his primary inspiration — he visited India in 1959 and called the trip \"one of the most rewarding experiences of my life.\""
     ],
     "source": "Guha, R. (2018). Gandhi: The Years That Changed the World, 1914-1948. Alfred A. Knopf.",
-    "image": "https://commons.wikimedia.org/wiki/File:Salt_March.jpg",
+    "image": "/images/events/era-10/e18-gandhi-and-the-salt-march-an-empire-defeated-by-.jpg",
     "imageAlt": "Mahatma Gandhi leading the Salt March to Dandi in 1930",
     "imageCredit": "Wikimedia Commons"
   },
@@ -271,10 +262,7 @@ export const era10Events: HistoricalEvent[] = [
       "Fleming didn't actually develop penicillin into a usable drug — Florey and Chain at Oxford did the crucial work of purification, but Fleming got most of the public credit.",
       "By D-Day in June 1944, U.S. pharmaceutical companies were producing 2.3 million doses of penicillin per month — enough to treat every wounded Allied soldier."
     ],
-    "source": "Lax, E. (2004). The Mold in Dr. Florey's Coat: The Story of the Penicillin Miracle. Henry Holt.",
-    "image": "https://commons.wikimedia.org/wiki/File:Grubb_alexander_fleming.jpg",
-    "imageAlt": "Alexander Fleming in his laboratory at St. Mary's Hospital where he discovered penicillin",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Lax, E. (2004). The Mold in Dr. Florey's Coat: The Story of the Penicillin Miracle. Henry Holt."
   },
   {
     "date": "1928–1932 CE",
@@ -287,7 +275,7 @@ export const era10Events: HistoricalEvent[] = [
       "The Gulag system held an estimated 18 million prisoners between 1929 and 1953 — an average of 1.5 million at any given time, providing slave labor for industrialization."
     ],
     "source": "Applebaum, A. (2003). Gulag: A History. Doubleday.",
-    "image": "https://commons.wikimedia.org/wiki/File:DneproGES.jpg",
+    "image": "/images/events/era-10/e20-stalin-s-five-year-plans-industrialization-by-te.jpg",
     "imageAlt": "The Dnieper Hydroelectric Station (DneproGES), a showpiece of Soviet industrialization",
     "imageCredit": "Wikimedia Commons"
   },
@@ -301,10 +289,7 @@ export const era10Events: HistoricalEvent[] = [
       "George Orwell fought in Spain and wrote Homage to Catalonia about his experience — he was shot through the throat by a sniper and barely survived.",
       "Picasso painted Guernica in response to the bombing — the 25-foot mural became the 20th century's most powerful anti-war statement."
     ],
-    "source": "Beevor, A. (2006). The Battle for Spain: The Spanish Civil War, 1936-1939. Penguin.",
-    "image": "https://commons.wikimedia.org/wiki/File:Guernica_Ruins.jpg",
-    "imageAlt": "Ruins of Guernica after the German Luftwaffe bombing in April 1937",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Beevor, A. (2006). The Battle for Spain: The Spanish Civil War, 1936-1939. Penguin."
   },
   {
     "date": "1941 CE",
@@ -317,7 +302,7 @@ export const era10Events: HistoricalEvent[] = [
       "Three aircraft carriers that would have been prime targets were fortuitously absent from Pearl Harbor — their survival proved decisive in the Pacific War."
     ],
     "source": "Prange, G. W. (1981). At Dawn We Slept: The Untold Story of Pearl Harbor. McGraw-Hill.",
-    "image": "https://commons.wikimedia.org/wiki/File:USSArizona_PearlHarbor.jpg",
+    "image": "/images/events/era-10/e22-pearl-harbor-the-attack-that-united-america.jpg",
     "imageAlt": "The USS Arizona burning after the Japanese attack on Pearl Harbor, December 7, 1941",
     "imageCredit": "Wikimedia Commons"
   },
@@ -332,7 +317,7 @@ export const era10Events: HistoricalEvent[] = [
       "Friedrich Paulus was the first German field marshal in history to surrender — Hitler had promoted him partly hoping he would commit suicide rather than be captured."
     ],
     "source": "Beevor, A. (1998). Stalingrad: The Fateful Siege, 1942-1943. Viking.",
-    "image": "https://commons.wikimedia.org/wiki/File:RIAN_archive_44732_Soviet_soldiers_attack_house.jpg",
+    "image": "/images/events/era-10/e23-stalingrad-the-battle-that-broke-the-wehrmacht.jpg",
     "imageAlt": "Soviet soldiers storming a building during the Battle of Stalingrad, 1942",
     "imageCredit": "Wikimedia Commons"
   },
@@ -347,7 +332,7 @@ export const era10Events: HistoricalEvent[] = [
       "The deception operation was so effective that even after D-Day, Hitler held two armored divisions in reserve at Calais for weeks, expecting the \"real\" invasion there."
     ],
     "source": "Ambrose, S. E. (1994). D-Day: June 6, 1944: The Climactic Battle of World War II. Simon & Schuster.",
-    "image": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+    "image": "/images/events/era-10/e24-d-day-the-longest-day.jpg",
     "imageAlt": "American troops wading through water toward Omaha Beach on D-Day, June 6, 1944",
     "imageCredit": "Wikimedia Commons"
   },
@@ -362,7 +347,7 @@ export const era10Events: HistoricalEvent[] = [
       "The Nazis closed the Bauhaus, calling its aesthetic \"un-German\" — ironically, Bauhaus design principles became the global standard for architecture and product design."
     ],
     "source": "Droste, M. (2002). Bauhaus 1919-1933. Taschen.",
-    "image": "https://commons.wikimedia.org/wiki/File:Bauhaus-Dessau_main_building.jpg",
+    "image": "/images/events/era-10/e25-the-bauhaus-design-that-changed-everything-you-t.jpg",
     "imageAlt": "The Bauhaus school building in Dessau, designed by Walter Gropius, an icon of modernist architecture",
     "imageCredit": "Wikimedia Commons"
   },
@@ -376,10 +361,7 @@ export const era10Events: HistoricalEvent[] = [
       "Orson Welles's 1938 \"War of the Worlds\" broadcast caused genuine panic — listeners who tuned in late believed Martians were actually invading New Jersey.",
       "FDR's 30 \"fireside chats\" over 12 years were so effective that after his first one in 1933, banks that had been hemorrhaging deposits saw deposits flow back in."
     ],
-    "source": "Douglas, S. J. (1999). Listening In: Radio and the American Imagination. Times Books.",
-    "image": "https://commons.wikimedia.org/wiki/File:Family_listening_to_radio.jpg",
-    "imageAlt": "An American family gathered around a radio in their living room during the 1930s",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Douglas, S. J. (1999). Listening In: Radio and the American Imagination. Times Books."
   },
   {
     "date": "1935–1938 CE",
@@ -392,7 +374,7 @@ export const era10Events: HistoricalEvent[] = [
       "The cavity magnetron, a British radar component small enough for aircraft, was described as \"the most valuable cargo ever brought to American shores\" when shared with the U.S. in 1940."
     ],
     "source": "Buderi, R. (1996). The Invention That Changed the World: How a Small Group of Radar Pioneers Won the Second World War and Launched a Technological Revolution. Simon & Schuster.",
-    "image": "https://commons.wikimedia.org/wiki/File:Chain_Home_radar_installation_at_Poling,_Sussex,_1945._CH15173.jpg",
+    "image": "/images/events/era-10/e27-radar-the-invisible-shield-that-won-the-war.jpg",
     "imageAlt": "Chain Home radar towers on the British coast, the early warning system that helped win the Battle of Britain",
     "imageCredit": "Wikimedia Commons"
   },
@@ -407,7 +389,7 @@ export const era10Events: HistoricalEvent[] = [
       "Alan Turing, whose theoretical work underpinned Colossus, was later prosecuted for homosexuality and forced to undergo chemical castration — he died of cyanide poisoning in 1954."
     ],
     "source": "Copeland, B. J. (2006). Colossus: The Secrets of Bletchley Park's Code-breaking Computers. Oxford University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Colossus.jpg",
+    "image": "/images/events/era-10/e28-colossus-the-first-computer-fights-the-nazis.jpg",
     "imageAlt": "A Colossus computer at Bletchley Park, the world's first programmable electronic computer",
     "imageCredit": "Wikimedia Commons"
   },
@@ -422,7 +404,7 @@ export const era10Events: HistoricalEvent[] = [
       "At Bletchley Park, 75% of the 10,000 staff were women — they operated the machines, analyzed intercepts, and managed logistics, but received little postwar recognition."
     ],
     "source": "Yellin, E. (2004). Our Mothers' War: American Women at Home and at the Front During World War II. Free Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:We_Can_Do_It!.jpg",
+    "image": "/images/events/era-10/e29-women-at-war-rosie-the-riveter-and-beyond.jpg",
     "imageAlt": "The iconic \"We Can Do It!\" poster featuring Rosie the Riveter, symbol of women's wartime contribution",
     "imageCredit": "Wikimedia Commons"
   },
@@ -437,7 +419,7 @@ export const era10Events: HistoricalEvent[] = [
       "The trials introduced simultaneous interpretation for the first time in legal history — four languages (English, Russian, French, and German) were translated in real time."
     ],
     "source": "Tusa, A. & Tusa, J. (1983). The Nuremberg Trial. Atheneum.",
-    "image": "https://commons.wikimedia.org/wiki/File:Nuremberg_Trials_retouched.jpg",
+    "image": "/images/events/era-10/e30-the-nuremberg-trials-justice-after-atrocity.jpg",
     "imageAlt": "The defendants' dock at the Nuremberg Trials, where Nazi leaders faced justice for war crimes",
     "imageCredit": "Wikimedia Commons"
   },
@@ -451,10 +433,7 @@ export const era10Events: HistoricalEvent[] = [
       "The partition triggered history's largest mass migration — 15 million people crossed the new borders, many on foot, in a journey marked by slaughter and terror.",
       "Radcliffe was so disturbed by the consequences of his work that he burned his papers, refused his fee of 40,000 rupees, and never returned to India."
     ],
-    "source": "Khan, Y. (2007). The Great Partition: The Making of India and Pakistan. Yale University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Oxcart_train1947.jpg",
-    "imageAlt": "Refugees during the Partition of India in 1947, one of the largest mass migrations in history",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Khan, Y. (2007). The Great Partition: The Making of India and Pakistan. Yale University Press."
   },
   {
     "date": "1948 CE",
@@ -467,7 +446,7 @@ export const era10Events: HistoricalEvent[] = [
       "The UN partition plan of 1947 was accepted by Jewish leaders but rejected by Arab leaders — the resulting war gave Israel more territory than the plan had allocated."
     ],
     "source": "Morris, B. (2008). 1948: A History of the First Arab-Israeli War. Yale University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Declaration_of_State_of_Israel_1948.jpg",
+    "image": "/images/events/era-10/e32-the-creation-of-israel-a-state-born-in-conflict.jpg",
     "imageAlt": "David Ben-Gurion proclaiming the establishment of the State of Israel beneath a portrait of Theodor Herzl",
     "imageCredit": "Wikimedia Commons"
   },
@@ -481,10 +460,7 @@ export const era10Events: HistoricalEvent[] = [
       "Mao's land reform distributed land to 300 million peasants but killed an estimated 1-2 million landlords in \"struggle sessions\" and executions.",
       "Chiang Kai-shek retreated to Taiwan with 2 million followers and China's gold reserves — Taiwan and the PRC have considered themselves the legitimate government of China ever since."
     ],
-    "source": "Westad, O. A. (2003). Decisive Encounters: The Chinese Civil War, 1946-1950. Stanford University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_proclaiming_the_establishment_of_the_PRC_in_1949.jpg",
-    "imageAlt": "Mao Zedong proclaiming the establishment of the People's Republic of China on October 1, 1949",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Westad, O. A. (2003). Decisive Encounters: The Chinese Civil War, 1946-1950. Stanford University Press."
   },
   {
     "date": "1920s–1940s CE",
@@ -497,7 +473,7 @@ export const era10Events: HistoricalEvent[] = [
       "Jazz was condemned by both the Nazis (who called it \"degenerate music\") and the Soviets (who called it \"bourgeois decadence\") — making it accidentally the soundtrack of freedom."
     ],
     "source": "Ward, G. C. & Burns, K. (2000). Jazz: A History of America's Music. Alfred A. Knopf.",
-    "image": "https://commons.wikimedia.org/wiki/File:Louis_Armstrong_restored.jpg",
+    "image": "/images/events/era-10/e34-the-jazz-age-america-s-original-art-form.jpg",
     "imageAlt": "Portrait of Louis Armstrong with his trumpet, the musician who defined the Jazz Age",
     "imageCredit": "Wikimedia Commons"
   },
@@ -512,7 +488,7 @@ export const era10Events: HistoricalEvent[] = [
       "Colossus at Bletchley Park predated ENIAC by two years but remained classified — ENIAC received the public glory while the true first computer stayed secret for decades."
     ],
     "source": "Haigh, T., Priestley, M. & Rope, C. (2016). ENIAC in Action: Making and Remaking the Modern Computer. MIT Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Eniac.jpg",
+    "image": "/images/events/era-10/e35-eniac-the-machine-that-started-the-computer-age.jpg",
     "imageAlt": "ENIAC, one of the first general-purpose electronic computers, showing its massive wall of vacuum tubes",
     "imageCredit": "Wikimedia Commons"
   },
@@ -527,7 +503,7 @@ export const era10Events: HistoricalEvent[] = [
       "When Italy invaded Ethiopia in 1935, Ethiopian Emperor Haile Selassie personally addressed the League to plead for help — the League imposed sanctions but they were too weak to matter."
     ],
     "source": "Pedersen, S. (2015). The Guardians: The League of Nations and the Crisis of Empire. Oxford University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:League_of_Nations_Commission.jpg",
+    "image": "/images/events/era-10/e36-the-league-of-nations-the-first-try-at-world-gov.jpg",
     "imageAlt": "Delegates at a League of Nations session in Geneva",
     "imageCredit": "Wikimedia Commons"
   },
@@ -542,7 +518,7 @@ export const era10Events: HistoricalEvent[] = [
       "The Red Baron (Manfred von Richthofen) shot down 80 Allied aircraft — when he was killed in April 1918, Allied forces gave him a funeral with full military honors."
     ],
     "source": "Stevenson, D. (2004). Cataclysm: The First World War as Political Tragedy. Basic Books.",
-    "image": "https://commons.wikimedia.org/wiki/File:British_Mark_I_male_tank_Somme_25_September_1916.jpg",
+    "image": "/images/events/era-10/e37-tanks-gas-and-total-war-the-weapons-that-changed.jpg",
     "imageAlt": "A British Mark I tank during the Battle of the Somme, 1916, the first combat use of tanks",
     "imageCredit": "Wikimedia Commons"
   },
@@ -557,7 +533,7 @@ export const era10Events: HistoricalEvent[] = [
       "The term \"Art Deco\" wasn't actually used until the 1960s — during its heyday, the style was simply called \"moderne\" or \"modernistic.\""
     ],
     "source": "Hillier, B. & Escritt, S. (1997). Art Deco Style. Phaidon.",
-    "image": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_by_David_Shankbone_Retouched.jpg",
+    "image": "/images/events/era-10/e38-art-deco-and-modernism-designing-the-future.jpg",
     "imageAlt": "The Chrysler Building in New York City, one of the finest examples of Art Deco architecture",
     "imageCredit": "Wikimedia Commons"
   },
@@ -572,7 +548,7 @@ export const era10Events: HistoricalEvent[] = [
       "Six people died attempting the Orteig Prize crossing before Lindbergh succeeded — the $25,000 prize had been offered in 1919, and attempts had been failing for eight years."
     ],
     "source": "Berg, A. S. (1998). Lindbergh. G. P. Putnam's Sons.",
-    "image": "https://commons.wikimedia.org/wiki/File:Spirit_of_St._Louis.jpg",
+    "image": "/images/events/era-10/e39-lindbergh-crosses-the-atlantic-the-flight-that-m.jpg",
     "imageAlt": "The Spirit of St. Louis, the aircraft Charles Lindbergh flew solo across the Atlantic in 1927",
     "imageCredit": "Wikimedia Commons"
   }

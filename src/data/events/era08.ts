@@ -17,9 +17,6 @@ export const era08Events: HistoricalEvent[] = [
       "By 1500, just 60 years after Gutenberg's invention, over 1,000 print shops operated across Europe, having produced an estimated 20 million volumes."
     ],
     "source": "Eisenstein, E. L. (1979). The Printing Press as an Agent of Change. Cambridge University Press.",
-    "image": "/images/events/era-08/gutenberg-press.webp",
-    "imageAlt": "Replica of Gutenberg's movable-type printing press with wooden frame and metal type",
-    "imageCredit": "Wikimedia Commons",
     "animation": "printing-press",
     "connections": [
       {
@@ -118,9 +115,6 @@ export const era08Events: HistoricalEvent[] = [
       "Under house arrest, Galileo wrote his greatest scientific work, Two New Sciences, which laid the foundations for modern physics — he had it smuggled to a Dutch publisher."
     ],
     "source": "Wootton, D. (2015). The Invention of Science: A New History of the Scientific Revolution. Harper.",
-    "image": "/images/events/era-08/galileo-telescope.webp",
-    "imageAlt": "Galileo's original refracting telescope displayed in the Museo Galileo in Florence",
-    "imageCredit": "Wikimedia Commons",
     "animation": "telescope"
   },
   {
@@ -157,10 +151,7 @@ export const era08Events: HistoricalEvent[] = [
       "Zheng He was a Muslim eunuch captured in war at age ten and castrated — he rose to become the most powerful admiral in Chinese history.",
       "After the voyages ended, a court official reportedly burned the navigation records to prevent future expeditions — erasing decades of maritime knowledge."
     ],
-    "source": "Levathes, L. (1994). When China Ruled the Seas: The Treasure Fleet of the Dragon Throne, 1405-1433. Simon & Schuster.",
-    "image": "https://commons.wikimedia.org/wiki/File:ZhengHeShips.png",
-    "imageAlt": "Comparison diagram showing the massive size of Zheng He's treasure ships versus European vessels",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Levathes, L. (1994). When China Ruled the Seas: The Treasure Fleet of the Dragon Throne, 1405-1433. Simon & Schuster."
   },
   {
     "date": "1453 CE",
@@ -173,7 +164,7 @@ export const era08Events: HistoricalEvent[] = [
       "The conquest triggered an exodus of Greek scholars to Italy, carrying ancient manuscripts that helped fuel the Italian Renaissance."
     ],
     "source": "Crowley, R. (2005). 1453: The Holy War for Constantinople and the Clash of Islam and the West. Hyperion.",
-    "image": "https://commons.wikimedia.org/wiki/File:Gentile_Bellini_003.jpg",
+    "image": "/images/events/era-08/e12-mehmed-the-conqueror-a-21-year-old-takes-an-empi.jpg",
     "imageAlt": "Portrait of Mehmed the Conqueror by Gentile Bellini, showing the young sultan in profile",
     "imageCredit": "Wikimedia Commons"
   },
@@ -188,7 +179,7 @@ export const era08Events: HistoricalEvent[] = [
       "Michelangelo was so secretive he burned most of his preparatory drawings before his death, not wanting anyone to see his working process."
     ],
     "source": "King, R. (2003). Michelangelo and the Pope's Ceiling. Walker & Company.",
-    "image": "https://commons.wikimedia.org/wiki/File:Creaci%C3%B3n_de_Ad%C3%A1n.jpg",
+    "image": "/images/events/era-08/e13-michelangelo-sculpting-god-from-marble-and-ceili.jpg",
     "imageAlt": "The Creation of Adam by Michelangelo, a fresco on the Sistine Chapel ceiling showing God reaching toward Adam",
     "imageCredit": "Wikimedia Commons"
   },
@@ -203,7 +194,7 @@ export const era08Events: HistoricalEvent[] = [
       "Cortes's indigenous allies, particularly the Tlaxcalans, provided the vast majority of fighting forces — the conquest was largely indigenous peoples overthrowing Aztec domination."
     ],
     "source": "Restall, M. (2003). Seven Myths of the Spanish Conquest. Oxford University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Conquista-de-M%C3%A9xico-por-Cort%C3%A9s-Tenochtitlan-Painting.png",
+    "image": "/images/events/era-08/e14-the-fall-of-tenochtitlan-an-empire-destroyed-by-.png",
     "imageAlt": "Historical painting depicting the Spanish conquest of Tenochtitlan",
     "imageCredit": "Wikimedia Commons"
   },
@@ -217,10 +208,7 @@ export const era08Events: HistoricalEvent[] = [
       "The Inca Empire had no writing system, iron tools, or wheeled vehicles, yet administered 12 million people across 2,500 miles using knotted strings called quipu.",
       "A civil war between Atahualpa and his half-brother Huascar had just ended, leaving the empire weakened — Pizarro's timing was catastrophically fortunate."
     ],
-    "source": "Hemming, J. (1970). The Conquest of the Incas. Harcourt Brace Jovanovich.",
-    "image": "https://commons.wikimedia.org/wiki/File:Inca-Spanish_confrontation.jpg",
-    "imageAlt": "Historical illustration of the confrontation between Spanish conquistadors and the Inca emperor Atahualpa",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Hemming, J. (1970). The Conquest of the Incas. Harcourt Brace Jovanovich."
   },
   {
     "date": "1520–1566 CE",
@@ -233,7 +221,7 @@ export const era08Events: HistoricalEvent[] = [
       "Suleiman's wife Hurrem Sultan (Roxelana) was a former Ukrainian slave who became the most powerful woman in Ottoman history, fundamentally changing the sultan's harem from concubinage to legal marriage."
     ],
     "source": "Imber, C. (2002). The Ottoman Empire, 1300-1650: The Structure of Power. Palgrave Macmillan.",
-    "image": "https://commons.wikimedia.org/wiki/File:Suleiman_the_Magnificent_of_the_Ottoman_Empire.jpg",
+    "image": "/images/events/era-08/e16-suleiman-the-magnificent-the-ottoman-golden-age.jpg",
     "imageAlt": "Portrait of Suleiman the Magnificent wearing his distinctive jeweled turban",
     "imageCredit": "Wikimedia Commons"
   },
@@ -248,7 +236,7 @@ export const era08Events: HistoricalEvent[] = [
       "Babur so disliked the Indian heat that he spent much of his reign building elaborate gardens modeled on Central Asian landscapes."
     ],
     "source": "Dale, S. F. (2004). The Garden of the Eight Paradises: Babur and the Culture of Empire in Central Asia, Afghanistan and India. Brill.",
-    "image": "https://commons.wikimedia.org/wiki/File:Babur_crossing_the_river_Son.jpg",
+    "image": "/images/events/era-08/e17-babur-s-gamble-a-prince-builds-the-mughal-empire.jpg",
     "imageAlt": "Mughal miniature painting showing Emperor Babur crossing a river with his army",
     "imageCredit": "Wikimedia Commons"
   },
@@ -262,10 +250,7 @@ export const era08Events: HistoricalEvent[] = [
       "His revenue minister Todar Mal created a land taxation system so sophisticated that the British used it as the foundation for their own revenue system 200 years later.",
       "Akbar's \"House of Worship\" debates included Jesuit priests from Portugal, marking one of the earliest sustained interfaith dialogues in world history."
     ],
-    "source": "Streusand, D. E. (1989). The Formation of the Mughal Empire. Oxford University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Akbar_Shah_I.jpg",
-    "imageAlt": "Mughal miniature portrait of Emperor Akbar the Great",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Streusand, D. E. (1989). The Formation of the Mughal Empire. Oxford University Press."
   },
   {
     "date": "1588 CE",
@@ -278,7 +263,7 @@ export const era08Events: HistoricalEvent[] = [
       "Spain's Armada carried enough supplies for a six-month campaign, including 11 million pounds of ship's biscuit and 14,000 barrels of wine."
     ],
     "source": "Hanson, N. (2003). The Confident Hope of a Miracle: The True Story of the Spanish Armada. Alfred A. Knopf.",
-    "image": "https://commons.wikimedia.org/wiki/File:Hendrik_Frans_Schaefels_-_The_Defeat_of_the_Spanish_Armada,_1588.jpg",
+    "image": "/images/events/era-08/e19-the-spanish-armada-when-weather-beat-an-empire.jpg",
     "imageAlt": "Painting depicting the defeat of the Spanish Armada in 1588 by Hendrik Frans Schaefels",
     "imageCredit": "Wikimedia Commons"
   },
@@ -293,7 +278,7 @@ export const era08Events: HistoricalEvent[] = [
       "The Tokugawa peace lasted so long that samurai swords became decorative status symbols, and many samurai had never seen actual combat."
     ],
     "source": "Totman, C. (1993). Early Modern Japan. University of California Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Tokugawa_Ieyasu2.JPG",
+    "image": "/images/events/era-08/e20-tokugawa-japan-the-shogun-who-chose-isolation.jpg",
     "imageAlt": "Portrait painting of Tokugawa Ieyasu, founder of the Tokugawa shogunate",
     "imageCredit": "Wikimedia Commons"
   },
@@ -308,7 +293,7 @@ export const era08Events: HistoricalEvent[] = [
       "The Peace of Westphalia created the modern concept of national sovereignty — the idea that states are equal and should not interfere in each other's internal affairs."
     ],
     "source": "Wilson, P. H. (2009). The Thirty Years War: Europe's Tragedy. Harvard University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:The_Hanging_by_Jacques_Callot.jpg",
+    "image": "/images/events/era-08/e21-the-thirty-years-war-europe-s-suicide-attempt.jpg",
     "imageAlt": "Etching \"The Hanging\" by Jacques Callot from Les Grandes Miseres de la guerre, depicting the horrors of the Thirty Years War",
     "imageCredit": "Wikimedia Commons"
   },
@@ -323,7 +308,7 @@ export const era08Events: HistoricalEvent[] = [
       "After the monarchy was restored, Cromwell's body was exhumed, \"executed\" by hanging, and his head displayed on a pole outside Westminster Hall for over 20 years."
     ],
     "source": "Purkiss, D. (2006). The English Civil War: Papists, Gentlewomen, Soldiers, and Witchfinders in the Birth of Modern Britain. Basic Books.",
-    "image": "https://commons.wikimedia.org/wiki/File:Cromwell_at_Dunbar_Andrew_Carrick_Gow.jpg",
+    "image": "/images/events/era-08/e22-the-english-civil-war-parliament-vs-king.jpg",
     "imageAlt": "Painting of Oliver Cromwell at the Battle of Dunbar by Andrew Carrick Gow",
     "imageCredit": "Wikimedia Commons"
   },
@@ -338,7 +323,7 @@ export const era08Events: HistoricalEvent[] = [
       "Descartes kept a mechanical doll resembling his dead daughter Francine — when discovered on a ship, the captain reportedly threw it overboard in superstitious horror."
     ],
     "source": "Grayling, A. C. (2005). Descartes: The Life and Times of a Genius. Walker & Company.",
-    "image": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg",
+    "image": "/images/events/era-08/e23-descartes-i-think-therefore-the-modern-world-beg.jpg",
     "imageAlt": "Portrait of Rene Descartes by Frans Hals, showing the philosopher in dark clothing with a white collar",
     "imageCredit": "Wikimedia Commons"
   },
@@ -353,7 +338,7 @@ export const era08Events: HistoricalEvent[] = [
       "Shah Jahan was imprisoned by his own son Aurangzeb and spent his last eight years as a prisoner, reportedly with a view of the Taj Mahal from his cell window."
     ],
     "source": "Koch, E. (2006). The Complete Taj Mahal and the Riverfront Gardens of Agra. Thames & Hudson.",
-    "image": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Front.JPG",
+    "image": "/images/events/era-08/e24-the-taj-mahal-love-carved-in-white-marble.jpg",
     "imageAlt": "Front view of the Taj Mahal in Agra, India, with its reflecting pool and symmetrical gardens",
     "imageCredit": "Wikimedia Commons"
   },
@@ -368,7 +353,7 @@ export const era08Events: HistoricalEvent[] = [
       "Recent scholarship by Anne Goldgar suggests the traditional narrative exaggerates the crash — fewer than 40 people can be documented as losing significant sums."
     ],
     "source": "Goldgar, A. (2007). Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age. University of Chicago Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Semper_Augustus_Tulip_17th_century.jpg",
+    "image": "/images/events/era-08/e25-tulip-mania-history-s-first-financial-bubble.jpg",
     "imageAlt": "Watercolor of the Semper Augustus tulip, the most expensive flower during the Dutch tulip mania",
     "imageCredit": "Wikimedia Commons"
   },
@@ -383,7 +368,7 @@ export const era08Events: HistoricalEvent[] = [
       "The Netherlands invented the stock exchange (Amsterdam, 1602), the central bank (Bank of Amsterdam, 1609), and the publicly traded corporation — three pillars of modern capitalism."
     ],
     "source": "Israel, J. (1995). The Dutch Republic: Its Rise, Greatness, and Fall, 1477-1806. Clarendon Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg",
+    "image": "/images/events/era-08/e26-the-dutch-golden-age-how-a-swamp-became-a-superp.jpg",
     "imageAlt": "The Night Watch by Rembrandt van Rijn, the iconic painting of the Dutch Golden Age",
     "imageCredit": "Wikimedia Commons"
   },
@@ -398,7 +383,7 @@ export const era08Events: HistoricalEvent[] = [
       "Shah Abbas was so paranoid about succession that he blinded or killed most of his own sons, leaving the empire weakened after his death."
     ],
     "source": "Matthee, R. (2012). Persia in Crisis: Safavid Decline and the Fall of Isfahan. I.B. Tauris.",
-    "image": "https://commons.wikimedia.org/wiki/File:Shah_Abbas_I.jpg",
+    "image": "/images/events/era-08/e27-safavid-persia-the-empire-that-made-iran-shia.jpg",
     "imageAlt": "Miniature portrait of Shah Abbas I of Persia from the Safavid period",
     "imageCredit": "Wikimedia Commons"
   },
@@ -412,10 +397,7 @@ export const era08Events: HistoricalEvent[] = [
       "The price markup on spices was staggering: pepper that cost 1-2 ducats per quintal in India sold for 20-30 ducats in Lisbon — a 1,500% profit margin.",
       "Da Gama's second voyage in 1502 was far less diplomatic — he bombarded Calicut and burned a ship full of Muslim pilgrims, including women and children."
     ],
-    "source": "Subrahmanyam, S. (1997). The Career and Legend of Vasco da Gama. Cambridge University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Vasco_da_Gama_(without_samples).png",
-    "imageAlt": "Portrait of Vasco da Gama, the Portuguese navigator who found the sea route to India",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Subrahmanyam, S. (1997). The Career and Legend of Vasco da Gama. Cambridge University Press."
   },
   {
     "date": "1648 CE",
@@ -428,7 +410,7 @@ export const era08Events: HistoricalEvent[] = [
       "The concept of \"Westphalian sovereignty\" — that states are equal and shouldn't interfere in each other's affairs — remains the foundation of international law today."
     ],
     "source": "Croxton, D. (2013). Westphalia: The Last Christian Peace. Palgrave Macmillan.",
-    "image": "https://commons.wikimedia.org/wiki/File:Westfaelischer_Friede_in_Muenster_(Gerard_Terborch_1648).jpg",
+    "image": "/images/events/era-08/e29-the-peace-of-westphalia-inventing-international-.jpg",
     "imageAlt": "Gerard ter Borch's painting of the ratification of the Treaty of Munster in 1648",
     "imageCredit": "Wikimedia Commons"
   },
@@ -443,7 +425,7 @@ export const era08Events: HistoricalEvent[] = [
       "Versailles had no modern plumbing for most of its early history — the smell was so bad that courtiers used heavy perfume to mask the stench."
     ],
     "source": "Spawforth, T. (2008). Versailles: A Biography of a Palace. St. Martin's Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Chateau_de_Versailles_1668_Pierre_Patel.jpg",
+    "image": "/images/events/era-08/e30-versailles-the-palace-that-bankrupted-france.jpg",
     "imageAlt": "Pierre Patel's 1668 painting of the Palace of Versailles showing the vast gardens and facade",
     "imageCredit": "Wikimedia Commons"
   },
@@ -457,10 +439,7 @@ export const era08Events: HistoricalEvent[] = [
       "The Malleus Maleficarum (1487) was the second-bestselling book in Europe for 200 years after the Bible — it essentially created the template for witch persecution.",
       "Iceland was the only European country where the majority of accused witches were men — roughly 90% of those executed for witchcraft in Iceland were male."
     ],
-    "source": "Levack, B. P. (2006). The Witch-Hunt in Early Modern Europe (Third Edition). Pearson Longman.",
-    "image": "https://commons.wikimedia.org/wiki/File:Hexenverbrennung.jpg",
-    "imageAlt": "Historical woodcut depicting a witch burning in early modern Europe",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Levack, B. P. (2006). The Witch-Hunt in Early Modern Europe (Third Edition). Pearson Longman."
   },
   {
     "date": "1689 CE",
@@ -473,7 +452,7 @@ export const era08Events: HistoricalEvent[] = [
       "Locke's advocacy of tolerance had limits — he explicitly excluded Catholics (as agents of a foreign power) and atheists (whom he believed couldn't be trusted to keep oaths)."
     ],
     "source": "Woolhouse, R. (2007). Locke: A Biography. Cambridge University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:John_Locke.jpg",
+    "image": "/images/events/era-08/e32-john-locke-the-philosopher-who-invented-liberali.jpg",
     "imageAlt": "Portrait of John Locke by Sir Godfrey Kneller, showing the philosopher in scholarly dress",
     "imageCredit": "Wikimedia Commons"
   },
@@ -487,10 +466,7 @@ export const era08Events: HistoricalEvent[] = [
       "Robert Hooke and Isaac Newton were both members and despised each other — Newton allegedly delayed publishing his work on optics until after Hooke's death.",
       "The Society's early experiments included transfusing sheep blood into a human (the patient survived), dissecting a live dog (to observe breathing), and weighing air."
     ],
-    "source": "Hunter, M. (2009). The Royal Society and the Origins of British Science. Continuum.",
-    "image": "https://commons.wikimedia.org/wiki/File:Royal_Society_-_Crane_Court.jpg",
-    "imageAlt": "Historical engraving of the Royal Society meeting house at Crane Court in London",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Hunter, M. (2009). The Royal Society and the Origins of British Science. Continuum."
   },
   {
     "date": "c. 1665 CE",
@@ -503,7 +479,7 @@ export const era08Events: HistoricalEvent[] = [
       "Leeuwenhoek was the first person to observe bacteria (1676), red blood cells (1674), and spermatozoa (1677) — he made over 500 microscopes in his lifetime."
     ],
     "source": "Ruestow, E. G. (1996). The Microscope in the Dutch Republic: The Shaping of Discovery. Cambridge University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Micrographia_title_page.gif",
+    "image": "/images/events/era-08/e34-the-microscope-reveals-a-hidden-universe.gif",
     "imageAlt": "Title page of Robert Hooke's Micrographia, published in 1665",
     "imageCredit": "Wikimedia Commons"
   },
@@ -518,7 +494,7 @@ export const era08Events: HistoricalEvent[] = [
       "The Qing forced all Chinese men to adopt the Manchu hairstyle (shaved forehead, long braid) on pain of death — the slogan was \"lose your hair or lose your head.\""
     ],
     "source": "Wakeman, F. (1985). The Great Enterprise: The Manchu Reconstruction of Imperial Order in Seventeenth-Century China. University of California Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Kangxi_Emperor_in_Court_Dress.jpg",
+    "image": "/images/events/era-08/e35-the-qing-conquest-manchuria-takes-china.jpg",
     "imageAlt": "Official court portrait of the Kangxi Emperor of the Qing dynasty",
     "imageCredit": "Wikimedia Commons"
   },
@@ -533,7 +509,7 @@ export const era08Events: HistoricalEvent[] = [
       "Charles II tried to ban coffeehouses in 1675 as \"seminaries of sedition\" — the ban was reversed within 11 days after public outcry."
     ],
     "source": "Cowan, B. (2005). The Social Life of Coffee: The Emergence of the British Coffeehouse. Yale University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Interior_of_a_London_Coffee-house,_17th_century.JPG",
+    "image": "/images/events/era-08/e36-coffeehouses-where-the-modern-world-was-invented.jpg",
     "imageAlt": "Interior of a London coffeehouse in the 17th century, showing men gathered in discussion",
     "imageCredit": "Wikimedia Commons"
   },
@@ -548,7 +524,7 @@ export const era08Events: HistoricalEvent[] = [
       "The School of Athens is so revered that when Napoleon conquered Italy, he considered cutting it from the wall and shipping it to Paris."
     ],
     "source": "Hall, M. B. (2005). Raphael's School of Athens. Cambridge University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+    "image": "/images/events/era-08/e37-raphael-and-the-school-of-athens-the-renaissance.jpg",
     "imageAlt": "The School of Athens fresco by Raphael, showing an assembly of ancient Greek philosophers",
     "imageCredit": "Wikimedia Commons"
   },
@@ -562,10 +538,7 @@ export const era08Events: HistoricalEvent[] = [
       "The Index of Forbidden Books, which banned works by Copernicus, Galileo, and Descartes, was not formally abolished until 1966.",
       "The Council of Trent took 18 years to complete and was interrupted twice by plagues and wars — it produced more lasting reforms than any church council in history."
     ],
-    "source": "O'Malley, J. W. (2013). Trent: What Happened at the Council. Harvard University Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Council_of_Trent.jpg",
-    "imageAlt": "Historical painting depicting a session of the Council of Trent",
-    "imageCredit": "Wikimedia Commons"
+    "source": "O'Malley, J. W. (2013). Trent: What Happened at the Council. Harvard University Press."
   },
   {
     "date": "1620 CE",
@@ -577,10 +550,7 @@ export const era08Events: HistoricalEvent[] = [
       "Squanto spoke English because he had been kidnapped by English sailors in 1614, enslaved in Spain, escaped to England, and eventually returned to find his entire village wiped out by plague.",
       "Roughly half the Mayflower passengers died during the first winter — the survivors planted corn over the graves to hide the true death toll from potentially hostile indigenous peoples."
     ],
-    "source": "Philbrick, N. (2006). Mayflower: A Story of Courage, Community, and War. Viking.",
-    "image": "https://commons.wikimedia.org/wiki/File:MayflowerCompact.jpg",
-    "imageAlt": "Painting depicting the signing of the Mayflower Compact aboard the ship in 1620",
-    "imageCredit": "Wikimedia Commons"
+    "source": "Philbrick, N. (2006). Mayflower: A Story of Courage, Community, and War. Viking."
   },
   {
     "date": "1580–1680 CE",
@@ -593,7 +563,7 @@ export const era08Events: HistoricalEvent[] = [
       "Robert Boyle's insistence that experiments be reproducible — that anyone should be able to replicate results — remains the gold standard of scientific methodology today."
     ],
     "source": "Shapin, S. (1996). The Scientific Revolution. University of Chicago Press.",
-    "image": "https://commons.wikimedia.org/wiki/File:Francis_Bacon,_Viscount_St_Alban_from_NPG_(2).jpg",
+    "image": "/images/events/era-08/e40-the-scientific-revolution-when-humanity-stopped-.jpg",
     "imageAlt": "Portrait of Francis Bacon, who argued for the experimental method as the foundation of scientific knowledge",
     "imageCredit": "Wikimedia Commons"
   }
