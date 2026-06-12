@@ -1,23 +1,59 @@
 "use client";
 
-import { useRef, useState } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef, useState, type ReactNode } from "react";
+import {
+  motion,
+  useScroll,
+  useTransform,
+  useVelocity,
+  useSpring,
+  useInView,
+} from "framer-motion";
 import EventCard from "./EventCard";
 import type { Era } from "@/data/eras";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 
 interface EraSectionProps {
   era: Era;
   searchQuery?: string;
 }
 
+// Mount-once virtualization: rows render a fixed-height placeholder until
+// they approach the viewport, then mount for good. Keeps the initial DOM at
+// a fraction of 500+ full cards without scroll-up jank.
+function LazyRow({ children }: { children: ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const inView = useInView(ref, { margin: "800px 0px", once: true });
+  return (
+    <div ref={ref}>
+      {inView ? children : <div className="min-h-[380px]" aria-hidden="true" />}
+    </div>
+  );
+}
+
 export default function EraSection({ era, searchQuery }: EraSectionProps) {
   const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
   const sectionRef = useRef<HTMLElement>(null);
+  const reducedMotion = useReducedMotion();
   const { scrollYProgress } = useScroll({
     target: sectionRef,
     offset: ["start end", "end start"],
   });
   const watermarkY = useTransform(scrollYProgress, [0, 1], [40, -40]);
+
+  // Velocity skew: the timeline leans slightly with scroll speed and springs
+  // back at rest — the motion follows your hand instead of trailing it.
+  const { scrollY } = useScroll();
+  const scrollVelocity = useVelocity(scrollY);
+  const smoothVelocity = useSpring(scrollVelocity, {
+    stiffness: 280,
+    damping: 50,
+  });
+  const velocitySkew = useTransform(
+    smoothVelocity,
+    [-2500, 0, 2500],
+    reducedMotion ? [0, 0, 0] : [-1.2, 0, 1.2]
+  );
 
   const filteredEvents = searchQuery
     ? era.events.filter(
@@ -147,13 +183,16 @@ export default function EraSection({ era, searchQuery }: EraSectionProps) {
           />
 
           {/* ─── ZIGZAG EVENTS ─── */}
-          <div className="space-y-8 lg:space-y-12">
+          <motion.div
+            className="space-y-8 lg:space-y-12"
+            style={{ skewY: velocitySkew }}
+          >
             {filteredEvents.map((event, index) => {
               const isLeft = index % 2 === 0;
 
               return (
+                <LazyRow key={`${era.id}-${index}`}>
                 <div
-                  key={`${era.id}-${index}`}
                   className="relative flex flex-col lg:flex-row items-start lg:items-center"
                 >
                   {/* ── Left side ── */}
@@ -233,9 +272,10 @@ export default function EraSection({ era, searchQuery }: EraSectionProps) {
                     </div>
                   </div>
                 </div>
+                </LazyRow>
               );
             })}
-          </div>
+          </motion.div>
         </div>
 
         {/* ─── RIGHT COLUMN: Spacer for dot nav overlay ─── */}

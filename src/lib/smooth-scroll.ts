@@ -16,7 +16,12 @@ export function getLenis(): Lenis | null {
 
 export function scrollToElement(el: HTMLElement, offset = 0) {
   if (lenis) {
-    lenis.scrollTo(el, { offset });
+    // Lazy-mounted rows change the document height while scrolling, so the
+    // first pass can land off-target; snap to the recomputed position after.
+    lenis.scrollTo(el, {
+      offset,
+      onComplete: () => lenis?.scrollTo(el, { offset, immediate: true }),
+    });
   } else {
     const top = el.getBoundingClientRect().top + window.scrollY + offset;
     window.scrollTo({ top, behavior: "smooth" });

@@ -179,13 +179,15 @@ export default function EventCard({
 
   return (
     <motion.article
-      initial={{ opacity: 0, y: 30, x: side === "left" ? -20 : 20 }}
-      whileInView={{ opacity: 1, y: 0, x: 0 }}
+      initial={{ opacity: 0, y: 48, x: side === "left" ? -36 : 36, rotate: side === "left" ? -0.6 : 0.6 }}
+      whileInView={{ opacity: 1, y: 0, x: 0, rotate: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{
-        duration: 0.6,
-        delay: index * 0.05,
-        ease: [0.22, 1, 0.36, 1],
+        type: "spring",
+        stiffness: 90,
+        damping: 18,
+        mass: 0.9,
+        delay: (index % 3) * 0.07,
       }}
       className="group"
     >
