@@ -9,6 +9,8 @@ import Hero from "@/components/Hero";
 import EraNav from "@/components/EraNav";
 import SearchBar from "@/components/SearchBar";
 import EraSection from "@/components/EraSection";
+import EraChapter from "@/components/EraChapter";
+import DeepTimeScale from "@/components/DeepTimeScale";
 import BackToTop from "@/components/BackToTop";
 import ThemeToggle from "@/components/ThemeToggle";
 
@@ -57,10 +59,17 @@ export default function Home() {
       {/* Search */}
       <SearchBar eras={eras} onSearch={setSearchQuery} />
 
-      {/* ─── ZIGZAG TIMELINE ─── */}
+      {/* ─── CINEMATIC CHAPTERS + ZIGZAG TIMELINE ─── */}
+      {/* Chapter intros are suppressed while searching so results stay dense */}
       {eras.map((era) => (
-        <EraSection key={era.id} era={era} searchQuery={searchQuery} />
+        <div key={era.id}>
+          {!searchQuery && <EraChapter era={era} />}
+          <EraSection era={era} searchQuery={searchQuery} />
+        </div>
       ))}
+
+      {/* Fixed bottom deep-time scale */}
+      <DeepTimeScale eras={eras} />
 
       {/* Footer */}
       <footer className="max-w-content mx-auto px-6 md:px-10 py-section-sm border-t border-parchment/8">

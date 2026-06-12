@@ -31,8 +31,9 @@ const KEYWORD_CATEGORIES: [RegExp, AnimationType][] = [
   [/migrat|dispersal|crossing|nomad|journey|settle(?:d|ment|rs)/i, "migration"],
 ];
 
-// Fallback when no keyword hits: each era's signature archetype
-const ERA_DEFAULT: Record<number, AnimationType> = {
+// Fallback when no keyword hits: each era's signature archetype.
+// Also used by EraChapter as the chapter-intro backdrop scene.
+export const ERA_DEFAULT: Record<number, AnimationType> = {
   1: "stone-tools",
   2: "fire",
   3: "migration",

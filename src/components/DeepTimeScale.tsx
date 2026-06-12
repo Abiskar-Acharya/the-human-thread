@@ -8,7 +8,9 @@ interface DeepTimeScaleProps {
   eras: Era[];
 }
 
-// Maps era IDs to approximate years before present
+// Era start points in years before present. The bar is LINEAR on purpose:
+// era 1 alone spans ~96% of it, and everything from the first cities to today
+// lives in a sliver at the right edge — that disproportion is the point.
 const eraYearsBP: Record<number, number> = {
   1: 7000000,
   2: 300000,
@@ -25,6 +27,14 @@ const eraYearsBP: Record<number, number> = {
   13: 5,
 };
 
+const TOTAL_YEARS = 7000000;
+
+function formatYearsBP(years: number): string {
+  if (years >= 1000000) return `${(years / 1000000).toFixed(1).replace(/\.0$/, "")}M years ago`;
+  if (years >= 1000) return `${Math.round(years / 1000)},000 years ago`;
+  return `${years} years ago`;
+}
+
 export default function DeepTimeScale({ eras }: DeepTimeScaleProps) {
   const [activeEra, setActiveEra] = useState(1);
   const [isVisible, setIsVisible] = useState(false);
@@ -39,7 +49,7 @@ export default function DeepTimeScale({ eras }: DeepTimeScaleProps) {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             const id = Number(entry.target.id.replace("era-", ""));
-            setActiveEra(id);
+            if (!isNaN(id)) setActiveEra(id);
           }
         });
       },
@@ -60,61 +70,80 @@ export default function DeepTimeScale({ eras }: DeepTimeScaleProps) {
     };
   }, [eras]);
 
-  // Use log scale since 99%+ of the timeline is prehistory
-  const totalLog = Math.log10(7000000);
-  const currentLog = Math.log10(eraYearsBP[activeEra] || 1);
-  const position = 1 - currentLog / totalLog;
-
   const currentEra = eras.find((e) => e.id === activeEra);
+  const accent = currentEra?.accent ?? "#d4a574";
+  const yearsBP = eraYearsBP[activeEra] ?? TOTAL_YEARS;
+  const position = 1 - yearsBP / TOTAL_YEARS; // linear: era 2 already sits at 95.7%
+
+  // Recorded history (era 5 → today) as a fraction of the bar: ~0.07%
+  const recordedStart = 1 - (eraYearsBP[5] ?? 5000) / TOTAL_YEARS;
 
   return (
     <motion.div
-      initial={{ opacity: 0 }}
-      animate={{ opacity: isVisible ? 1 : 0 }}
+      initial={{ opacity: 0, y: 16 }}
+      animate={{ opacity: isVisible ? 1 : 0, y: isVisible ? 0 : 16 }}
       transition={{ duration: 0.4 }}
-      className="fixed right-4 md:right-8 top-1/2 -translate-y-1/2 z-40 hidden md:flex flex-col items-center gap-2"
+      className="fixed bottom-0 inset-x-0 z-30 pointer-events-none"
+      aria-hidden={!isVisible}
     >
-      {/* Time label */}
-      <div className="font-mono text-[9px] tracking-wider text-parchment-dim/40 -rotate-90 origin-center whitespace-nowrap mb-4">
-        DEEP TIME
-      </div>
+      <div className="bg-void/85 backdrop-blur-sm border-t border-parchment/8 px-4 md:px-8 pt-2 pb-2.5">
+        <div className="max-w-content mx-auto">
+          {/* Labels row */}
+          <div className="flex items-baseline justify-between mb-1.5">
+            <span className="font-mono text-[9px] tracking-[0.25em] uppercase text-parchment-dim/50">
+              Deep Time &middot; 7,000,000 years
+            </span>
+            <span className="font-mono text-[10px]" style={{ color: accent }}>
+              <span className="hidden md:inline">
+                Era {currentEra?.number} &middot; {currentEra?.name} &middot;{" "}
+              </span>
+              {formatYearsBP(yearsBP)}
+            </span>
+          </div>
 
-      {/* Scale bar */}
-      <div className="relative w-[3px] h-48 bg-ink-light rounded-full overflow-hidden">
-        {/* Progress fill */}
-        <motion.div
-          className="absolute bottom-0 left-0 right-0 rounded-full"
-          animate={{ height: `${position * 100}%` }}
-          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          style={{
-            backgroundColor: currentEra?.accent ?? "#d4a574",
-          }}
-        />
+          {/* The linear bar */}
+          <div className="relative h-[6px] rounded-full bg-ink-light overflow-visible">
+            {/* Elapsed fill up to the current era */}
+            <motion.div
+              className="absolute left-0 top-0 bottom-0 rounded-full"
+              animate={{ width: `${Math.max(position * 100, 0.5)}%` }}
+              transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+              style={{ backgroundColor: `${accent}50` }}
+            />
 
-        {/* Marker dot */}
-        <motion.div
-          className="absolute left-1/2 -translate-x-1/2 w-2 h-2 rounded-full border"
-          animate={{ bottom: `${position * 100}%` }}
-          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          style={{
-            backgroundColor: currentEra?.accent ?? "#d4a574",
-            borderColor: currentEra?.accent ?? "#d4a574",
-            boxShadow: `0 0 8px ${currentEra?.accent ?? "#d4a574"}40`,
-            "--glow-color": `${currentEra?.accent ?? "#d4a574"}50`,
-            animation: "glowPulse 2s ease-in-out infinite",
-          } as React.CSSProperties}
-        />
-      </div>
+            {/* Recorded history sliver — all of it */}
+            <div
+              className="absolute top-0 bottom-0 rounded-r-full"
+              style={{
+                left: `${recordedStart * 100}%`,
+                right: 0,
+                backgroundColor: accent,
+                opacity: 0.9,
+              }}
+            />
 
-      {/* Labels */}
-      <div className="font-mono text-[8px] text-parchment-dim/30 text-center">
-        <div>7M YA</div>
-      </div>
-      <div
-        className="font-mono text-[9px] text-center"
-        style={{ color: `${currentEra?.accent ?? "#d4a574"}80` }}
-      >
-        {currentEra?.number}
+            {/* Position marker */}
+            <motion.div
+              className="absolute top-1/2 w-3 h-3 rounded-full border-2 -translate-y-1/2 -translate-x-1/2"
+              animate={{ left: `${position * 100}%` }}
+              transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+              style={{
+                backgroundColor: accent,
+                borderColor: "var(--color-void)",
+                boxShadow: `0 0 10px ${accent}80`,
+              }}
+            />
+          </div>
+
+          {/* Scale annotations */}
+          <div className="flex items-baseline justify-between mt-1">
+            <span className="font-mono text-[8px] text-parchment-dim/35">7M YA</span>
+            <span className="hidden md:block font-mono text-[8px] text-parchment-dim/45">
+              ← 99.9% of our story is prehistory &middot; everything since the first cities fits in the sliver →
+            </span>
+            <span className="font-mono text-[8px] text-parchment-dim/35">TODAY</span>
+          </div>
+        </div>
       </div>
     </motion.div>
   );

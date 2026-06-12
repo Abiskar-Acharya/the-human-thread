@@ -26,7 +26,7 @@ export default function BackToTop() {
       }}
       transition={{ duration: 0.3 }}
       onClick={scrollToTop}
-      className="fixed bottom-6 right-6 z-40 w-10 h-10 flex items-center justify-center rounded-full border border-parchment/10 bg-ink/80 backdrop-blur-sm text-parchment-dim hover:text-parchment hover:border-parchment/20 transition-colors duration-300"
+      className="fixed bottom-16 right-6 z-40 w-10 h-10 flex items-center justify-center rounded-full border border-parchment/10 bg-ink/80 backdrop-blur-sm text-parchment-dim hover:text-parchment hover:border-parchment/20 transition-colors duration-300"
       aria-label="Back to top"
     >
       <motion.svg
