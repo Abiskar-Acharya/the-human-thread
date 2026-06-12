@@ -19,7 +19,16 @@ export type AnimationType =
   | "flight"
   | "atom"
   | "circuit"
-  | "rocket";
+  | "rocket"
+  | "stone-tools"
+  | "migration"
+  | "agriculture"
+  | "architecture"
+  | "trade"
+  | "war"
+  | "industry"
+  | "network"
+  | "ai";
 
 export interface Model3D {
   path: string;

@@ -20,6 +20,15 @@ const FlightAnimation = dynamic(() => import("./FlightAnimation"));
 const AtomAnimation = dynamic(() => import("./AtomAnimation"));
 const CircuitAnimation = dynamic(() => import("./CircuitAnimation"));
 const RocketAnimation = dynamic(() => import("./RocketAnimation"));
+const StoneToolsAnimation = dynamic(() => import("./StoneToolsAnimation"));
+const MigrationAnimation = dynamic(() => import("./MigrationAnimation"));
+const AgricultureAnimation = dynamic(() => import("./AgricultureAnimation"));
+const ArchitectureAnimation = dynamic(() => import("./ArchitectureAnimation"));
+const TradeAnimation = dynamic(() => import("./TradeAnimation"));
+const WarAnimation = dynamic(() => import("./WarAnimation"));
+const IndustryAnimation = dynamic(() => import("./IndustryAnimation"));
+const NetworkAnimation = dynamic(() => import("./NetworkAnimation"));
+const AIAnimation = dynamic(() => import("./AIAnimation"));
 
 const animationMap: Record<string, React.ComponentType<AnimationProps>> = {
   fire: FireAnimation,
@@ -34,6 +43,15 @@ const animationMap: Record<string, React.ComponentType<AnimationProps>> = {
   atom: AtomAnimation,
   circuit: CircuitAnimation,
   rocket: RocketAnimation,
+  "stone-tools": StoneToolsAnimation,
+  migration: MigrationAnimation,
+  agriculture: AgricultureAnimation,
+  architecture: ArchitectureAnimation,
+  trade: TradeAnimation,
+  war: WarAnimation,
+  industry: IndustryAnimation,
+  network: NetworkAnimation,
+  ai: AIAnimation,
 };
 
 interface ContextualAnimationProps {

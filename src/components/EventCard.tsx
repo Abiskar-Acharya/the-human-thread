@@ -1,11 +1,12 @@
 "use client";
 
-import { type ReactNode } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { useRef, type ReactNode } from "react";
+import { motion, AnimatePresence, useInView } from "framer-motion";
 import Image from "next/image";
 import dynamic from "next/dynamic";
 import type { Era, HistoricalEvent } from "@/data/eras";
 import { scrollToElement } from "@/lib/smooth-scroll";
+import { deriveMotionCategory } from "@/lib/motion-category";
 
 const ContextualAnimation = dynamic(
   () => import("./animations/ContextualAnimation"),
@@ -102,21 +103,17 @@ function highlightText(text: string, query?: string): ReactNode {
 }
 
 /* ------------------------------------------------------------------ */
-/*  Generate a deterministic seed for fallback images                 */
-/* ------------------------------------------------------------------ */
-function getEventImageSeed(eraId: number, title: string): number {
-  let hash = eraId * 1000;
-  for (let i = 0; i < title.length; i++) {
-    hash = ((hash << 5) - hash + title.charCodeAt(i)) | 0;
-  }
-  return Math.abs(hash);
-}
-
-/* ------------------------------------------------------------------ */
-/*  Card hero visual — animation, image, or picsum fallback           */
+/*  Card hero visual — curated image, or the event's motion archetype */
 /* ------------------------------------------------------------------ */
 function CardHero({ event, era, accent }: { event: HistoricalEvent; era: Era; accent: string }) {
-  // If event has an explicit image
+  // Viewport gate: mount the animation lazily and only play while near the
+  // viewport, so 500+ cards never run 500 animation loops at once.
+  const ref = useRef<HTMLDivElement>(null);
+  const inView = useInView(ref, { margin: "300px 0px" });
+  const hasMounted = useRef(false);
+  if (inView) hasMounted.current = true;
+
+  // Curated real image (marquee events)
   if (event.image) {
     return (
       <div className="relative h-44 overflow-hidden">
@@ -139,39 +136,17 @@ function CardHero({ event, era, accent }: { event: HistoricalEvent; era: Era; ac
     );
   }
 
-  // If event has a contextual animation
-  if (event.animation) {
-    return (
-      <div className="relative h-44 overflow-hidden" style={{ backgroundColor: `${accent}10` }}>
-        <ContextualAnimation
-          type={event.animation}
-          accent={accent}
-          isPlaying={true}
-        />
-      </div>
-    );
-  }
-
-  // Fallback: deterministic picsum image
-  const seed = getEventImageSeed(era.id, event.title);
+  // Default: derived motion archetype (explicit event.animation wins inside)
+  const category = deriveMotionCategory(era.id, event);
   return (
-    <div className="relative h-44 overflow-hidden">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={`https://picsum.photos/seed/${seed}/800/400`}
-        alt={event.title}
-        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-        loading="lazy"
-      />
-      {/* Tinted overlay with era accent */}
-      <div
-        className="absolute inset-0"
-        style={{
-          background: `linear-gradient(135deg, ${accent}40 0%, ${accent}15 40%, transparent 70%)`,
-          mixBlendMode: "multiply",
-        }}
-      />
-      <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+    <div
+      ref={ref}
+      className="relative h-44 overflow-hidden"
+      style={{ backgroundColor: `${accent}10` }}
+    >
+      {hasMounted.current && (
+        <ContextualAnimation type={category} accent={accent} isPlaying={inView} />
+      )}
     </div>
   );
 }
@@ -227,7 +202,7 @@ export default function EventCard({
         tabIndex={0}
         aria-expanded={isExpanded}
       >
-        {/* Card hero — image/animation/picsum */}
+        {/* Card hero — curated image or motion archetype */}
         <div className="relative">
           <CardHero event={event} era={era} accent={accent} />
 
