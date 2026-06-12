@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import dynamic from "next/dynamic";
 import type { Era, HistoricalEvent } from "@/data/eras";
+import { scrollToElement } from "@/lib/smooth-scroll";
 
 const ContextualAnimation = dynamic(
   () => import("./animations/ContextualAnimation"),
@@ -357,7 +358,7 @@ export default function EventCard({
                             e.stopPropagation();
                             const section = document.getElementById(`era-${conn.targetEraId}`);
                             if (section) {
-                              section.scrollIntoView({ behavior: "smooth", block: "start" });
+                              scrollToElement(section);
                             }
                           }}
                           className="flex items-center gap-2 text-xs text-parchment-dim/60 hover:text-parchment transition-colors duration-200 group/conn"

@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import type { Era } from "@/data/eras";
+import { scrollToElement } from "@/lib/smooth-scroll";
 
 interface EraNavProps {
   eras: Era[];
@@ -60,7 +61,7 @@ export default function EraNav({ eras }: EraNavProps) {
   const scrollToEra = (eraId: number) => {
     const section = document.getElementById(`era-${eraId}`);
     if (section) {
-      section.scrollIntoView({ behavior: "smooth", block: "start" });
+      scrollToElement(section);
     }
   };
 

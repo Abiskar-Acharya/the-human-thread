@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
+import { scrollToTop } from "@/lib/smooth-scroll";
 
 export default function BackToTop() {
   const [isVisible, setIsVisible] = useState(false);
@@ -14,10 +15,6 @@ export default function BackToTop() {
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
 
   return (
     <motion.button
