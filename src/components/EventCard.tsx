@@ -145,7 +145,14 @@ function CardHero({ event, era, accent }: { event: HistoricalEvent; era: Era; ac
       style={{ backgroundColor: `${accent}10` }}
     >
       {hasMounted.current && (
-        <ContextualAnimation type={category} accent={accent} isPlaying={inView} />
+        <motion.div
+          className="absolute inset-0"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+        >
+          <ContextualAnimation type={category} accent={accent} isPlaying={inView} />
+        </motion.div>
       )}
     </div>
   );

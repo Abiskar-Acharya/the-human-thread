@@ -22,9 +22,9 @@ interface EraChapterProps {
   era: Era;
 }
 
-// Full-viewport pinned chapter intro between eras. The section is 200vh tall
-// with a sticky 100vh scene inside, so the user scrubs the typography with
-// ~one screen of scroll before the era's timeline begins.
+// Pinned chapter intro between eras. The section is 135vh tall with a sticky
+// 100vh scene inside — a short scrub, not a long pause, before the era's
+// timeline begins.
 export default function EraChapter({ era }: EraChapterProps) {
   const sectionRef = useRef<HTMLElement>(null);
   const reducedMotion = useReducedMotion();
@@ -78,7 +78,7 @@ export default function EraChapter({ era }: EraChapterProps) {
     <section
       ref={sectionRef}
       aria-label={`Era ${era.number}: ${era.name}`}
-      className="relative h-[200vh]"
+      className="relative h-[135vh]"
     >
       <div className="sticky top-0 h-screen overflow-hidden flex items-center justify-center">
         {/* Accent wash */}
@@ -105,7 +105,7 @@ export default function EraChapter({ era }: EraChapterProps) {
         <motion.span
           className="absolute font-heading font-bold select-none pointer-events-none leading-none"
           style={{
-            fontSize: "clamp(12rem, 38vw, 34rem)",
+            fontSize: "clamp(8rem, 24vw, 20rem)",
             color: era.accent,
             scale: numberScale,
             opacity: numberOpacity,
@@ -130,7 +130,7 @@ export default function EraChapter({ era }: EraChapterProps) {
           </motion.span>
 
           <motion.h2
-            className="font-heading italic text-5xl md:text-7xl lg:text-8xl mb-6"
+            className="font-heading italic text-4xl md:text-6xl lg:text-7xl mb-5"
             style={{ color: era.accent, opacity: titleOpacity, y: titleY }}
           >
             {era.name}
@@ -165,7 +165,7 @@ function ChapterContent({ era }: { era: Era; static?: boolean }) {
       />
       <span
         className="absolute font-heading font-bold select-none pointer-events-none leading-none opacity-[0.14]"
-        style={{ fontSize: "clamp(12rem, 38vw, 34rem)", color: era.accent }}
+        style={{ fontSize: "clamp(8rem, 24vw, 20rem)", color: era.accent }}
         aria-hidden="true"
       >
         {era.number}
@@ -178,7 +178,7 @@ function ChapterContent({ era }: { era: Era; static?: boolean }) {
           {era.period}
         </span>
         <h2
-          className="font-heading italic text-5xl md:text-7xl lg:text-8xl mb-6"
+          className="font-heading italic text-4xl md:text-6xl lg:text-7xl mb-5"
           style={{ color: era.accent }}
         >
           {era.name}
