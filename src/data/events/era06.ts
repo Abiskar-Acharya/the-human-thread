@@ -92,6 +92,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "c. 600 BCE",
     "title": "Thales and the Birth of Greek Philosophy",
+    "animation": "architecture",
     "brief": "A thinker in Miletus asked what the world was made of and answered without invoking the gods.",
     "detail": "In the Ionian city of Miletus on the coast of Asia Minor, Thales did something no one had quite done before: he asked what the world was fundamentally made of and gave an answer grounded in nature rather than myth. His answer — water — was wrong, but the method was the point. Later Greeks honored him as the first philosopher and counted him among the Seven Sages, crediting him with predicting a solar eclipse and measuring the height of Egyptian pyramids by their shadows. His successors Anaximander and Anaximenes pushed the same question further, looking for the single underlying stuff of the cosmos, launching a tradition of inquiry that weighed arguments rather than inherited stories. From this small trading city on the Aegean coast came the chain of thought that eventually reached Socrates, Plato, Aristotle, and the whole project of rational inquiry in the West.",
     "facts": [
@@ -143,6 +144,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "c. 528 BCE",
     "title": "Buddha's Enlightenment: A Prince Who Chose Suffering",
+    "animation": "enlightenment",
     "brief": "Siddhartha Gautama sat beneath a tree in northeastern India and refused to move until he understood the root cause of human suffering.",
     "detail": "The story begins with a sheltered prince. Siddhartha Gautama grew up in a palace where his father, king of the Shakya clan in what is now Nepal, reportedly kept him from any sight of old age, sickness, or death. When Siddhartha finally encountered those things, the shock drove him to abandon his wife, his newborn son, and his kingdom, and to wander as a homeless ascetic looking for the cause of suffering. After six years of extreme fasting and austerity that nearly killed him, he sat beneath a Bodhi tree in Bodh Gaya and decided not to get up until he had his answer. What he concluded that night — that suffering arises from craving and attachment, and that liberation is possible through practice and understanding — became the basis of Buddhism. Within a few centuries his teachings had spread from Sri Lanka to China and Japan, reshaping the philosophical and spiritual landscape of nearly half the world.",
     "facts": [
@@ -210,6 +212,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "c. 500 BCE",
     "title": "Panini and the Science of Sanskrit Grammar",
+    "animation": "cuneiform",
     "brief": "An Indian grammarian described the Sanskrit language in fewer than 4,000 rules, using a formal method that linguists two millennia later would recognize as their own.",
     "detail": "The grammarian Panini produced the Ashtadhyayi, a description of Sanskrit so systematic that linguists regard it as one of antiquity's greatest intellectual feats. Working in fewer than 4,000 concise rules called sutras, he generated the entire grammar of the language through an algebraic system of roots, suffixes, and ordered transformations. He invented a metalanguage to define the object language, used notational conventions that look like modern computer programming, and did it all roughly two and a half millennia before comparable formalism appeared in the West. The work was transmitted orally with extraordinary care before anyone wrote it down, and it standardized Sanskrit in ways that shaped every subsequent Indian intellectual tradition. When twentieth-century linguists and computational theorists developed their own formal frameworks, several found Panini waiting for them, having already mapped the territory.",
     "facts": [
@@ -261,6 +264,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "c. 480 BCE",
     "title": "Mahavira and the Founding of Jainism",
+    "animation": "enlightenment",
     "brief": "An Indian teacher near the time of the Buddha preached that every living thing has a soul, and that nonviolence was therefore the supreme ethical obligation.",
     "detail": "A near-contemporary of the Buddha in the Ganges plain, Mahavira was the twenty-fourth and final Tirthankara of the Jain tradition. He renounced his royal life and pursued liberation through extreme self-discipline, teaching that every living being, down to insects and even microorganisms, possesses a soul, and that ahimsa, total nonviolence, was therefore the supreme moral duty. His followers swept the ground before them to avoid stepping on creatures and filtered their drinking water to spare tiny lives. Jainism's rigorous vegetarianism and its rejection of harm in thought, word, and deed influenced Indian ethics well beyond its own community. The Jain philosophical concept of many-sided truth, the idea that reality looks different from different perspectives and no single view captures it completely, has attracted the interest of modern logicians. Mahavira's principle of ahimsa later shaped Gandhi's thinking directly.",
     "facts": [
@@ -429,6 +433,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "c. 260 BCE",
     "title": "Ashoka's Transformation: The Emperor Who Chose Peace",
+    "animation": "cuneiform",
     "brief": "After the Kalinga war killed around 100,000 people, Emperor Ashoka publicly declared his remorse and spent the rest of his reign building rather than conquering.",
     "detail": "Emperor Ashoka of the Maurya dynasty ruled the largest empire in Indian history, from Afghanistan to Bangladesh. His conquest of Kalinga, modern Odisha, around 261 BCE was a military success and a personal catastrophe. He later recorded in a rock edict that the deaths of 100,000 soldiers and the displacement of 150,000 more weighed on him so heavily that he converted to Buddhism and renounced further territorial wars. In place of conquest he built hospitals for humans and animals, planted shade trees along roads, dug wells, and sent Buddhist missionaries as far as Sri Lanka and the courts of Greek kings. His edicts, carved across the subcontinent in multiple languages and scripts, were rediscovered and deciphered in the nineteenth century. What they reveal is a ruler who wrote about the moral obligations of power in plain language, without the self-congratulatory boasting that fills most ancient royal inscriptions. Among ancient monarchs, that is unusual.",
     "facts": [
@@ -453,6 +458,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "c. 250 BCE",
     "title": "Archimedes and the Mathematics of the Physical World",
+    "animation": "architecture",
     "brief": "In Syracuse, a mathematician worked out the principles of levers and buoyancy, approximated pi, anticipated integral calculus, and then designed war machines to hold off a Roman siege.",
     "detail": "In the Greek city of Syracuse in Sicily, Archimedes pushed mathematics and physics further than anyone had gone before. He worked out the principles of levers and buoyancy, with the buoyancy story famously involving a bath and a shout of Eureka when he realized how to measure the volume of an irregular object. He approximated pi with high accuracy, summed infinite series, and developed methods for calculating areas and volumes that anticipate integral calculus by nearly two thousand years. When Rome besieged Syracuse, Archimedes designed the machinery that held the Roman legions off for months: cranes that lifted enemy ships and dropped them, catapults of varied range, and possibly mirror systems to focus sunlight on sails. A Roman soldier killed him as he was working on a geometric problem in the sand, reportedly refusing to be disturbed even by the army that had just taken his city. Later generations regarded him as the greatest mathematician of antiquity, and they were probably right.",
     "facts": [
@@ -477,6 +483,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "c. 240 BCE",
     "title": "Eratosthenes Measures the Earth",
+    "animation": "telescope",
     "brief": "The chief librarian of Alexandria used shadow angles and basic geometry to calculate the circumference of the Earth, coming within a few percentage points of the correct answer.",
     "detail": "Eratosthenes, chief librarian of the Library of Alexandria, worked out the size of the Earth with a stick, a shadow, and a report from a traveler. He had learned that on the summer solstice at noon, the sun shone straight down a well in Syene with no shadow, meaning it was directly overhead. At the same hour in Alexandria, a vertical rod cast a measurable shadow. He measured the angle that shadow made, which gave him the arc of the Earth between the two cities. Knowing the distance between them, he calculated the full circumference through simple geometry. How close he was to the correct value depends on which ancient unit of measurement he used, but his result was within a few percentage points either way. He also estimated the distances to the sun and moon, mapped the known world, and devised the algorithm for finding prime numbers that still bears his name.",
     "facts": [
@@ -504,6 +511,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "206 BCE",
     "title": "The Han Dynasty: China's Classical Golden Age",
+    "animation": "trade",
     "brief": "Four centuries of Han rule shaped Chinese civilization so thoroughly that ethnic Chinese still call themselves Han people.",
     "detail": "The Han Dynasty (206 BCE to 220 CE) did for China roughly what the Roman Empire did for Europe: it created a cultural template so dominant that its name stuck to the civilization itself. Han Chinese, Han characters, and the Han language all carry the dynasty's name. Under Emperor Wu, who ruled from 141 to 87 BCE, the dynasty reached its greatest extent, pushing into Central Asia, Korea, and Vietnam and establishing the imperial examination system that would select officials for the next two thousand years. Han technicians developed paper around 105 CE, the seismograph, and the magnetic compass. The historian Sima Qian wrote the Shiji, Records of the Grand Historian, a work of such range and literary care that it set the form for Chinese historical writing ever after. Trade via the Silk Road brought Roman glassware into Han tombs and Chinese silk into Roman markets. When the dynasty collapsed in 220 CE after four centuries, nearly four hundred years of political fragmentation followed, but the idea of unified imperial China persisted as the standard that every later dynasty tried to restore.",
     "facts": [
@@ -516,6 +524,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "c. 200 BCE – 200 CE",
     "title": "The Silk Road: Trade Routes Across the Known World",
+    "animation": "trade",
     "brief": "The Silk Road was never a single road, and silk was rarely its most important cargo. What it really moved was ideas, religions, technologies, and diseases.",
     "detail": "The Silk Road was a network of overland and maritime routes, not a single highway, and the term was coined by a nineteenth-century German geographer, not an ancient trader. What it carried was vastly more consequential than the luxury goods that give it its name. Buddhism traveled from India to China along these corridors. Papermaking eventually moved west through the Islamic world to Europe. Gunpowder, the compass, and plague all made the same journey in different directions. Merchants, monks, diplomats, and refugees used the routes, and the oasis cities along them, Samarkand, Kashgar, Dunhuang, became genuinely multicultural places where Chinese, Indian, Persian, Greek, and Turkic traditions mixed in ways that produced hybrid artistic and intellectual traditions. A Roman glass bowl found in a Chinese tomb, Chinese silk recovered from an Egyptian mummy: the physical evidence of this exchange turns up continually. No empire could organize the full length of these routes. They worked because enough people along them found the trade worth doing.",
     "facts": [
@@ -555,6 +564,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "c. 150 BCE",
     "title": "The Antikythera Mechanism",
+    "animation": "gears",
     "brief": "Pulled from a shipwreck off Greece, a corroded lump of bronze turned out to be an ancient geared device for predicting celestial events, with no technological equal for over a thousand years.",
     "detail": "Recovered from an ancient shipwreck off the island of Antikythera, a corroded mass of bronze revealed, under decades of study, the most sophisticated machine surviving from antiquity. Built around the second century BCE, the Antikythera mechanism contained at least thirty interlocking bronze gears that modeled the movements of the sun, moon, and planets, predicted eclipses on an eighteen-year cycle, and tracked the four-year schedule of the Olympic Games. A hand crank drove the whole system. The level of gear-cutting precision it required did not reappear in Europe for more than a thousand years, when medieval clockmakers developed comparable technology. Before it was found, historians generally assumed that ancient Greek theoretical genius in astronomy had not been matched by equivalent practical engineering. The Antikythera mechanism settled that question.",
     "facts": [
@@ -729,6 +739,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "79 CE",
     "title": "The Destruction of Pompeii: A City Frozen in Time",
+    "animation": "eruption",
     "brief": "Vesuvius buried Pompeii under several meters of ash, killing thousands and accidentally preserving the most complete snapshot of daily life in any ancient city.",
     "detail": "In August 79 CE, Mount Vesuvius erupted and sent a column of gas and pumice 33 kilometers into the atmosphere. The cities of Pompeii and Herculaneum, prosperous towns on the Bay of Naples, were buried under up to six meters of volcanic debris within hours. An estimated 2,000 of Pompeii's 20,000 residents failed to leave in time and died. Pliny the Younger watched from across the bay and wrote two letters to Tacitus describing what he saw, the first scientifically detailed account of a volcanic eruption, which is why such events are still called Plinian today. The same ash that killed the city preserved it. When excavations began centuries later, bread was still in the ovens, political campaign slogans still covered the walls, and Giuseppe Fiorelli's method of pouring plaster into cavities left by decomposed bodies produced casts of people in their last postures. More than 11,000 pieces of graffiti have been found, ranging from electoral endorsements to love declarations to insults that would not look out of place on a modern wall.",
     "facts": [
@@ -810,6 +821,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "c. 180 CE",
     "title": "Marcus Aurelius and the Stoic Emperor",
+    "animation": "cuneiform",
     "brief": "A Roman emperor spent his campaigns writing private philosophical notes to himself that were later published and have been read ever since as one of the most direct guides to Stoic living.",
     "detail": "Marcus Aurelius ruled Rome at the height of its power but spent most of his reign on the cold Germanic frontiers, managing invasions, plague, and rebellion. By night in his campaign tent he wrote to himself, in Greek, a series of Stoic reflections, reminders to act with reason, accept what could not be changed, and treat every person as part of a single human community. He never intended publication. The notes that became the Meditations were private exercises in self-correction, their tone more demanding than consoling. They became one of the most read works of practical philosophy in history, taken up by everyone from soldiers to heads of state to people who simply found the Antonine plague or the Germanic frontier a useful metaphor for their own circumstances. His death in 180 CE is conventionally taken as the end of the Pax Romana, a convenient marker if not a precise one.",
     "facts": [
@@ -873,6 +885,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "c. 250 CE",
     "title": "Roman Citizenship: Who Gets to Be Roman?",
+    "animation": "cuneiform",
     "brief": "In 212 CE, Emperor Caracalla extended Roman citizenship to every free person in the empire — partly for tax revenue, and partly because \"Roman\" had already stopped meaning what it once did.",
     "detail": "The Constitutio Antoniniana of 212 CE, issued by Emperor Caracalla, made every free person in the Roman Empire a Roman citizen in a single stroke. Britons, Egyptians, Syrians, and Spaniards all became legally Roman at the same moment. Ancient sources attribute the motive to tax revenue: citizens paid inheritance taxes that non-citizens did not. The effects went further than the motive. Roman citizenship had long been Rome's tool of integration, extended gradually to auxiliary soldiers after 25 years of service, to conquered elites who cooperated, and to entire communities as a reward. By 212 CE, the ground was well prepared: emperors themselves had ceased to be Italian long before. Trajan and Hadrian were Spanish; Septimius Severus was Libyan. Caracalla's decree formalized an existing reality rather than creating a new one. Its lasting contribution was to the idea that citizenship should attach to legal status and shared culture rather than ethnicity or place of birth, a concept that ran through the French Revolution and American founding documents and still shapes debates about nationality today.",
     "facts": [
@@ -954,6 +967,7 @@ export const era06Events: HistoricalEvent[] = [
   {
     "date": "c. 375 CE",
     "title": "The Germanic Migrations: Rome's Slow-Motion Invasion",
+    "animation": "migration",
     "brief": "The peoples who dismantled the Western Roman Empire came largely as refugees pushed westward by the Huns, not as invaders — and many had spent years as Roman soldiers before they turned.",
     "detail": "The Germanic migrations that ended the Western Roman Empire were considerably more complicated than the image of barbarian hordes overrunning a civilized frontier. Many of the peoples involved, including Goths, Vandals, Burgundians, Franks, and Alemanni, crossed into the empire initially as refugees fleeing the Huns, a Central Asian nomadic force whose westward pressure created a cascade of displacement. The Visigoths who sacked Rome in 410 CE had been admitted as Roman allies decades earlier and driven to revolt when Roman officials enslaved members of their community and withheld the food supplies they had been promised. By the late fourth century, most legions were ethnically Germanic and commanded by Germanic officers. Germanic kings who took power after the Western Empire's formal end typically governed as Roman officers within Roman administrative frameworks, keeping Latin as the language of government and Christianity as the official religion. The last Western emperor, Romulus Augustulus, was deposed in 476 CE not by an invading army but by Odoacer, a Germanic general already serving within the Roman command structure.",
     "facts": [
