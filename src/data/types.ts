@@ -28,7 +28,10 @@ export type AnimationType =
   | "war"
   | "industry"
   | "network"
-  | "ai";
+  | "ai"
+  | "enlightenment"
+  | "gears"
+  | "eruption";
 
 export interface Model3D {
   path: string;

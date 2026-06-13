@@ -29,6 +29,9 @@ const WarAnimation = dynamic(() => import("./WarAnimation"));
 const IndustryAnimation = dynamic(() => import("./IndustryAnimation"));
 const NetworkAnimation = dynamic(() => import("./NetworkAnimation"));
 const AIAnimation = dynamic(() => import("./AIAnimation"));
+const EnlightenmentAnimation = dynamic(() => import("./EnlightenmentAnimation"));
+const GearsAnimation = dynamic(() => import("./GearsAnimation"));
+const EruptionAnimation = dynamic(() => import("./EruptionAnimation"));
 
 const animationMap: Record<string, React.ComponentType<AnimationProps>> = {
   fire: FireAnimation,
@@ -52,6 +55,9 @@ const animationMap: Record<string, React.ComponentType<AnimationProps>> = {
   industry: IndustryAnimation,
   network: NetworkAnimation,
   ai: AIAnimation,
+  enlightenment: EnlightenmentAnimation,
+  gears: GearsAnimation,
+  eruption: EruptionAnimation,
 };
 
 interface ContextualAnimationProps {
