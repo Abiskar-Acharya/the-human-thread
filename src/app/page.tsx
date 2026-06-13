@@ -7,7 +7,6 @@ import { eras } from "@/data/eras";
 import { useCurrentEra } from "@/hooks/useCurrentEra";
 import Hero from "@/components/Hero";
 import EraNav from "@/components/EraNav";
-import SearchBar from "@/components/SearchBar";
 import EraSection from "@/components/EraSection";
 import EraChapter from "@/components/EraChapter";
 import DeepTimeScale from "@/components/DeepTimeScale";
@@ -19,7 +18,6 @@ const TimelineCanvas = dynamic(() => import("@/components/three/TimelineCanvas")
 });
 
 export default function Home() {
-  const [searchQuery, setSearchQuery] = useState("");
   const currentEra = useCurrentEra(eras);
   const { scrollYProgress } = useScroll();
   const [scrollVal, setScrollVal] = useState(0);
@@ -56,15 +54,11 @@ export default function Home() {
       {/* Hero section */}
       <Hero />
 
-      {/* Search */}
-      <SearchBar eras={eras} onSearch={setSearchQuery} />
-
       {/* ─── CINEMATIC CHAPTERS + ZIGZAG TIMELINE ─── */}
-      {/* Chapter intros are suppressed while searching so results stay dense */}
       {eras.map((era) => (
         <div key={era.id}>
-          {!searchQuery && <EraChapter era={era} />}
-          <EraSection era={era} searchQuery={searchQuery} />
+          <EraChapter era={era} />
+          <EraSection era={era} />
         </div>
       ))}
 
