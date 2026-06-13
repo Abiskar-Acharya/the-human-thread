@@ -76,7 +76,7 @@ export default function Hero() {
         >
           {[
             { target: 13, suffix: "", label: "Eras" },
-            { target: 500, suffix: "+", label: "Events" },
+            { target: 1000, suffix: "+", label: "Events" },
             { target: 7000000, suffix: "", label: "Years" },
           ].map((stat) => (
             <div key={stat.label} className="flex flex-col items-center gap-2">

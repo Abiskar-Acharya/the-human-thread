@@ -1,0 +1,72 @@
+[
+  {
+    "fromEra": 1,
+    "fromTitle": "Taming the Red Flower",
+    "targetEraId": 2,
+    "targetEventIndex": 0,
+    "targetTitle": "We Are Older Than We Thought"
+  },
+  {
+    "fromEra": 1,
+    "fromTitle": "Taming the Red Flower",
+    "targetEraId": 4,
+    "targetEventIndex": 0,
+    "targetTitle": "The Trap That Fed the World"
+  },
+  {
+    "fromEra": 4,
+    "fromTitle": "The Trap That Fed the World",
+    "targetEraId": 5,
+    "targetEventIndex": 0,
+    "targetTitle": "Cuneiform: When Humanity Learned to Remember"
+  },
+  {
+    "fromEra": 5,
+    "fromTitle": "Cuneiform: When Humanity Learned to Remember",
+    "targetEraId": 8,
+    "targetEventIndex": 0,
+    "targetTitle": "Gutenberg's Press: The Machine That Broke the World Open"
+  },
+  {
+    "fromEra": 6,
+    "fromTitle": "Athenian Democracy: The Riskiest Experiment in History",
+    "targetEraId": 9,
+    "targetEventIndex": 0,
+    "targetTitle": "The Shot Heard Round the World"
+  },
+  {
+    "fromEra": 7,
+    "fromTitle": "The Black Death: The Pandemic That Remade Europe",
+    "targetEraId": 8,
+    "targetEventIndex": 3,
+    "targetTitle": "Leonardo da Vinci: The Mind That Couldn't Stop Inventing"
+  },
+  {
+    "fromEra": 8,
+    "fromTitle": "Gutenberg's Press: The Machine That Broke the World Open",
+    "targetEraId": 8,
+    "targetEventIndex": 4,
+    "targetTitle": "Luther's 95 Theses: The Blog Post That Split a Civilization"
+  },
+  {
+    "fromEra": 8,
+    "fromTitle": "Gutenberg's Press: The Machine That Broke the World Open",
+    "targetEraId": 9,
+    "targetEventIndex": 5,
+    "targetTitle": "Darwin Drops a Bomb on Creation"
+  },
+  {
+    "fromEra": 10,
+    "fromTitle": "The War to End All Wars (It Didn't)",
+    "targetEraId": 10,
+    "targetEventIndex": 6,
+    "targetTitle": "The World Catches Fire"
+  },
+  {
+    "fromEra": 12,
+    "fromTitle": "The Web Goes Live and Nothing Will Ever Be the Same",
+    "targetEraId": 13,
+    "targetEventIndex": 2,
+    "targetTitle": "ChatGPT: The Machine That Learned to Talk Back"
+  }
+]

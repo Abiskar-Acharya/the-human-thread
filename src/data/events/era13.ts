@@ -1,11 +1,58 @@
 // ============================================================================
-// Era 13: Present Day — 39 events
-// Consolidated from the legacy base + new-events data files. Content is
-// canonical here; edit/add events in this file only.
+// Era 13: Present Day — 75 events
+// Content is canonical here; edit/add events in this file only.
 // ============================================================================
 import type { HistoricalEvent } from "../types";
 
 export const era13Events: HistoricalEvent[] = [
+  {
+    "date": "2020 CE",
+    "title": "CRISPR Wins the Nobel and Gene Therapy Comes of Age",
+    "brief": "The Nobel committee honors the most consequential biological tool since PCR -- and the first patients begin to be cured.",
+    "detail": "On October 7, 2020, the Nobel Prize in Chemistry was awarded to Emmanuelle Charpentier and Jennifer Doudna for developing CRISPR-Cas9 gene editing -- just eight years after their landmark paper, an unusually fast recognition. But the real story was happening in clinics. In 2020, Victoria Gray, a Mississippi woman with sickle cell disease, became the first person in the United States to be treated with CRISPR-edited cells. Her debilitating pain crises, which had plagued her since childhood, vanished. By 2023, the FDA approved Casgevy, the first CRISPR-based therapy, for sickle cell disease and beta-thalassemia. The technology was also being tested against cancer, hereditary blindness, and high cholesterol. Gene therapy had been promised for decades and had been marred by setbacks, including a patient death in 1999 that froze the field for years. CRISPR finally delivered on the promise, turning science fiction into standard medical practice.",
+    "facts": [
+      "Victoria Gray's fetal hemoglobin levels rose from less than 10% to nearly 50% after CRISPR treatment, effectively curing her sickle cell disease",
+      "Doudna and Charpentier's Nobel was the first science Nobel awarded to two women without a male co-laureate",
+      "The CRISPR-based therapy Casgevy costs approximately $2.2 million per patient, sparking fierce debates about healthcare equity"
+    ],
+    "source": "Frangoul, H., Altshuler, D., Cappellini, M. D., et al. (2021). CRISPR-Cas9 gene editing for sickle cell disease and beta-thalassemia. New England Journal of Medicine, 384(3), 252-260."
+  },
+  {
+    "date": "2020 CE",
+    "title": "The World Locks Down: WHO Declares a Global Pandemic",
+    "brief": "On March 11, 2020, the World Health Organization declared COVID-19 a pandemic, and billions of people retreated indoors.",
+    "detail": "For the first time in modern history, much of humanity stopped moving at once. After a novel coronavirus spread from Wuhan across every continent, the WHO's director-general Tedros Adhanom Ghebreyesus used the word 'pandemic' on March 11, 2020. Within weeks, India ordered 1.3 billion people to stay home, Italy sealed its borders, and the streets of Paris, New York, and Lagos fell silent. Schools shuttered for over a billion students. Air travel collapsed; satellite images showed pollution clearing over emptied cities. The shared experience of confinement, fear, and improvisation became a defining memory for a generation, binding strangers across oceans into the same anxious waiting. It was a rare moment when the entire species faced a single invisible adversary together.",
+    "facts": [
+      "Over 1.5 billion students were affected by school closures worldwide.",
+      "Global CO2 emissions fell roughly 5 percent in 2020, the largest annual drop ever recorded.",
+      "The term 'social distancing' entered everyday language almost overnight."
+    ],
+    "source": "World Health Organization (2020). WHO Director-General's Opening Remarks at the Media Briefing on COVID-19, 11 March 2020."
+  },
+  {
+    "date": "2020 CE",
+    "title": "George Floyd and a Global Reckoning With Racism",
+    "brief": "The killing of George Floyd in Minneapolis ignited the largest protest movement in American history and demonstrations on six continents.",
+    "detail": "On May 25, 2020, a Minneapolis police officer knelt on George Floyd's neck for over nine minutes as bystanders filmed and Floyd repeated that he could not breathe. The video spread across the world within hours. What followed were weeks of protests under the banner of Black Lives Matter, not only in hundreds of American cities but in London, Berlin, Sydney, Nairobi, and Tokyo. Statues of slave traders and colonialists were toppled or removed. Corporations, universities, and governments scrambled to respond. Polling suggested that as many as 15 to 26 million Americans participated, making it possibly the largest movement in the nation's history. The moment forced a global conversation about policing, history, and racial injustice that reverberated long after the streets emptied.",
+    "facts": [
+      "Protests occurred in over 60 countries across every inhabited continent.",
+      "Officer Derek Chauvin was later convicted of murder in 2021.",
+      "The phrase 'I can't breathe' became a worldwide rallying cry."
+    ],
+    "source": "Buchanan, L., Bui, Q., & Patel, J. K. (2020). Black Lives Matter May Be the Largest Movement in U.S. History. The New York Times."
+  },
+  {
+    "date": "2020 CE",
+    "title": "The Beirut Port Explosion Devastates a Capital",
+    "brief": "A warehouse of ammonium nitrate detonated in Beirut's port, producing one of the largest non-nuclear explosions ever recorded.",
+    "detail": "On August 4, 2020, roughly 2,750 tonnes of ammonium nitrate that had sat improperly stored in a port warehouse for years caught fire and exploded. The blast carved a crater into the harbor, flattened entire neighborhoods, and was felt as far away as Cyprus. More than 200 people were killed, over 6,000 injured, and an estimated 300,000 left homeless in an instant. The explosion struck a Lebanon already crippled by economic collapse and political paralysis, and it came to symbolize decades of governmental negligence and corruption. Furious citizens poured into the streets, and the government resigned within days. The wound to Beirut, a city long called the Paris of the Middle East, deepened a national crisis from which the country has struggled to recover.",
+    "facts": [
+      "The explosion was among the largest accidental non-nuclear blasts in history.",
+      "Window glass shattered up to 10 kilometers from the port.",
+      "The ammonium nitrate had been stored unsafely since 2014."
+    ],
+    "source": "Human Rights Watch (2021). 'They Killed Us from the Inside': An Investigation into the August 4 Beirut Blast."
+  },
   {
     "date": "2020 – 2021 CE",
     "title": "Vaccines at the Speed of Light: mRNA Rewrites Medicine",
@@ -29,6 +76,114 @@ export const era13Events: HistoricalEvent[] = [
       "Webb discovered galaxies from just 300 million years after the Big Bang that were far more massive and mature than any theory predicted, creating a genuine crisis in cosmology"
     ],
     "source": "Rigby, J. R., Perrin, M. D., McElwain, M. W., et al. (2023). The science performance of JWST as characterized in commissioning. Publications of the Astronomical Society of the Pacific, 135(1043), 048001."
+  },
+  {
+    "date": "2021 CE",
+    "title": "Commercial Space Tourism: Billionaires Break the Atmosphere",
+    "brief": "Three separate billionaire-funded spaceflights in a single year make space tourism real — and ignite a debate about inequality among the stars.",
+    "detail": "In 2021, space tourism went from science fiction to reality three times over. On July 11, Richard Branson flew to the edge of space aboard Virgin Galactic's VSS Unity. Nine days later, Jeff Bezos followed on Blue Origin's New Shepard, bringing along 82-year-old aviation pioneer Wally Funk, who had been denied the chance to go to space in the 1960s because she was a woman. In September, SpaceX launched Inspiration4, the first all-civilian orbital mission, sending four private citizens on a three-day orbit of Earth. The flights demonstrated that space was no longer the exclusive domain of government astronauts. But they also crystallized public unease: while billionaires launched themselves into space, the planet below was battling a pandemic, a climate crisis, and deepening inequality. The juxtaposition was hard to ignore. Nevertheless, the flights proved that commercial space infrastructure could work, and companies began booking paying customers for future flights. The democratization of space — or at least its opening to wealthy tourists — had begun.",
+    "facts": [
+      "Wally Funk, who flew with Bezos at age 82, had passed NASA's astronaut tests in 1961 but was denied a spaceflight because NASA did not accept women — she waited 60 years for her flight",
+      "SpaceX's Inspiration4 raised over $200 million for St. Jude Children's Research Hospital and sent the first person with a prosthetic limb to space",
+      "A seat on Blue Origin's first crewed flight was auctioned for $28 million, though the winning bidder deferred their seat due to \"scheduling conflicts\""
+    ],
+    "source": "Davenport, C. (2018). The Space Barons: Elon Musk, Jeff Bezos, and the Quest to Colonize the Cosmos. PublicAffairs."
+  },
+  {
+    "date": "2021 CE",
+    "title": "The U.S. Capitol Riot: Democracy Under Siege",
+    "brief": "Supporters of Donald Trump stormed the United States Capitol on January 6, 2021, attempting to overturn a certified election.",
+    "detail": "On January 6, 2021, as Congress met to certify Joe Biden's electoral victory, a crowd encouraged by President Donald Trump's false claims of a stolen election marched on the Capitol and broke through police lines. Rioters smashed windows, ransacked offices, and forced lawmakers to flee or shelter in place as the world watched live. Five people died in connection with the events, and the certification was delayed for hours. The assault on the seat of American government shocked democracies everywhere and prompted a sprawling investigation, a second impeachment of Trump, and years of criminal prosecutions. For a nation that had long presented itself as a model of peaceful transitions of power, the images of a mob inside the Capitol marked a profound and sobering rupture.",
+    "facts": [
+      "It was the first breach of the U.S. Capitol since the War of 1812.",
+      "More than 1,000 people were later charged with crimes.",
+      "It led to the second impeachment of a U.S. president."
+    ],
+    "source": "U.S. House Select Committee (2022). Final Report of the Select Committee to Investigate the January 6th Attack on the United States Capitol."
+  },
+  {
+    "date": "2021 CE",
+    "title": "Perseverance Lands on Mars and Ingenuity Takes Flight",
+    "brief": "NASA's Perseverance rover touched down in Jezero Crater, and its tiny Ingenuity helicopter became the first aircraft to fly on another world.",
+    "detail": "On February 18, 2021, NASA's car-sized Perseverance rover descended through the thin Martian atmosphere and lowered itself onto the floor of Jezero Crater, an ancient river delta chosen because it may once have harbored life. The rover began drilling and caching rock samples for a future return to Earth. Then, on April 19, 2021, a four-pound helicopter named Ingenuity rose a few meters off the red soil and hovered, the first powered, controlled flight by an aircraft on another planet, a feat NASA likened to the Wright brothers' moment. Ingenuity, meant for five test flights, ultimately flew 72 times before its blades were damaged in early 2024. Together the pair expanded humanity's reach and began the long quest to learn whether Mars ever held life.",
+    "facts": [
+      "Ingenuity carried a small piece of fabric from the original Wright Flyer.",
+      "Perseverance recorded the first audio ever captured on another planet.",
+      "Jezero Crater was once filled by a lake roughly 3.5 billion years ago."
+    ],
+    "source": "Jet Propulsion Laboratory, NASA (2021). Mars 2020 Perseverance Mission Overview."
+  },
+  {
+    "date": "2021 CE",
+    "title": "AlphaFold Cracks the Protein Folding Problem",
+    "brief": "DeepMind's AlphaFold predicted the three-dimensional structures of nearly every known protein, solving a 50-year grand challenge in biology.",
+    "detail": "For half a century, biologists had wrestled with the protein folding problem: given a chain of amino acids, how does it twist into the precise three-dimensional shape that governs its function? In 2021, DeepMind's AlphaFold system, having dominated the CASP prediction competition, released open-access structural predictions for hundreds of millions of proteins, eventually covering nearly every catalogued protein known to science. What once took researchers years of painstaking experimental work could now be approximated in seconds. The breakthrough accelerated drug discovery, vaccine design, and the study of neglected diseases. It also marked a landmark moment for artificial intelligence applied to fundamental science, demonstrating that deep learning could illuminate the molecular machinery of life itself. The achievement later earned a share of the 2024 Nobel Prize in Chemistry.",
+    "facts": [
+      "AlphaFold's database grew to include over 200 million protein structures.",
+      "The work won the 2024 Nobel Prize in Chemistry for Hassabis and Jumper.",
+      "Predictions are freely available to researchers worldwide."
+    ],
+    "source": "Jumper, J., et al. (2021). Highly Accurate Protein Structure Prediction with AlphaFold. Nature."
+  },
+  {
+    "date": "2021 CE",
+    "title": "Suez Canal Blocked: One Ship Halts Global Trade",
+    "brief": "The colossal container ship Ever Given wedged across the Suez Canal, paralyzing one of the world's busiest trade arteries for six days.",
+    "detail": "On March 23, 2021, the Ever Given, a container ship as long as the Empire State Building is tall, was caught by high winds and ran aground diagonally across the Suez Canal, the narrow Egyptian waterway through which roughly 12 percent of global trade passes. For six days, hundreds of vessels carrying oil, grain, electronics, and consumer goods queued at both ends while dredgers and tugboats fought to free the ship. The blockage held up an estimated 9 billion dollars in trade per day and became a vivid symbol of the fragility of just-in-time global supply chains. When the ship was finally refloated on March 29, the world exhaled, but the episode left a lasting lesson about how a single chokepoint could ripple across the entire planetary economy.",
+    "facts": [
+      "Roughly 12 percent of global trade passes through the Suez Canal.",
+      "Over 400 ships were waiting to transit by the time it cleared.",
+      "The Ever Given is about 400 meters long."
+    ],
+    "source": "Suez Canal Authority (2021). Official Statements on the Ever Given Grounding and Refloating."
+  },
+  {
+    "date": "2021 CE",
+    "title": "China's Tianwen-1 and Zhurong Rover Reach Mars",
+    "brief": "China became only the second nation to successfully land and operate a rover on Mars with its Zhurong vehicle.",
+    "detail": "On May 14, 2021, China's Zhurong rover descended onto the vast plain of Utopia Planitia, making China only the second country, after the United States, to land and operate a functioning rover on Mars. The mission, Tianwen-1, had arrived in Martian orbit months earlier and carried out the rare feat of orbiting, landing, and roving all in a single expedition. Named after a fire god from Chinese mythology, Zhurong studied the planet's geology and searched for signs of subsurface water ice. The achievement marked a striking ascent for China's space program, which had also landed on the far side of the Moon and returned lunar samples. It signaled the emergence of a genuinely multipolar space age, with several nations now reaching across interplanetary space.",
+    "facts": [
+      "Zhurong is named after a god of fire in Chinese mythology.",
+      "Tianwen-1 accomplished orbiting, landing, and roving in one mission.",
+      "China became the second nation to operate a Mars rover."
+    ],
+    "source": "China National Space Administration (2021). Tianwen-1 Mission Reports."
+  },
+  {
+    "date": "2021 CE",
+    "title": "The Fall of Kabul: America's Longest War Ends",
+    "brief": "The Taliban swept back into power as the United States completed its chaotic withdrawal from Afghanistan after nearly twenty years.",
+    "detail": "In August 2021, as the last American forces prepared to leave, the Taliban advanced across Afghanistan with stunning speed, capturing provincial capitals in days and entering Kabul on August 15. The U.S.-backed government collapsed and its president fled. Desperate scenes unfolded at Kabul's airport, where thousands sought to escape, some clinging to departing aircraft. A suicide bombing killed scores of civilians and 13 American service members. By August 30, the last U.S. plane departed, ending the longest war in American history. The Taliban reimposed harsh restrictions, particularly on women and girls, who were soon barred from secondary schools and many forms of public life. For Afghans and for the wider world, the abrupt collapse raised painful questions about the limits and costs of two decades of foreign intervention.",
+    "facts": [
+      "The war lasted nearly 20 years, the longest in U.S. history.",
+      "Over 120,000 people were evacuated in the airlift from Kabul.",
+      "The Taliban barred girls from most secondary education soon after."
+    ],
+    "source": "United Nations Assistance Mission in Afghanistan (2021). Reports on the Situation in Afghanistan."
+  },
+  {
+    "date": "2021 CE",
+    "title": "COP26 in Glasgow: The World Bargains Over the Climate",
+    "brief": "Nearly 200 nations gathered in Glasgow and agreed for the first time to 'phase down' coal in a global climate pact.",
+    "detail": "In November 2021, delegates from almost 200 countries convened in Glasgow for the COP26 climate summit, billed as a last best chance to keep global warming within reach of 1.5 degrees Celsius. After tense negotiations that ran past their deadline, nations adopted the Glasgow Climate Pact, the first such agreement to explicitly mention reducing the use of coal, though a late objection by India and China softened the language from 'phase out' to 'phase down.' Countries also pledged to curb methane, halt deforestation, and revisit their emissions targets more frequently. Critics argued the commitments fell short of what science demanded, while supporters saw incremental but real progress. The summit captured the central tension of the era: a planet warming faster than its governments could agree to act.",
+    "facts": [
+      "It was the first UN climate pact to explicitly mention coal.",
+      "Over 100 nations pledged to cut methane emissions 30 percent by 2030.",
+      "More than 130 countries promised to halt deforestation by 2030."
+    ],
+    "source": "United Nations Framework Convention on Climate Change (2021). Glasgow Climate Pact."
+  },
+  {
+    "date": "2021 CE",
+    "title": "DART and the First Test of Planetary Defense",
+    "brief": "NASA launched the DART spacecraft to deliberately crash into an asteroid and test whether humanity could deflect a cosmic threat.",
+    "detail": "In November 2021, NASA launched the Double Asteroid Redirection Test, or DART, on a one-way mission to slam into a small asteroid moon called Dimorphos. The goal was not to destroy it but to nudge it, demonstrating for the first time that humanity could alter the path of an asteroid that might one day threaten Earth. In September 2022, the refrigerator-sized probe struck its target at roughly 22,000 kilometers per hour, and telescopes around the world confirmed that the impact had measurably shortened Dimorphos's orbit. The success transformed planetary defense from science fiction into demonstrated capability. For a species that had only recently understood that asteroid impacts shaped the history of life, including the demise of the dinosaurs, DART offered a reassuring proof of concept that the dinosaurs never had.",
+    "facts": [
+      "DART changed Dimorphos's orbital period by about 32 minutes.",
+      "It was the first test of asteroid deflection by kinetic impact.",
+      "An Italian cubesat photographed the collision and its debris plume."
+    ],
+    "source": "Johns Hopkins Applied Physics Laboratory, NASA (2022). DART Mission Results."
   },
   {
     "date": "2022 CE",
@@ -55,16 +210,136 @@ export const era13Events: HistoricalEvent[] = [
     "source": "Plokhy, S. (2023). The Russo-Ukrainian War: The Return of History. W. W. Norton & Company."
   },
   {
-    "date": "2020 CE",
-    "title": "CRISPR Wins the Nobel and Gene Therapy Comes of Age",
-    "brief": "The Nobel committee honors the most consequential biological tool since PCR -- and the first patients begin to be cured.",
-    "detail": "On October 7, 2020, the Nobel Prize in Chemistry was awarded to Emmanuelle Charpentier and Jennifer Doudna for developing CRISPR-Cas9 gene editing -- just eight years after their landmark paper, an unusually fast recognition. But the real story was happening in clinics. In 2020, Victoria Gray, a Mississippi woman with sickle cell disease, became the first person in the United States to be treated with CRISPR-edited cells. Her debilitating pain crises, which had plagued her since childhood, vanished. By 2023, the FDA approved Casgevy, the first CRISPR-based therapy, for sickle cell disease and beta-thalassemia. The technology was also being tested against cancer, hereditary blindness, and high cholesterol. Gene therapy had been promised for decades and had been marred by setbacks, including a patient death in 1999 that froze the field for years. CRISPR finally delivered on the promise, turning science fiction into standard medical practice.",
+    "date": "2022 CE",
+    "title": "Eight Billion and Counting: Humanity's Crowded Milestone",
+    "brief": "The global population hits a number so large it defies comprehension -- and the growth rate is finally slowing.",
+    "detail": "On November 15, 2022, the United Nations declared that the world's population had reached eight billion people. It had taken just twelve years to add the last billion -- but demographers noted that the growth rate was decelerating sharply. The global fertility rate had dropped from 5.0 children per woman in 1950 to 2.3 in 2022, approaching the 2.1 replacement level. The milestone prompted reflection on a remarkable arc: when the first humans left Africa roughly 70,000 years ago, the entire species numbered perhaps 10,000 individuals. It took until 1804 to reach one billion. The second billion arrived in 123 years. Each subsequent billion came faster, until the pace finally began to slow. The UN projected that global population would peak around 10.4 billion in the 2080s before beginning an unprecedented decline. Humanity's challenge was shifting from managing growth to managing aging and potential shrinkage.",
     "facts": [
-      "Victoria Gray's fetal hemoglobin levels rose from less than 10% to nearly 50% after CRISPR treatment, effectively curing her sickle cell disease",
-      "Doudna and Charpentier's Nobel was the first science Nobel awarded to two women without a male co-laureate",
-      "The CRISPR-based therapy Casgevy costs approximately $2.2 million per patient, sparking fierce debates about healthcare equity"
+      "More than half of the projected growth to 10.4 billion will occur in just eight countries: Congo, Egypt, Ethiopia, India, Nigeria, Pakistan, the Philippines, and Tanzania",
+      "South Korea's fertility rate dropped to 0.72 in 2023, the lowest ever recorded by any country -- far below the 2.1 replacement rate",
+      "If the world's eight billion people stood shoulder to shoulder, they would fit within the city limits of Los Angeles"
     ],
-    "source": "Frangoul, H., Altshuler, D., Cappellini, M. D., et al. (2021). CRISPR-Cas9 gene editing for sickle cell disease and beta-thalassemia. New England Journal of Medicine, 384(3), 252-260."
+    "source": "Vollset, S. E., Goren, E., Yuan, C. W., et al. (2020). Fertility, mortality, migration, and population scenarios for 195 countries and territories from 2017 to 2100. The Lancet, 396(10258), 1285-1306."
+  },
+  {
+    "date": "2020 – 2022 CE",
+    "title": "The Great Supply Chain Crisis: When Everything Stopped Arriving",
+    "brief": "A pandemic, a stuck ship, and just-in-time manufacturing reveal that the global economy is one disruption away from chaos.",
+    "detail": "In 2020, the COVID-19 pandemic exposed a vulnerability that decades of globalization had hidden: the world's supply chains were optimized for efficiency, not resilience. When factories in China shut down, the ripple effects cascaded worldwide. Semiconductor shortages idled automobile factories. Lumber prices tripled. Shipping containers piled up in the wrong ports. Then, in March 2021, the container ship Ever Given — one of the largest in the world — became wedged sideways in the Suez Canal, blocking 12% of global trade for six days. The image of a single stuck ship paralyzing world commerce became a metaphor for systemic fragility. The crisis revealed that \"just-in-time\" manufacturing, which minimized inventory costs by ordering parts only when needed, had no buffer for disruption. Grocery shelves emptied. Wait times for appliances stretched to months. Inflation surged as demand outstripped supply. Companies began rethinking global supply chains, exploring \"nearshoring\" and \"just-in-case\" inventory strategies. The era of assuming that anything could be shipped anywhere cheaply and reliably was over.",
+    "facts": [
+      "The Ever Given, wedged in the Suez Canal for six days in March 2021, blocked an estimated $9.6 billion worth of goods per day — roughly $400 million per hour",
+      "The global semiconductor shortage forced automakers to cut production by an estimated 7.7 million vehicles in 2021 — some removed features like heated seats to conserve chip supply",
+      "Shipping container costs surged from roughly $1,500 to over $20,000 for a standard 40-foot container between 2020 and 2021 — a 13-fold increase"
+    ],
+    "source": "Shih, W. C. (2020). Global supply chains in a post-pandemic world. Harvard Business Review, 98(5), 82-89."
+  },
+  {
+    "date": "2022 CE",
+    "title": "Fusion Ignition: The Sun in a Laboratory",
+    "brief": "For the first time in history, a fusion reaction produces more energy than was used to trigger it — proving that artificial stars are possible.",
+    "detail": "On December 5, 2022, scientists at the National Ignition Facility at Lawrence Livermore National Laboratory achieved something physicists had pursued for seventy years: fusion ignition. By firing 192 of the world's most powerful lasers at a tiny capsule of deuterium and tritium — isotopes of hydrogen — they triggered a fusion reaction that produced 3.15 megajoules of energy from 2.05 megajoules of laser input. For the first time, a controlled fusion reaction had produced more energy than was used to initiate it. The achievement was a scientific milestone, not an engineering one — the lasers themselves consumed far more energy than they delivered to the target. Commercial fusion power remained decades away. But the experiment proved that the fundamental physics worked: hydrogen atoms could be forced to fuse into helium, releasing enormous energy, just as they do in the Sun. If engineers could make the process efficient and repeatable, fusion would provide virtually limitless, carbon-free energy with minimal radioactive waste. The announcement was hailed as one of the most significant scientific achievements of the 21st century.",
+    "facts": [
+      "The 192 lasers at NIF focused 2.05 megajoules of energy onto a fuel capsule the size of a peppercorn, producing 3.15 megajoules — a net energy gain of roughly 50%",
+      "While the reaction produced more energy than the lasers delivered, the lasers themselves consumed approximately 300 megajoules of electricity — highlighting the enormous engineering challenges remaining",
+      "The fusion reaction lasted less than 100 trillionths of a second, briefly creating conditions hotter than the center of the Sun — over 100 million degrees Celsius"
+    ],
+    "source": "Abu-Shawareb, H., et al. (2024). Achievement of target gain larger than unity in an inertial fusion experiment. Physical Review Letters, 132, 065102."
+  },
+  {
+    "date": "2022 CE",
+    "title": "The Tonga Eruption: A Volcano Heard Around the World",
+    "brief": "An undersea volcano near Tonga erupted with extraordinary force, sending a pressure wave around the entire planet.",
+    "detail": "On January 15, 2022, the Hunga Tonga-Hunga Ha'apai volcano in the South Pacific exploded in one of the most powerful eruptions of the modern era. The blast launched ash and water vapor higher into the atmosphere than any eruption ever recorded, triggered tsunamis that reached as far as Peru and Japan, and produced a pressure wave that circled the globe multiple times, registering on barometers worldwide. The eruption injected so much water vapor into the stratosphere that scientists studied its possible effects on climate. It severed Tonga's undersea internet cable, cutting the island nation off from the world for days. Captured vividly by satellites, the eruption was a humbling reminder that even in an age of advanced technology, the planet's deep geological forces can still reshape the sky in an instant.",
+    "facts": [
+      "The plume reached roughly 57 kilometers high, into the mesosphere.",
+      "The pressure wave circled the Earth several times.",
+      "It injected enough water vapor to measurably affect the stratosphere."
+    ],
+    "source": "Carr, J. L., et al. (2022). Stereo Plume Height and Motion Retrievals for the Hunga Tonga Eruption. Geophysical Research Letters."
+  },
+  {
+    "date": "2022 CE",
+    "title": "Shanghai's Two-Month Lockdown Under Zero-COVID",
+    "brief": "China confined the 25 million residents of Shanghai for two months in one of the strictest lockdowns of the pandemic.",
+    "detail": "In the spring of 2022, as much of the world reopened, China held firm to its zero-COVID strategy. When the Omicron variant breached Shanghai, authorities sealed off the city of 25 million people for about two months. Residents were confined to their homes, sometimes unable to buy food or reach medical care, while authorities erected fences around apartment blocks and shipped infected people to vast quarantine centers. Videos of distress and protest spread despite censorship. The lockdown disrupted global supply chains anew and battered China's economy. By late 2022, accumulated frustration helped spark rare nationwide protests, after which the government abruptly abandoned zero-COVID, leading to a massive wave of infections. The episode revealed both the reach of the modern state and the limits of trying to hold back a virus indefinitely.",
+    "facts": [
+      "Roughly 25 million people were confined during the Shanghai lockdown.",
+      "China abandoned its zero-COVID policy in December 2022.",
+      "The 'A4 revolution' protests used blank sheets of paper as symbols."
+    ],
+    "source": "World Health Organization (2022). COVID-19 Situation Reports on the Western Pacific Region."
+  },
+  {
+    "date": "2022 CE",
+    "title": "DALL-E 2 and Stable Diffusion Ignite a Creative Revolution",
+    "brief": "Text-to-image systems suddenly let anyone conjure photorealistic art from a sentence, transforming digital creativity overnight.",
+    "detail": "In 2022, a cluster of artificial intelligence systems learned to translate plain language into vivid imagery. OpenAI's DALL-E 2 produced startlingly coherent pictures from text prompts, and when Stability AI released Stable Diffusion as open-source software, the technology spread to millions of personal computers within weeks. For the first time, anyone could type a phrase like 'an astronaut riding a horse in the style of a Renaissance painting' and watch a plausible image appear in seconds. The tools delighted hobbyists, alarmed working artists, and ignited fierce debates over copyright, consent, and the nature of creativity. They also marked a turning point in the broader generative AI wave that would soon reshape writing, music, and design. In a single year, the act of making pictures was profoundly democratized and unsettled all at once.",
+    "facts": [
+      "Stable Diffusion was released as open-source software in August 2022.",
+      "DALL-E 2 was unveiled by OpenAI in April 2022.",
+      "Midjourney's images won a state fair art competition that year."
+    ],
+    "source": "Rombach, R., et al. (2022). High-Resolution Image Synthesis with Latent Diffusion Models. IEEE Conference on Computer Vision and Pattern Recognition."
+  },
+  {
+    "date": "2022 CE",
+    "title": "Pakistan's Catastrophic Floods Submerge a Third of the Country",
+    "brief": "Record monsoon rains and glacial melt put roughly a third of Pakistan underwater, displacing tens of millions.",
+    "detail": "In the summer of 2022, an extraordinary monsoon season combined with melting Himalayan glaciers to unleash flooding of biblical scale across Pakistan. At its peak, an estimated one-third of the country lay underwater. More than 1,700 people died, some 33 million were affected, and vast tracts of farmland, homes, and infrastructure were destroyed, with damages running into tens of billions of dollars. Lakes formed where villages had stood, visible from space. The disaster crystallized the bitter injustice of climate change: Pakistan contributes a tiny fraction of global emissions yet suffered among the worst consequences. At the following climate summit, the catastrophe helped galvanize a historic agreement to create a 'loss and damage' fund for vulnerable nations. The floodwaters receded slowly, but the questions of responsibility they raised endured.",
+    "facts": [
+      "Roughly 33 million people were affected by the flooding.",
+      "Pakistan accounts for under 1 percent of global greenhouse emissions.",
+      "Damages were estimated at over 30 billion dollars."
+    ],
+    "source": "World Bank (2022). Pakistan Floods 2022: Post-Disaster Needs Assessment."
+  },
+  {
+    "date": "2022 CE",
+    "title": "Queen Elizabeth II Dies After Seventy Years on the Throne",
+    "brief": "Britain's longest-reigning monarch died at 96, ending an era that spanned the Cold War to the digital age.",
+    "detail": "On September 8, 2022, Queen Elizabeth II died at Balmoral Castle at the age of 96, after a reign of more than 70 years, the longest in British history. She had ascended the throne in 1952, when Winston Churchill was prime minister and much of the British Empire still stood, and she remained a fixture of public life through 15 prime ministers and immense global change. Her death prompted an outpouring of mourning across the United Kingdom and the Commonwealth, with hundreds of thousands queuing for hours to file past her coffin. Her funeral was watched by a worldwide television audience numbering in the billions. Her son became King Charles III. For many, her passing marked the close of a remarkable chapter of continuity and the uncertain beginning of a new and very different age.",
+    "facts": [
+      "Her 70-year reign was the longest in British history.",
+      "She served alongside 15 British prime ministers.",
+      "An estimated quarter of a million people viewed her lying in state."
+    ],
+    "source": "Royal Household (2022). Official Announcement of the Death of Queen Elizabeth II."
+  },
+  {
+    "date": "2022 CE",
+    "title": "The FTX Collapse Shatters the Crypto Boom",
+    "brief": "The cryptocurrency exchange FTX imploded in days, wiping out billions and exposing one of the largest frauds in financial history.",
+    "detail": "In November 2022, FTX, one of the world's largest cryptocurrency exchanges and the brainchild of Sam Bankman-Fried, collapsed with astonishing speed. A report questioning the finances of its affiliated trading firm triggered a panic, customers rushed to withdraw funds, and within days the company filed for bankruptcy, leaving billions of dollars in customer money unaccounted for. Investigators found that FTX had secretly funneled customer deposits to prop up risky bets. Bankman-Fried, once celebrated as a wunderkind philanthropist, was arrested and later convicted of fraud and conspiracy. The implosion cratered the broader crypto market, ruined countless ordinary investors, and punctured the mystique of an industry that had promised to reinvent money. It became the era's defining cautionary tale about hype, trust, and the absence of guardrails in a frontier financial world.",
+    "facts": [
+      "Around 8 billion dollars in customer funds went missing.",
+      "Sam Bankman-Fried was sentenced to 25 years in prison in 2024.",
+      "FTX had been valued at 32 billion dollars before its collapse."
+    ],
+    "source": "U.S. Securities and Exchange Commission (2022). SEC Charges Samuel Bankman-Fried with Defrauding Investors in Crypto Asset Trading Platform FTX."
+  },
+  {
+    "date": "2022 CE",
+    "title": "Iran's Woman, Life, Freedom Uprising",
+    "brief": "The death of Mahsa Amini in police custody sparked the most sustained challenge to Iran's clerical regime in decades.",
+    "detail": "In September 2022, a 22-year-old Kurdish Iranian woman named Mahsa Amini died in the custody of Iran's morality police, who had detained her over how she wore her headscarf. Her death unleashed a wave of protest that swept across Iran under the Kurdish-rooted slogan 'Woman, Life, Freedom.' Women publicly removed and burned their hijabs and cut their hair in defiance, and demonstrations spread to universities, schools, and cities of every region and class. The state responded with a brutal crackdown, killing hundreds and detaining thousands, yet the movement persisted for months and reverberated through the Iranian diaspora worldwide. Though the regime ultimately suppressed the open revolt, the uprising marked a profound generational rejection of compulsory veiling and clerical rule, and it reshaped the conversation about women's rights across the region.",
+    "facts": [
+      "The slogan 'Woman, Life, Freedom' has Kurdish origins.",
+      "Hundreds of protesters were killed in the crackdown.",
+      "Iranian women cut their hair in solidarity around the world."
+    ],
+    "source": "Amnesty International (2023). Iran: Annual Report on Human Rights."
+  },
+  {
+    "date": "2022 CE",
+    "title": "Europe's Energy Crisis as Russia Cuts the Gas",
+    "brief": "Russia's weaponization of natural gas plunged Europe into its worst energy crisis in decades and forced a scramble for new supplies.",
+    "detail": "After Russia invaded Ukraine, Moscow gradually throttled and then largely halted the natural gas that had heated European homes and powered its industry for decades. In September 2022, the Nord Stream pipelines beneath the Baltic Sea were ruptured by underwater explosions, ending any prospect of their use. Energy prices across Europe soared to record highs, threatening factories, swelling household bills, and stoking fears of winter blackouts. Governments spent hundreds of billions on subsidies, urged citizens to lower their thermostats, and raced to import liquefied natural gas by ship from the United States, Qatar, and beyond. The crisis painfully exposed Europe's dependence on Russian fossil fuels and accelerated a historic pivot toward renewables, heat pumps, and energy independence. A relatively mild winter and rapid adaptation helped the continent avoid the worst, but the geopolitics of energy had been transformed.",
+    "facts": [
+      "The Nord Stream pipelines were ruptured by underwater explosions in 2022.",
+      "European gas prices reached record highs that autumn.",
+      "The crisis sharply accelerated Europe's shift toward renewable energy."
+    ],
+    "source": "International Energy Agency (2022). World Energy Outlook 2022."
   },
   {
     "date": "2020 – 2023 CE",
@@ -89,66 +364,6 @@ export const era13Events: HistoricalEvent[] = [
       "Despite having the world's largest population, India's population density is still lower than Bangladesh, South Korea, and the Netherlands"
     ],
     "source": "United Nations, Department of Economic and Social Affairs (2023). World Population Prospects 2022: Summary of Results. United Nations."
-  },
-  {
-    "date": "2023 – 2024 CE",
-    "title": "The Sun Wins: Renewable Energy Surpasses Coal",
-    "brief": "After two centuries of dominance, the dirtiest fossil fuel begins losing to sunlight and wind on pure economics.",
-    "detail": "In 2023, global renewable energy capacity additions hit a record 507 gigawatts, with solar alone accounting for three-quarters of the growth. For the first time, new solar installations were cheaper than operating existing coal plants in most of the world -- not just cheaper to build, but cheaper to run. The International Energy Agency declared that the world had entered the \"age of solar\" and projected renewables would surpass coal as the world's largest source of electricity generation by early 2025. China was the surprising engine of this transformation, installing more solar panels in 2023 than the entire world had installed in 2022. The economics had become irresistible: solar panel costs had fallen 99% since 1976, following a learning curve that showed no signs of flattening. The energy transition was no longer a matter of political will alone -- it was being driven by the relentless mathematics of declining costs.",
-    "facts": [
-      "Solar energy costs have fallen 99% since 1976, from $106 per watt to less than $0.30 per watt",
-      "China installed 217 gigawatts of solar capacity in 2023 alone -- more than the total installed solar capacity of any other country",
-      "Despite record renewable growth, global CO2 emissions still hit an all-time high in 2023 because energy demand grew even faster"
-    ],
-    "source": "International Energy Agency (2024). Renewables 2023: Analysis and Forecast to 2028. IEA Publications."
-  },
-  {
-    "date": "2024 – 2025 CE",
-    "title": "AI Learns to See, Hear, Reason, and Remember",
-    "brief": "Artificial intelligence leaps from clever text generator to multimodal reasoning system -- and the implications terrify and exhilarate in equal measure.",
-    "detail": "In 2024, artificial intelligence crossed a threshold that researchers had debated for years: large language models became genuinely multimodal, capable of processing and reasoning across text, images, audio, video, and code simultaneously. Google's Gemini, OpenAI's GPT-4o, and Anthropic's Claude demonstrated abilities that would have seemed fantastical just two years earlier -- analyzing medical images, writing and debugging complex software, tutoring students in real time, and conducting nuanced conversations that adapted to emotional tone. AI agents began performing multi-step tasks autonomously: booking travel, conducting research, writing and executing code. The technology's advance was so rapid that leading researchers publicly disagreed about whether artificial general intelligence was five years away or fifty. Governments scrambled to regulate systems they barely understood. Meanwhile, millions of knowledge workers began quietly incorporating AI into their daily workflows, initiating the largest shift in labor productivity since the industrial revolution.",
-    "facts": [
-      "By 2025, an estimated 75% of knowledge workers were using AI tools at least weekly, with most adoption happening informally without employer awareness",
-      "GPT-4o could process an image of a handwritten math problem, explain the solution verbally, and detect the student's frustration from their voice -- all simultaneously",
-      "The compute required to train frontier AI models was doubling approximately every six months, outpacing Moore's Law by a factor of ten"
-    ],
-    "source": "Anthropic (2024). The Claude Model Card and Evaluations. Anthropic Research Publications."
-  },
-  {
-    "date": "2022 CE",
-    "title": "Eight Billion and Counting: Humanity's Crowded Milestone",
-    "brief": "The global population hits a number so large it defies comprehension -- and the growth rate is finally slowing.",
-    "detail": "On November 15, 2022, the United Nations declared that the world's population had reached eight billion people. It had taken just twelve years to add the last billion -- but demographers noted that the growth rate was decelerating sharply. The global fertility rate had dropped from 5.0 children per woman in 1950 to 2.3 in 2022, approaching the 2.1 replacement level. The milestone prompted reflection on a remarkable arc: when the first humans left Africa roughly 70,000 years ago, the entire species numbered perhaps 10,000 individuals. It took until 1804 to reach one billion. The second billion arrived in 123 years. Each subsequent billion came faster, until the pace finally began to slow. The UN projected that global population would peak around 10.4 billion in the 2080s before beginning an unprecedented decline. Humanity's challenge was shifting from managing growth to managing aging and potential shrinkage.",
-    "facts": [
-      "More than half of the projected growth to 10.4 billion will occur in just eight countries: Congo, Egypt, Ethiopia, India, Nigeria, Pakistan, the Philippines, and Tanzania",
-      "South Korea's fertility rate dropped to 0.72 in 2023, the lowest ever recorded by any country -- far below the 2.1 replacement rate",
-      "If the world's eight billion people stood shoulder to shoulder, they would fit within the city limits of Los Angeles"
-    ],
-    "source": "Vollset, S. E., Goren, E., Yuan, C. W., et al. (2020). Fertility, mortality, migration, and population scenarios for 195 countries and territories from 2017 to 2100. The Lancet, 396(10258), 1285-1306."
-  },
-  {
-    "date": "2021 CE",
-    "title": "Commercial Space Tourism: Billionaires Break the Atmosphere",
-    "brief": "Three separate billionaire-funded spaceflights in a single year make space tourism real — and ignite a debate about inequality among the stars.",
-    "detail": "In 2021, space tourism went from science fiction to reality three times over. On July 11, Richard Branson flew to the edge of space aboard Virgin Galactic's VSS Unity. Nine days later, Jeff Bezos followed on Blue Origin's New Shepard, bringing along 82-year-old aviation pioneer Wally Funk, who had been denied the chance to go to space in the 1960s because she was a woman. In September, SpaceX launched Inspiration4, the first all-civilian orbital mission, sending four private citizens on a three-day orbit of Earth. The flights demonstrated that space was no longer the exclusive domain of government astronauts. But they also crystallized public unease: while billionaires launched themselves into space, the planet below was battling a pandemic, a climate crisis, and deepening inequality. The juxtaposition was hard to ignore. Nevertheless, the flights proved that commercial space infrastructure could work, and companies began booking paying customers for future flights. The democratization of space — or at least its opening to wealthy tourists — had begun.",
-    "facts": [
-      "Wally Funk, who flew with Bezos at age 82, had passed NASA's astronaut tests in 1961 but was denied a spaceflight because NASA did not accept women — she waited 60 years for her flight",
-      "SpaceX's Inspiration4 raised over $200 million for St. Jude Children's Research Hospital and sent the first person with a prosthetic limb to space",
-      "A seat on Blue Origin's first crewed flight was auctioned for $28 million, though the winning bidder deferred their seat due to \"scheduling conflicts\""
-    ],
-    "source": "Davenport, C. (2018). The Space Barons: Elon Musk, Jeff Bezos, and the Quest to Colonize the Cosmos. PublicAffairs."
-  },
-  {
-    "date": "2020 – 2022 CE",
-    "title": "The Great Supply Chain Crisis: When Everything Stopped Arriving",
-    "brief": "A pandemic, a stuck ship, and just-in-time manufacturing reveal that the global economy is one disruption away from chaos.",
-    "detail": "In 2020, the COVID-19 pandemic exposed a vulnerability that decades of globalization had hidden: the world's supply chains were optimized for efficiency, not resilience. When factories in China shut down, the ripple effects cascaded worldwide. Semiconductor shortages idled automobile factories. Lumber prices tripled. Shipping containers piled up in the wrong ports. Then, in March 2021, the container ship Ever Given — one of the largest in the world — became wedged sideways in the Suez Canal, blocking 12% of global trade for six days. The image of a single stuck ship paralyzing world commerce became a metaphor for systemic fragility. The crisis revealed that \"just-in-time\" manufacturing, which minimized inventory costs by ordering parts only when needed, had no buffer for disruption. Grocery shelves emptied. Wait times for appliances stretched to months. Inflation surged as demand outstripped supply. Companies began rethinking global supply chains, exploring \"nearshoring\" and \"just-in-case\" inventory strategies. The era of assuming that anything could be shipped anywhere cheaply and reliably was over.",
-    "facts": [
-      "The Ever Given, wedged in the Suez Canal for six days in March 2021, blocked an estimated $9.6 billion worth of goods per day — roughly $400 million per hour",
-      "The global semiconductor shortage forced automakers to cut production by an estimated 7.7 million vehicles in 2021 — some removed features like heated seats to conserve chip supply",
-      "Shipping container costs surged from roughly $1,500 to over $20,000 for a standard 40-foot container between 2020 and 2021 — a 13-fold increase"
-    ],
-    "source": "Shih, W. C. (2020). Global supply chains in a post-pandemic world. Harvard Business Review, 98(5), 82-89."
   },
   {
     "date": "2021 – 2023 CE",
@@ -178,16 +393,136 @@ export const era13Events: HistoricalEvent[] = [
     "source": "Indian Space Research Organisation (2023). Chandrayaan-3: Mission Overview and Scientific Results. ISRO Technical Report."
   },
   {
-    "date": "2022 CE",
-    "title": "Fusion Ignition: The Sun in a Laboratory",
-    "brief": "For the first time in history, a fusion reaction produces more energy than was used to trigger it — proving that artificial stars are possible.",
-    "detail": "On December 5, 2022, scientists at the National Ignition Facility at Lawrence Livermore National Laboratory achieved something physicists had pursued for seventy years: fusion ignition. By firing 192 of the world's most powerful lasers at a tiny capsule of deuterium and tritium — isotopes of hydrogen — they triggered a fusion reaction that produced 3.15 megajoules of energy from 2.05 megajoules of laser input. For the first time, a controlled fusion reaction had produced more energy than was used to initiate it. The achievement was a scientific milestone, not an engineering one — the lasers themselves consumed far more energy than they delivered to the target. Commercial fusion power remained decades away. But the experiment proved that the fundamental physics worked: hydrogen atoms could be forced to fuse into helium, releasing enormous energy, just as they do in the Sun. If engineers could make the process efficient and repeatable, fusion would provide virtually limitless, carbon-free energy with minimal radioactive waste. The announcement was hailed as one of the most significant scientific achievements of the 21st century.",
+    "date": "2023 CE",
+    "title": "The Wagner Mutiny: Russia's War Turns Inward",
+    "brief": "A mercenary army marches on Moscow in the most dramatic challenge to the Kremlin since the Soviet collapse — and then stops.",
+    "detail": "On June 23, 2023, Yevgeny Prigozhin, the head of the Wagner Group private military company, launched an armed rebellion against Russia's military leadership. Wagner forces — hardened fighters who had played a key role in Russia's Ukraine campaign — seized the military headquarters in Rostov-on-Don and began marching toward Moscow, encountering minimal resistance. For 36 hours, the world watched in astonishment as a mercenary army advanced on the Russian capital. The march was the most serious challenge to Kremlin authority since the 1991 coup attempt. Then, as abruptly as it began, the mutiny ended. Belarusian President Lukashenko brokered a deal: Prigozhin would halt the advance, charges would be dropped, and Wagner fighters would relocate to Belarus. Two months later, Prigozhin died when his private jet fell from the sky over Russia. The Kremlin denied involvement. Nobody believed them. The mutiny exposed fractures in Russia's war machine and raised questions about whether Putin's grip on power was as absolute as it appeared. For one weekend, the impossible had seemed possible.",
     "facts": [
-      "The 192 lasers at NIF focused 2.05 megajoules of energy onto a fuel capsule the size of a peppercorn, producing 3.15 megajoules — a net energy gain of roughly 50%",
-      "While the reaction produced more energy than the lasers delivered, the lasers themselves consumed approximately 300 megajoules of electricity — highlighting the enormous engineering challenges remaining",
-      "The fusion reaction lasted less than 100 trillionths of a second, briefly creating conditions hotter than the center of the Sun — over 100 million degrees Celsius"
+      "Wagner forces advanced to within 200 kilometers of Moscow before halting — the closest an armed force had come to the Russian capital since World War II",
+      "Prigozhin's plane crashed exactly two months after the mutiny, on August 23, 2023 — all ten people aboard died, in what Western intelligence agencies widely attribute to assassination",
+      "The mutiny revealed that Wagner Group had approximately 25,000 fighters in Russia at the time — a private army larger than the militaries of many European countries"
     ],
-    "source": "Abu-Shawareb, H., et al. (2024). Achievement of target gain larger than unity in an inertial fusion experiment. Physical Review Letters, 132, 065102."
+    "source": "Galeotti, M. (2022). Putin's Wars: From Chechnya to Ukraine. Osprey Publishing."
+  },
+  {
+    "date": "2023 CE",
+    "title": "The Turkey-Syria Earthquake Kills Tens of Thousands",
+    "brief": "A pair of massive earthquakes struck southern Turkey and northern Syria, killing more than 50,000 people.",
+    "detail": "Before dawn on February 6, 2023, a magnitude 7.8 earthquake ripped through southern Turkey and northern Syria, followed hours later by a nearly equal aftershock. Across a vast region, thousands of buildings pancaked while people slept, burying families in the rubble in freezing winter conditions. The combined death toll exceeded 50,000, making it one of the deadliest earthquakes of the century. Rescue teams from dozens of countries dug through the debris for days, occasionally pulling survivors from collapsed apartment blocks. In Turkey, fury mounted over shoddy construction and lax enforcement of building codes that had turned a natural hazard into a man-made catastrophe. In war-torn northern Syria, the disaster compounded years of suffering and complicated the delivery of aid. The scale of loss left a deep scar across the region.",
+    "facts": [
+      "The initial quake measured magnitude 7.8.",
+      "More than 50,000 people died across both countries.",
+      "Millions were left homeless in the dead of winter."
+    ],
+    "source": "United States Geological Survey (2023). M 7.8 Earthquake, Central Turkey, February 6, 2023."
+  },
+  {
+    "date": "2023 CE",
+    "title": "Silicon Valley Bank Fails in a Digital Bank Run",
+    "brief": "The collapse of Silicon Valley Bank became the largest U.S. bank failure since 2008 and rattled the global financial system.",
+    "detail": "In March 2023, Silicon Valley Bank, the financial backbone of the American tech startup world, collapsed within 48 hours in a panic accelerated by smartphones and social media. As rising interest rates eroded the value of the bank's bond holdings, word spread among venture capitalists and founders that the bank was in trouble. Depositors tried to pull out 42 billion dollars in a single day, a digital bank run faster than anything in history. Regulators seized the bank, and fears of contagion spread to other regional lenders and even to Credit Suisse in Europe, which was hastily absorbed by its rival UBS. Governments stepped in to guarantee deposits and steady the system. The episode revealed how the speed of modern communication and online banking could turn whispers into a financial cascade in mere hours.",
+    "facts": [
+      "Depositors attempted to withdraw 42 billion dollars in one day.",
+      "It was the largest U.S. bank failure since 2008.",
+      "Credit Suisse was absorbed by UBS amid the turmoil."
+    ],
+    "source": "Federal Deposit Insurance Corporation (2023). FDIC's Supervision of Signature Bank and the Silicon Valley Bank Failure."
+  },
+  {
+    "date": "2023 CE",
+    "title": "GPT-4 Sets a New Benchmark for Machine Intelligence",
+    "brief": "OpenAI released GPT-4, a system that passed professional exams and reasoned across text and images at a new level.",
+    "detail": "In March 2023, OpenAI released GPT-4, a substantial leap beyond the model that had powered the original ChatGPT. The new system could analyze images as well as text, write and debug software, and pass professional examinations, reportedly scoring in the top tier of a simulated bar exam. Businesses raced to build products atop it, and millions of people used it to draft documents, tutor themselves, and automate routine work. The release intensified a sense that artificial intelligence was advancing faster than society could absorb, prompting an open letter signed by thousands, including prominent researchers, calling for a pause on the most powerful experiments. GPT-4 came to symbolize both the dazzling promise and the disorienting pace of the generative AI era, as machines crossed thresholds of capability that many had expected to remain years away.",
+    "facts": [
+      "GPT-4 reportedly scored in the top 10 percent on a simulated bar exam.",
+      "It could accept both image and text inputs.",
+      "Thousands signed an open letter urging a pause on advanced AI."
+    ],
+    "source": "OpenAI (2023). GPT-4 Technical Report."
+  },
+  {
+    "date": "2023 CE",
+    "title": "The Titan Submersible Implodes Near the Titanic",
+    "brief": "An experimental tourist submersible imploded on a dive to the Titanic wreck, killing all five aboard in a global media spectacle.",
+    "detail": "In June 2023, a small submersible called Titan, operated by the company OceanGate, descended toward the wreck of the Titanic nearly four kilometers beneath the North Atlantic carrying five people, including the company's chief executive. About an hour and 45 minutes into the dive, contact was lost. A frantic, days-long international search gripped global audiences, with rescuers listening for tapping sounds and racing against the vessel's dwindling oxygen supply. The hope proved false: the carbon-fiber hull had imploded almost instantly under the crushing pressure of the deep, killing everyone aboard. Investigations revealed that experts had repeatedly warned about the vessel's unconventional, uncertified design. The tragedy became a parable about hubris, the perils of cutting-edge tourism in extreme environments, and the unforgiving physics of the deep ocean that human ambition can never fully tame.",
+    "facts": [
+      "The wreck lies roughly 3,800 meters below the surface.",
+      "Pressure at that depth is about 400 times that at sea level.",
+      "Experts had warned for years about the hull's experimental design."
+    ],
+    "source": "United States Coast Guard (2024). Marine Board of Investigation into the Loss of the Titan Submersible."
+  },
+  {
+    "date": "2023 CE",
+    "title": "Wildfire Smoke Turns North American Skies Orange",
+    "brief": "Record Canadian wildfires blanketed cities across the continent in hazardous smoke, dimming the sun and turning skies orange.",
+    "detail": "In the summer of 2023, Canada endured its worst wildfire season on record, with an area larger than many countries reduced to ash. The smoke did not stay over the forests. In early June, it streamed south and east, smothering major U.S. cities in a thick haze and turning the New York skyline an apocalyptic orange. For days, tens of millions of people across the eastern seaboard breathed some of the worst air quality on the planet, schools closed, flights were grounded, and officials urged residents indoors. The smoke crossed the Atlantic to reach Europe. The spectacle made the abstract threat of a warming climate viscerally tangible for many who had never before experienced its effects so directly. It was a vivid demonstration that in a connected atmosphere, a fire in one place is everyone's problem.",
+    "facts": [
+      "Canada's 2023 fires burned a record area of over 18 million hectares.",
+      "New York briefly had the world's worst air quality among major cities.",
+      "Smoke crossed the Atlantic Ocean to reach Western Europe."
+    ],
+    "source": "Natural Resources Canada (2023). The State of Canada's Forests: Annual Report 2023."
+  },
+  {
+    "date": "2023 CE",
+    "title": "India's G20 Presidency and the Rise of the Global South",
+    "brief": "India hosted the G20 summit in New Delhi and championed developing nations, welcoming the African Union into the bloc.",
+    "detail": "In September 2023, India hosted the G20 leaders' summit in New Delhi, using its presidency to position itself as a leading voice for the developing world, what it called the Global South. Amid deep divisions over the war in Ukraine, Indian diplomats brokered a consensus declaration that many had thought impossible. The summit's most lasting achievement was the admission of the African Union as a permanent member of the G20, giving a continent of more than a billion people a seat at the table of the world's major economies. The gathering reflected a broader rebalancing of global power, as countries like India, Brazil, Indonesia, and South Africa asserted greater influence and pushed back against a world order long dominated by the wealthy West. It marked a confident moment for a rising India on the world stage.",
+    "facts": [
+      "The African Union was admitted as a permanent G20 member.",
+      "The summit produced a consensus declaration despite deep divisions.",
+      "India framed itself as a leader of the Global South."
+    ],
+    "source": "Ministry of External Affairs, Government of India (2023). G20 New Delhi Leaders' Declaration."
+  },
+  {
+    "date": "2023 CE",
+    "title": "OSIRIS-REx Delivers Pieces of an Asteroid to Earth",
+    "brief": "NASA's OSIRIS-REx capsule parachuted a sample of the asteroid Bennu to the Utah desert, the largest such sample ever returned.",
+    "detail": "On September 24, 2023, a small capsule streaked through Earth's atmosphere and parachuted gently onto the Utah desert, completing a seven-year round trip to the asteroid Bennu. The OSIRIS-REx spacecraft had traveled hundreds of millions of kilometers, briefly touched the rubble-pile asteroid in 2020, and scooped up rocks and dust before flying home. Its cargo, the largest asteroid sample ever returned to Earth and the first such retrieval by the United States, amounted to roughly 120 grams of pristine material from the dawn of the solar system. Scientists found it rich in carbon and water-bearing minerals, offering clues to how the ingredients for life may have been delivered to the early Earth. The mission joined Japan's Hayabusa probes in a new era of sample-return science, letting humanity hold fragments of the ancient cosmos in a laboratory.",
+    "facts": [
+      "The capsule returned roughly 120 grams of material from Bennu.",
+      "It was the largest asteroid sample ever brought to Earth.",
+      "Bennu's material contains carbon and water-bearing minerals."
+    ],
+    "source": "Lauretta, D. S., et al. (2023). OSIRIS-REx Sample Return Mission Overview. NASA Goddard Space Flight Center."
+  },
+  {
+    "date": "2023 CE",
+    "title": "The October 7 Attack and the War in Gaza",
+    "brief": "Hamas launched a deadly assault on Israel, triggering a devastating war in Gaza that reshaped the Middle East.",
+    "detail": "On October 7, 2023, Hamas militants broke through the barrier surrounding Gaza and carried out a surprise assault on southern Israel, killing about 1,200 people, mostly civilians, and seizing roughly 250 hostages. It was the deadliest single day for Jews since the Holocaust. Israel responded with a massive and prolonged military campaign in Gaza that killed tens of thousands of Palestinians, displaced most of the territory's population, and produced a severe humanitarian crisis amid widespread destruction. The war inflamed tensions across the region, drew in Hezbollah, the Houthis, and ultimately Iran, and sparked enormous protests and bitter political division around the world. Negotiations for ceasefires and hostage releases proceeded in fits and starts. The conflict became one of the defining and most polarizing tragedies of the decade, with reverberations far beyond the Middle East.",
+    "facts": [
+      "About 1,200 people were killed in the October 7 attack.",
+      "Roughly 250 people were taken hostage into Gaza.",
+      "It was the deadliest day for Jewish people since the Holocaust."
+    ],
+    "source": "United Nations Office for the Coordination of Humanitarian Affairs (2024). Humanitarian Situation Reports on the Gaza Strip."
+  },
+  {
+    "date": "2023 CE",
+    "title": "COP28 in Dubai Calls for Transitioning Away From Fossil Fuels",
+    "brief": "For the first time, a global climate summit explicitly called on nations to transition away from fossil fuels.",
+    "detail": "In December 2023, the COP28 climate summit in Dubai, hosted improbably by a major oil-producing nation, concluded with a landmark agreement. After contentious talks, the final text called on countries to transition away from fossil fuels in their energy systems, the first time in three decades of climate negotiations that a consensus document had named the principal cause of global warming so directly. Delegates also agreed to triple renewable energy capacity and operationalized the loss and damage fund to help vulnerable countries cope with climate impacts. Critics noted the language stopped short of a binding 'phase out' and contained loopholes, while supporters hailed it as the beginning of the end for the fossil fuel age. The summit captured the paradox of an era racing to decarbonize even as oil and gas production continued to climb.",
+    "facts": [
+      "It was the first COP text to mention transitioning away from fossil fuels.",
+      "Nations agreed to triple global renewable capacity by 2030.",
+      "The loss and damage fund was formally launched at the summit."
+    ],
+    "source": "United Nations Framework Convention on Climate Change (2023). UAE Consensus, COP28 Outcome."
+  },
+  {
+    "date": "2023 – 2024 CE",
+    "title": "The Sun Wins: Renewable Energy Surpasses Coal",
+    "brief": "After two centuries of dominance, the dirtiest fossil fuel begins losing to sunlight and wind on pure economics.",
+    "detail": "In 2023, global renewable energy capacity additions hit a record 507 gigawatts, with solar alone accounting for three-quarters of the growth. For the first time, new solar installations were cheaper than operating existing coal plants in most of the world -- not just cheaper to build, but cheaper to run. The International Energy Agency declared that the world had entered the \"age of solar\" and projected renewables would surpass coal as the world's largest source of electricity generation by early 2025. China was the surprising engine of this transformation, installing more solar panels in 2023 than the entire world had installed in 2022. The economics had become irresistible: solar panel costs had fallen 99% since 1976, following a learning curve that showed no signs of flattening. The energy transition was no longer a matter of political will alone -- it was being driven by the relentless mathematics of declining costs.",
+    "facts": [
+      "Solar energy costs have fallen 99% since 1976, from $106 per watt to less than $0.30 per watt",
+      "China installed 217 gigawatts of solar capacity in 2023 alone -- more than the total installed solar capacity of any other country",
+      "Despite record renewable growth, global CO2 emissions still hit an all-time high in 2023 because energy demand grew even faster"
+    ],
+    "source": "International Energy Agency (2024). Renewables 2023: Analysis and Forecast to 2028. IEA Publications."
   },
   {
     "date": "2022 – 2024 CE",
@@ -200,21 +535,6 @@ export const era13Events: HistoricalEvent[] = [
       "By 2024, AI image generators could produce photorealistic images of nonexistent people so convincing that detection tools struggled to distinguish them from real photographs"
     ],
     "source": "Ramesh, A., Dhariwal, P., Nichol, A., et al. (2022). Hierarchical text-conditional image generation with CLIP latents. arXiv preprint arXiv:2204.06125."
-  },
-  {
-    "date": "2023 – 2025 CE",
-    "title": "AI Regulation: The World Tries to Govern Intelligence",
-    "brief": "Governments race to regulate artificial intelligence before it becomes too powerful to control — and disagree on virtually everything.",
-    "detail": "As AI capabilities accelerated at a pace that surprised even its creators, governments worldwide scrambled to establish regulatory frameworks. The European Union led with the AI Act, passed in 2024, which created a risk-based classification system — banning certain uses like social scoring while imposing strict requirements on \"high-risk\" AI systems in healthcare, law enforcement, and critical infrastructure. China took a different approach, requiring algorithm registration and AI-generated content labeling while maintaining state control over AI development. The United States, torn between innovation and safety, relied largely on executive orders and voluntary industry commitments. In October 2023, President Biden signed a sweeping executive order on AI safety, but the lack of comprehensive legislation left significant gaps. Meanwhile, leading AI researchers signed open letters warning of existential risks, while others dismissed such concerns as premature fearmongering. The fundamental challenge was unprecedented: how do you regulate a technology that is advancing faster than legislators can understand it, developed by companies more powerful than many governments?",
-    "facts": [
-      "The EU AI Act, the world's most comprehensive AI regulation, classifies AI systems into risk categories and bans certain uses entirely, including real-time biometric surveillance in public spaces",
-      "Over 1,000 AI researchers and tech leaders, including Elon Musk and Steve Wozniak, signed an open letter in March 2023 calling for a six-month pause on training AI systems more powerful than GPT-4",
-      "China requires companies to register their AI algorithms with the government and label all AI-generated content — a regulatory approach that reflects state control priorities"
-    ],
-    "source": "Floridi, L. (2023). The Ethics of Artificial Intelligence: Principles, Challenges, and Opportunities. Oxford University Press.",
-    "image": "/images/events/era-13/e17-ai-regulation-the-world-tries-to-govern-intellig.jpg",
-    "imageAlt": "The European Parliament, which passed the world's first comprehensive AI regulation in 2024",
-    "imageCredit": "Wikimedia Commons"
   },
   {
     "date": "2023 – 2024 CE",
@@ -241,21 +561,6 @@ export const era13Events: HistoricalEvent[] = [
     "source": "Smith, M. L., et al. (2023). Artemis I: A mission overview. Space Science Reviews, 219, 10."
   },
   {
-    "date": "2023 – 2025 CE",
-    "title": "Heat Records Shattered: The Hottest Years in Human History",
-    "brief": "Global temperature records fall like dominos, and scientists confirm that 2023 and 2024 are the hottest years in at least 125,000 years.",
-    "detail": "In 2023, the planet shattered temperature records with alarming regularity. July 2023 was the hottest month ever recorded. Global average temperatures exceeded 1.5 degrees Celsius above pre-industrial levels for the first time. Sea surface temperatures hit unprecedented highs. Antarctic sea ice reached record lows. Then 2024 broke 2023's records. The Copernicus Climate Change Service confirmed that 2024 was the hottest year on record, with global average temperature exceeding 1.5C above pre-industrial levels for an entire calendar year — a threshold the Paris Agreement had set as an aspirational limit. The consequences were visceral: lethal heat waves killed thousands across Southern Europe and South Asia. Canadian wildfires blanketed New York City in orange smoke. Mediterranean hurricanes (medicanes) struck regions unprepared for them. Ocean temperatures were so high that coral bleaching events affected every major reef system simultaneously. Climate scientists, who had predicted these trends for decades, expressed a mixture of vindication and despair. The question shifted from \"Is climate change happening?\" to \"Can we still prevent catastrophic outcomes?\"",
-    "facts": [
-      "2024 was confirmed as the hottest year ever recorded, with global temperatures exceeding 1.5C above pre-industrial levels — the threshold the Paris Agreement aimed to prevent",
-      "Canadian wildfires in June 2023 burned over 18 million hectares and sent smoke plumes that turned New York City's skies orange, giving the city the worst air quality of any major city on Earth",
-      "The 2023-2024 El Nino event, combined with long-term warming trends, caused sea surface temperatures to reach levels not seen in at least 125,000 years according to paleoclimate data"
-    ],
-    "source": "Copernicus Climate Change Service (2024). Global Climate Highlights 2024. European Centre for Medium-Range Weather Forecasts.",
-    "image": "/images/events/era-13/e20-heat-records-shattered-the-hottest-years-in-huma.png",
-    "imageAlt": "Graph showing global temperature anomalies rising sharply in recent decades",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
     "date": "2024 CE",
     "title": "The Year the World Voted: Democracy's Biggest Test",
     "brief": "More than 4 billion people in over 70 countries go to the polls in the largest single year of elections in human history.",
@@ -268,6 +573,132 @@ export const era13Events: HistoricalEvent[] = [
     "source": "International IDEA (2024). The Global State of Democracy 2024: Strengthening the Authenticity of Democracy in a Digital Age. International IDEA.",
     "image": "/images/events/era-13/e21-the-year-the-world-voted-democracy-s-biggest-tes.jpg",
     "imageAlt": "Voters at a polling station, representing the historic wave of global elections in 2024",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "date": "2020 – 2024 CE",
+    "title": "The Pandemic Mental Health Crisis: A Generation Struggles",
+    "brief": "COVID lockdowns, social media, and economic uncertainty converge to create the worst youth mental health crisis in recorded history.",
+    "detail": "Even before COVID-19, teen mental health was deteriorating. The pandemic made it catastrophic. Lockdowns isolated adolescents from peers during the most socially critical years of their development. Screen time surged as schooling moved online. Social media usage intensified, with algorithms serving content that amplified anxiety, depression, and body image disorders. The numbers were alarming: between 2019 and 2023, teen depression rates increased by 30-40% across developed nations. Suicide attempts among teenage girls in the United States increased 51%. Eating disorder hospitalizations doubled. Emergency departments reported being overwhelmed by children in psychiatric crisis. The U.S. Surgeon General declared a youth mental health emergency in 2021. Psychologist Jonathan Haidt's research argued that the combination of smartphone-based childhood and overprotective parenting had created an \"anxious generation\" — the first cohort raised primarily on social media. Schools scrambled to implement mental health programs. Therapist wait lists stretched to months. The crisis revealed that physical health and mental health were inseparable, and that a pandemic's psychological toll could outlast the virus itself.",
+    "facts": [
+      "Teen depression rates increased 30-40% across developed nations between 2019 and 2023 — the sharpest deterioration in youth mental health ever recorded",
+      "Suicide attempts among teenage girls in the U.S. increased 51% between 2019 and 2021, according to CDC data — and emergency visits for self-harm doubled",
+      "The average American teenager spent over 7 hours per day on screens (excluding schoolwork) in 2023 — more time than they spent sleeping"
+    ],
+    "source": "Haidt, J. (2024). The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness. Penguin Press."
+  },
+  {
+    "date": "2024 CE",
+    "title": "Japan's SLIM Makes a Precision Moon Landing",
+    "brief": "Japan became the fifth nation to land on the Moon with its SLIM probe, demonstrating pinpoint landing technology.",
+    "detail": "On January 20, 2024, Japan's Smart Lander for Investigating Moon, nicknamed the Moon Sniper, touched down on the lunar surface, making Japan only the fifth country to achieve a soft landing on the Moon. The mission's goal was to demonstrate pinpoint landing accuracy, setting down within a target zone of about 100 meters rather than the kilometers of error typical of earlier missions, a capability crucial for future exploration of specific scientific sites. The landing was not flawless: the craft came down at an awkward angle with a solar panel pointing the wrong way, yet it later revived when sunlight shifted and surprised engineers by surviving multiple frigid lunar nights it was never designed to endure. SLIM was part of a global resurgence of lunar exploration, joining missions from India, China, the United States, and private companies.",
+    "facts": [
+      "Japan became the fifth nation to soft-land on the Moon.",
+      "SLIM was designed to land within 100 meters of its target.",
+      "It survived several lunar nights despite not being designed to."
+    ],
+    "source": "Japan Aerospace Exploration Agency (2024). SLIM Mission Reports."
+  },
+  {
+    "date": "2024 CE",
+    "title": "A Private Spacecraft Lands on the Moon for the First Time",
+    "brief": "Intuitive Machines' Odysseus became the first commercial spacecraft to land on the Moon, opening a new private lunar era.",
+    "detail": "On February 22, 2024, a lander named Odysseus, built by the Texas company Intuitive Machines, touched down near the Moon's south pole, becoming the first privately built spacecraft ever to land on the lunar surface and the first American craft to do so since the Apollo program over half a century earlier. The landing was harrowing, as a last-minute sensor problem forced engineers to improvise with an experimental NASA instrument, and the lander ultimately came to rest tipped on its side. Yet it functioned, sending back data from its NASA payloads. The mission was part of a new model in which space agencies hired private companies to carry cargo to the Moon at lower cost, foreshadowing a future of commercial lunar logistics. It signaled that the Moon was becoming not just a destination for nations but a frontier for private enterprise.",
+    "facts": [
+      "It was the first commercial spacecraft to land on the Moon.",
+      "It was the first U.S. lunar landing since Apollo 17 in 1972.",
+      "The lander came to rest tipped on its side."
+    ],
+    "source": "Intuitive Machines and NASA (2024). IM-1 Mission Reports."
+  },
+  {
+    "date": "2024 CE",
+    "title": "A Total Solar Eclipse Sweeps Across North America",
+    "brief": "Tens of millions gathered along a narrow path from Mexico to Canada to witness day briefly turn to night.",
+    "detail": "On April 8, 2024, the Moon's shadow raced across North America in a total solar eclipse, plunging a path from the Pacific coast of Mexico through the United States and into eastern Canada into a few minutes of eerie midday darkness. An estimated 40 million people lived within the path of totality, and millions more traveled to witness it, creating one of the largest mass migrations for a natural event in the continent's history. As the Sun vanished behind the Moon, observers saw its ghostly corona blaze around a black disk, felt the temperature drop, and watched stars and planets appear at noon. For many it was a once-in-a-lifetime spectacle, a reminder of the clockwork grandeur of the cosmos. The next total eclipse over the contiguous United States will not arrive until 2044.",
+    "facts": [
+      "About 40 million people lived within the path of totality.",
+      "The next U.S. mainland total eclipse comes in 2044.",
+      "Totality lasted up to roughly four and a half minutes."
+    ],
+    "source": "NASA (2024). 2024 Total Solar Eclipse Mission and Observation Guide."
+  },
+  {
+    "date": "2024 CE",
+    "title": "Sheinbaum and Modi: Milestones in the World's Democracies",
+    "brief": "Mexico elected its first woman president as India's Modi won a rare third term, marking pivotal democratic milestones.",
+    "detail": "The year 2024 brought watershed moments in some of the world's largest democracies. In June, Claudia Sheinbaum, a climate scientist and former mayor of Mexico City, won a landslide to become Mexico's first woman president in the nation's two centuries of independence, a historic breakthrough in a country long defined by machismo. The same month in India, Narendra Modi secured a rare third consecutive term as prime minister, though his party's reduced majority forced it into coalition government and signaled the resilience of India's opposition and democratic checks. Across the planet, more than 60 countries held national elections in 2024, with billions eligible to vote in the busiest election year in history. The results, from South Africa to Britain, reflected widespread anti-incumbent sentiment and the turbulent, shifting mood of a world under strain.",
+    "facts": [
+      "Claudia Sheinbaum became Mexico's first woman president.",
+      "Modi won a third term but lost his outright majority.",
+      "More than 60 countries held elections in 2024."
+    ],
+    "source": "Inter-Parliamentary Union (2024). Reports on National Elections Worldwide."
+  },
+  {
+    "date": "2024 CE",
+    "title": "SpaceX Catches a Returning Starship Booster",
+    "brief": "SpaceX caught a descending Super Heavy booster with mechanical arms, a startling step toward fully reusable rockets.",
+    "detail": "On October 13, 2024, during the fifth test flight of its towering Starship vehicle, SpaceX attempted something never tried before. After lifting the spacecraft toward space, the enormous Super Heavy booster flipped around and flew back to its launch site, where two giant mechanical arms nicknamed 'chopsticks' reached out and caught it in midair as it hovered. The audacious maneuver worked on the first try, drawing gasps from engineers and onlookers. The goal was to make the world's most powerful rocket rapidly and fully reusable, slashing the cost of reaching orbit and enabling SpaceX's stated ambition of carrying people to Mars. The catch was a vivid demonstration of how far commercial spaceflight had advanced, turning what had once seemed like science fiction into an operational engineering reality and reshaping expectations for the future of human spaceflight.",
+    "facts": [
+      "Starship is the largest and most powerful rocket ever built.",
+      "The booster was caught by tower-mounted 'chopstick' arms.",
+      "Full reusability aims to dramatically lower launch costs."
+    ],
+    "source": "SpaceX (2024). Starship Flight 5 Mission Updates."
+  },
+  {
+    "date": "2024 CE",
+    "title": "The Fall of Assad: Syria's Dictatorship Collapses",
+    "brief": "After more than a decade of civil war, rebels swept into Damascus and ended the Assad family's brutal half-century rule.",
+    "detail": "In late November and early December 2024, a coalition of rebel forces launched a lightning offensive across Syria, capturing Aleppo, then Hama and Homs, and finally entering Damascus on December 8. President Bashar al-Assad, whose family had ruled Syria with an iron fist for more than 50 years and who had clung to power through a devastating 13-year civil war, fled the country. The regime that had killed and displaced millions and presided over a vast apparatus of torture collapsed in less than two weeks. Crowds toppled statues and opened the gates of notorious prisons, releasing prisoners held for years in the dark. The sudden fall reshaped the Middle East, weakening the influence of Russia and Iran, which had propped up Assad. Syrians faced an uncertain future, caught between euphoric relief and fears of renewed chaos.",
+    "facts": [
+      "The Assad family had ruled Syria for over 50 years.",
+      "Damascus fell less than two weeks after the offensive began.",
+      "The civil war had killed and displaced millions since 2011."
+    ],
+    "source": "United Nations (2024). Reports on the Situation in the Syrian Arab Republic."
+  },
+  {
+    "date": "2024 – 2025 CE",
+    "title": "AI Learns to See, Hear, Reason, and Remember",
+    "brief": "Artificial intelligence leaps from clever text generator to multimodal reasoning system -- and the implications terrify and exhilarate in equal measure.",
+    "detail": "In 2024, artificial intelligence crossed a threshold that researchers had debated for years: large language models became genuinely multimodal, capable of processing and reasoning across text, images, audio, video, and code simultaneously. Google's Gemini, OpenAI's GPT-4o, and Anthropic's Claude demonstrated abilities that would have seemed fantastical just two years earlier -- analyzing medical images, writing and debugging complex software, tutoring students in real time, and conducting nuanced conversations that adapted to emotional tone. AI agents began performing multi-step tasks autonomously: booking travel, conducting research, writing and executing code. The technology's advance was so rapid that leading researchers publicly disagreed about whether artificial general intelligence was five years away or fifty. Governments scrambled to regulate systems they barely understood. Meanwhile, millions of knowledge workers began quietly incorporating AI into their daily workflows, initiating the largest shift in labor productivity since the industrial revolution.",
+    "facts": [
+      "By 2025, an estimated 75% of knowledge workers were using AI tools at least weekly, with most adoption happening informally without employer awareness",
+      "GPT-4o could process an image of a handwritten math problem, explain the solution verbally, and detect the student's frustration from their voice -- all simultaneously",
+      "The compute required to train frontier AI models was doubling approximately every six months, outpacing Moore's Law by a factor of ten"
+    ],
+    "source": "Anthropic (2024). The Claude Model Card and Evaluations. Anthropic Research Publications."
+  },
+  {
+    "date": "2023 – 2025 CE",
+    "title": "AI Regulation: The World Tries to Govern Intelligence",
+    "brief": "Governments race to regulate artificial intelligence before it becomes too powerful to control — and disagree on virtually everything.",
+    "detail": "As AI capabilities accelerated at a pace that surprised even its creators, governments worldwide scrambled to establish regulatory frameworks. The European Union led with the AI Act, passed in 2024, which created a risk-based classification system — banning certain uses like social scoring while imposing strict requirements on \"high-risk\" AI systems in healthcare, law enforcement, and critical infrastructure. China took a different approach, requiring algorithm registration and AI-generated content labeling while maintaining state control over AI development. The United States, torn between innovation and safety, relied largely on executive orders and voluntary industry commitments. In October 2023, President Biden signed a sweeping executive order on AI safety, but the lack of comprehensive legislation left significant gaps. Meanwhile, leading AI researchers signed open letters warning of existential risks, while others dismissed such concerns as premature fearmongering. The fundamental challenge was unprecedented: how do you regulate a technology that is advancing faster than legislators can understand it, developed by companies more powerful than many governments?",
+    "facts": [
+      "The EU AI Act, the world's most comprehensive AI regulation, classifies AI systems into risk categories and bans certain uses entirely, including real-time biometric surveillance in public spaces",
+      "Over 1,000 AI researchers and tech leaders, including Elon Musk and Steve Wozniak, signed an open letter in March 2023 calling for a six-month pause on training AI systems more powerful than GPT-4",
+      "China requires companies to register their AI algorithms with the government and label all AI-generated content — a regulatory approach that reflects state control priorities"
+    ],
+    "source": "Floridi, L. (2023). The Ethics of Artificial Intelligence: Principles, Challenges, and Opportunities. Oxford University Press.",
+    "image": "/images/events/era-13/e17-ai-regulation-the-world-tries-to-govern-intellig.jpg",
+    "imageAlt": "The European Parliament, which passed the world's first comprehensive AI regulation in 2024",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "date": "2023 – 2025 CE",
+    "title": "Heat Records Shattered: The Hottest Years in Human History",
+    "brief": "Global temperature records fall like dominos, and scientists confirm that 2023 and 2024 are the hottest years in at least 125,000 years.",
+    "detail": "In 2023, the planet shattered temperature records with alarming regularity. July 2023 was the hottest month ever recorded. Global average temperatures exceeded 1.5 degrees Celsius above pre-industrial levels for the first time. Sea surface temperatures hit unprecedented highs. Antarctic sea ice reached record lows. Then 2024 broke 2023's records. The Copernicus Climate Change Service confirmed that 2024 was the hottest year on record, with global average temperature exceeding 1.5C above pre-industrial levels for an entire calendar year — a threshold the Paris Agreement had set as an aspirational limit. The consequences were visceral: lethal heat waves killed thousands across Southern Europe and South Asia. Canadian wildfires blanketed New York City in orange smoke. Mediterranean hurricanes (medicanes) struck regions unprepared for them. Ocean temperatures were so high that coral bleaching events affected every major reef system simultaneously. Climate scientists, who had predicted these trends for decades, expressed a mixture of vindication and despair. The question shifted from \"Is climate change happening?\" to \"Can we still prevent catastrophic outcomes?\"",
+    "facts": [
+      "2024 was confirmed as the hottest year ever recorded, with global temperatures exceeding 1.5C above pre-industrial levels — the threshold the Paris Agreement aimed to prevent",
+      "Canadian wildfires in June 2023 burned over 18 million hectares and sent smoke plumes that turned New York City's skies orange, giving the city the worst air quality of any major city on Earth",
+      "The 2023-2024 El Nino event, combined with long-term warming trends, caused sea surface temperatures to reach levels not seen in at least 125,000 years according to paleoclimate data"
+    ],
+    "source": "Copernicus Climate Change Service (2024). Global Climate Highlights 2024. European Centre for Medium-Range Weather Forecasts.",
+    "image": "/images/events/era-13/e20-heat-records-shattered-the-hottest-years-in-huma.png",
+    "imageAlt": "Graph showing global temperature anomalies rising sharply in recent decades",
     "imageCredit": "Wikimedia Commons"
   },
   {
@@ -439,18 +870,6 @@ export const era13Events: HistoricalEvent[] = [
     "source": "Miller, C. (2022). Chip War: The Fight for the World's Most Critical Technology. Scribner."
   },
   {
-    "date": "2020 – 2024 CE",
-    "title": "The Pandemic Mental Health Crisis: A Generation Struggles",
-    "brief": "COVID lockdowns, social media, and economic uncertainty converge to create the worst youth mental health crisis in recorded history.",
-    "detail": "Even before COVID-19, teen mental health was deteriorating. The pandemic made it catastrophic. Lockdowns isolated adolescents from peers during the most socially critical years of their development. Screen time surged as schooling moved online. Social media usage intensified, with algorithms serving content that amplified anxiety, depression, and body image disorders. The numbers were alarming: between 2019 and 2023, teen depression rates increased by 30-40% across developed nations. Suicide attempts among teenage girls in the United States increased 51%. Eating disorder hospitalizations doubled. Emergency departments reported being overwhelmed by children in psychiatric crisis. The U.S. Surgeon General declared a youth mental health emergency in 2021. Psychologist Jonathan Haidt's research argued that the combination of smartphone-based childhood and overprotective parenting had created an \"anxious generation\" — the first cohort raised primarily on social media. Schools scrambled to implement mental health programs. Therapist wait lists stretched to months. The crisis revealed that physical health and mental health were inseparable, and that a pandemic's psychological toll could outlast the virus itself.",
-    "facts": [
-      "Teen depression rates increased 30-40% across developed nations between 2019 and 2023 — the sharpest deterioration in youth mental health ever recorded",
-      "Suicide attempts among teenage girls in the U.S. increased 51% between 2019 and 2021, according to CDC data — and emergency visits for self-harm doubled",
-      "The average American teenager spent over 7 hours per day on screens (excluding schoolwork) in 2023 — more time than they spent sleeping"
-    ],
-    "source": "Haidt, J. (2024). The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness. Penguin Press."
-  },
-  {
     "date": "2022 – 2025 CE",
     "title": "Electric Vehicles Go Mainstream: The End of the Gasoline Era Begins",
     "brief": "EV sales explode worldwide, and for the first time, the internal combustion engine faces a credible existential threat.",
@@ -481,18 +900,6 @@ export const era13Events: HistoricalEvent[] = [
     "imageCredit": "Wikimedia Commons"
   },
   {
-    "date": "2023 CE",
-    "title": "The Wagner Mutiny: Russia's War Turns Inward",
-    "brief": "A mercenary army marches on Moscow in the most dramatic challenge to the Kremlin since the Soviet collapse — and then stops.",
-    "detail": "On June 23, 2023, Yevgeny Prigozhin, the head of the Wagner Group private military company, launched an armed rebellion against Russia's military leadership. Wagner forces — hardened fighters who had played a key role in Russia's Ukraine campaign — seized the military headquarters in Rostov-on-Don and began marching toward Moscow, encountering minimal resistance. For 36 hours, the world watched in astonishment as a mercenary army advanced on the Russian capital. The march was the most serious challenge to Kremlin authority since the 1991 coup attempt. Then, as abruptly as it began, the mutiny ended. Belarusian President Lukashenko brokered a deal: Prigozhin would halt the advance, charges would be dropped, and Wagner fighters would relocate to Belarus. Two months later, Prigozhin died when his private jet fell from the sky over Russia. The Kremlin denied involvement. Nobody believed them. The mutiny exposed fractures in Russia's war machine and raised questions about whether Putin's grip on power was as absolute as it appeared. For one weekend, the impossible had seemed possible.",
-    "facts": [
-      "Wagner forces advanced to within 200 kilometers of Moscow before halting — the closest an armed force had come to the Russian capital since World War II",
-      "Prigozhin's plane crashed exactly two months after the mutiny, on August 23, 2023 — all ten people aboard died, in what Western intelligence agencies widely attribute to assassination",
-      "The mutiny revealed that Wagner Group had approximately 25,000 fighters in Russia at the time — a private army larger than the militaries of many European countries"
-    ],
-    "source": "Galeotti, M. (2022). Putin's Wars: From Chechnya to Ukraine. Osprey Publishing."
-  },
-  {
     "date": "2020 – 2025 CE",
     "title": "Long COVID: The Pandemic's Invisible Aftermath",
     "brief": "Millions of COVID survivors discover that recovery from the virus is only the beginning — as chronic symptoms reshape their lives.",
@@ -518,5 +925,29 @@ export const era13Events: HistoricalEvent[] = [
       "The Bletchley Declaration, signed by 28 countries in November 2023, was the first international agreement acknowledging the potential for \"catastrophic\" risks from frontier AI systems"
     ],
     "source": "Russell, S. (2019). Human Compatible: Artificial Intelligence and the Problem of Control. Viking."
+  },
+  {
+    "date": "2025 CE",
+    "title": "DeepSeek and the Democratization of Frontier AI",
+    "brief": "A Chinese startup released a powerful, low-cost AI model that rivaled Western systems and shook global markets.",
+    "detail": "In January 2025, a relatively obscure Chinese company called DeepSeek released an AI model that stunned the technology world. It performed comparably to the most advanced systems from leading American labs, yet the company claimed to have trained it at a small fraction of the cost, despite U.S. restrictions on the most powerful chips. The announcement upended assumptions that frontier AI required enormous budgets and the latest hardware, and it briefly wiped hundreds of billions of dollars off the market value of American chip and tech companies as investors reassessed the economics of artificial intelligence. DeepSeek's open release also accelerated the global spread of capable AI beyond a handful of wealthy firms. The episode underscored the intensifying technological rivalry between the United States and China and suggested that the race to build intelligent machines had become a genuinely global contest.",
+    "facts": [
+      "DeepSeek claimed to train its model at a fraction of typical cost.",
+      "Its release triggered a sharp selloff in AI-related stocks.",
+      "The model was released openly, accelerating global AI access."
+    ],
+    "source": "DeepSeek (2025). DeepSeek-R1 Technical Report."
+  },
+  {
+    "date": "2025 CE",
+    "title": "Pope Francis Dies, Closing a Reforming Papacy",
+    "brief": "The first Latin American pope died after a papacy that pushed the Catholic Church toward mercy, migrants, and the environment.",
+    "detail": "In April 2025, Pope Francis, born Jorge Mario Bergoglio in Argentina, died after a papacy of more than a decade that reshaped the tone and priorities of the Roman Catholic Church. The first pope from the Americas and the first Jesuit to hold the office, he championed the poor, refugees, and the environment, issuing a landmark encyclical on climate change and repeatedly urging compassion over rigid judgment. He sought to make the Church more humble and inclusive while navigating fierce internal resistance to change and the long shadow of the clergy abuse crisis. His death prompted mourning among the world's roughly 1.4 billion Catholics and set in motion the ancient ritual of a conclave to choose his successor. Francis left a Church visibly altered in spirit, a global institution wrestling, like the wider world, with how to balance tradition and transformation.",
+    "facts": [
+      "Francis was the first pope from the Americas.",
+      "He led a Church of roughly 1.4 billion Catholics.",
+      "His encyclical Laudato Si' addressed climate and the environment."
+    ],
+    "source": "Holy See Press Office (2025). Official Announcement of the Death of Pope Francis."
   }
 ];
