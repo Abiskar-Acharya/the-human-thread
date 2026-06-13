@@ -854,7 +854,7 @@ export const era06Events: HistoricalEvent[] = [
     "facts": [
       "Sassanid King Shapur I captured Roman Emperor Valerian alive in 260 CE — rock reliefs show Valerian kneeling in submission, a scene of extraordinary propaganda.",
       "The Academy of Gondishapur combined Greek, Indian, and Persian medical traditions — many scholars consider it the world's first teaching hospital.",
-      "The game of chess, originally called \"chatrang,\" was developed in Sassanid Persia — the word \"checkmate\" derives from the Persian \"shah mat\" (the king is dead)."
+      "Chess reached Persia from India, where it began as chaturanga; the Persians renamed it chatrang, and the word \"checkmate\" comes from the Persian \"shah mat\" (the king is helpless)."
     ],
     "source": "Daryaee, T. (2009). Sasanian Persia: The Rise and Fall of an Empire. I.B. Tauris."
   },
