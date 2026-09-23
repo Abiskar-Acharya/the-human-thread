@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Agent instruction files — local-only, never pushed
+AGENTS.md
+agents.md
+CLAUDE.md
+claude.md
