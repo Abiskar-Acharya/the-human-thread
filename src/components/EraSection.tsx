@@ -1,8 +1,9 @@
 "use client";
 
-import { useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   motion,
+  AnimatePresence,
   useScroll,
   useTransform,
   useVelocity,
@@ -10,12 +11,46 @@ import {
   useInView,
 } from "framer-motion";
 import EventCard from "./EventCard";
-import type { Era } from "@/data/eras";
+import EventFocus from "./EventFocus";
+import HelixCard from "./HelixCard";
+import EventTether from "./EventTether";
+import LateralTether from "./LateralTether";
+import type { Era, HistoricalEvent } from "@/data/eras";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
+import { useFrameBudget } from "@/hooks/useFrameBudget";
+import { relatedTagPairs } from "@/lib/event-tags";
 
 interface EraSectionProps {
   era: Era;
   searchQuery?: string;
+}
+
+// The finalized design keeps 10 event cards per era. All events remain in the
+// data files; we simply feature the first ten here.
+const CARDS_PER_ERA = 10;
+
+interface TetherTier {
+  enabled: boolean;
+  scale: number;
+}
+
+// Responsive tether tiers (spec §7): hidden < 768, faint 768–1024, half-glow
+// 1024–1280, full > 1280. Computed once per section, not per card.
+function useTetherTier(): TetherTier {
+  const [tier, setTier] = useState<TetherTier>({ enabled: false, scale: 1 });
+  useEffect(() => {
+    const compute = () => {
+      const w = window.innerWidth;
+      if (w < 768) setTier({ enabled: false, scale: 1 });
+      else if (w < 1024) setTier({ enabled: true, scale: 0.3 });
+      else if (w < 1280) setTier({ enabled: true, scale: 0.5 });
+      else setTier({ enabled: true, scale: 1 });
+    };
+    compute();
+    window.addEventListener("resize", compute);
+    return () => window.removeEventListener("resize", compute);
+  }, []);
+  return tier;
 }
 
 // Mount-once virtualization: rows render a fixed-height placeholder until
@@ -25,16 +60,114 @@ function LazyRow({ children }: { children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { margin: "800px 0px", once: true });
   return (
-    <div ref={ref}>
-      {inView ? children : <div className="min-h-[380px]" aria-hidden="true" />}
+    <div ref={ref} className="era-section-skeleton">
+      {inView ? children : <div className="tether-skeleton-row" aria-hidden="true" />}
+    </div>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/*  A single timeline row: the orbiting card + its tether to the spine */
+/*  (hooks can't run inside a map, so each row is its own component).   */
+/* ------------------------------------------------------------------ */
+function TimelineRow({
+  event,
+  era,
+  index,
+  isFocused,
+  onOpen,
+  searchQuery,
+  tetherEnabled,
+  tetherScale,
+  registerAnchor,
+}: {
+  event: HistoricalEvent;
+  era: Era;
+  index: number;
+  isFocused: boolean;
+  onOpen: (index: number, rect: DOMRect, origin: HTMLElement | null) => void;
+  searchQuery?: string;
+  tetherEnabled: boolean;
+  tetherScale: number;
+  registerAnchor: (index: number, ref: React.RefObject<HTMLDivElement>) => void;
+}) {
+  const anchorRef = useRef<HTMLDivElement>(null);
+  const [hovered, setHovered] = useState(false);
+  const near = useInView(anchorRef, { margin: "400px 0px" });
+
+  useEffect(() => {
+    registerAnchor(index, anchorRef);
+  }, [index, registerAnchor]);
+
+  const active = hovered || isFocused;
+
+  return (
+    <div
+      ref={anchorRef}
+      className="relative"
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+    >
+      <HelixCard index={index}>
+        <div
+          className="w-full max-w-[420px] mx-auto rounded-[18px] tether-card-glow"
+          data-active={active ? "true" : "false"}
+          style={{ "--event-accent": era.accent } as React.CSSProperties}
+        >
+          <EventCard
+            event={event}
+            era={era}
+            accent={era.accent}
+            isFocused={isFocused}
+            onOpen={(rect) =>
+              onOpen(index, rect, anchorRef.current?.querySelector(".timeline-card") ?? null)
+            }
+            index={index}
+            searchQuery={searchQuery}
+          />
+        </div>
+      </HelixCard>
+
+      {tetherEnabled && near && (
+        <EventTether
+          anchorRef={anchorRef}
+          accent={era.accent}
+          index={index}
+          isExpanded={isFocused}
+          isHovered={hovered}
+          opacityScale={tetherScale}
+        />
+      )}
     </div>
   );
 }
 
 export default function EraSection({ era, searchQuery }: EraSectionProps) {
-  const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
+  // Focus reading mode: which event is promoted into the reading panel,
+  // where it came from (rect for the FLIP travel) and the element to return
+  // keyboard focus to. `panelOpen` drives AnimatePresence; `focus` clears
+  // only after the exit travel completes so the slot card stays hidden
+  // underneath the returning panel.
+  const [focus, setFocus] = useState<{
+    index: number;
+    rect: DOMRect;
+    origin: HTMLElement | null;
+  } | null>(null);
+  const [panelOpen, setPanelOpen] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
   const reducedMotion = useReducedMotion();
+  const tier = useTetherTier();
+  const degraded = useFrameBudget();
+  const tetherScale = tier.scale * (degraded ? 0.5 : 1);
+
+  // Anchor registry — lateral tethers need two rows' stable wrappers. Rows
+  // register their ref by index on mount.
+  const anchorsRef = useRef<Map<number, React.RefObject<HTMLDivElement>>>(new Map());
+  const [anchorsReady, setAnchorsReady] = useState(0);
+  const registerAnchor = useRef((index: number, ref: React.RefObject<HTMLDivElement>) => {
+    anchorsRef.current.set(index, ref);
+    setAnchorsReady((n) => n + 1);
+  }).current;
   const { scrollYProgress } = useScroll({
     target: sectionRef,
     offset: ["start end", "end start"],
@@ -55,16 +188,20 @@ export default function EraSection({ era, searchQuery }: EraSectionProps) {
     reducedMotion ? [0, 0, 0] : [-1.2, 0, 1.2]
   );
 
+  const featuredEvents = era.events.slice(0, CARDS_PER_ERA);
   const filteredEvents = searchQuery
-    ? era.events.filter(
+    ? featuredEvents.filter(
         (event) =>
           event.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
           event.brief.toLowerCase().includes(searchQuery.toLowerCase()) ||
           event.detail.toLowerCase().includes(searchQuery.toLowerCase())
       )
-    : era.events;
+    : featuredEvents;
 
   if (searchQuery && filteredEvents.length === 0) return null;
+
+  // Semantically related same-era pairs (shared tag from TAG_TETHER_PAIRS).
+  const lateralPairs = tier.enabled ? relatedTagPairs(era.id, filteredEvents) : [];
 
   return (
     <section
@@ -176,106 +313,73 @@ export default function EraSection({ era, searchQuery }: EraSectionProps) {
             </p>
           </div>
 
-          {/* Timeline vertical line */}
+          {/* Central "thread" — the helix spine cards orbit around */}
           <div
             className="timeline-line hidden lg:block"
-            style={{ backgroundColor: era.accent, opacity: 0.15 }}
+            style={{
+              background: `linear-gradient(to bottom, transparent, ${era.accent}22 12%, ${era.accent}22 88%, transparent)`,
+            }}
           />
 
-          {/* ─── ZIGZAG EVENTS ─── */}
+          {/* ─── DNA HELIX / COVERFLOW EVENTS ─── */}
           <motion.div
-            className="space-y-8 lg:space-y-12"
+            className="relative flex flex-col items-center gap-16 lg:gap-28"
             style={{ skewY: velocitySkew }}
           >
-            {filteredEvents.map((event, index) => {
-              const isLeft = index % 2 === 0;
-
-              return (
-                <LazyRow key={`${era.id}-${index}`}>
-                <div
-                  className="relative flex flex-col lg:flex-row items-start lg:items-center"
-                >
-                  {/* ── Left side ── */}
-                  <div className={`hidden lg:flex flex-1 ${isLeft ? "justify-end pr-10" : "justify-end"}`}>
-                    {isLeft && (
-                      <EventCard
-                        event={event}
-                        era={era}
-                        accent={era.accent}
-                        isExpanded={expandedIndex === index}
-                        onToggle={() => setExpandedIndex(expandedIndex === index ? null : index)}
-                        index={index}
-                        side="left"
-                        searchQuery={searchQuery}
-                      />
-                    )}
-                  </div>
-
-                  {/* ── Timeline dot ── */}
-                  <div className="hidden lg:flex flex-col items-center shrink-0 w-[24px]">
-                    <div
-                      className="timeline-dot"
-                      style={{
-                        borderColor: era.accent,
-                        backgroundColor: expandedIndex === index ? era.accent : "var(--color-card)",
-                      }}
-                    />
-                  </div>
-
-                  {/* ── Right side ── */}
-                  <div className={`hidden lg:flex flex-1 ${!isLeft ? "justify-start pl-10" : "justify-start"}`}>
-                    {!isLeft && (
-                      <EventCard
-                        event={event}
-                        era={era}
-                        accent={era.accent}
-                        isExpanded={expandedIndex === index}
-                        onToggle={() => setExpandedIndex(expandedIndex === index ? null : index)}
-                        index={index}
-                        side="right"
-                        searchQuery={searchQuery}
-                      />
-                    )}
-                  </div>
-
-                  {/* ── Mobile: single column with left timeline ── */}
-                  <div className="lg:hidden flex items-start gap-4 w-full">
-                    {/* Mobile timeline dot + line */}
-                    <div className="flex flex-col items-center shrink-0 pt-6">
-                      <div
-                        className="w-3 h-3 rounded-full border-2 shrink-0"
-                        style={{
-                          borderColor: era.accent,
-                          backgroundColor: expandedIndex === index ? era.accent : "var(--color-card)",
-                        }}
-                      />
-                      {index < filteredEvents.length - 1 && (
-                        <div
-                          className="w-[2px] flex-1 min-h-[40px] mt-2"
-                          style={{ backgroundColor: era.accent, opacity: 0.15 }}
-                        />
-                      )}
-                    </div>
-
-                    {/* Mobile card */}
-                    <div className="flex-1 min-w-0">
-                      <EventCard
-                        event={event}
-                        era={era}
-                        accent={era.accent}
-                        isExpanded={expandedIndex === index}
-                        onToggle={() => setExpandedIndex(expandedIndex === index ? null : index)}
-                        index={index}
-                        side="right"
-                        searchQuery={searchQuery}
-                      />
-                    </div>
-                  </div>
-                </div>
-                </LazyRow>
-              );
-            })}
+            {filteredEvents.map((event, index) => (
+              <LazyRow key={`${era.id}-${index}`}>
+                <TimelineRow
+                  event={event}
+                  era={era}
+                  index={index}
+                  isFocused={focus?.index === index}
+                  onOpen={(i, rect, origin) => {
+                    setFocus({ index: i, rect, origin });
+                    setPanelOpen(true);
+                  }}
+                  searchQuery={searchQuery}
+                  tetherEnabled={tier.enabled}
+                  tetherScale={tetherScale}
+                  registerAnchor={registerAnchor}
+                />
+              </LazyRow>
+            ))}
           </motion.div>
+
+          {/* Focus reading mode — portal-rendered panel + scrim */}
+          <AnimatePresence
+            onExitComplete={() => {
+              focus?.origin?.focus();
+              setFocus(null);
+            }}
+          >
+            {panelOpen && focus && (
+              <EventFocus
+                key={`focus-${era.id}-${focus.index}`}
+                event={filteredEvents[focus.index]}
+                era={era}
+                accent={era.accent}
+                originRect={focus.rect}
+                onClose={() => setPanelOpen(false)}
+              />
+            )}
+          </AnimatePresence>
+
+          {/* Lateral tethers between semantically related events in this era */}
+          {lateralPairs.map((pair) => {
+            const a = anchorsRef.current.get(pair.a);
+            const b = anchorsRef.current.get(pair.b);
+            if (!a || !b) return null;
+            return (
+              <LateralTether
+                key={`lat-${era.id}-${pair.a}-${pair.b}-${anchorsReady > 0 ? "r" : "u"}`}
+                anchorA={a}
+                anchorB={b}
+                accent={era.accent}
+                opacityScale={tetherScale}
+              />
+            );
+          })}
         </div>
 
         {/* ─── RIGHT COLUMN: Spacer for dot nav overlay ─── */}

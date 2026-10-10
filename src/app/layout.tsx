@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
 };
 
-// Inline script to prevent FOUC — runs before paint
-const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||(t==null&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark')}}catch(e){}})()`;
+// Inline script to prevent FOUC — default to the project's cinematic dark theme.
+const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t!=='light'){document.documentElement.classList.add('dark')}}catch(e){document.documentElement.classList.add('dark')}})()`;
 
 export default function RootLayout({
   children,

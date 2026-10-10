@@ -7,6 +7,7 @@ import type { HistoricalEvent } from "../types";
 export const era02Events: HistoricalEvent[] = [
   {
     "date": "c. 300,000 YA",
+    "animation": "sediment-reveal",
     "title": "Older Than the Textbook Said",
     "brief": "Fossils from Morocco pushed the origin of Homo sapiens back by 100,000 years — and away from East Africa.",
     "detail": "For decades the textbook answer to 'When did our species appear?' was simple: around 200,000 years ago, in East Africa. Then came Jebel Irhoud. In 2017, Jean-Jacques Hublin and his team announced a redating of hominin fossils from this Moroccan cave site, originally excavated in the 1960s. Using thermoluminescence dating on heated flint tools found alongside the bones, they arrived at an age of roughly 300,000 years. The skulls had distinctly modern faces — flat, with small brow ridges and retracted cheekbones — but elongated braincases more like those of archaic humans. They looked like us from the front but not the side. Combined with Middle Stone Age tools and evidence of fire use, Jebel Irhoud did not just push back the origin of our species by a hundred millennia — it displaced it geographically, from East Africa to North Africa, supporting the emerging 'pan-African' model in which our species crystallized across the entire continent through interconnected populations.",
@@ -91,6 +92,7 @@ export const era02Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 335,000 – 236,000 YA",
+    "animation": "cave-passage",
     "title": "The Underground Astronauts",
     "brief": "A small-brained hominin found deep inside a South African cave raised an unsettling question: does burial require a large brain?",
     "detail": "In 2013, two recreational cavers named Steven Tucker and Rick Hunter squeezed through a gap 18 centimeters wide deep inside South Africa's Rising Star cave system and found themselves in a chamber scattered with hominin bones. The discovery launched one of the most unusual excavation campaigns in paleoanthropological history. Lee Berger assembled a team of six small-statured scientists who could navigate the impossibly tight passages. They recovered over 1,500 fossil fragments from at least 15 individuals of a previously unknown species, named Homo naledi. Its brain was tiny — about 500 cubic centimeters, barely a third of ours — yet the bodies appeared to have been deliberately placed in this nearly inaccessible chamber. If that interpretation holds, it would mean that whatever drove early hominins to place their dead in unreachable darkness does not require a large brain — a finding that cuts against a century of assumptions about cognition and mortuary behavior.",
@@ -211,6 +213,7 @@ export const era02Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 176,000 YA",
+    "animation": "ring-structure",
     "title": "The Bruniquel Structures",
     "brief": "Deep inside a French cave, 336 meters from daylight, Neanderthals arranged hundreds of broken stalagmites into rings — and nobody knows why.",
     "detail": "In February 1990, a 15-year-old named Bruno Kowalsczewski helped clear debris from a blocked cave entrance near Bruniquel in southwest France. About 336 meters from the entrance, in total darkness, he and the cavers who followed found something unexpected: two roughly circular structures made from about 400 broken stalagmite segments, carefully placed and totaling around 2.2 tons of moved material. Some fragments showed signs of fire. The structures sat undisturbed until Jacques Jaubert and colleagues obtained uranium-thorium dates in 2016: approximately 176,500 years ago. The only human species in Western Europe at that date was Neanderthal. Someone had carried artificial light 336 meters into a cave, broken and transported hundreds of stone formations, arranged them into deliberate rings, and lit fires. The site is too deep and too inaccessible for ordinary living. What it was for — ritual, social gathering, symbolic display, or something without a modern equivalent — is completely unknown.",
@@ -223,6 +226,7 @@ export const era02Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 164,000 YA",
+    "animation": "tideline",
     "title": "Shelter by the Sea",
     "brief": "During a severe African drought, early humans at Pinnacle Point survived by eating shellfish from the rocky shore — the earliest documented coastal subsistence strategy.",
     "detail": "Roughly 195,000 to 123,000 years ago, Earth entered a severe glacial period that transformed much of Africa into arid, inhospitable terrain. Genetic evidence hints that the human population may have contracted sharply during this time. But at Pinnacle Point, a cave system on the southern tip of South Africa, Curtis Marean's team found evidence that some people endured by turning to the shore. Layers dating to 164,000 years ago contain the earliest known systematic shellfish harvesting: dense accumulations of brown mussel, limpet, and whelk shells, alongside burned stone tools and fragments of ochre. The coast, Marean proposed, was a refugium — a strip of stable, productive habitat that sustained human groups while the interior dried out. Pinnacle Point also yielded evidence of heat-treated stone and ochre processing, suggesting that the people who waited out the ice age at this rocky shoreline were neither passive nor desperate, but innovative.",
@@ -295,6 +299,7 @@ export const era02Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 120,000 YA",
+    "animation": "ornament",
     "title": "Eagle Talons at Krapina",
     "brief": "Eight white-tailed eagle talons from a Croatian rock shelter bear cut marks, polish, and wear patterns consistent with having been strung and worn.",
     "detail": "From the rock shelter of Krapina in Croatia came eight white-tailed eagle talons that Davorka Radovcic and colleagues published in 2015 as probable ornaments. The talons show cut marks, abrasion facets, and notches in similar positions on multiple specimens — consistent with mounting and wearing rather than incidental butchery marks. Dated to about 130,000 years, they are among the oldest known jewelry anywhere, made by Neanderthals roughly 80,000 years before modern humans arrived in the region. White-tailed eagles are large and dangerous; obtaining their talons required either hunting or alert scavenging. To then work and assemble them into something worn suggests that the symbolic meaning attached to the bird — its power, perhaps — was more important than any practical use. The Krapina shelter also preserved the remains of dozens of Neanderthal individuals, making it one of the richest sites for understanding this species.",
@@ -343,6 +348,7 @@ export const era02Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 110,000 YA",
+    "animation": "mourning",
     "title": "Shanidar's Flower Burial",
     "brief": "Dense pollen clusters around a Neanderthal burial in an Iraqi cave launched one of archaeology's most persistent debates.",
     "detail": "Deep in the Zagros Mountains of Iraqi Kurdistan, Shanidar Cave sheltered a Neanderthal community whose remains have been central to debates about the species ever since Ralph Solecki's excavations in the 1950s. One individual, Shanidar 4, was surrounded by dense clumps of flower pollen — yarrow, cornflower, hollyhock — which Solecki interpreted as evidence of flowers placed deliberately on the body. Critics later argued that the pollen was more likely brought in by burrowing rodents or bees. Other individuals in the cave show healed injuries consistent with sustained care: one man survived for years with a withered arm, limited vision in one eye, and damage to his legs. Recent excavations by Graeme Barker's team found a new articulated skeleton in the same area, demonstrating that the spot was used for body placement more than once. The flowers remain unresolved — but the care for the injured does not.",
@@ -466,6 +472,7 @@ export const era02Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 90,000 YA",
+    "animation": "hybrid-convergence",
     "title": "Denny: First-Generation Hybrid",
     "brief": "A tiny bone fragment from a Siberian cave contained the genome of a girl whose mother was Neanderthal and whose father was Denisovan.",
     "detail": "In Denisova Cave in the Altai Mountains of Siberia, a fragment of long bone — small enough to have been initially catalogued as possibly belonging to an animal — yielded an astonishing genome. The individual, nicknamed Denny, lived around 90,000 years ago. Her genome was approximately half Neanderthal and half Denisovan: her mother came from a Western Neanderthal population, her father from a Denisovan lineage. She is the only known first-generation hybrid between two distinct human groups. The cave had been used by both Neanderthals and Denisovans at different times, and Denny's existence makes clear that these groups were not so distinct as to prevent reproduction when they met. Her discovery, published by Viviane Slon and colleagues in 2018, demonstrated that interbreeding between archaic human groups was possible and, given Denisova Cave's history, probably not unusual.",
@@ -478,6 +485,7 @@ export const era02Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 100,000 – 80,000 YA",
+    "animation": "ochre-mixing",
     "title": "A Paint Kit at Blombos",
     "brief": "Two abalone shells used as mixing bowls for a complex ochre recipe represent the oldest known systematic pigment production process.",
     "detail": "At Blombos Cave on South Africa's southern coast, Christopher Henshilwood's team found a 100,000-year-old layer containing two abalone shells that served as mixing containers. Inside were traces of a compound made from ochre, ground bone, charcoal, and an organic liquid binder. Stone grinders and a bone spatula lay nearby. The ochre had been sourced from several kilometers away; the bone was heat-treated before grinding; the shells were apparently cleaned before use. This was a multi-step production process with distinct preparation stages, not simple pigment applied to a surface. Henshilwood and colleagues described it as the oldest known 'paint kit' — evidence of a complete operational sequence for pigment manufacture. What the paint was used for is unknown, but the care and deliberateness of its making is not.",
@@ -526,6 +534,7 @@ export const era02Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 78,000 YA",
+    "animation": "burial-seal",
     "title": "The Mtoto Burial at Panga ya Saidi",
     "brief": "A child of about three years was placed in a pit at a Kenyan cave 78,000 years ago, curled on one side with the head apparently resting on something soft.",
     "detail": "At Panga ya Saidi, a cave on the Kenyan coast, archaeologists found the oldest known human burial in Africa: a child of about two to three years, nicknamed Mtoto — Swahili for child — placed in a deliberately dug pit around 78,000 years ago. The body was tightly flexed on its side, a position that many researchers interpret as consistent with wrapping in a perishable material such as hide or plant fiber. The position of the skull suggests something soft was placed beneath the head, then rotted away. Published in 2021 by Martinón-Torres and colleagues, the Mtoto burial was excavated originally in 2013 and analyzed over several years in laboratory conditions. The care evident in the interment — the digging of a pit, the deliberate arrangement, the possible pillow — is consistent with a community that treated the death of a child as something requiring more than abandonment.",
@@ -586,6 +595,7 @@ export const era02Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 73,000 YA",
+    "animation": "crosshatch",
     "title": "The Oldest Known Drawing",
     "brief": "A crosshatch pattern drawn with an ochre crayon on a stone flake at Blombos Cave pushes the origin of visual art back to 73,000 years ago.",
     "detail": "In 2011, Henshilwood's team at Blombos Cave recovered a small silcrete flake bearing crossed lines made with a pointed piece of red ochre. Published in 2018 after detailed analysis by Luca Pollarolo and colleagues, the fragment — designated L13 — dates to approximately 73,000 years ago. Crucially, the lines were drawn, not engraved: the ochre deposited material onto the surface rather than removing it, and they terminate abruptly at the broken edges of the flake, showing it was originally part of a larger design on a bigger piece. Experimental replication confirmed that only ochre dragged across silcrete produces the observed line character. A drawing, as distinct from an engraving, implies not just a pointed tool but a material that leaves a visible mark — and the decision to apply that mark to a surface. Whatever the crosshatch meant to the person who made it, it is the oldest known act of drawing anywhere on Earth.",
@@ -898,6 +908,7 @@ export const era02Events: HistoricalEvent[] = [
   },
   {
     "date": "2010",
+    "animation": "ghost-dna",
     "title": "The Denisovan Discovery",
     "brief": "A tiny finger bone from a Siberian cave contained DNA from a completely unknown human species — identified in 2010 with no skeleton, only a genome.",
     "detail": "In 2008, Russian archaeologists at Denisova Cave in the Altai Mountains of Siberia found a finger bone fragment small enough to have been initially logged as possibly belonging to a cave bear. When Svante Pääbo's ancient DNA group at the Max Planck Institute sequenced its mitochondrial DNA in 2010, the result was a lineage that matched neither Neanderthal nor modern human — something entirely new. Named the Denisovans after the cave, this species was the first in the history of paleoanthropology to be defined primarily through genetics rather than anatomy. The initial paper by Reich and colleagues established that their lineage had diverged from the ancestor of Neanderthals and modern humans roughly 800,000 years ago. Denisovan DNA is present in living populations: up to 6 percent of the genome of some Melanesian and Aboriginal Australian people, and a Denisovan variant of the EPAS1 gene that helps Tibetans regulate hemoglobin at high altitude. A species known from almost no physical remains left a measurable functional inheritance in millions of people alive today.",

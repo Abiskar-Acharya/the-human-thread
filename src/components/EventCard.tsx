@@ -1,87 +1,21 @@
 "use client";
 
-import { useRef, type ReactNode } from "react";
-import { motion, AnimatePresence, useInView } from "framer-motion";
+import { useRef, type CSSProperties, type ReactNode } from "react";
+import { motion, useInView, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
 import dynamic from "next/dynamic";
 import type { Era, HistoricalEvent } from "@/data/eras";
-import { scrollToElement } from "@/lib/smooth-scroll";
 import { deriveMotionCategory } from "@/lib/motion-category";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
+import { getEventTags } from "@/lib/event-tags";
+import CinematicAnimationFrame from "./animations/CinematicAnimationFrame";
 
 const ContextualAnimation = dynamic(
   () => import("./animations/ContextualAnimation"),
   { ssr: false }
 );
 
-const ArtifactViewer = dynamic(
-  () => import("./three/ArtifactViewer"),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="h-48 flex items-center justify-center bg-void/50">
-        <span className="font-mono text-xs text-parchment-dim/40 animate-pulse">Loading 3D...</span>
-      </div>
-    ),
-  }
-);
-
-/* ------------------------------------------------------------------ */
-/*  Tag derivation — generates contextual tags from event content     */
-/* ------------------------------------------------------------------ */
-const ERA_TAGS: Record<number, string[]> = {
-  1: ["ORIGINS", "EVOLUTION"],
-  2: ["EARLY HUMANS", "SURVIVAL"],
-  3: ["MIGRATION", "CULTURE"],
-  4: ["AGRICULTURE", "SETTLEMENT"],
-  5: ["CIVILIZATION", "BRONZE AGE"],
-  6: ["CLASSICAL", "EMPIRE"],
-  7: ["MEDIEVAL", "FAITH"],
-  8: ["EXPLORATION", "RENAISSANCE"],
-  9: ["REVOLUTION", "INDUSTRY"],
-  10: ["WORLD WAR", "CONFLICT"],
-  11: ["COLD WAR", "SPACE"],
-  12: ["DIGITAL", "TECHNOLOGY"],
-  13: ["PRESENT", "AI"],
-};
-
-const KEYWORD_TAGS: [RegExp, string][] = [
-  [/\bafrica\b/i, "AFRICA"],
-  [/\basia|china|india|japan|korea\b/i, "ASIA"],
-  [/\beurope|rome|greece|britain|france|germany\b/i, "EUROPE"],
-  [/\bamerica|americas\b/i, "AMERICAS"],
-  [/\bmiddle east|mesopotamia|egypt|persia\b/i, "MIDDLE EAST"],
-  [/\bwriting|language|script|alphabet\b/i, "LANGUAGE"],
-  [/\bwar|battle|conquest|military\b/i, "CONFLICT"],
-  [/\bart|painting|sculpture|music\b/i, "ART"],
-  [/\bscien|discover|theory|physics|math\b/i, "SCIENCE"],
-  [/\btrade|econom|commerce|merchant\b/i, "TRADE"],
-  [/\breligion|temple|church|mosque|faith\b/i, "RELIGION"],
-  [/\btool|technolog|invent|engineer\b/i, "TECHNOLOGY"],
-  [/\bfire|stone|bone|flint\b/i, "SURVIVAL"],
-  [/\bnavig|sail|ship|voyage|explor\b/i, "EXPLORATION"],
-  [/\bdemocra|republic|govern|law|rights\b/i, "GOVERNANCE"],
-  [/\bmedicin|health|disease|plague\b/i, "MEDICINE"],
-];
-
-function getEventTags(eraId: number, event: HistoricalEvent): string[] {
-  const tags: string[] = [];
-  const eraTags = ERA_TAGS[eraId] || [];
-  if (eraTags[0]) tags.push(eraTags[0]);
-
-  const text = `${event.title} ${event.brief} ${event.detail}`;
-  for (const [regex, tag] of KEYWORD_TAGS) {
-    if (regex.test(text) && !tags.includes(tag)) {
-      tags.push(tag);
-      if (tags.length >= 3) break;
-    }
-  }
-
-  if (tags.length < 2 && eraTags[1] && !tags.includes(eraTags[1])) {
-    tags.push(eraTags[1]);
-  }
-
-  return tags.slice(0, 3);
-}
+const LottieHero = dynamic(() => import("./LottieHero"), { ssr: false });
 
 /* ------------------------------------------------------------------ */
 /*  Search text highlighting                                          */
@@ -104,9 +38,20 @@ function highlightText(text: string, query?: string): ReactNode {
 
 /* ------------------------------------------------------------------ */
 /*  Card hero visual — always the event's motion archetype            */
-/*  (curated photos live in the expanded detail, see EventPhoto)      */
+/*  (curated photos live in the reading panel, see EventPhoto)        */
+/*  Exported: EventFocus reuses it as the reading panel's hero.       */
 /* ------------------------------------------------------------------ */
-function CardHero({ event, era, accent }: { event: HistoricalEvent; era: Era; accent: string }) {
+export function CardHero({
+  event,
+  era,
+  accent,
+  isExpanded,
+}: {
+  event: HistoricalEvent;
+  era: Era;
+  accent: string;
+  isExpanded: boolean;
+}) {
   // Viewport gate: mount the animation lazily and only play while near the
   // viewport, so 500+ cards never run 500 animation loops at once.
   const ref = useRef<HTMLDivElement>(null);
@@ -116,20 +61,35 @@ function CardHero({ event, era, accent }: { event: HistoricalEvent; era: Era; ac
 
   // Derived motion archetype (explicit event.animation wins inside)
   const category = deriveMotionCategory(era.id, event);
+  const archetype = (
+    <ContextualAnimation type={category} accent={accent} isPlaying={inView} />
+  );
   return (
-    <div
-      ref={ref}
-      className="relative h-44 overflow-hidden"
-      style={{ backgroundColor: `${accent}10` }}
-    >
+    <div ref={ref} className="event-visual relative h-48 overflow-hidden">
       {hasMounted.current && (
         <motion.div
           className="absolute inset-0"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
+          transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
         >
-          <ContextualAnimation type={category} accent={accent} isPlaying={inView} />
+          <CinematicAnimationFrame
+            accent={accent}
+            isPlaying={inView}
+            isExpanded={isExpanded}
+          >
+            {event.animationPath ? (
+              <LottieHero
+                path={event.animationPath}
+                accent={accent}
+                isExpanded={isExpanded}
+                isPlaying={inView}
+                fallback={archetype}
+              />
+            ) : (
+              archetype
+            )}
+          </CinematicAnimationFrame>
         </motion.div>
       )}
     </div>
@@ -137,9 +97,9 @@ function CardHero({ event, era, accent }: { event: HistoricalEvent; era: Era; ac
 }
 
 /* ------------------------------------------------------------------ */
-/*  Curated photo — shown inside the expanded detail when available   */
+/*  Curated photo — shown inside the reading panel when available     */
 /* ------------------------------------------------------------------ */
-function EventPhoto({ event }: { event: HistoricalEvent }) {
+export function EventPhoto({ event }: { event: HistoricalEvent }) {
   if (!event.image) return null;
   return (
     <figure className="relative h-52 rounded-lg overflow-hidden mb-4">
@@ -163,15 +123,18 @@ function EventPhoto({ event }: { event: HistoricalEvent }) {
 
 /* ------------------------------------------------------------------ */
 /*  Main EventCard component — zigzag timeline card                   */
+/*  Clicking no longer expands in place: the card reports its rect    */
+/*  and EraSection promotes it into the EventFocus reading panel.     */
 /* ------------------------------------------------------------------ */
 interface EventCardProps {
   event: HistoricalEvent;
   era: Era;
   accent: string;
-  isExpanded: boolean;
-  onToggle: () => void;
+  /** True while this card's content is away in the focus reading panel. */
+  isFocused: boolean;
+  /** Open the reading panel; receives the card's rect at click time. */
+  onOpen: (rect: DOMRect) => void;
   index: number;
-  side: "left" | "right";
   searchQuery?: string;
 }
 
@@ -179,50 +142,140 @@ export default function EventCard({
   event,
   era,
   accent,
-  isExpanded,
-  onToggle,
+  isFocused,
+  onOpen,
   index,
-  side,
   searchQuery,
 }: EventCardProps) {
   const tags = getEventTags(era.id, event);
 
+  // ── Helical entrance ──────────────────────────────────────────────────
+  // Cards spiral in along a partial helix — beads unwinding off the thread —
+  // rather than sliding straight up. Scroll-driven per card, alternating
+  // strands (phase) like a double helix. Reduced-motion falls back to the
+  // original flat fade. The horizontal offset decays to 0 so cards settle
+  // dead-centred in the zigzag column (body has overflow-x hidden, so the
+  // mid-flight wobble never produces horizontal scroll).
+  const reduced = useReducedMotion();
+  const cardRef = useRef<HTMLElement>(null);
+
+  // The reading panel travels from this surface's rect, measured at click.
+  const surfaceRef = useRef<HTMLDivElement>(null);
+  const open = () => {
+    if (isFocused) return;
+    const rect = surfaceRef.current?.getBoundingClientRect();
+    if (rect) onOpen(rect);
+  };
+  const { scrollYProgress } = useScroll({
+    target: cardRef,
+    offset: ["start end", "center center"],
+  });
+  const phase = index % 2 === 0 ? 0 : Math.PI;
+  const RADIUS = 46;
+  const TURNS = 0.6;
+  // Settle at 85% of the scroll journey so the card is EXACTLY flat well
+  // before it reaches the reading position (no residual 3D matrix on text).
+  const clamp = (v: number) => {
+    const t = v / 0.85;
+    return t < 0 ? 0 : t > 1 ? 1 : t;
+  };
+
+  const hx = useTransform(scrollYProgress, (v) => {
+    const t = clamp(v);
+    return Math.sin(t * TURNS * Math.PI * 2 + phase) * RADIUS * (1 - t);
+  });
+  const hy = useTransform(scrollYProgress, (v) => (1 - clamp(v)) * 40);
+  const hRotateY = useTransform(
+    scrollYProgress,
+    (v) => (1 - clamp(v)) * TURNS * 40 * (phase ? -1 : 1)
+  );
+  const hRotateZ = useTransform(scrollYProgress, (v) => {
+    const t = clamp(v);
+    return Math.sin(t * TURNS * Math.PI * 2 + phase) * 4 * (1 - t);
+  });
+  const hScale = useTransform(scrollYProgress, (v) => 0.94 + clamp(v) * 0.06);
+  const hOpacity = useTransform(scrollYProgress, (v) => clamp(v / 0.55));
+  // Attachment filament: brightest mid-flight, invisible at rest — sells the
+  // card sliding off the helix thread onto the page.
+  const filament = useTransform(scrollYProgress, (v) => {
+    const t = clamp(v);
+    return t * (1 - t) * 3.4;
+  });
+
+  const helixStyle = reduced
+    ? undefined
+    : {
+        x: hx,
+        y: hy,
+        rotateY: hRotateY,
+        rotateZ: hRotateZ,
+        scale: hScale,
+        opacity: hOpacity,
+        transformPerspective: 700,
+      };
+
   return (
     <motion.article
-      initial={{ opacity: 0, y: 48, x: side === "left" ? -36 : 36, rotate: side === "left" ? -0.6 : 0.6 }}
-      whileInView={{ opacity: 1, y: 0, x: 0, rotate: 0 }}
-      viewport={{ once: true, margin: "-60px" }}
-      transition={{
-        type: "spring",
-        stiffness: 90,
-        damping: 18,
-        mass: 0.9,
-        delay: (index % 3) * 0.07,
-      }}
-      className="group"
+      ref={cardRef}
+      initial={reduced ? { opacity: 0, y: 40 } : false}
+      whileInView={reduced ? { opacity: 1, y: 0 } : undefined}
+      viewport={reduced ? { once: true, margin: "-60px" } : undefined}
+      transition={
+        reduced
+          ? { type: "spring", stiffness: 90, damping: 18, mass: 0.9, delay: (index % 3) * 0.07 }
+          : undefined
+      }
+      style={helixStyle}
+      className="group relative"
     >
+      {/* Helix attachment filament — a thin diagonal tether that points back
+          toward the global thread while the card is still sliding into place. */}
+      {!reduced && (
+        <motion.span
+          aria-hidden
+          className="pointer-events-none absolute top-[22%] h-px w-24 origin-center"
+          style={{
+            ...(phase ? { right: "calc(100% - 14px)" } : { left: "calc(100% - 14px)" }),
+            opacity: filament,
+            rotate: phase ? -12 : 12,
+            background: phase
+              ? `linear-gradient(to left, transparent, ${accent}88, ${accent})`
+              : `linear-gradient(to right, transparent, ${accent}88, ${accent})`,
+            boxShadow: `0 0 10px ${accent}66`,
+          }}
+        />
+      )}
       <div
+        ref={surfaceRef}
         className="timeline-card"
-        onClick={onToggle}
+        style={{ "--event-accent": accent } as CSSProperties}
+        data-focused={isFocused ? "true" : "false"}
+        onClick={open}
         onKeyDown={(e) => {
+          if (e.target !== e.currentTarget) return;
           if (e.key === "Enter" || e.key === " ") {
             e.preventDefault();
-            onToggle();
+            open();
           }
         }}
         role="button"
         tabIndex={0}
-        aria-expanded={isExpanded}
+        aria-haspopup="dialog"
+        aria-expanded={isFocused}
       >
+        {/* Hover/active accent edge along the left flank */}
+        <span aria-hidden className="card-edge" />
+
         {/* Card hero — curated image or motion archetype */}
         <div className="relative">
-          <CardHero event={event} era={era} accent={accent} />
+          <CardHero event={event} era={era} accent={accent} isExpanded={isFocused} />
 
           {/* Date badge — overlaid top-left */}
           <span
-            className="absolute top-3 left-3 px-2.5 py-1 rounded-md text-[11px] font-mono font-medium backdrop-blur-sm"
+            className="absolute top-3 left-3 px-2.5 py-1 rounded-md text-[11px] font-mono font-medium uppercase tracking-[0.08em] backdrop-blur-sm"
             style={{
-              backgroundColor: "rgba(255,255,255,0.88)",
+              backgroundColor: `color-mix(in srgb, ${accent} 12%, rgb(var(--card-rgb) / 0.88))`,
+              border: `1px solid ${accent}2A`,
               color: accent,
             }}
           >
@@ -232,144 +285,37 @@ export default function EventCard({
 
         {/* Card content */}
         <div className="p-5">
-          {/* Tag pills */}
+          {/* Tag pills — accent-keyed via .tag-pill and --event-accent */}
           <div className="flex flex-wrap gap-1.5 mb-3">
             {tags.map((tag) => (
-              <span
-                key={tag}
-                className="tag-pill"
-                style={{
-                  backgroundColor: `${accent}12`,
-                  color: accent,
-                }}
-              >
+              <span key={tag} className="tag-pill">
                 {tag}
               </span>
             ))}
           </div>
 
-          {/* Title */}
-          <h3 className="font-heading text-lg leading-snug mb-1 text-parchment">
+          {/* Title — the focal point */}
+          <h3 className="font-heading italic text-lg md:text-xl leading-snug mb-1.5 text-parchment">
             {highlightText(event.title, searchQuery)}
           </h3>
 
-          {/* Brief as subtitle */}
-          <p
-            className="text-[11px] uppercase tracking-wider font-mono mb-2"
-            style={{ color: accent }}
-          >
+          {/* Brief — subordinate one-liner */}
+          <p className="text-sm leading-relaxed text-parchment/70 line-clamp-2">
             {highlightText(event.brief, searchQuery)}
           </p>
 
-          {/* Expand hint */}
+          {/* Open-reading-mode affordance */}
           <div className="flex items-center justify-between mt-3 pt-3 border-t border-parchment/8">
-            <span className="text-[10px] font-mono uppercase tracking-wider text-parchment-dim/50">
-              {isExpanded ? "Click to collapse" : "Read more"}
+            <span className="card-hint text-[10px] font-mono uppercase tracking-wider">
+              Read the story
             </span>
-            <motion.span
-              animate={{ rotate: isExpanded ? 45 : 0 }}
-              transition={{ duration: 0.3 }}
-              className="text-parchment-dim/40 text-sm"
-            >
-              +
-            </motion.span>
+            <span className="card-hint card-hint-arrow text-sm leading-none" aria-hidden>
+              →
+            </span>
           </div>
         </div>
 
         {/* Expanded content */}
-        <AnimatePresence initial={false}>
-          {isExpanded && (
-            <motion.div
-              key="expanded"
-              initial={{ height: 0, opacity: 0 }}
-              animate={{ height: "auto", opacity: 1 }}
-              exit={{ height: 0, opacity: 0 }}
-              transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-              className="overflow-hidden"
-            >
-              <div className="px-5 pb-5 border-t border-parchment/8">
-                {/* Full detail text */}
-                <p className="text-sm leading-relaxed text-parchment/80 mt-4 mb-4 text-justify hyphens-auto">
-                  {highlightText(event.detail, searchQuery)}
-                </p>
-
-                {/* Curated photo, when this event has one */}
-                <EventPhoto event={event} />
-
-                {/* 3D model viewer */}
-                {event.model3d && (
-                  <div className="h-56 rounded-lg overflow-hidden mb-4 relative">
-                    <ArtifactViewer
-                      modelPath={event.model3d.path}
-                      modelName={event.model3d.name}
-                      scale={event.model3d.scale}
-                      position={event.model3d.position}
-                    />
-                    <div className="absolute bottom-2 left-2 right-2 flex items-center justify-between">
-                      <span className="text-[9px] font-mono text-parchment-dim/40">Drag to rotate</span>
-                      <span className="text-[9px] font-mono text-parchment-dim/40">{event.model3d.credit}</span>
-                    </div>
-                  </div>
-                )}
-
-                {/* Fact chips */}
-                <div className="flex flex-wrap gap-2 mb-4">
-                  {event.facts.map((fact, i) => (
-                    <span
-                      key={i}
-                      className="inline-block text-xs px-3 py-1.5 rounded-full border font-mono"
-                      style={{
-                        borderColor: `${accent}25`,
-                        color: accent,
-                        backgroundColor: `${accent}06`,
-                      }}
-                    >
-                      {fact}
-                    </span>
-                  ))}
-                </div>
-
-                {/* Source */}
-                <p className="text-[11px] italic text-parchment-dim/50 leading-relaxed">
-                  {event.source}
-                </p>
-
-                {/* Connected Events */}
-                {event.connections && event.connections.length > 0 && (
-                  <div className="mt-4 pt-3 border-t border-parchment/8">
-                    <p className="font-mono text-[10px] tracking-wider uppercase text-parchment-dim/40 mb-2">
-                      Connected Events
-                    </p>
-                    <div className="flex flex-col gap-1.5">
-                      {event.connections.map((conn, ci) => (
-                        <button
-                          key={ci}
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            const section = document.getElementById(`era-${conn.targetEraId}`);
-                            if (section) {
-                              scrollToElement(section);
-                            }
-                          }}
-                          className="flex items-center gap-2 text-xs text-parchment-dim/60 hover:text-parchment transition-colors duration-200 group/conn"
-                        >
-                          <span
-                            className="w-4 h-px shrink-0 transition-all duration-200 group-hover/conn:w-6"
-                            style={{ backgroundColor: accent }}
-                          />
-                          <span className="font-mono text-[10px]" style={{ color: `${accent}` }}>
-                            Era {String(conn.targetEraId).padStart(2, "0")}
-                          </span>
-                          <span>{conn.label}</span>
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                )}
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
       </div>
     </motion.article>
   );

@@ -7,6 +7,7 @@ import type { HistoricalEvent } from "../types";
 export const era01Events: HistoricalEvent[] = [
   {
     "date": "c. 7 MYA",
+    "animation": "skull-assembly",
     "title": "The Face That Launched a Species",
     "brief": "A battered skull from Chad rewrites the story of where and when we began.",
     "detail": "In 2001, a research team led by Michel Brunet pulled a crushed, distorted cranium out of the Djurab Desert of northern Chad — roughly two thousand miles west of the East African Rift where everyone had been looking. They named it Sahelanthropus tchadensis and nicknamed it Toumaï, meaning 'hope of life' in the local Goran language. The skull's foramen magnum sat in a position suggesting the head balanced atop a vertical spine rather than jutting forward from a horizontal one, hinting at upright posture. The braincase was small and the brow ridges were massive, placing this creature near the root of the hominin family tree. At roughly seven million years old, Toumaï sits tantalizingly close to the estimated split between the human and chimpanzee lineages, making it one of the most argued-over fossils ever dug from the ground.",
@@ -118,6 +119,7 @@ export const era01Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 3.7 MYA",
+    "animation": "footprint-trail",
     "title": "Footprints in the Ash",
     "brief": "A trail of footprints preserved in volcanic ash proves that hominins walked upright 3.7 million years ago.",
     "detail": "In 1978, Mary Leakey's team made one of the most vivid discoveries in the history of human evolution: a roughly 27-meter trail of hominin footprints preserved in hardened volcanic ash at Laetoli, Tanzania. The footprints, left by at least two individuals walking side by side through a layer of damp ash from the nearby Sadiman volcano around 3.7 million years ago, are unmistakably bipedal. The big toe points forward rather than splaying sideways as in apes. There is a clear arch, a heel strike, and a push-off from the ball of the foot, a gait essentially identical to a modern human's. The trail survived because a light rain set the ash like cement before subsequent eruptions buried it under meters of sediment. These are not bones or tools; they are the actual movements of living creatures, frozen in place. Almost certainly made by Australopithecus afarensis, they remain the most immediate, concrete evidence of bipedalism from the deep human past.",
@@ -205,6 +207,7 @@ export const era01Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 3.3 MYA",
+    "animation": "knapping",
     "title": "The First Toolmakers Were Not Who We Expected",
     "brief": "Stone tools from Kenya push deliberate tool use back 700,000 years before our genus existed.",
     "detail": "In 2015, Sonia Harmand and her team announced stone tools from Lomekwi 3, west of Lake Turkana in Kenya, that forced a rewrite of technology's origins. Dated to 3.3 million years ago, these artifacts predated the oldest known member of genus Homo by roughly 700,000 years. The tools were large, heavy flakes struck from volcanic cobbles, using a technique cruder than the Oldowan industry long considered the earliest known technology. Their makers were almost certainly australopithecines, possibly a species like Kenyanthropus platyops whose fossils turned up nearby. The discovery broke the assumption that toolmaking was uniquely human and suggested the cognitive ability to deliberately fracture stone appeared far earlier, and perhaps independently, in multiple hominin lineages. Technology, it turned out, was not ours to claim.",
@@ -241,6 +244,7 @@ export const era01Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 3.2 MYA",
+    "animation": "rising-skeleton",
     "title": "Lucy in the Sky with Diamonds",
     "brief": "A 40% complete skeleton named after a Beatles song becomes the most recognized fossil in history.",
     "detail": "On November 24, 1974, Donald Johanson and graduate student Tom Gray were surveying eroded badlands near Hadar, Ethiopia, when Johanson spotted a fragment of arm bone sticking out of a slope. Over several weeks, the team recovered hundreds of fragments adding up to roughly 40 percent of a single skeleton. That night at camp, with the Beatles' 'Lucy in the Sky with Diamonds' on the tape deck, they gave her a name. Formally Australopithecus afarensis, Lucy stood just over a meter tall and weighed about 29 kilograms. Her knee and pelvis made it clear she walked fully upright 3.2 million years ago, even with a brain barely larger than a chimpanzee's. That pairing, a human gait and an ape-sized mind, settled a century of debate: walking came first, long before thinking as we know it.",
@@ -277,6 +281,7 @@ export const era01Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 2.8 MYA",
+    "animation": "phylogeny-branch",
     "title": "The Birth of Genus Homo",
     "brief": "A jawbone fragment from Ethiopia marks the contested, murky origin of our own genus.",
     "detail": "In 2013, Chalachew Seyoum, an Ethiopian graduate student at Arizona State University, spotted a small jawbone fragment eroding from a hillside in the Ledi-Geraru research area of Ethiopia's Afar region. The fossil, designated LD 350-1, was dated to roughly 2.8 million years ago, sitting in a gap in the fossil record between the last australopithecines and the earliest confirmed members of genus Homo. The jaw combined primitive features, including a receding chin shared with Australopithecus, with smaller, more evenly spaced teeth that pointed toward Homo habilis. Announced in 2015, it pushed the origin of our genus back by roughly 400,000 years and placed that origin in a period of rapid climate change, when East African forests were being replaced by grassland. Whether the environmental pressure of a drying, shifting landscape pushed our lineage into being remains one of the field's most productive debates.",
@@ -538,6 +543,7 @@ export const era01Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 1.8 MYA",
+    "animation": "migration-map",
     "title": "The Skulls of Dmanisi",
     "brief": "Five ancient skulls in Georgia reveal some of the first humans to leave Africa.",
     "detail": "Beneath a medieval town in Georgia, archaeologists found a cache of early human skulls and bones at Dmanisi, the oldest well-dated hominins known from outside Africa. These were small-bodied, small-brained individuals, more primitive than expected for travelers who had reached so far from the African starting point. Among them was a toothless elder who must have survived for years with help from others. The five skulls varied so considerably from one another that some researchers argued they might represent a single, highly variable species, raising questions about how many distinct early Homo species really existed. Dmanisi showed that the first departure from Africa happened earlier and with simpler equipment than anyone had guessed.",
@@ -589,6 +595,7 @@ export const era01Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 1.7 MYA",
+    "animation": "hand-axe",
     "title": "The Teardrop Blade of Konso",
     "brief": "Ethiopia's Konso site preserves some of the earliest finely worked Acheulean hand axes.",
     "detail": "At Konso in southern Ethiopia, archaeologists found hand axes that represent a clear advance over the Oldowan tools that preceded them. Where the Oldowan produced simple chopped pebbles, these Acheulean tools were shaped on both faces into symmetrical teardrops, requiring a mental template and planned, sequential flaking. Konso holds some of the earliest known examples of this technology, dating to around 1.7 million years ago. Making a finished hand axe demanded foresight and dexterity. The form would persist for over a million years with relatively little change, the longest-running standardized design in the human record. At Konso, we can trace the moment when hands began to impose a deliberate, balanced shape on stubborn stone.",
@@ -601,6 +608,7 @@ export const era01Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 1.6 MYA",
+    "animation": "walking-stride",
     "title": "The Boy Who Would Have Been Tall",
     "brief": "The most complete early human skeleton ever found reveals a teenager who lived and died by Lake Turkana.",
     "detail": "In August 1984, fossil hunter Kamoya Kimeu spotted a fragment of skull on a hillside near the Nariokotome River, west of Lake Turkana in Kenya. Over the following months his team excavated 108 bones belonging to a single Homo erectus youth who had died roughly 1.6 million years ago at eight to ten years of age, yet already stood 160 centimeters tall. Projected adult height: about 185 centimeters. Known as the Nariokotome Boy or Turkana Boy, the skeleton showed a body built for open country, with long legs, narrow hips, and a barrel chest suited to hot, dry conditions. His spinal canal was narrower than a modern human's, suggesting he may have lacked the fine respiratory control required for complex speech, though that interpretation is debated. His mandible showed signs of severe infection, a possible cause of death. The Turkana Boy remains our most intimate portrait of Homo erectus, not a fragment but a nearly complete individual.",
@@ -926,6 +934,7 @@ export const era01Events: HistoricalEvent[] = [
   },
   {
     "date": "c. 500,000 YA",
+    "animation": "engraving",
     "title": "The Dawn of the Symbolic Mind",
     "brief": "A zigzag scratched into a mussel shell from Java may be the oldest known abstract marking made by human hands.",
     "detail": "In 2014, Josephine Joordens and colleagues published an analysis of freshwater mussel shells collected in the 1890s from Trinil, Java, the same site where Eugène Dubois had found the original Homo erectus fossils. Sitting in a museum drawer in Leiden for over a century, one shell bore a deliberate zigzag engraving made by scratching the surface with a shark tooth roughly 500,000 years ago. Under a microscope the groove showed consistent depth, controlled direction, and no signs of natural weathering. The marks would barely have been visible on the dark shell and would have faded quickly. They did not decorate anything in any recognizable modern sense. But they record something significant: a mind that could form the intention to make a mark purely for the sake of making it. Homo erectus, not our species, left the earliest known abstract marking.",

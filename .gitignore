@@ -40,3 +40,11 @@ AGENTS.md
 agents.md
 CLAUDE.md
 claude.md
+
+# Agent tool/session state — local-only, never pushed
+/.agents/
+/.claude/
+/.codex/
+/.playwright-mcp/
+/.superpowers/
+skills-lock.json

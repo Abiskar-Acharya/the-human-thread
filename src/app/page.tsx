@@ -10,6 +10,7 @@ import EraNav from "@/components/EraNav";
 import EraSection from "@/components/EraSection";
 import EraChapter from "@/components/EraChapter";
 import DeepTimeScale from "@/components/DeepTimeScale";
+import ProgressThread from "@/components/ProgressThread";
 import BackToTop from "@/components/BackToTop";
 import ThemeToggle from "@/components/ThemeToggle";
 
@@ -50,6 +51,7 @@ export default function Home() {
 
       {/* Right-side dot nav + top progress bar */}
       <EraNav eras={eras} />
+      <ProgressThread eraAccents={eras.map(({ id, accent }) => ({ id, accent }))} />
 
       {/* Hero section */}
       <Hero />

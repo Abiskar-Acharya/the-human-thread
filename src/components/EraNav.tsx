@@ -49,12 +49,17 @@ export default function EraNav({ eras }: EraNavProps) {
     };
   }, [eras]);
 
-  // Auto-scroll the active era pill into view
+  // Auto-scroll the active era pill into view. Scroll ONLY the horizontal
+  // pill container — scrollIntoView also scrolls the page itself, which
+  // yanks the user's scroll position every time the active era changes.
   useEffect(() => {
-    if (!scrollContainerRef.current) return;
-    const activeBtn = scrollContainerRef.current.querySelector(`[data-era-id="${activeEra}"]`);
+    const container = scrollContainerRef.current;
+    if (!container) return;
+    const activeBtn = container.querySelector<HTMLElement>(`[data-era-id="${activeEra}"]`);
     if (activeBtn) {
-      activeBtn.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+      const target =
+        activeBtn.offsetLeft - container.clientWidth / 2 + activeBtn.clientWidth / 2;
+      container.scrollTo({ left: target, behavior: "smooth" });
     }
   }, [activeEra]);
 

@@ -31,7 +31,28 @@ export type AnimationType =
   | "ai"
   | "enlightenment"
   | "gears"
-  | "eruption";
+  | "eruption"
+  // Bespoke Era 1 & 2 archetypes (hand-built SVG line-art)
+  | "skull-assembly"
+  | "footprint-trail"
+  | "rising-skeleton"
+  | "knapping"
+  | "phylogeny-branch"
+  | "walking-stride"
+  | "migration-map"
+  | "hand-axe"
+  | "engraving"
+  | "cave-passage"
+  | "sediment-reveal"
+  | "tideline"
+  | "ring-structure"
+  | "ochre-mixing"
+  | "ornament"
+  | "mourning"
+  | "crosshatch"
+  | "ghost-dna"
+  | "hybrid-convergence"
+  | "burial-seal";
 
 export interface Model3D {
   path: string;
@@ -58,6 +79,10 @@ export interface HistoricalEvent {
   imageAlt?: string;
   imageCredit?: string;
   animation?: AnimationType;
+  // Optional Lottie animation JSON under /src/animations/eraNN-slug.json.
+  // When present it renders in the card hero; otherwise the derived motion
+  // archetype (ContextualAnimation) plays.
+  animationPath?: string;
   model3d?: Model3D;
 }
 
