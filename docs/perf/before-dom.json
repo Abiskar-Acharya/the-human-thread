@@ -1,0 +1,18 @@
+{
+  "label": "before",
+  "date": "2026-10-17T15:18:51.769Z",
+  "collapsed": {
+    "domNodes": 6533,
+    "svgNodes": 1181,
+    "cards": 79,
+    "chronicleRows": 104,
+    "height": 100084
+  },
+  "expanded": {
+    "domNodes": 17219,
+    "svgNodes": 2331,
+    "cards": 102,
+    "chronicleRows": 1015,
+    "height": 168351
+  }
+}
