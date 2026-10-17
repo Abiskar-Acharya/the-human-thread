@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Playfair_Display, DM_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import { SmoothScroll } from "@/components/SmoothScroll";
+import "./thread.css";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -56,8 +56,7 @@ export default function RootLayout({
         className={`${playfair.variable} ${dmSans.variable} ${jetbrainsMono.variable} font-body antialiased`}
         style={{ backgroundColor: "var(--color-void)", color: "var(--color-parchment)" }}
       >
-        <div className="noise-overlay" aria-hidden="true" />
-        <SmoothScroll>{children}</SmoothScroll>
+        {children}
       </body>
     </html>
   );

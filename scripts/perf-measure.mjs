@@ -150,12 +150,18 @@ async function measurePanel(browser) {
     await page.waitForTimeout(900); // let the helix settle and lazy rows mount
     const box = await el.boundingBox();
     if (!box) return;
+    // "Opened" = a modal dialog appeared (pre-Stage-1 UI) or the reading
+    // pane is showing a different title than before the click (three-pane UI).
     await page.evaluate(() => {
       window.__perf.events = [];
-      const w = (window.__open = { click: 0, frame: 0 });
+      const w = (window.__open = { click: 0, frame: 0, before: document.getElementById("rp-title")?.textContent ?? null });
+      window.__shown = () =>
+        !!document.querySelector("[role=dialog]") ||
+        (!!document.querySelector('.rp[data-open="true"] #rp-title') &&
+          document.getElementById("rp-title").textContent !== w.before);
       document.addEventListener("click", () => (w.click = performance.now()), { capture: true, once: true });
       const mo = new MutationObserver(() => {
-        if (document.querySelector("[role=dialog]")) {
+        if (window.__shown()) {
           mo.disconnect();
           requestAnimationFrame(() => requestAnimationFrame(() => (w.frame = performance.now())));
         }
@@ -171,7 +177,7 @@ async function measurePanel(browser) {
       return {
         interaction: byId.size ? Math.max(...byId.values()) : null,
         toFrame: window.__open.frame && window.__open.click ? window.__open.frame - window.__open.click : null,
-        opened: !!document.querySelector("[role=dialog]"),
+        opened: window.__shown(),
       };
     });
     samples.push({ eraId, kind, ...r });
@@ -183,9 +189,11 @@ async function measurePanel(browser) {
     // Featured cards mount lazily near the viewport: bring the era in first.
     await page.evaluate((i) => document.getElementById(i).scrollIntoView(), id);
     await page.waitForTimeout(1200);
-    await page.waitForSelector(`#${id} .timeline-card`, { timeout: 10000 }).catch(() => null);
-    await clickAndMeasure(`#${id} .timeline-card`, "card", id);
-    await clickAndMeasure(`#${id} .chronicle-row`, "chronicle-row", id);
+    await page.waitForSelector(`#${id} .timeline-card, #${id} .s-card-hit`, { timeout: 10000 }).catch(() => null);
+    // Two opens per era: a featured card and a list row (pre-Stage-1), or
+    // the era's first and seventh card (three-pane stream).
+    await clickAndMeasure(`#${id} .timeline-card, #${id} .s-card-hit`, "card", id);
+    await clickAndMeasure(`#${id} .chronicle-row, #${id} .s-card:nth-child(7) .s-card-hit`, "card-2", id);
   }
   await context.close();
   // Event Timing drops interactions under its 16 ms threshold: those count as 16.
@@ -427,7 +435,7 @@ async function measureFullDom(browser, { expandAll = false } = {}) {
   const r = await page.evaluate(() => ({
     domNodes: document.getElementsByTagName("*").length,
     svgNodes: document.querySelectorAll("svg *").length,
-    cards: document.querySelectorAll(".timeline-card").length,
+    cards: document.querySelectorAll(".timeline-card, .s-card").length,
     chronicleRows: document.querySelectorAll(".chronicle-row").length,
     height: document.documentElement.scrollHeight,
   }));

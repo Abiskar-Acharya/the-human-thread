@@ -122,11 +122,13 @@ for (const theme of ["dark", "light"]) {
     runs = runs.concat(await page.evaluate(AUDIT, band));
   }
   // The reading panel, opened from a chronicle row.
-  await page.evaluate(() => document.querySelector("#era-5 .chronicle-row")?.scrollIntoView({ block: "center" }));
+  await page.evaluate(() => document.getElementById("era-5")?.scrollIntoView());
   await page.waitForTimeout(800);
-  await page.click("#era-5 .chronicle-row");
+  await page.evaluate(() => document.querySelector("#era-5 .chronicle-row, #era-5 .s-card-hit")?.scrollIntoView({ block: "center" }));
+  await page.waitForTimeout(800);
+  await page.click("#era-5 .chronicle-row, #era-5 .s-card-hit");
   await page.waitForTimeout(1800);
-  runs = runs.concat(await page.evaluate(AUDIT, { top: 0, bottom: 10000, root: "[role=dialog]" }));
+  runs = runs.concat(await page.evaluate(AUDIT, { top: 0, bottom: 10000, root: "[role=dialog], .rp" }));
   // Collapse duplicates: one row per (element class, colour, size).
   // Text whose ancestor opacity chain is < 0.95 was caught mid-transition
   // (scroll-scrubbed chapter intros, entrances): reported separately, not

@@ -3,14 +3,14 @@
 import { motion } from "framer-motion";
 import { useTheme } from "@/hooks/useTheme";
 
-export default function ThemeToggle() {
+export default function ThemeToggle({ inline = false }: { inline?: boolean }) {
   const { theme, toggleTheme } = useTheme();
   const isDark = theme === "dark";
 
   return (
     <motion.button
       onClick={toggleTheme}
-      className="fixed top-4 right-4 z-[60] w-9 h-9 flex items-center justify-center rounded-full border border-parchment/10 backdrop-blur-sm transition-colors duration-300 hover:border-parchment/25"
+      className={`${inline ? "relative shrink-0" : "fixed top-4 right-4 z-[60]"} w-9 h-9 flex items-center justify-center rounded-full border border-parchment/10 backdrop-blur-sm transition-colors duration-300 hover:border-parchment/25`}
       style={{ backgroundColor: "rgb(var(--ink-rgb) / 0.6)" }}
       aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
       whileHover={{ scale: 1.1 }}

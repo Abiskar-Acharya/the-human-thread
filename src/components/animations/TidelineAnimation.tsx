@@ -45,7 +45,10 @@ export default function TidelineAnimation({ accent, isPlaying }: AnimationProps)
           stroke={c.glow(0.9)}
           strokeWidth={2.4}
           strokeLinecap="round"
-          animate={play ? { opacity: [0.35, 0.95, 0.35], y1: [129, 133, 129], y2: [127, 131, 127] } : { opacity: 0.7 }}
+          // Explicit start values: with keyframes and no `initial`, framer
+          // writes undefined attributes on the first frame.
+          initial={{ opacity: 0.7, y1: 129, y2: 127 }}
+          animate={play ? { opacity: [0.35, 0.95, 0.35], y1: [129, 133, 129], y2: [127, 131, 127] } : { opacity: 0.7, y1: 129, y2: 127 }}
           transition={play ? { duration: T, repeat: Infinity, ease: "easeInOut" } : undefined}
         />
         {/* cave ember */}

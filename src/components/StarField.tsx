@@ -138,12 +138,24 @@ export default function StarField() {
         ctx.fill();
       }
 
-      animRef.current = requestAnimationFrame(animate);
+      if (running) animRef.current = requestAnimationFrame(animate);
     };
 
-    animRef.current = requestAnimationFrame(animate);
+    // Only draw while the hero is on screen.
+    let running = false;
+    const io = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting && !running) {
+        running = true;
+        animRef.current = requestAnimationFrame(animate);
+      } else if (!e.isIntersecting && running) {
+        running = false;
+        cancelAnimationFrame(animRef.current);
+      }
+    });
+    io.observe(canvas);
 
     return () => {
+      io.disconnect();
       cancelAnimationFrame(animRef.current);
       window.removeEventListener("resize", resize);
       parent?.removeEventListener("mousemove", handleMouseMove);
