@@ -193,7 +193,9 @@ async function measurePanel(browser) {
     // Two opens per era: a featured card and a list row (pre-Stage-1), or
     // the era's first and seventh card (three-pane stream).
     await clickAndMeasure(`#${id} .timeline-card, #${id} .s-card-hit`, "card", id);
-    await clickAndMeasure(`#${id} .chronicle-row, #${id} .s-card:nth-child(7) .s-card-hit`, "card-2", id);
+    // (Row blocks hold at most six cards, so index across the era, not the block.)
+    const second = (await page.$(`#${id} .chronicle-row`)) ? `#${id} .chronicle-row` : `#${id} [data-event="${id.slice(4)}:6"] .s-card-hit`;
+    await clickAndMeasure(second, "card-2", id);
   }
   await context.close();
   // Event Timing drops interactions under its 16 ms threshold: those count as 16.

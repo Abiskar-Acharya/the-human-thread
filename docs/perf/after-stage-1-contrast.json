@@ -1,0 +1,182 @@
+{
+  "dark": {
+    "textStyles": 85,
+    "failingStyles": 0,
+    "failingRuns": 0,
+    "totalRuns": 21380,
+    "worst": [],
+    "under11pxFailing": 0,
+    "transientRuns": 20,
+    "transientFailing": 12,
+    "transientSamples": [
+      {
+        "key": "SPAN.rp-date|color(srgb 0.591176 0.55 0.49451)|15",
+        "tag": "span",
+        "cls": "rp-date",
+        "size": 15,
+        "opacity": 0.26,
+        "ratio": 1.47,
+        "need": 4.5,
+        "pass": false,
+        "color": "color(srgb 0.591176 0.55 0.49451)",
+        "sample": "Era 07"
+      },
+      {
+        "key": "SPAN.|rgb(168, 163, 157)|13",
+        "tag": "span",
+        "cls": "",
+        "size": 13,
+        "opacity": 0.24,
+        "ratio": 1.57,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgb(168, 163, 157)",
+        "sample": "2020 – 2026 CE"
+      },
+      {
+        "key": "H2.rp-title.rp-title--era|rgb(232, 228, 221)|36",
+        "tag": "h2",
+        "cls": "rp-title.rp-title--era",
+        "size": 36,
+        "opacity": 0.24,
+        "ratio": 2,
+        "need": 3,
+        "pass": false,
+        "color": "rgb(232, 228, 221)",
+        "sample": "Present Day"
+      },
+      {
+        "key": "P.rp-brief|rgba(232, 228, 221, 0.9)|17",
+        "tag": "p",
+        "cls": "rp-brief",
+        "size": 17,
+        "opacity": 0.24,
+        "ratio": 1.86,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgba(232, 228, 221, 0.9)",
+        "sample": "The thread continues — and the needle is in our "
+      },
+      {
+        "key": "SPAN.rp-date|color(srgb 0.629412 0.501569 0.751961)|15",
+        "tag": "span",
+        "cls": "rp-date",
+        "size": 15,
+        "opacity": 0.24,
+        "ratio": 1.44,
+        "need": 4.5,
+        "pass": false,
+        "color": "color(srgb 0.629412 0.501569 0.751961)",
+        "sample": "Era 13"
+      },
+      {
+        "key": "P.rp-detail|rgba(232, 228, 221, 0.88)|15",
+        "tag": "p",
+        "cls": "rp-detail",
+        "size": 15,
+        "opacity": 0.24,
+        "ratio": 1.83,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgba(232, 228, 221, 0.88)",
+        "sample": "We stand at an inflection point unlike any in hu"
+      },
+      {
+        "key": "DT.|rgb(168, 163, 157)|13",
+        "tag": "dt",
+        "cls": "",
+        "size": 13,
+        "opacity": 0.24,
+        "ratio": 1.57,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgb(168, 163, 157)",
+        "sample": "World Pop"
+      }
+    ]
+  },
+  "light": {
+    "textStyles": 86,
+    "failingStyles": 0,
+    "failingRuns": 0,
+    "totalRuns": 21390,
+    "worst": [],
+    "under11pxFailing": 0,
+    "transientRuns": 20,
+    "transientFailing": 10,
+    "transientSamples": [
+      {
+        "key": "SPAN.rp-date|color(srgb 0.431373 0.335686 0.233726)|15",
+        "tag": "span",
+        "cls": "rp-date",
+        "size": 15,
+        "opacity": 0.79,
+        "ratio": 4.13,
+        "need": 4.5,
+        "pass": false,
+        "color": "color(srgb 0.431373 0.335686 0.233726)",
+        "sample": "Era 03"
+      },
+      {
+        "key": "SPAN.|rgb(107, 90, 71)|13",
+        "tag": "span",
+        "cls": "",
+        "size": 13,
+        "opacity": 0.77,
+        "ratio": 3.8,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgb(107, 90, 71)",
+        "sample": "2020 – 2026 CE"
+      },
+      {
+        "key": "P.rp-brief|rgba(74, 64, 56, 0.9)|17",
+        "tag": "p",
+        "cls": "rp-brief",
+        "size": 17,
+        "opacity": 0.77,
+        "ratio": 4.14,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgba(74, 64, 56, 0.9)",
+        "sample": "The thread continues — and the needle is in our "
+      },
+      {
+        "key": "SPAN.rp-date|color(srgb 0.374902 0.268627 0.431373)|15",
+        "tag": "span",
+        "cls": "rp-date",
+        "size": 15,
+        "opacity": 0.77,
+        "ratio": 4.44,
+        "need": 4.5,
+        "pass": false,
+        "color": "color(srgb 0.374902 0.268627 0.431373)",
+        "sample": "Era 13"
+      },
+      {
+        "key": "P.rp-detail|rgba(74, 64, 56, 0.88)|15",
+        "tag": "p",
+        "cls": "rp-detail",
+        "size": 15,
+        "opacity": 0.77,
+        "ratio": 3.98,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgba(74, 64, 56, 0.88)",
+        "sample": "We stand at an inflection point unlike any in hu"
+      },
+      {
+        "key": "DT.|rgb(107, 90, 71)|13",
+        "tag": "dt",
+        "cls": "",
+        "size": 13,
+        "opacity": 0.77,
+        "ratio": 3.8,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgb(107, 90, 71)",
+        "sample": "World Pop"
+      }
+    ]
+  }
+}

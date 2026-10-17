@@ -1,0 +1,783 @@
+{
+  "label": "after-stage-1",
+  "url": "http://localhost:3000",
+  "date": "2026-10-17T16:22:44.375Z",
+  "chromium": "141.0.7390.37",
+  "runs": 3,
+  "summary": {
+    "lcpMs": 2200,
+    "clsLoad": 0.0014,
+    "jsTransferKB": 733,
+    "jsDecodedKB": 2125.1,
+    "domNodesLoad": 3077,
+    "panelInteractionP50": 128,
+    "panelInteractionP95": 192,
+    "panelToFrameP95": 141.7,
+    "scroll1x": {
+      "longTasks": 2,
+      "longTaskMaxMs": 74,
+      "droppedFrames": 1014,
+      "droppedPct": 29.5,
+      "p95FrameMs": 49.9,
+      "cls": 0.0004,
+      "domNodesAfter": 3660
+    },
+    "scroll4x": {
+      "longTasks": 241,
+      "longTaskMaxMs": 310.6,
+      "longTaskTotalMs": 23250.4,
+      "droppedFrames": 2078,
+      "droppedPct": 80.3,
+      "p95FrameMs": 216.7,
+      "scrolledPx": 13300,
+      "cls": 0
+    },
+    "domNodesFullWalk": 3551
+  },
+  "fullDom": {
+    "domNodes": 3551,
+    "svgNodes": 79,
+    "cards": 61,
+    "chronicleRows": 0,
+    "height": 213156
+  },
+  "raw": [
+    {
+      "load": {
+        "lcp": 2200,
+        "cls": 0.001385308536482446,
+        "jsTransferKB": 733.041015625,
+        "jsDecodedKB": 2125.060546875,
+        "jsFiles": 6,
+        "domContentLoaded": 384.6999999997206,
+        "domNodes": 3077,
+        "loadLongtasks": 3,
+        "loadLongtaskMs": 306,
+        "errors": []
+      },
+      "panel": {
+        "samples": [
+          {
+            "eraId": "era-1",
+            "kind": "card",
+            "interaction": 144,
+            "toFrame": 69.10000000009313,
+            "opened": true
+          },
+          {
+            "eraId": "era-2",
+            "kind": "card",
+            "interaction": 96,
+            "toFrame": 53.3000000002794,
+            "opened": true
+          },
+          {
+            "eraId": "era-3",
+            "kind": "card",
+            "interaction": 104,
+            "toFrame": 71.5,
+            "opened": true
+          },
+          {
+            "eraId": "era-4",
+            "kind": "card",
+            "interaction": 120,
+            "toFrame": 94.09999999962747,
+            "opened": true
+          },
+          {
+            "eraId": "era-5",
+            "kind": "card",
+            "interaction": 144,
+            "toFrame": 118.89999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-6",
+            "kind": "card",
+            "interaction": 248,
+            "toFrame": 157.8000000002794,
+            "opened": true
+          },
+          {
+            "eraId": "era-7",
+            "kind": "card",
+            "interaction": 168,
+            "toFrame": 113.90000000037253,
+            "opened": true
+          },
+          {
+            "eraId": "era-8",
+            "kind": "card",
+            "interaction": 112,
+            "toFrame": 70.89999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-9",
+            "kind": "card",
+            "interaction": 112,
+            "toFrame": 125.89999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-10",
+            "kind": "card",
+            "interaction": 120,
+            "toFrame": 88.39999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-11",
+            "kind": "card",
+            "interaction": 112,
+            "toFrame": 121.29999999981374,
+            "opened": true
+          },
+          {
+            "eraId": "era-12",
+            "kind": "card",
+            "interaction": 120,
+            "toFrame": 44.60000000009313,
+            "opened": true
+          },
+          {
+            "eraId": "era-13",
+            "kind": "card",
+            "interaction": 136,
+            "toFrame": 80.09999999962747,
+            "opened": true
+          }
+        ],
+        "opened": 13,
+        "interactionP50": 120,
+        "interactionP95": 248,
+        "toFrameP50": 88.39999999990687,
+        "toFrameP95": 157.8000000002794,
+        "errors": []
+      },
+      "scroll1x": {
+        "throttle": 1,
+        "wheelSteps": 491,
+        "scrolledPx": 49100,
+        "pageHeight": 213156,
+        "frames": 2421,
+        "droppedFrames": 1014,
+        "droppedPct": 29.519650655021834,
+        "worstFrameMs": 150,
+        "p95FrameMs": 49.900000000001455,
+        "longTasksInPage": 3,
+        "clsDuringScroll": 0.000413734735350223,
+        "domNodesAfter": 3636,
+        "jsEventListeners": 1425,
+        "mainTasks": 15368,
+        "longTasks": 1,
+        "longTaskTotalMs": 70.425,
+        "longTaskMaxMs": 70.425,
+        "longTaskHistogram": {
+          "50-100": 1,
+          "100-250": 0,
+          "250+": 0
+        },
+        "pipelineDropped": 0,
+        "pipelinePresented": 0,
+        "threadBusyMs": {
+          "GPU Process/VizCompositorThread": 23014,
+          "Renderer/CrRendererMain": 19666,
+          "Renderer/Compositor": 5634,
+          "Browser/CrBrowserMain": 624,
+          "GPU Process/CrGpuMain": 353,
+          "Browser/DevToolsPipeHandlerWriteThread": 199
+        },
+        "cpu": {
+          "totalMs": 57150,
+          "byFile": [
+            {
+              "k": "((program))",
+              "ms": 36818,
+              "pct": 64.4
+            },
+            {
+              "k": "((idle))",
+              "ms": 16361,
+              "pct": 28.6
+            },
+            {
+              "k": "583-f2a72983bd57b1bd.js",
+              "ms": 938,
+              "pct": 1.6
+            },
+            {
+              "k": "fd9d1056-f9c4b7b340d6d804.js",
+              "ms": 770,
+              "pct": 1.3
+            },
+            {
+              "k": "(getBoundingClientRect)",
+              "ms": 455,
+              "pct": 0.8
+            },
+            {
+              "k": "page-2464b2a85d897bba.js",
+              "ms": 454,
+              "pct": 0.8
+            },
+            {
+              "k": "((garbage collector))",
+              "ms": 316,
+              "pct": 0.6
+            },
+            {
+              "k": "674.d477fb6fa32269b3.js",
+              "ms": 169,
+              "pct": 0.3
+            },
+            {
+              "k": "(requestAnimationFrame)",
+              "ms": 127,
+              "pct": 0.2
+            },
+            {
+              "k": "(setAttribute)",
+              "ms": 68,
+              "pct": 0.1
+            },
+            {
+              "k": "(appendChild)",
+              "ms": 54,
+              "pct": 0.1
+            },
+            {
+              "k": "(clearRect)",
+              "ms": 50,
+              "pct": 0.1
+            },
+            {
+              "k": "2117-2174e0db6a132ee2.js",
+              "ms": 48,
+              "pct": 0.1
+            },
+            {
+              "k": "(removeChild)",
+              "ms": 47,
+              "pct": 0.1
+            }
+          ],
+          "byFn": [
+            {
+              "k": "(program) @ ((program)):-1:-1",
+              "ms": 36818,
+              "pct": 64.4
+            },
+            {
+              "k": "(idle) @ ((idle)):-1:-1",
+              "ms": 16361,
+              "pct": 28.6
+            },
+            {
+              "k": "(anonymous) @ 583-f2a72983bd57b1bd.js:0:118763",
+              "ms": 706,
+              "pct": 1.2
+            },
+            {
+              "k": "getBoundingClientRect @ (getBoundingClientRect):-1:-1",
+              "ms": 455,
+              "pct": 0.8
+            },
+            {
+              "k": "(anonymous) @ page-2464b2a85d897bba.js:0:12283",
+              "ms": 324,
+              "pct": 0.6
+            },
+            {
+              "k": "(garbage collector) @ ((garbage collector)):-1:-1",
+              "ms": 316,
+              "pct": 0.6
+            },
+            {
+              "k": "requestAnimationFrame @ (requestAnimationFrame):-1:-1",
+              "ms": 127,
+              "pct": 0.2
+            },
+            {
+              "k": "v @ 674.d477fb6fa32269b3.js:0:898",
+              "ms": 105,
+              "pct": 0.2
+            },
+            {
+              "k": "setAttribute @ (setAttribute):-1:-1",
+              "ms": 68,
+              "pct": 0.1
+            },
+            {
+              "k": "(anonymous) @ fd9d1056-f9c4b7b340d6d804.js:0:141069",
+              "ms": 58,
+              "pct": 0.1
+            },
+            {
+              "k": "appendChild @ (appendChild):-1:-1",
+              "ms": 54,
+              "pct": 0.1
+            },
+            {
+              "k": "clearRect @ (clearRect):-1:-1",
+              "ms": 50,
+              "pct": 0.1
+            },
+            {
+              "k": "removeChild @ (removeChild):-1:-1",
+              "ms": 47,
+              "pct": 0.1
+            },
+            {
+              "k": "c @ page-2464b2a85d897bba.js:0:1994",
+              "ms": 46,
+              "pct": 0.1
+            },
+            {
+              "k": "tw @ fd9d1056-f9c4b7b340d6d804.js:0:18174",
+              "ms": 42,
+              "pct": 0.1
+            },
+            {
+              "k": "x @ 674.d477fb6fa32269b3.js:0:1887",
+              "ms": 40,
+              "pct": 0.1
+            },
+            {
+              "k": "sY @ fd9d1056-f9c4b7b340d6d804.js:0:146805",
+              "ms": 36,
+              "pct": 0.1
+            },
+            {
+              "k": "(anonymous) @ page-2464b2a85d897bba.js:0:16637",
+              "ms": 29,
+              "pct": 0.1
+            },
+            {
+              "k": "o4 @ fd9d1056-f9c4b7b340d6d804.js:0:93301",
+              "ms": 29,
+              "pct": 0.1
+            },
+            {
+              "k": "createElementNS @ (createElementNS):-1:-1",
+              "ms": 28,
+              "pct": 0
+            }
+          ]
+        },
+        "errors": []
+      },
+      "scroll4x": {
+        "throttle": 4,
+        "wheelSteps": 123,
+        "scrolledPx": 12300,
+        "pageHeight": 213156,
+        "frames": 511,
+        "droppedFrames": 2078,
+        "droppedPct": 80.26264967168791,
+        "worstFrameMs": 366.7000000000007,
+        "p95FrameMs": 216.6999999999971,
+        "longTasksInPage": 333,
+        "clsDuringScroll": 0,
+        "domNodesAfter": 3266,
+        "jsEventListeners": 1443,
+        "mainTasks": 5714,
+        "longTasks": 249,
+        "longTaskTotalMs": 24815.440999999988,
+        "longTaskMaxMs": 320.956,
+        "longTaskHistogram": {
+          "50-100": 154,
+          "100-250": 92,
+          "250+": 3
+        },
+        "pipelineDropped": 0,
+        "pipelinePresented": 0,
+        "threadBusyMs": {
+          "Renderer/CrRendererMain": 29654,
+          "GPU Process/VizCompositorThread": 12052,
+          "Renderer/Compositor": 3361,
+          "Browser/CrBrowserMain": 195,
+          "GPU Process/CrGpuMain": 167,
+          "Browser/DevToolsPipeHandlerWriteThread": 57
+        },
+        "cpu": null,
+        "errors": []
+      }
+    },
+    {
+      "load": {
+        "lcp": 2272,
+        "cls": 0.001385308536482446,
+        "jsTransferKB": 733.041015625,
+        "jsDecodedKB": 2125.060546875,
+        "jsFiles": 6,
+        "domContentLoaded": 102.59999999962747,
+        "domNodes": 3076,
+        "loadLongtasks": 5,
+        "loadLongtaskMs": 456,
+        "errors": []
+      },
+      "panel": {
+        "samples": [
+          {
+            "eraId": "era-1",
+            "kind": "card",
+            "interaction": 120,
+            "toFrame": 40.90000000037253,
+            "opened": true
+          },
+          {
+            "eraId": "era-2",
+            "kind": "card",
+            "interaction": 96,
+            "toFrame": 69.70000000018626,
+            "opened": true
+          },
+          {
+            "eraId": "era-3",
+            "kind": "card",
+            "interaction": 128,
+            "toFrame": 78.09999999962747,
+            "opened": true
+          },
+          {
+            "eraId": "era-4",
+            "kind": "card",
+            "interaction": 136,
+            "toFrame": 93.89999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-5",
+            "kind": "card",
+            "interaction": 128,
+            "toFrame": 110.39999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-6",
+            "kind": "card",
+            "interaction": 136,
+            "toFrame": 88.5,
+            "opened": true
+          },
+          {
+            "eraId": "era-7",
+            "kind": "card",
+            "interaction": 192,
+            "toFrame": 141.70000000018626,
+            "opened": true
+          },
+          {
+            "eraId": "era-8",
+            "kind": "card",
+            "interaction": 184,
+            "toFrame": 120.79999999981374,
+            "opened": true
+          },
+          {
+            "eraId": "era-9",
+            "kind": "card",
+            "interaction": 96,
+            "toFrame": 46.39999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-10",
+            "kind": "card",
+            "interaction": 152,
+            "toFrame": 118.60000000009313,
+            "opened": true
+          },
+          {
+            "eraId": "era-11",
+            "kind": "card",
+            "interaction": 88,
+            "toFrame": 65.70000000018626,
+            "opened": true
+          },
+          {
+            "eraId": "era-12",
+            "kind": "card",
+            "interaction": 136,
+            "toFrame": 98,
+            "opened": true
+          },
+          {
+            "eraId": "era-13",
+            "kind": "card",
+            "interaction": 120,
+            "toFrame": 67.6999999997206,
+            "opened": true
+          }
+        ],
+        "opened": 13,
+        "interactionP50": 128,
+        "interactionP95": 192,
+        "toFrameP50": 88.5,
+        "toFrameP95": 141.70000000018626,
+        "errors": []
+      },
+      "scroll1x": {
+        "throttle": 1,
+        "wheelSteps": 519,
+        "scrolledPx": 51900,
+        "pageHeight": 213156,
+        "frames": 2413,
+        "droppedFrames": 1035,
+        "droppedPct": 30.01740139211137,
+        "worstFrameMs": 133.29999999999563,
+        "p95FrameMs": 49.89999999999782,
+        "longTasksInPage": 4,
+        "clsDuringScroll": 0.000413734735350223,
+        "domNodesAfter": 3996,
+        "jsEventListeners": 1422,
+        "mainTasks": 15855,
+        "longTasks": 4,
+        "longTaskTotalMs": 263.89300000000003,
+        "longTaskMaxMs": 79.683,
+        "longTaskHistogram": {
+          "50-100": 4,
+          "100-250": 0,
+          "250+": 0
+        },
+        "pipelineDropped": 0,
+        "pipelinePresented": 0,
+        "threadBusyMs": {
+          "GPU Process/VizCompositorThread": 23026,
+          "Renderer/CrRendererMain": 19256,
+          "Renderer/Compositor": 5442,
+          "Browser/CrBrowserMain": 601,
+          "GPU Process/CrGpuMain": 362,
+          "Browser/DevToolsPipeHandlerWriteThread": 215
+        },
+        "cpu": null,
+        "errors": []
+      },
+      "scroll4x": {
+        "throttle": 4,
+        "wheelSteps": 133,
+        "scrolledPx": 13300,
+        "pageHeight": 213156,
+        "frames": 554,
+        "droppedFrames": 2062,
+        "droppedPct": 78.82262996941895,
+        "worstFrameMs": 483.40000000000146,
+        "p95FrameMs": 233.3000000000011,
+        "longTasksInPage": 319,
+        "clsDuringScroll": 0,
+        "domNodesAfter": 3282,
+        "jsEventListeners": 1920,
+        "mainTasks": 6092,
+        "longTasks": 227,
+        "longTaskTotalMs": 22944.737,
+        "longTaskMaxMs": 310.605,
+        "longTaskHistogram": {
+          "50-100": 147,
+          "100-250": 76,
+          "250+": 4
+        },
+        "pipelineDropped": 0,
+        "pipelinePresented": 0,
+        "threadBusyMs": {
+          "Renderer/CrRendererMain": 29464,
+          "GPU Process/VizCompositorThread": 11996,
+          "Renderer/Compositor": 3560,
+          "Browser/CrBrowserMain": 217,
+          "GPU Process/CrGpuMain": 204,
+          "Renderer/Chrome_ChildIOThread": 58
+        },
+        "cpu": null,
+        "errors": []
+      }
+    },
+    {
+      "load": {
+        "lcp": 2176,
+        "cls": 0.001385308536482446,
+        "jsTransferKB": 733.041015625,
+        "jsDecodedKB": 2125.060546875,
+        "jsFiles": 6,
+        "domContentLoaded": 115,
+        "domNodes": 3077,
+        "loadLongtasks": 3,
+        "loadLongtaskMs": 279,
+        "errors": []
+      },
+      "panel": {
+        "samples": [
+          {
+            "eraId": "era-1",
+            "kind": "card",
+            "interaction": 144,
+            "toFrame": 39.39999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-2",
+            "kind": "card",
+            "interaction": 120,
+            "toFrame": 57.10000000009313,
+            "opened": true
+          },
+          {
+            "eraId": "era-3",
+            "kind": "card",
+            "interaction": 128,
+            "toFrame": 76,
+            "opened": true
+          },
+          {
+            "eraId": "era-4",
+            "kind": "card",
+            "interaction": 136,
+            "toFrame": 97.59999999962747,
+            "opened": true
+          },
+          {
+            "eraId": "era-5",
+            "kind": "card",
+            "interaction": 136,
+            "toFrame": 114.8000000002794,
+            "opened": true
+          },
+          {
+            "eraId": "era-6",
+            "kind": "card",
+            "interaction": 104,
+            "toFrame": 76.39999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-7",
+            "kind": "card",
+            "interaction": 144,
+            "toFrame": 106.20000000018626,
+            "opened": true
+          },
+          {
+            "eraId": "era-8",
+            "kind": "card",
+            "interaction": 144,
+            "toFrame": 92.60000000009313,
+            "opened": true
+          },
+          {
+            "eraId": "era-9",
+            "kind": "card",
+            "interaction": 112,
+            "toFrame": 112.5,
+            "opened": true
+          },
+          {
+            "eraId": "era-10",
+            "kind": "card",
+            "interaction": 176,
+            "toFrame": 71,
+            "opened": true
+          },
+          {
+            "eraId": "era-11",
+            "kind": "card",
+            "interaction": 128,
+            "toFrame": 112.39999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-12",
+            "kind": "card",
+            "interaction": 120,
+            "toFrame": 52.8000000002794,
+            "opened": true
+          },
+          {
+            "eraId": "era-13",
+            "kind": "card",
+            "interaction": 104,
+            "toFrame": 97,
+            "opened": true
+          }
+        ],
+        "opened": 13,
+        "interactionP50": 128,
+        "interactionP95": 176,
+        "toFrameP50": 92.60000000009313,
+        "toFrameP95": 114.8000000002794,
+        "errors": []
+      },
+      "scroll1x": {
+        "throttle": 1,
+        "wheelSteps": 492,
+        "scrolledPx": 49200,
+        "pageHeight": 213156,
+        "frames": 2326,
+        "droppedFrames": 932,
+        "droppedPct": 28.606507059545734,
+        "worstFrameMs": 100,
+        "p95FrameMs": 50,
+        "longTasksInPage": 3,
+        "clsDuringScroll": 0.000413734735350223,
+        "domNodesAfter": 3660,
+        "jsEventListeners": 1428,
+        "mainTasks": 16405,
+        "longTasks": 2,
+        "longTaskTotalMs": 125.18,
+        "longTaskMaxMs": 73.95,
+        "longTaskHistogram": {
+          "50-100": 2,
+          "100-250": 0,
+          "250+": 0
+        },
+        "pipelineDropped": 0,
+        "pipelinePresented": 0,
+        "threadBusyMs": {
+          "GPU Process/VizCompositorThread": 23577,
+          "Renderer/CrRendererMain": 19346,
+          "Renderer/Compositor": 5586,
+          "Browser/CrBrowserMain": 644,
+          "GPU Process/CrGpuMain": 434,
+          "Browser/DevToolsPipeHandlerWriteThread": 191
+        },
+        "cpu": null,
+        "errors": []
+      },
+      "scroll4x": {
+        "throttle": 4,
+        "wheelSteps": 135,
+        "scrolledPx": 13500,
+        "pageHeight": 213156,
+        "frames": 493,
+        "droppedFrames": 2152,
+        "droppedPct": 81.36105860113422,
+        "worstFrameMs": 349.9999999999982,
+        "p95FrameMs": 216.59999999999854,
+        "longTasksInPage": 382,
+        "clsDuringScroll": 0,
+        "domNodesAfter": 3286,
+        "jsEventListeners": 1444,
+        "mainTasks": 6145,
+        "longTasks": 241,
+        "longTaskTotalMs": 23250.424999999985,
+        "longTaskMaxMs": 266.414,
+        "longTaskHistogram": {
+          "50-100": 160,
+          "100-250": 80,
+          "250+": 1
+        },
+        "pipelineDropped": 0,
+        "pipelinePresented": 0,
+        "threadBusyMs": {
+          "Renderer/CrRendererMain": 29332,
+          "GPU Process/VizCompositorThread": 12457,
+          "Renderer/Compositor": 3470,
+          "Browser/CrBrowserMain": 198,
+          "GPU Process/CrGpuMain": 196,
+          "Browser/DevToolsPipeHandlerWriteThread": 78
+        },
+        "cpu": null,
+        "errors": []
+      }
+    }
+  ]
+}

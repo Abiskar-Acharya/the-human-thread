@@ -9,10 +9,21 @@ the stages stay comparable.
 One row per stage. Medians of 3 runs unless noted. Budgets are the end-state
 targets from the brief.
 
-| Stage | First-load JS `/` | JS transferred | LCP | CLS load | CLS scroll | Panel open p95 (INP) | Long tasks, 30 s scroll 1x | Long tasks, 30 s scroll 4x | Dropped frames 4x | DOM at load | DOM, all lists expanded | AA failures at rest (dark / light) |
+| Stage | First-load JS `/` | JS transferred | LCP | CLS load | CLS scroll | Panel open p95 (INP) | Long tasks, 30 s scroll 1x | Long tasks, 30 s scroll 4x | Dropped frames 4x | Scrolled at 4x (of 60,000 px input) | DOM at load | DOM, worst case | AA failures at rest (dark / light) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **Budget** | — | — | — | < 0.02 | < 0.02 | **< 100 ms** | — | **0** | — | — | **flat with event count** | **0 / 0** |
-| before (`5bdbc1d`+`42d8e6a`) | 761 kB | 969 kB | 2,160 ms | 0.0014 | 0.0026 | **600 ms** | 344 | **113** (max 642 ms) | 95.9 % | 2,426 | **17,219** | **52 / 80** styles (300 / 762 runs) |
+| **Budget** | — | — | — | < 0.02 | < 0.02 | **< 100 ms** | — | **0** | — | — | — | **flat with event count** | **0 / 0** |
+| before (`5bdbc1d`+`42d8e6a`) | 761 kB | 969 kB | 2,160 ms | 0.0014 | 0.0026 | **600 ms** | 344 | **113** (max 642 ms) | 95.9 % | 4,500 px | 2,426 | **17,219** | **52 / 80** styles (300 / 762 runs) |
+| stage 1a (`f01360f`, first three-pane cut) | 749 kB | 734 kB | 2,180 ms | 0.0014 | 0.0002 | 176 ms | 7 | 237 (max 272 ms) | 84.6 % | 11,500 px | 3,413 | 3,677 | 0 / 3 styles (0 / 6 runs) |
+| **stage 1** (`4ec1ca0`) | **748 kB** | **733 kB** | 2,200 ms | 0.0014 | 0.0004 | **192 ms** ¹ | **2** | 241 (max 311 ms) | 80.3 % | **13,300 px** | 3,077 | **3,588** | **0 / 0** |
+
+¹ 13 opens per run instead of 26 (39 in total): with two-row blocks, the
+"seventh card" selector found no element, so only each era's first card was
+sampled. Fixed in the script for the next stage.
+
+"DOM, worst case": before, every era's full list expanded; from stage 1, the
+DOM after walking every era top to bottom. Every event is a card, but only
+the row blocks near the viewport are mounted, so the node count no longer
+scales with the number of events.
 
 Raw data: `before.json` (every sample, all 3 runs), `before-dom.json`,
 `before-contrast.json`, `dataset.json`, and the run-1 Chrome traces in
@@ -229,3 +240,41 @@ TOC date column must wrap or be wide.
 7. **The panel FLIP animates `top`/`left`/`width`/`height`,** which is
    layout-bound, and a second copy of the event's animation mounts inside
    the panel.
+
+## Stage 1 — what changed and what the numbers say
+
+**Structure.** Sticky era table of contents on the left. Every event as a
+card in the centre: 1,015 cards, chronological, with featured events as
+double-width cards. A persistent reading pane on the right that swaps
+content in place and never scrolls the stream. A scrollable time ruler
+along the bottom. Native scroll (Lenis removed). The three.js background,
+helix, chapter intros, tethers and modal panel are gone, along with six
+dependencies.
+
+**Against the baseline (same machine, same script):**
+- **Scrolling at 1x:** long tasks 344 → 2, dropped frames 87.7 % → 29.5 %,
+  distance actually scrolled 11,950 → 49,200 px of 60,000.
+- **Scrolling at 4x:** the page moves 3x further (4,500 → 13,300 px). The
+  longest task halves (642 → 311 ms). Main thread busy time drops from
+  29.7 s to about 23 s of 30. **The zero-long-task budget is not met.** The
+  remaining time is paint and layerize of the card visuals in the
+  software-composited container (see `traces/after-stage-1-scroll-4x.json.gz`).
+  The count of long tasks went *up* (113 → 241) because each task got
+  shorter; more of them fit in the window.
+- **Opening an event:** p95 600 → 192 ms, p50 396 → 128 ms. **The 100 ms
+  budget is not met.** What remains is React rendering the reading pane and
+  the TOC list (up to 89 rows) on every open.
+- **DOM:** worst case 17,219 → 3,588 nodes, and it no longer grows with the
+  number of events.
+- **Contrast:** 52 / 80 failing text styles → 0 / 0 at computed styles in
+  both themes. Two new tokens: `--color-meta` (5.9:1 light, 6.6:1 dark) and
+  `--accent-ink` (each era's accent mixed toward body text: worst era 5.0:1
+  light, about 5:1 dark). Every caption under 12 px was removed.
+- **CLS** stays below 0.001. **Console errors** dropped from 2 to 0 (the
+  Tideline SVG fix).
+
+**Still open:** the 4x long-task and 100 ms panel budgets; the per-event
+data still ships in the initial bundle (the page chunk is about 1.7 MB
+decoded); and only 210 of 1,015 events have photos, because the image hosts
+are blocked from this environment. Run `npm run images:fetch` locally,
+review the report, then commit.
