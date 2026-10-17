@@ -180,6 +180,10 @@ async function measurePanel(browser) {
   }
 
   for (const id of eraIds) {
+    // Featured cards mount lazily near the viewport: bring the era in first.
+    await page.evaluate((i) => document.getElementById(i).scrollIntoView(), id);
+    await page.waitForTimeout(1200);
+    await page.waitForSelector(`#${id} .timeline-card`, { timeout: 10000 }).catch(() => null);
     await clickAndMeasure(`#${id} .timeline-card`, "card", id);
     await clickAndMeasure(`#${id} .chronicle-row`, "chronicle-row", id);
   }
