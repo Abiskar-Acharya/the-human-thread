@@ -4,9 +4,9 @@ import { memo, useRef, useState, useEffect, type CSSProperties } from "react";
 import Image from "next/image";
 import dynamic from "next/dynamic";
 import { useInView } from "framer-motion";
-import type { Era, HistoricalEvent } from "@/data/eras";
+import type { AnimationType, Era, HistoricalEvent } from "@/data/eras";
 import { deriveMotionCategory } from "@/lib/motion-category";
-import { eventDomId } from "@/lib/thread-store";
+import { eventDomId, useScrolling } from "@/lib/thread-store";
 
 const ContextualAnimation = dynamic(() => import("../animations/ContextualAnimation"), {
   ssr: false,
@@ -22,11 +22,14 @@ export function EventVisual({
   event,
   priority = false,
   sizes,
+  pauseOnScroll = true,
 }: {
   era: Era;
   event: HistoricalEvent;
   priority?: boolean;
   sizes: string;
+  /** Cards pause during scroll; the reading pane keeps playing. */
+  pauseOnScroll?: boolean;
 }) {
   if (event.image) {
     return (
@@ -40,27 +43,31 @@ export function EventVisual({
       />
     );
   }
-  return <MotionVisual era={era} event={event} />;
+  return <MotionVisual era={era} event={event} pauseOnScroll={pauseOnScroll} />;
 }
 
-function MotionVisual({ era, event }: { era: Era; event: HistoricalEvent }) {
+const Animation = memo(ContextualAnimation);
+
+function MotionVisual({ era, event, pauseOnScroll }: { era: Era; event: HistoricalEvent; pauseOnScroll: boolean }) {
   const ref = useRef<HTMLDivElement>(null);
   const near = useInView(ref, { margin: "200px 0px" });
   const [mounted, setMounted] = useState(false);
   useEffect(() => {
     if (near) setMounted(true);
   }, [near]);
+  const props = { type: deriveMotionCategory(era.id, event), accent: era.accent, near };
   return (
     <div ref={ref} className="absolute inset-0 s-motion" aria-hidden>
-      {mounted && (
-        <ContextualAnimation
-          type={deriveMotionCategory(era.id, event)}
-          accent={era.accent}
-          isPlaying={near}
-        />
-      )}
+      {mounted && (pauseOnScroll ? <ScrollPausedPlayer {...props} /> : <Animation type={props.type} accent={props.accent} isPlaying={near} />)}
     </div>
   );
+}
+
+// Only mounted animations subscribe to scroll activity, and an off-screen one
+// keeps the same props, so a scroll start re-renders a handful of players.
+function ScrollPausedPlayer({ type, accent, near }: { type: AnimationType; accent: string; near: boolean }) {
+  const scrolling = useScrolling();
+  return <Animation type={type} accent={accent} isPlaying={near && !scrolling} />;
 }
 
 interface StreamCardProps {

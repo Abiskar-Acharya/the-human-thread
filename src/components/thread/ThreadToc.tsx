@@ -84,7 +84,7 @@ const EventList = memo(function EventList({ era }: { era: Era }) {
  * Left pane: era picker + the active era's events. Follows the card stream;
  * clicking a row moves the stream, never the reading pane.
  */
-export default function ThreadToc({ eras }: { eras: Era[] }) {
+function ThreadToc({ eras }: { eras: Era[] }) {
   const activeEra = useThread((s) => s.active.eraId);
   const shown = eras.find((e) => e.id === activeEra) ?? eras[0];
 
@@ -106,3 +106,5 @@ export default function ThreadToc({ eras }: { eras: Era[] }) {
     </nav>
   );
 }
+
+export default memo(ThreadToc);

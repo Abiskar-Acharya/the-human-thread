@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, type CSSProperties } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { memo } from "react";
+import { motion } from "framer-motion";
 import type { Era } from "@/data/eras";
 import { getEvent, inboundConnections, stepEvent, type EventRef } from "@/lib/connections";
 import { closePane, eventDomId, openReading, useThread } from "@/lib/thread-store";
@@ -25,7 +26,7 @@ function EventBody({ current }: { current: EventRef }) {
   return (
     <article className="rp-article" aria-labelledby="rp-title">
       <div className="rp-visual">
-        <EventVisual era={era} event={event} sizes="420px" />
+        <EventVisual era={era} event={event} sizes="420px" pauseOnScroll={false} />
       </div>
       {event.imageCredit && <p className="rp-credit">{event.imageCredit}</p>}
       <div className="rp-text">
@@ -111,7 +112,7 @@ const stepLabel = (ref: EventRef | null) => {
  * crossfade and never scrolls the card stream. Arrow keys step through the
  * whole thread (crossing eras); Escape collapses the pane.
  */
-export default function ReaderPane({ eras }: { eras: Era[] }) {
+function ReaderPane({ eras }: { eras: Era[] }) {
   const reduced = useReducedMotion();
   const reading = useThread((s) => s.reading);
   const paneOpen = useThread((s) => s.paneOpen);
@@ -174,11 +175,11 @@ export default function ReaderPane({ eras }: { eras: Era[] }) {
         </button>
       </div>
       <div ref={scrollRef} className="rp-scroll">
-        <AnimatePresence mode="wait" initial={false}>
-          <motion.div key={key} {...fade(reduced)}>
-            {reading ? <EventBody current={reading} /> : <EraIntro era={era} />}
-          </motion.div>
-        </AnimatePresence>
+        {/* New content replaces the old at once and fades in; nothing waits
+            on an exit animation. */}
+        <motion.div key={key} {...fade(reduced)}>
+          {reading ? <EventBody current={reading} /> : <EraIntro era={era} />}
+        </motion.div>
       </div>
       {reading && (
         <nav className="rp-nav" aria-label="Step through events">
@@ -195,3 +196,5 @@ export default function ReaderPane({ eras }: { eras: Era[] }) {
     </aside>
   );
 }
+
+export default memo(ReaderPane);

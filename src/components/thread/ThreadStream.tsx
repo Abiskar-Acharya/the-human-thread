@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
+import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import type { Era } from "@/data/eras";
 import { isFeatured } from "@/lib/featured";
 import { openReading, setActive } from "@/lib/thread-store";
@@ -12,33 +12,52 @@ export const CARD_H = 328;
 export const GAP = 16;
 const MIN_CARD_W = 260;
 const HEADER_H = 208;
-const MOUNT_MARGIN = 1400; // px beyond the viewport at which an era mounts
+const MOUNT_MARGIN = 900; // px beyond the viewport at which a row block mounts
+
+const ROWS_PER_BLOCK = 2;
 
 const columnsFor = (width: number) => Math.max(1, Math.floor((width + GAP) / (MIN_CARD_W + GAP)));
 
-/** Rows the CSS grid will use: featured cards span two columns, no dense packing. */
-function rowsFor(era: Era, cols: number): number {
+interface RowBlockSpec {
+  start: number; // first event index
+  end: number; // one past the last
+  rows: number;
+}
+
+/**
+ * Splits an era into blocks of whole grid rows, replaying CSS grid's
+ * auto-placement (featured cards span two columns, no dense packing). Each
+ * block starts on a fresh row, so rendering the blocks as separate grids
+ * places every card exactly where one big grid would.
+ */
+function blocksFor(era: Era, cols: number): RowBlockSpec[] {
+  const blocks: RowBlockSpec[] = [];
   let row = 0;
   let col = 0;
+  let blockStartRow = 0;
+  let blockStart = 0;
   era.events.forEach((_, i) => {
     const span = cols >= 2 && isFeatured(era.id, i) ? 2 : 1;
     if (col + span > cols) {
       row++;
       col = 0;
     }
+    if (row - blockStartRow >= ROWS_PER_BLOCK) {
+      blocks.push({ start: blockStart, end: i, rows: row - blockStartRow });
+      blockStart = i;
+      blockStartRow = row;
+    }
     col += span;
   });
-  return col > 0 ? row + 1 : row;
+  blocks.push({ start: blockStart, end: era.events.length, rows: row - blockStartRow + 1 });
+  return blocks;
 }
 
-const eraHeight = (era: Era, cols: number) => {
-  const rows = rowsFor(era, cols);
-  return HEADER_H + rows * CARD_H + Math.max(0, rows - 1) * GAP;
-};
+const rowsHeight = (rows: number) => rows * CARD_H + Math.max(0, rows - 1) * GAP;
 
-function EraBlock({ era, cols, first }: { era: Era; cols: number; first: boolean }) {
-  const ref = useRef<HTMLElement>(null);
-  const [near, setNear] = useState(first);
+function RowBlock({ era, spec, cols, eager, onOpen }: { era: Era; spec: RowBlockSpec; cols: number; eager: boolean; onOpen: (i: number) => void }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [near, setNear] = useState(eager);
 
   useEffect(() => {
     const el = ref.current;
@@ -50,12 +69,39 @@ function EraBlock({ era, cols, first }: { era: Era; cols: number; first: boolean
     return () => io.disconnect();
   }, []);
 
+  const cards = [];
+  if (near) {
+    for (let index = spec.start; index < spec.end; index++) {
+      cards.push(
+        <StreamCard
+          key={index}
+          era={era}
+          event={era.events[index]}
+          index={index}
+          featured={cols >= 2 && isFeatured(era.id, index)}
+          priority={eager && index < 4}
+          onOpen={onOpen}
+        />
+      );
+    }
+  }
+  return (
+    <div ref={ref} className="s-grid" style={{ "--cols": cols, height: rowsHeight(spec.rows) } as CSSProperties}>
+      {cards}
+    </div>
+  );
+}
+
+const EraBlock = memo(function EraBlock({ era, cols, first }: { era: Era; cols: number; first: boolean }) {
   const open = useCallback((index: number) => openReading({ eraId: era.id, index }), [era.id]);
-  const height = eraHeight(era, cols);
+  const blocks = useMemo(() => blocksFor(era, cols), [era, cols]);
+  const rows = blocks.reduce((n, b) => n + b.rows, 0);
+  // Blocks are separated by GAP, the same as rows inside a block, so the
+  // whole era is one continuous run of rows.
+  const height = HEADER_H + rowsHeight(rows);
 
   return (
     <section
-      ref={ref}
       id={`era-${era.id}`}
       className="s-era"
       style={{ "--event-accent": era.accent, height } as CSSProperties}
@@ -70,24 +116,14 @@ function EraBlock({ era, cols, first }: { era: Era; cols: number; first: boolean
         </h2>
         <p className="s-era-tagline">{era.tagline}</p>
       </header>
-      {near && (
-        <div className="s-grid" style={{ "--cols": cols } as CSSProperties}>
-          {era.events.map((event, index) => (
-            <StreamCard
-              key={index}
-              era={era}
-              event={event}
-              index={index}
-              featured={cols >= 2 && isFeatured(era.id, index)}
-              priority={first && index < 4}
-              onOpen={open}
-            />
-          ))}
-        </div>
-      )}
+      <div className="s-blocks">
+        {blocks.map((spec, i) => (
+          <RowBlock key={`${cols}-${spec.start}`} era={era} spec={spec} cols={cols} eager={first && i < 2} onOpen={open} />
+        ))}
+      </div>
     </section>
   );
-}
+});
 
 /**
  * The centre pane: every event of every era as a card, chronological. Only
@@ -95,7 +131,7 @@ function EraBlock({ era, cols, first }: { era: Era; cols: number; first: boolean
  * a thin reading line ~25% down the viewport and reports the card crossing
  * it as the active event (drives the TOC highlight and the ruler).
  */
-export default function ThreadStream({ eras }: { eras: Era[] }) {
+function ThreadStream({ eras }: { eras: Era[] }) {
   const rootRef = useRef<HTMLDivElement>(null);
   const [cols, setCols] = useState(2);
 
@@ -156,3 +192,5 @@ export default function ThreadStream({ eras }: { eras: Era[] }) {
     </div>
   );
 }
+
+export default memo(ThreadStream);

@@ -38,12 +38,12 @@
   display: grid;
   grid-template-columns: var(--toc-w) minmax(0, 1fr) var(--pane-w);
   padding-bottom: var(--ruler-h);
-  transition: grid-template-columns var(--motion-open) var(--motion-ease);
 }
 
+/* The centre reflows in a single step (animating grid tracks would re-lay
+   out every card each frame); the pane itself slides and fades. */
 .shell[data-pane="closed"] {
   grid-template-columns: var(--toc-w) minmax(0, 1fr) 0px;
-  transition-duration: var(--motion-close);
 }
 
 .shell-left,
@@ -268,6 +268,12 @@
   font-size: 17px;
   font-style: italic;
   color: var(--color-meta);
+}
+
+.s-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
 .s-grid {

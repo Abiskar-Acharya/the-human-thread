@@ -79,7 +79,7 @@ const Track = memo(function Track({ eras, layout }: { eras: Era[]; layout: Layou
  * track glides to keep it centred) until the reader scrolls or drags it
  * themselves; clicking a tick moves the stream there.
  */
-export default function TimeRuler({ eras }: { eras: Era[] }) {
+function TimeRuler({ eras }: { eras: Era[] }) {
   const layout = useMemo(() => layoutFor(eras), [eras]);
   const active = useThread((s) => s.active);
   const scroller = useRef<HTMLDivElement>(null);
@@ -179,3 +179,5 @@ export default function TimeRuler({ eras }: { eras: Era[] }) {
     </div>
   );
 }
+
+export default memo(TimeRuler);

@@ -60,6 +60,39 @@ export function useThread<T>(select: (s: ThreadState) => T): T {
   );
 }
 
+// ── Scroll activity ──────────────────────────────────────────────────────
+// Card animations pause while the page is moving (repainting a dozen live
+// visuals every frame is what made scrolling heavy) and resume shortly after
+// it settles.
+let scrolling = false;
+const scrollListeners = new Set<() => void>();
+let settleTimer: ReturnType<typeof setTimeout> | undefined;
+
+function onScroll() {
+  if (!scrolling) {
+    scrolling = true;
+    scrollListeners.forEach((l) => l());
+  }
+  clearTimeout(settleTimer);
+  settleTimer = setTimeout(() => {
+    scrolling = false;
+    scrollListeners.forEach((l) => l());
+  }, 160);
+}
+
+function subscribeScrolling(l: () => void) {
+  if (scrollListeners.size === 0) window.addEventListener("scroll", onScroll, { passive: true });
+  scrollListeners.add(l);
+  return () => {
+    scrollListeners.delete(l);
+    if (scrollListeners.size === 0) window.removeEventListener("scroll", onScroll);
+  };
+}
+
+export function useScrolling(): boolean {
+  return useSyncExternalStore(subscribeScrolling, () => scrolling, () => false);
+}
+
 export const eventDomId = ({ eraId, index }: EventRef) => `ev-${eraId}-${index}`;
 
 /** Scrolls the card stream to an event (native scroll, no smoothing layer). */

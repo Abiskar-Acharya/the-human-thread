@@ -82,7 +82,7 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1.2, delay: 0.2 }}
-          className="font-mono text-xs tracking-[0.35em] uppercase text-parchment-dim mb-8"
+          className="font-mono text-xs tracking-[0.35em] uppercase text-[color:var(--color-meta)] mb-8"
         >
           An Interactive Timeline
         </motion.p>
@@ -100,7 +100,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 1.1, ease: [0.22, 1, 0.36, 1] }}
-          className="text-lg md:text-xl text-parchment-dim font-light max-w-lg mb-16"
+          className="text-lg md:text-xl text-[color:var(--color-meta)] font-light max-w-lg mb-16"
         >
           Seven Million Years of Human History
         </motion.p>
@@ -125,7 +125,7 @@ export default function Hero() {
                   duration={stat.target > 100 ? 2500 : 1800}
                 />
               </span>
-              <span className="font-mono text-[10px] tracking-[0.3em] uppercase text-parchment-dim">
+              <span className="font-mono text-[10px] tracking-[0.3em] uppercase text-[color:var(--color-meta)]">
                 {stat.label}
               </span>
             </div>
@@ -144,7 +144,7 @@ export default function Hero() {
         transition={{ delay: 2.4, duration: 1 }}
         className="flex flex-col items-center gap-3"
       >
-        <span className="font-mono text-[10px] tracking-[0.3em] uppercase text-parchment-dim">
+        <span className="font-mono text-[10px] tracking-[0.3em] uppercase text-[color:var(--color-meta)]">
           Scroll to explore
         </span>
         <motion.svg
@@ -152,7 +152,7 @@ export default function Hero() {
           height="20"
           viewBox="0 0 20 20"
           fill="none"
-          className="animate-chevron-bounce text-parchment-dim"
+          className="animate-chevron-bounce text-[color:var(--color-meta)]"
         >
           <path
             d="M4 7L10 13L16 7"
