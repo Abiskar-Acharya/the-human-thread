@@ -49,7 +49,7 @@ export default function RevealText({
       {words.map((word, i) => (
         <span
           key={`${word}-${i}`}
-          className="inline-block overflow-hidden align-bottom pb-[0.12em] -mb-[0.12em] whitespace-pre"
+          className="inline-block overflow-hidden align-bottom pb-[0.12em] -mb-[0.12em] pr-[0.12em] -mr-[0.12em] whitespace-pre"
           aria-hidden="true"
         >
           <motion.span

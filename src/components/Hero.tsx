@@ -12,6 +12,9 @@ import AnimatedCounter from "./AnimatedCounter";
 import StarField from "./StarField";
 import RevealText from "./RevealText";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
+import { eras } from "@/data/eras";
+
+const TOTAL_EVENTS = eras.reduce((sum, era) => sum + era.events.length, 0);
 
 export default function Hero() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -111,7 +114,7 @@ export default function Hero() {
         >
           {[
             { target: 13, suffix: "", label: "Eras" },
-            { target: 130, suffix: "", label: "Defining Moments" },
+            { target: TOTAL_EVENTS, suffix: "", label: "Defining Moments" },
             { target: 7, suffix: "M", label: "Years" },
           ].map((stat) => (
             <div key={stat.label} className="flex flex-col items-center gap-2">

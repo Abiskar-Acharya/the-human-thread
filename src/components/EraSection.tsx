@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   motion,
-  AnimatePresence,
   useScroll,
   useTransform,
   useVelocity,
@@ -11,7 +10,8 @@ import {
   useInView,
 } from "framer-motion";
 import EventCard from "./EventCard";
-import EventFocus from "./EventFocus";
+import EraChronicle from "./EraChronicle";
+import { useEventFocus } from "./EventFocusProvider";
 import HelixCard from "./HelixCard";
 import EventTether from "./EventTether";
 import LateralTether from "./LateralTether";
@@ -19,15 +19,11 @@ import type { Era, HistoricalEvent } from "@/data/eras";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { useFrameBudget } from "@/hooks/useFrameBudget";
 import { relatedTagPairs } from "@/lib/event-tags";
+import { featuredIndices } from "@/lib/featured";
 
 interface EraSectionProps {
   era: Era;
-  searchQuery?: string;
 }
-
-// The finalized design keeps 10 event cards per era. All events remain in the
-// data files; we simply feature the first ten here.
-const CARDS_PER_ERA = 10;
 
 interface TetherTier {
   enabled: boolean;
@@ -74,19 +70,21 @@ function TimelineRow({
   event,
   era,
   index,
+  eventIndex,
   isFocused,
   onOpen,
-  searchQuery,
   tetherEnabled,
   tetherScale,
   registerAnchor,
 }: {
   event: HistoricalEvent;
   era: Era;
+  /** Position in the helix (drives the alternating strands). */
   index: number;
+  /** Position in the era's full chronology. */
+  eventIndex: number;
   isFocused: boolean;
-  onOpen: (index: number, rect: DOMRect, origin: HTMLElement | null) => void;
-  searchQuery?: string;
+  onOpen: (eventIndex: number, rect: DOMRect, origin: HTMLElement | null) => void;
   tetherEnabled: boolean;
   tetherScale: number;
   registerAnchor: (index: number, ref: React.RefObject<HTMLDivElement>) => void;
@@ -120,10 +118,9 @@ function TimelineRow({
             accent={era.accent}
             isFocused={isFocused}
             onOpen={(rect) =>
-              onOpen(index, rect, anchorRef.current?.querySelector(".timeline-card") ?? null)
+              onOpen(eventIndex, rect, anchorRef.current?.querySelector(".timeline-card") ?? null)
             }
             index={index}
-            searchQuery={searchQuery}
           />
         </div>
       </HelixCard>
@@ -142,18 +139,10 @@ function TimelineRow({
   );
 }
 
-export default function EraSection({ era, searchQuery }: EraSectionProps) {
-  // Focus reading mode: which event is promoted into the reading panel,
-  // where it came from (rect for the FLIP travel) and the element to return
-  // keyboard focus to. `panelOpen` drives AnimatePresence; `focus` clears
-  // only after the exit travel completes so the slot card stays hidden
-  // underneath the returning panel.
-  const [focus, setFocus] = useState<{
-    index: number;
-    rect: DOMRect;
-    origin: HTMLElement | null;
-  } | null>(null);
-  const [panelOpen, setPanelOpen] = useState(false);
+export default function EraSection({ era }: EraSectionProps) {
+  // The reading panel is page-level (it can step across eras); this section
+  // only opens it and hides whichever of its cards is currently promoted.
+  const { focused, open } = useEventFocus();
   const sectionRef = useRef<HTMLElement>(null);
   const reducedMotion = useReducedMotion();
   const tier = useTetherTier();
@@ -188,20 +177,13 @@ export default function EraSection({ era, searchQuery }: EraSectionProps) {
     reducedMotion ? [0, 0, 0] : [-1.2, 0, 1.2]
   );
 
-  const featuredEvents = era.events.slice(0, CARDS_PER_ERA);
-  const filteredEvents = searchQuery
-    ? featuredEvents.filter(
-        (event) =>
-          event.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-          event.brief.toLowerCase().includes(searchQuery.toLowerCase()) ||
-          event.detail.toLowerCase().includes(searchQuery.toLowerCase())
-      )
-    : featuredEvents;
-
-  if (searchQuery && filteredEvents.length === 0) return null;
+  // Headline beats spread across the whole era (not just its opening
+  // centuries); the chronicle below carries every event.
+  const featured = featuredIndices(era);
+  const featuredEvents = featured.map((i) => era.events[i]);
 
   // Semantically related same-era pairs (shared tag from TAG_TETHER_PAIRS).
-  const lateralPairs = tier.enabled ? relatedTagPairs(era.id, filteredEvents) : [];
+  const lateralPairs = tier.enabled ? relatedTagPairs(era.id, featuredEvents) : [];
 
   return (
     <section
@@ -264,7 +246,7 @@ export default function EraSection({ era, searchQuery }: EraSectionProps) {
                 </p>
 
                 {/* Narrative */}
-                <p className="text-xs leading-relaxed text-parchment/60 mb-6 text-justify hyphens-auto">
+                <p className="text-xs leading-relaxed text-parchment/60 mb-6">
                   {era.narrative}
                 </p>
 
@@ -308,62 +290,43 @@ export default function EraSection({ era, searchQuery }: EraSectionProps) {
             <p className="text-sm italic text-parchment-dim mb-3">
               &ldquo;{era.tagline}&rdquo;
             </p>
-            <p className="text-xs leading-relaxed text-parchment/60 text-justify hyphens-auto">
+            <p className="text-xs leading-relaxed text-parchment/60">
               {era.narrative}
             </p>
           </div>
 
-          {/* Central "thread" — the helix spine cards orbit around */}
-          <div
-            className="timeline-line hidden lg:block"
-            style={{
-              background: `linear-gradient(to bottom, transparent, ${era.accent}22 12%, ${era.accent}22 88%, transparent)`,
-            }}
-          />
+          {/* Helix: its spine spans the featured cards only, not the chronicle */}
+          <div className="relative">
+            {/* Central "thread" — the helix spine cards orbit around */}
+            <div
+              className="timeline-line hidden lg:block"
+              style={{
+                background: `linear-gradient(to bottom, transparent, ${era.accent}22 12%, ${era.accent}22 88%, transparent)`,
+              }}
+            />
 
-          {/* ─── DNA HELIX / COVERFLOW EVENTS ─── */}
-          <motion.div
-            className="relative flex flex-col items-center gap-16 lg:gap-28"
-            style={{ skewY: velocitySkew }}
-          >
-            {filteredEvents.map((event, index) => (
-              <LazyRow key={`${era.id}-${index}`}>
-                <TimelineRow
-                  event={event}
-                  era={era}
-                  index={index}
-                  isFocused={focus?.index === index}
-                  onOpen={(i, rect, origin) => {
-                    setFocus({ index: i, rect, origin });
-                    setPanelOpen(true);
-                  }}
-                  searchQuery={searchQuery}
-                  tetherEnabled={tier.enabled}
-                  tetherScale={tetherScale}
-                  registerAnchor={registerAnchor}
-                />
-              </LazyRow>
-            ))}
-          </motion.div>
-
-          {/* Focus reading mode — portal-rendered panel + scrim */}
-          <AnimatePresence
-            onExitComplete={() => {
-              focus?.origin?.focus();
-              setFocus(null);
-            }}
-          >
-            {panelOpen && focus && (
-              <EventFocus
-                key={`focus-${era.id}-${focus.index}`}
-                event={filteredEvents[focus.index]}
-                era={era}
-                accent={era.accent}
-                originRect={focus.rect}
-                onClose={() => setPanelOpen(false)}
-              />
-            )}
-          </AnimatePresence>
+            {/* ─── DNA HELIX / COVERFLOW EVENTS ─── */}
+            <motion.div
+              className="relative flex flex-col items-center gap-16 lg:gap-28"
+              style={{ skewY: velocitySkew }}
+            >
+              {featuredEvents.map((event, index) => (
+                <LazyRow key={`${era.id}-${featured[index]}`}>
+                  <TimelineRow
+                    event={event}
+                    era={era}
+                    index={index}
+                    eventIndex={featured[index]}
+                    isFocused={focused?.eraId === era.id && focused.index === featured[index]}
+                    onOpen={(i, rect, origin) => open({ eraId: era.id, index: i }, rect, origin)}
+                    tetherEnabled={tier.enabled}
+                    tetherScale={tetherScale}
+                    registerAnchor={registerAnchor}
+                  />
+                </LazyRow>
+              ))}
+            </motion.div>
+          </div>
 
           {/* Lateral tethers between semantically related events in this era */}
           {lateralPairs.map((pair) => {
@@ -380,6 +343,8 @@ export default function EraSection({ era, searchQuery }: EraSectionProps) {
               />
             );
           })}
+
+          <EraChronicle era={era} featured={featured} />
         </div>
 
         {/* ─── RIGHT COLUMN: Spacer for dot nav overlay ─── */}

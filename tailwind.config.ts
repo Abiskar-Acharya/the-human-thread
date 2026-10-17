@@ -56,6 +56,13 @@ const config: Config = {
         "section-sm": "4rem",
         "section-gap": "7.5rem",
       },
+      // Hairline alphas used for dividers (border-parchment/8 etc.); not in
+      // Tailwind's default opacity scale, so without these the classes
+      // silently drop and borders fall back to full-strength currentColor.
+      opacity: {
+        "6": "0.06",
+        "8": "0.08",
+      },
       maxWidth: {
         "content": "82rem",
         "narrow": "48rem",
