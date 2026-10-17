@@ -13,8 +13,16 @@ function jumpToEra(eraId: number) {
 
 /** 13 era buttons; the active era is filled. Shared by the TOC and the mobile bar. */
 export const EraPicker = memo(function EraPicker({ eras, activeEra }: { eras: Era[]; activeEra: number }) {
+  const ref = useRef<HTMLDivElement>(null);
+  // In the narrow-screen chip bar (a horizontal scroller) keep the active era centred.
+  useEffect(() => {
+    const bar = ref.current;
+    if (!bar || bar.scrollWidth <= bar.clientWidth) return;
+    const chip = bar.querySelector<HTMLElement>('[data-active="true"]');
+    if (chip) bar.scrollTo({ left: chip.offsetLeft - (bar.clientWidth - chip.offsetWidth) / 2, behavior: "smooth" });
+  }, [activeEra]);
   return (
-    <div className="toc-eras" role="navigation" aria-label="Eras">
+    <div ref={ref} className="toc-eras" role="navigation" aria-label="Eras">
       {eras.map((era) => (
         <button
           key={era.id}

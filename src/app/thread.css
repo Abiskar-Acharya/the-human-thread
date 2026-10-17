@@ -947,6 +947,7 @@
   }
 
   .shell-bar .toc-eras {
+    position: relative;
     display: flex;
     gap: 6px;
     overflow-x: auto;
