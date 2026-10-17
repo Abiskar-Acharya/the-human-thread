@@ -215,7 +215,9 @@ function analyseTrace(events) {
   const tasksBy = new Map();
   for (const e of events) {
     if (e.ph !== "X" || !names.has(`${e.pid}:${e.tid}`)) continue;
-    if (e.name !== "RunTask" && e.name !== "ThreadControllerImpl::RunTask") continue;
+    // Each task appears twice, as RunTask wrapping ThreadControllerImpl::RunTask;
+    // count only the inner one.
+    if (e.name !== "ThreadControllerImpl::RunTask") continue;
     const k = `${e.pid}:${e.tid}`;
     if (!tasksBy.has(k)) tasksBy.set(k, []);
     tasksBy.get(k).push(e);

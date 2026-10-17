@@ -20,12 +20,21 @@ const opt = (n, f) => (args.indexOf(`--${n}`) >= 0 ? args[args.indexOf(`--${n}`)
 const LABEL = opt("label", "run");
 const URL_ = opt("url", "http://localhost:3000");
 
-const AUDIT = () => {
+const AUDIT = (band) => {
+  // Computed colours arrive as rgb()/rgba(), or as color(srgb r g b / a) with
+  // 0–1 channels when the source used color-mix().
   const parse = (c) => {
-    const m = c.match(/rgba?\(([^)]+)\)/);
-    if (!m) return null;
-    const p = m[1].split(/[ ,/]+/).filter(Boolean).map(Number);
-    return { r: p[0], g: p[1], b: p[2], a: p[3] ?? 1 };
+    let m = c.match(/rgba?\(([^)]+)\)/);
+    if (m) {
+      const p = m[1].split(/[ ,/]+/).filter(Boolean).map(Number);
+      return { r: p[0], g: p[1], b: p[2], a: p[3] ?? 1 };
+    }
+    m = c.match(/color\(srgb ([^)]+)\)/);
+    if (m) {
+      const p = m[1].split(/[ /]+/).filter(Boolean).map(Number);
+      return { r: p[0] * 255, g: p[1] * 255, b: p[2] * 255, a: p[3] ?? 1 };
+    }
+    return null;
   };
   const over = (top, bottom) => {
     const a = top.a + bottom.a * (1 - top.a);
@@ -57,7 +66,9 @@ const AUDIT = () => {
   };
   const out = [];
   const seen = new Set();
-  for (const el of document.querySelectorAll("body *")) {
+  const root = band.root ? document.querySelector(band.root) : document.body;
+  if (!root) return [];
+  for (const el of root.querySelectorAll("*")) {
     if (el.closest("[aria-hidden=true]") || el.closest("svg") || el.closest("canvas")) continue;
     const own = [...el.childNodes].filter((n) => n.nodeType === 3 && n.textContent.trim()).map((n) => n.textContent.trim()).join(" ");
     if (!own) continue;
@@ -65,6 +76,9 @@ const AUDIT = () => {
     if (cs.visibility === "hidden" || cs.display === "none") continue;
     const rect = el.getBoundingClientRect();
     if (!rect.width || !rect.height) continue;
+    // Only text that has settled: scroll-linked entrances (the helix) fade and
+    // transform cards until they pass mid-viewport.
+    if (rect.top < band.top || rect.bottom > band.bottom) continue;
     let opacity = 1;
     for (let n = el; n; n = n.parentElement) opacity *= Number(getComputedStyle(n).opacity);
     if (opacity < 0.05) continue; // hidden-by-animation, not readable text
@@ -80,7 +94,7 @@ const AUDIT = () => {
     const cls = (el.getAttribute("class") || "").split(/\s+/).slice(0, 4).join(".");
     const key = `${el.tagName}.${cls}|${cs.color}|${size}`;
     const sample = own.slice(0, 48);
-    out.push({ key, tag: el.tagName.toLowerCase(), cls, size, ratio: Math.round(r * 100) / 100, need, pass: r >= need, color: cs.color, sample });
+    out.push({ key, tag: el.tagName.toLowerCase(), cls, size, opacity: Math.round(opacity * 100) / 100, ratio: Math.round(r * 100) / 100, need, pass: r >= need, color: cs.color, sample });
     seen.add(key);
   }
   return out;
@@ -95,15 +109,28 @@ for (const theme of ["dark", "light"]) {
   await page.goto(URL_, { waitUntil: "networkidle" });
   await page.evaluate((t) => document.documentElement.classList.toggle("dark", t === "dark"), theme);
   await page.waitForTimeout(3500);
-  // hero first, then each era mounted (lazy rows mount once and stay)
-  let runs = await page.evaluate(AUDIT);
-  const ids = await page.evaluate(() => [...document.querySelectorAll("section[id^=era-]")].map((s) => s.id));
-  for (const id of ids) {
-    await page.evaluate((i) => document.getElementById(i).scrollIntoView(), id);
-    await page.waitForTimeout(1200);
-    runs = runs.concat(await page.evaluate(AUDIT));
+  // Step down the whole page; at each stop audit the settled band (below the
+  // fixed header, above mid-viewport), so every element is measured at rest.
+  const band = { top: 56, bottom: 470 };
+  const height = await page.evaluate(() => document.documentElement.scrollHeight);
+  let runs = [];
+  for (let y = 0; y < height; y += 380) {
+    await page.evaluate((v) => window.scrollTo(0, v), y);
+    await page.waitForTimeout(260);
+    runs = runs.concat(await page.evaluate(AUDIT, band));
   }
+  // The reading panel, opened from a chronicle row.
+  await page.evaluate(() => document.querySelector("#era-5 .chronicle-row")?.scrollIntoView({ block: "center" }));
+  await page.waitForTimeout(800);
+  await page.click("#era-5 .chronicle-row");
+  await page.waitForTimeout(1800);
+  runs = runs.concat(await page.evaluate(AUDIT, { top: 0, bottom: 10000, root: "[role=dialog]" }));
   // Collapse duplicates: one row per (element class, colour, size).
+  // Text whose ancestor opacity chain is < 0.95 was caught mid-transition
+  // (scroll-scrubbed chapter intros, entrances): reported separately, not
+  // counted as a resting-state failure.
+  const transient = runs.filter((r) => r.opacity < 0.95);
+  runs = runs.filter((r) => r.opacity >= 0.95);
   const byKey = new Map();
   for (const r of runs) {
     const prev = byKey.get(r.key);
@@ -122,6 +149,9 @@ for (const theme of ["dark", "light"]) {
     totalRuns: rows.reduce((s, r) => s + r.count, 0),
     worst: fails.slice(0, 25),
     under11pxFailing: fails.filter((r) => r.size < 11).length,
+    transientRuns: transient.length,
+    transientFailing: transient.filter((r) => !r.pass).length,
+    transientSamples: [...new Map(transient.filter((r) => !r.pass).map((r) => [r.key, r])).values()].slice(0, 10),
   };
   await ctx.close();
 }
@@ -130,6 +160,6 @@ mkdirSync(join(ROOT, "docs/perf"), { recursive: true });
 writeFileSync(join(ROOT, `docs/perf/${LABEL}-contrast.json`), JSON.stringify(result, null, 2) + "\n");
 for (const t of ["dark", "light"]) {
   const r = result[t];
-  console.log(`${t}: ${r.failingStyles}/${r.textStyles} text styles fail AA (${r.failingRuns}/${r.totalRuns} runs), ${r.under11pxFailing} failing styles under 11px`);
+  console.log(`${t}: at rest ${r.failingStyles}/${r.textStyles} text styles fail AA (${r.failingRuns}/${r.totalRuns} runs), ${r.under11pxFailing} failing styles under 11px; mid-transition ${r.transientFailing}/${r.transientRuns} runs below AA`);
   for (const w of r.worst.slice(0, 12)) console.log(`   ${w.ratio}:1 (need ${w.need}) ${w.size}px <${w.tag}> ${w.cls.slice(0, 50)} “${w.sample.slice(0, 32)}” ×${w.count}`);
 }
