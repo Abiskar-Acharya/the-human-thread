@@ -1,0 +1,1056 @@
+{
+  "label": "after-stage-1",
+  "url": "http://localhost:3000",
+  "date": "2026-10-17T16:01:13.068Z",
+  "chromium": "141.0.7390.37",
+  "runs": 3,
+  "summary": {
+    "lcpMs": 2180,
+    "clsLoad": 0.0014,
+    "jsTransferKB": 734.2,
+    "jsDecodedKB": 2128.2,
+    "domNodesLoad": 3413,
+    "panelInteractionP50": 120,
+    "panelInteractionP95": 176,
+    "panelToFrameP95": 546.5,
+    "scroll1x": {
+      "longTasks": 7,
+      "longTaskMaxMs": 59.2,
+      "droppedFrames": 1573,
+      "droppedPct": 48.3,
+      "p95FrameMs": 50.1,
+      "cls": 0.0002,
+      "domNodesAfter": 5039
+    },
+    "scroll4x": {
+      "longTasks": 237,
+      "longTaskMaxMs": 272.4,
+      "longTaskTotalMs": 26398.4,
+      "droppedFrames": 2146,
+      "droppedPct": 84.6,
+      "p95FrameMs": 199.9,
+      "scrolledPx": 11500,
+      "cls": 0
+    },
+    "domNodesFullWalk": 3411
+  },
+  "fullDom": {
+    "domNodes": 3411,
+    "svgNodes": 145,
+    "cards": 76,
+    "chronicleRows": 0,
+    "height": 213156
+  },
+  "raw": [
+    {
+      "load": {
+        "lcp": 2408,
+        "cls": 0.001385308536482446,
+        "jsTransferKB": 734.21484375,
+        "jsDecodedKB": 2128.2451171875,
+        "jsFiles": 6,
+        "domContentLoaded": 318.69999999995343,
+        "domNodes": 3413,
+        "loadLongtasks": 6,
+        "loadLongtaskMs": 473,
+        "errors": []
+      },
+      "panel": {
+        "samples": [
+          {
+            "eraId": "era-1",
+            "kind": "card",
+            "interaction": 112,
+            "toFrame": 212.20000000006985,
+            "opened": true
+          },
+          {
+            "eraId": "era-1",
+            "kind": "card-2",
+            "interaction": 112,
+            "toFrame": 334,
+            "opened": true
+          },
+          {
+            "eraId": "era-2",
+            "kind": "card",
+            "interaction": 176,
+            "toFrame": 444.79999999993015,
+            "opened": true
+          },
+          {
+            "eraId": "era-2",
+            "kind": "card-2",
+            "interaction": 112,
+            "toFrame": 492.80000000004657,
+            "opened": true
+          },
+          {
+            "eraId": "era-3",
+            "kind": "card",
+            "interaction": 104,
+            "toFrame": 499.4000000000233,
+            "opened": true
+          },
+          {
+            "eraId": "era-3",
+            "kind": "card-2",
+            "interaction": 112,
+            "toFrame": 495.19999999995343,
+            "opened": true
+          },
+          {
+            "eraId": "era-4",
+            "kind": "card",
+            "interaction": 104,
+            "toFrame": 478.80000000004657,
+            "opened": true
+          },
+          {
+            "eraId": "era-4",
+            "kind": "card-2",
+            "interaction": 120,
+            "toFrame": 559.4000000000233,
+            "opened": true
+          },
+          {
+            "eraId": "era-5",
+            "kind": "card",
+            "interaction": 184,
+            "toFrame": 546.5,
+            "opened": true
+          },
+          {
+            "eraId": "era-5",
+            "kind": "card-2",
+            "interaction": 88,
+            "toFrame": 309.80000000004657,
+            "opened": true
+          },
+          {
+            "eraId": "era-6",
+            "kind": "card",
+            "interaction": 152,
+            "toFrame": 436.9000000000233,
+            "opened": true
+          },
+          {
+            "eraId": "era-6",
+            "kind": "card-2",
+            "interaction": 88,
+            "toFrame": 371.70000000006985,
+            "opened": true
+          },
+          {
+            "eraId": "era-7",
+            "kind": "card",
+            "interaction": 152,
+            "toFrame": 533.4000000000233,
+            "opened": true
+          },
+          {
+            "eraId": "era-7",
+            "kind": "card-2",
+            "interaction": 160,
+            "toFrame": 380.39999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-8",
+            "kind": "card",
+            "interaction": 104,
+            "toFrame": 422.5999999999767,
+            "opened": true
+          },
+          {
+            "eraId": "era-8",
+            "kind": "card-2",
+            "interaction": 80,
+            "toFrame": 352.70000000006985,
+            "opened": true
+          },
+          {
+            "eraId": "era-9",
+            "kind": "card",
+            "interaction": 112,
+            "toFrame": 450.5999999999767,
+            "opened": true
+          },
+          {
+            "eraId": "era-9",
+            "kind": "card-2",
+            "interaction": 112,
+            "toFrame": 344.4000000000233,
+            "opened": true
+          },
+          {
+            "eraId": "era-10",
+            "kind": "card",
+            "interaction": 144,
+            "toFrame": 429.89999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-10",
+            "kind": "card-2",
+            "interaction": 96,
+            "toFrame": 406.70000000006985,
+            "opened": true
+          },
+          {
+            "eraId": "era-11",
+            "kind": "card",
+            "interaction": 152,
+            "toFrame": 404.70000000006985,
+            "opened": true
+          },
+          {
+            "eraId": "era-11",
+            "kind": "card-2",
+            "interaction": 88,
+            "toFrame": 364.30000000004657,
+            "opened": true
+          },
+          {
+            "eraId": "era-12",
+            "kind": "card",
+            "interaction": 112,
+            "toFrame": 406,
+            "opened": true
+          },
+          {
+            "eraId": "era-12",
+            "kind": "card-2",
+            "interaction": 96,
+            "toFrame": 335.19999999995343,
+            "opened": true
+          },
+          {
+            "eraId": "era-13",
+            "kind": "card",
+            "interaction": 128,
+            "toFrame": 394,
+            "opened": true
+          },
+          {
+            "eraId": "era-13",
+            "kind": "card-2",
+            "interaction": 104,
+            "toFrame": 339.9000000000233,
+            "opened": true
+          }
+        ],
+        "opened": 26,
+        "interactionP50": 112,
+        "interactionP95": 176,
+        "toFrameP50": 406.3500000000349,
+        "toFrameP95": 546.5,
+        "errors": []
+      },
+      "scroll1x": {
+        "throttle": 1,
+        "wheelSteps": 337,
+        "scrolledPx": 33700,
+        "pageHeight": 213156,
+        "frames": 1890,
+        "droppedFrames": 1382,
+        "droppedPct": 42.23716381418093,
+        "worstFrameMs": 200,
+        "p95FrameMs": 66.59999999999854,
+        "longTasksInPage": 17,
+        "clsDuringScroll": 0.00024133294083290477,
+        "domNodesAfter": 4917,
+        "jsEventListeners": 1639,
+        "mainTasks": 17040,
+        "longTasks": 13,
+        "longTaskTotalMs": 855.4039999999999,
+        "longTaskMaxMs": 99.66,
+        "longTaskHistogram": {
+          "50-100": 13,
+          "100-250": 0,
+          "250+": 0
+        },
+        "pipelineDropped": 0,
+        "pipelinePresented": 0,
+        "threadBusyMs": {
+          "Renderer/CrRendererMain": 22442,
+          "GPU Process/VizCompositorThread": 19199,
+          "Renderer/Compositor": 5672,
+          "Browser/CrBrowserMain": 418,
+          "GPU Process/CrGpuMain": 289,
+          "Browser/DevToolsPipeHandlerWriteThread": 155
+        },
+        "cpu": {
+          "totalMs": 54444,
+          "byFile": [
+            {
+              "k": "((program))",
+              "ms": 38730,
+              "pct": 71.1
+            },
+            {
+              "k": "((idle))",
+              "ms": 9683,
+              "pct": 17.8
+            },
+            {
+              "k": "1714-31b299fbdeb486ea.js",
+              "ms": 1383,
+              "pct": 2.5
+            },
+            {
+              "k": "5873.2172f883af18f0b0.js",
+              "ms": 1222,
+              "pct": 2.2
+            },
+            {
+              "k": "fd9d1056-3af7fad3075bc4a7.js",
+              "ms": 770,
+              "pct": 1.4
+            },
+            {
+              "k": "(getBoundingClientRect)",
+              "ms": 549,
+              "pct": 1
+            },
+            {
+              "k": "((garbage collector))",
+              "ms": 538,
+              "pct": 1
+            },
+            {
+              "k": "page-f4afe3268e6643e1.js",
+              "ms": 372,
+              "pct": 0.7
+            },
+            {
+              "k": "(requestAnimationFrame)",
+              "ms": 169,
+              "pct": 0.3
+            },
+            {
+              "k": "(setAttribute)",
+              "ms": 151,
+              "pct": 0.3
+            },
+            {
+              "k": "674.d477fb6fa32269b3.js",
+              "ms": 144,
+              "pct": 0.3
+            },
+            {
+              "k": "(clearRect)",
+              "ms": 79,
+              "pct": 0.1
+            },
+            {
+              "k": "(fill)",
+              "ms": 71,
+              "pct": 0.1
+            },
+            {
+              "k": "2117-e71683056cd1ef55.js",
+              "ms": 55,
+              "pct": 0.1
+            }
+          ],
+          "byFn": [
+            {
+              "k": "(program) @ ((program)):-1:-1",
+              "ms": 38730,
+              "pct": 71.1
+            },
+            {
+              "k": "(idle) @ ((idle)):-1:-1",
+              "ms": 9683,
+              "pct": 17.8
+            },
+            {
+              "k": "s @ 5873.2172f883af18f0b0.js:0:1712",
+              "ms": 1181,
+              "pct": 2.2
+            },
+            {
+              "k": "(anonymous) @ 1714-31b299fbdeb486ea.js:0:123133",
+              "ms": 995,
+              "pct": 1.8
+            },
+            {
+              "k": "getBoundingClientRect @ (getBoundingClientRect):-1:-1",
+              "ms": 549,
+              "pct": 1
+            },
+            {
+              "k": "(garbage collector) @ ((garbage collector)):-1:-1",
+              "ms": 538,
+              "pct": 1
+            },
+            {
+              "k": "(anonymous) @ page-f4afe3268e6643e1.js:0:11931",
+              "ms": 292,
+              "pct": 0.5
+            },
+            {
+              "k": "requestAnimationFrame @ (requestAnimationFrame):-1:-1",
+              "ms": 169,
+              "pct": 0.3
+            },
+            {
+              "k": "setAttribute @ (setAttribute):-1:-1",
+              "ms": 151,
+              "pct": 0.3
+            },
+            {
+              "k": "v @ 674.d477fb6fa32269b3.js:0:898",
+              "ms": 88,
+              "pct": 0.2
+            },
+            {
+              "k": "clearRect @ (clearRect):-1:-1",
+              "ms": 79,
+              "pct": 0.1
+            },
+            {
+              "k": "fill @ (fill):-1:-1",
+              "ms": 71,
+              "pct": 0.1
+            },
+            {
+              "k": "(anonymous) @ fd9d1056-3af7fad3075bc4a7.js:0:141069",
+              "ms": 68,
+              "pct": 0.1
+            },
+            {
+              "k": "c @ page-f4afe3268e6643e1.js:0:1993",
+              "ms": 50,
+              "pct": 0.1
+            },
+            {
+              "k": "iu @ fd9d1056-3af7fad3075bc4a7.js:0:98122",
+              "ms": 35,
+              "pct": 0.1
+            },
+            {
+              "k": "a5 @ fd9d1056-3af7fad3075bc4a7.js:0:78414",
+              "ms": 34,
+              "pct": 0.1
+            },
+            {
+              "k": "appendChild @ (appendChild):-1:-1",
+              "ms": 33,
+              "pct": 0.1
+            },
+            {
+              "k": "r @ 5873.2172f883af18f0b0.js:0:187",
+              "ms": 31,
+              "pct": 0.1
+            },
+            {
+              "k": "removeChild @ (removeChild):-1:-1",
+              "ms": 31,
+              "pct": 0.1
+            },
+            {
+              "k": "o4 @ fd9d1056-3af7fad3075bc4a7.js:0:93301",
+              "ms": 30,
+              "pct": 0.1
+            }
+          ]
+        },
+        "errors": []
+      },
+      "scroll4x": {
+        "throttle": 4,
+        "wheelSteps": 114,
+        "scrolledPx": 11400,
+        "pageHeight": 213156,
+        "frames": 397,
+        "droppedFrames": 2173,
+        "droppedPct": 84.55252918287938,
+        "worstFrameMs": 283.2999999999993,
+        "p95FrameMs": 200,
+        "longTasksInPage": 374,
+        "clsDuringScroll": 0,
+        "domNodesAfter": 3953,
+        "jsEventListeners": 1573,
+        "mainTasks": 6588,
+        "longTasks": 234,
+        "longTaskTotalMs": 26398.396999999986,
+        "longTaskMaxMs": 272.395,
+        "longTaskHistogram": {
+          "50-100": 94,
+          "100-250": 139,
+          "250+": 1
+        },
+        "pipelineDropped": 0,
+        "pipelinePresented": 0,
+        "threadBusyMs": {
+          "Renderer/CrRendererMain": 29145,
+          "GPU Process/VizCompositorThread": 10157,
+          "Renderer/Compositor": 4143,
+          "Browser/CrBrowserMain": 168,
+          "GPU Process/CrGpuMain": 146,
+          "Renderer/Chrome_ChildIOThread": 50
+        },
+        "cpu": null,
+        "errors": []
+      }
+    },
+    {
+      "load": {
+        "lcp": 2164,
+        "cls": 0.001385308536482446,
+        "jsTransferKB": 734.21484375,
+        "jsDecodedKB": 2128.2451171875,
+        "jsFiles": 6,
+        "domContentLoaded": 136.39999999990687,
+        "domNodes": 3413,
+        "loadLongtasks": 4,
+        "loadLongtaskMs": 352,
+        "errors": []
+      },
+      "panel": {
+        "samples": [
+          {
+            "eraId": "era-1",
+            "kind": "card",
+            "interaction": 120,
+            "toFrame": 206.4000000001397,
+            "opened": true
+          },
+          {
+            "eraId": "era-1",
+            "kind": "card-2",
+            "interaction": 104,
+            "toFrame": 296.60000000009313,
+            "opened": true
+          },
+          {
+            "eraId": "era-2",
+            "kind": "card",
+            "interaction": 96,
+            "toFrame": 487.5,
+            "opened": true
+          },
+          {
+            "eraId": "era-2",
+            "kind": "card-2",
+            "interaction": 96,
+            "toFrame": 509,
+            "opened": true
+          },
+          {
+            "eraId": "era-3",
+            "kind": "card",
+            "interaction": 104,
+            "toFrame": 552.5,
+            "opened": true
+          },
+          {
+            "eraId": "era-3",
+            "kind": "card-2",
+            "interaction": 136,
+            "toFrame": 449.60000000009313,
+            "opened": true
+          },
+          {
+            "eraId": "era-4",
+            "kind": "card",
+            "interaction": 176,
+            "toFrame": 424.60000000009313,
+            "opened": true
+          },
+          {
+            "eraId": "era-4",
+            "kind": "card-2",
+            "interaction": 120,
+            "toFrame": 632.3000000000466,
+            "opened": true
+          },
+          {
+            "eraId": "era-5",
+            "kind": "card",
+            "interaction": 136,
+            "toFrame": 587.4000000001397,
+            "opened": true
+          },
+          {
+            "eraId": "era-5",
+            "kind": "card-2",
+            "interaction": 104,
+            "toFrame": 427.19999999995343,
+            "opened": true
+          },
+          {
+            "eraId": "era-6",
+            "kind": "card",
+            "interaction": 184,
+            "toFrame": 417.69999999995343,
+            "opened": true
+          },
+          {
+            "eraId": "era-6",
+            "kind": "card-2",
+            "interaction": 104,
+            "toFrame": 293.4000000001397,
+            "opened": true
+          },
+          {
+            "eraId": "era-7",
+            "kind": "card",
+            "interaction": 104,
+            "toFrame": 433.79999999981374,
+            "opened": true
+          },
+          {
+            "eraId": "era-7",
+            "kind": "card-2",
+            "interaction": 120,
+            "toFrame": 350.39999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-8",
+            "kind": "card",
+            "interaction": 144,
+            "toFrame": 454.39999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-8",
+            "kind": "card-2",
+            "interaction": 120,
+            "toFrame": 381.4000000001397,
+            "opened": true
+          },
+          {
+            "eraId": "era-9",
+            "kind": "card",
+            "interaction": 128,
+            "toFrame": 380.70000000018626,
+            "opened": true
+          },
+          {
+            "eraId": "era-9",
+            "kind": "card-2",
+            "interaction": 176,
+            "toFrame": 358,
+            "opened": true
+          },
+          {
+            "eraId": "era-10",
+            "kind": "card",
+            "interaction": 136,
+            "toFrame": 411.29999999981374,
+            "opened": true
+          },
+          {
+            "eraId": "era-10",
+            "kind": "card-2",
+            "interaction": 112,
+            "toFrame": 353.30000000004657,
+            "opened": true
+          },
+          {
+            "eraId": "era-11",
+            "kind": "card",
+            "interaction": 96,
+            "toFrame": 537.0999999998603,
+            "opened": true
+          },
+          {
+            "eraId": "era-11",
+            "kind": "card-2",
+            "interaction": 96,
+            "toFrame": 401.39999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-12",
+            "kind": "card",
+            "interaction": 136,
+            "toFrame": 435.0999999998603,
+            "opened": true
+          },
+          {
+            "eraId": "era-12",
+            "kind": "card-2",
+            "interaction": 80,
+            "toFrame": 366.80000000004657,
+            "opened": true
+          },
+          {
+            "eraId": "era-13",
+            "kind": "card",
+            "interaction": 120,
+            "toFrame": 437.69999999995343,
+            "opened": true
+          },
+          {
+            "eraId": "era-13",
+            "kind": "card-2",
+            "interaction": 112,
+            "toFrame": 484.4000000001397,
+            "opened": true
+          }
+        ],
+        "opened": 26,
+        "interactionP50": 120,
+        "interactionP95": 176,
+        "toFrameP50": 425.9000000000233,
+        "toFrameP95": 587.4000000001397,
+        "errors": []
+      },
+      "scroll1x": {
+        "throttle": 1,
+        "wheelSteps": 357,
+        "scrolledPx": 35700,
+        "pageHeight": 213156,
+        "frames": 1681,
+        "droppedFrames": 1573,
+        "droppedPct": 48.340503995082976,
+        "worstFrameMs": 100,
+        "p95FrameMs": 50.100000000000364,
+        "longTasksInPage": 15,
+        "clsDuringScroll": 0.000413734735350223,
+        "domNodesAfter": 5201,
+        "jsEventListeners": 1648,
+        "mainTasks": 17758,
+        "longTasks": 6,
+        "longTaskTotalMs": 337.13599999999997,
+        "longTaskMaxMs": 58.691,
+        "longTaskHistogram": {
+          "50-100": 6,
+          "100-250": 0,
+          "250+": 0
+        },
+        "pipelineDropped": 0,
+        "pipelinePresented": 0,
+        "threadBusyMs": {
+          "Renderer/CrRendererMain": 21715,
+          "GPU Process/VizCompositorThread": 18208,
+          "Renderer/Compositor": 5746,
+          "Browser/CrBrowserMain": 410,
+          "GPU Process/CrGpuMain": 265,
+          "Browser/DevToolsPipeHandlerWriteThread": 185
+        },
+        "cpu": null,
+        "errors": []
+      },
+      "scroll4x": {
+        "throttle": 4,
+        "wheelSteps": 115,
+        "scrolledPx": 11500,
+        "pageHeight": 213156,
+        "frames": 431,
+        "droppedFrames": 2139,
+        "droppedPct": 83.22957198443581,
+        "worstFrameMs": 333.2000000000007,
+        "p95FrameMs": 199.89999999999782,
+        "longTasksInPage": 377,
+        "clsDuringScroll": 0,
+        "domNodesAfter": 3953,
+        "jsEventListeners": 1573,
+        "mainTasks": 6616,
+        "longTasks": 237,
+        "longTaskTotalMs": 26568.237000000005,
+        "longTaskMaxMs": 282.311,
+        "longTaskHistogram": {
+          "50-100": 103,
+          "100-250": 132,
+          "250+": 2
+        },
+        "pipelineDropped": 0,
+        "pipelinePresented": 0,
+        "threadBusyMs": {
+          "Renderer/CrRendererMain": 29018,
+          "GPU Process/VizCompositorThread": 10996,
+          "Renderer/Compositor": 4322,
+          "Browser/CrBrowserMain": 184,
+          "GPU Process/CrGpuMain": 149,
+          "Renderer/Chrome_ChildIOThread": 52
+        },
+        "cpu": null,
+        "errors": []
+      }
+    },
+    {
+      "load": {
+        "lcp": 2180,
+        "cls": 0.001385308536482446,
+        "jsTransferKB": 734.21484375,
+        "jsDecodedKB": 2128.2451171875,
+        "jsFiles": 6,
+        "domContentLoaded": 137.5,
+        "domNodes": 3414,
+        "loadLongtasks": 3,
+        "loadLongtaskMs": 262,
+        "errors": []
+      },
+      "panel": {
+        "samples": [
+          {
+            "eraId": "era-1",
+            "kind": "card",
+            "interaction": 120,
+            "toFrame": 195.10000000009313,
+            "opened": true
+          },
+          {
+            "eraId": "era-1",
+            "kind": "card-2",
+            "interaction": 112,
+            "toFrame": 318.5,
+            "opened": true
+          },
+          {
+            "eraId": "era-2",
+            "kind": "card",
+            "interaction": 104,
+            "toFrame": 529.1999999999534,
+            "opened": true
+          },
+          {
+            "eraId": "era-2",
+            "kind": "card-2",
+            "interaction": 96,
+            "toFrame": 506.30000000004657,
+            "opened": true
+          },
+          {
+            "eraId": "era-3",
+            "kind": "card",
+            "interaction": 120,
+            "toFrame": 436.60000000009313,
+            "opened": true
+          },
+          {
+            "eraId": "era-3",
+            "kind": "card-2",
+            "interaction": 160,
+            "toFrame": 481.10000000009313,
+            "opened": true
+          },
+          {
+            "eraId": "era-4",
+            "kind": "card",
+            "interaction": 144,
+            "toFrame": 573.1000000000931,
+            "opened": true
+          },
+          {
+            "eraId": "era-4",
+            "kind": "card-2",
+            "interaction": 176,
+            "toFrame": 464.39999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-5",
+            "kind": "card",
+            "interaction": 136,
+            "toFrame": 545.3000000000466,
+            "opened": true
+          },
+          {
+            "eraId": "era-5",
+            "kind": "card-2",
+            "interaction": 104,
+            "toFrame": 328.19999999995343,
+            "opened": true
+          },
+          {
+            "eraId": "era-6",
+            "kind": "card",
+            "interaction": 136,
+            "toFrame": 461.80000000004657,
+            "opened": true
+          },
+          {
+            "eraId": "era-6",
+            "kind": "card-2",
+            "interaction": 120,
+            "toFrame": 394.89999999990687,
+            "opened": true
+          },
+          {
+            "eraId": "era-7",
+            "kind": "card",
+            "interaction": 144,
+            "toFrame": 486,
+            "opened": true
+          },
+          {
+            "eraId": "era-7",
+            "kind": "card-2",
+            "interaction": 96,
+            "toFrame": 352,
+            "opened": true
+          },
+          {
+            "eraId": "era-8",
+            "kind": "card",
+            "interaction": 152,
+            "toFrame": 463.20000000018626,
+            "opened": true
+          },
+          {
+            "eraId": "era-8",
+            "kind": "card-2",
+            "interaction": 128,
+            "toFrame": 399.69999999995343,
+            "opened": true
+          },
+          {
+            "eraId": "era-9",
+            "kind": "card",
+            "interaction": 168,
+            "toFrame": 354.5,
+            "opened": true
+          },
+          {
+            "eraId": "era-9",
+            "kind": "card-2",
+            "interaction": 128,
+            "toFrame": 397.60000000009313,
+            "opened": true
+          },
+          {
+            "eraId": "era-10",
+            "kind": "card",
+            "interaction": 80,
+            "toFrame": 434.60000000009313,
+            "opened": true
+          },
+          {
+            "eraId": "era-10",
+            "kind": "card-2",
+            "interaction": 112,
+            "toFrame": 362.69999999995343,
+            "opened": true
+          },
+          {
+            "eraId": "era-11",
+            "kind": "card",
+            "interaction": 80,
+            "toFrame": 522.6000000000931,
+            "opened": true
+          },
+          {
+            "eraId": "era-11",
+            "kind": "card-2",
+            "interaction": 88,
+            "toFrame": 354.0999999998603,
+            "opened": true
+          },
+          {
+            "eraId": "era-12",
+            "kind": "card",
+            "interaction": 104,
+            "toFrame": 395.30000000004657,
+            "opened": true
+          },
+          {
+            "eraId": "era-12",
+            "kind": "card-2",
+            "interaction": 64,
+            "toFrame": 298.69999999995343,
+            "opened": true
+          },
+          {
+            "eraId": "era-13",
+            "kind": "card",
+            "interaction": 128,
+            "toFrame": 400,
+            "opened": true
+          },
+          {
+            "eraId": "era-13",
+            "kind": "card-2",
+            "interaction": 120,
+            "toFrame": 495.39999999990687,
+            "opened": true
+          }
+        ],
+        "opened": 26,
+        "interactionP50": 120,
+        "interactionP95": 168,
+        "toFrameP50": 417.30000000004657,
+        "toFrameP95": 545.3000000000466,
+        "errors": []
+      },
+      "scroll1x": {
+        "throttle": 1,
+        "wheelSteps": 347,
+        "scrolledPx": 34700,
+        "pageHeight": 213156,
+        "frames": 1630,
+        "droppedFrames": 1635,
+        "droppedPct": 50.076569678407346,
+        "worstFrameMs": 116.69999999999891,
+        "p95FrameMs": 50.10000000000582,
+        "longTasksInPage": 16,
+        "clsDuringScroll": 0.00024133294083290477,
+        "domNodesAfter": 5039,
+        "jsEventListeners": 1642,
+        "mainTasks": 17734,
+        "longTasks": 7,
+        "longTaskTotalMs": 382.42299999999994,
+        "longTaskMaxMs": 59.162,
+        "longTaskHistogram": {
+          "50-100": 7,
+          "100-250": 0,
+          "250+": 0
+        },
+        "pipelineDropped": 0,
+        "pipelinePresented": 0,
+        "threadBusyMs": {
+          "Renderer/CrRendererMain": 21788,
+          "GPU Process/VizCompositorThread": 19482,
+          "Renderer/Compositor": 5832,
+          "Browser/CrBrowserMain": 413,
+          "GPU Process/CrGpuMain": 262,
+          "Browser/DevToolsPipeHandlerWriteThread": 160
+        },
+        "cpu": null,
+        "errors": []
+      },
+      "scroll4x": {
+        "throttle": 4,
+        "wheelSteps": 118,
+        "scrolledPx": 11800,
+        "pageHeight": 213156,
+        "frames": 387,
+        "droppedFrames": 2146,
+        "droppedPct": 84.72167390446111,
+        "worstFrameMs": 366.59999999999854,
+        "p95FrameMs": 183.3000000000029,
+        "longTasksInPage": 372,
+        "clsDuringScroll": 0,
+        "domNodesAfter": 3957,
+        "jsEventListeners": 1575,
+        "mainTasks": 6703,
+        "longTasks": 238,
+        "longTaskTotalMs": 26199.82500000002,
+        "longTaskMaxMs": 229.587,
+        "longTaskHistogram": {
+          "50-100": 102,
+          "100-250": 136,
+          "250+": 0
+        },
+        "pipelineDropped": 0,
+        "pipelinePresented": 0,
+        "threadBusyMs": {
+          "Renderer/CrRendererMain": 28873,
+          "GPU Process/VizCompositorThread": 10836,
+          "Renderer/Compositor": 3963,
+          "Browser/CrBrowserMain": 180,
+          "GPU Process/CrGpuMain": 124,
+          "Browser/DevToolsPipeHandlerWriteThread": 57
+        },
+        "cpu": null,
+        "errors": []
+      }
+    }
+  ]
+}

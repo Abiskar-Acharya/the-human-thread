@@ -1,0 +1,258 @@
+{
+  "dark": {
+    "textStyles": 85,
+    "failingStyles": 0,
+    "failingRuns": 0,
+    "totalRuns": 21406,
+    "worst": [],
+    "under11pxFailing": 0,
+    "transientRuns": 31,
+    "transientFailing": 16,
+    "transientSamples": [
+      {
+        "key": "SPAN.rp-date|color(srgb 0.746667 0.623922 0.491961)|15",
+        "tag": "span",
+        "cls": "rp-date",
+        "size": 15,
+        "opacity": 0.12,
+        "ratio": 1.22,
+        "need": 4.5,
+        "pass": false,
+        "color": "color(srgb 0.746667 0.623922 0.491961)",
+        "sample": "Era 01"
+      },
+      {
+        "key": "SPAN.|rgb(168, 163, 157)|13",
+        "tag": "span",
+        "cls": "",
+        "size": 13,
+        "opacity": 0.15,
+        "ratio": 1.3,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgb(168, 163, 157)",
+        "sample": "1900 - 1950 CE"
+      },
+      {
+        "key": "H2.rp-title.rp-title--era|rgb(232, 228, 221)|36",
+        "tag": "h2",
+        "cls": "rp-title.rp-title--era",
+        "size": 36,
+        "opacity": 0.15,
+        "ratio": 1.5,
+        "need": 3,
+        "pass": false,
+        "color": "rgb(232, 228, 221)",
+        "sample": "World Wars"
+      },
+      {
+        "key": "P.rp-brief|rgba(232, 228, 221, 0.9)|17",
+        "tag": "p",
+        "cls": "rp-brief",
+        "size": 17,
+        "opacity": 0.15,
+        "ratio": 1.43,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgba(232, 228, 221, 0.9)",
+        "sample": "Fifty years that nearly destroyed civilization"
+      },
+      {
+        "key": "SPAN.rp-date|color(srgb 0.591176 0.55 0.49451)|15",
+        "tag": "span",
+        "cls": "rp-date",
+        "size": 15,
+        "opacity": 0.89,
+        "ratio": 4.23,
+        "need": 4.5,
+        "pass": false,
+        "color": "color(srgb 0.591176 0.55 0.49451)",
+        "sample": "Era 07"
+      },
+      {
+        "key": "SPAN.rp-date|color(srgb 0.507059 0.659608 0.690784)|15",
+        "tag": "span",
+        "cls": "rp-date",
+        "size": 15,
+        "opacity": 0.15,
+        "ratio": 1.29,
+        "need": 4.5,
+        "pass": false,
+        "color": "color(srgb 0.507059 0.659608 0.690784)",
+        "sample": "Era 10"
+      },
+      {
+        "key": "P.rp-detail|rgba(232, 228, 221, 0.88)|15",
+        "tag": "p",
+        "cls": "rp-detail",
+        "size": 15,
+        "opacity": 0.15,
+        "ratio": 1.42,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgba(232, 228, 221, 0.88)",
+        "sample": "Two world wars kill over 100 million people and "
+      },
+      {
+        "key": "DT.|rgb(168, 163, 157)|13",
+        "tag": "dt",
+        "cls": "",
+        "size": 13,
+        "opacity": 0.15,
+        "ratio": 1.3,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgb(168, 163, 157)",
+        "sample": "Nuclear Weapons"
+      },
+      {
+        "key": "DD.|color(srgb 0.507059 0.659608 0.690784)|20",
+        "tag": "dd",
+        "cls": "",
+        "size": 20,
+        "opacity": 0.15,
+        "ratio": 1.29,
+        "need": 3,
+        "pass": false,
+        "color": "color(srgb 0.507059 0.659608 0.690784)",
+        "sample": "2 used"
+      }
+    ]
+  },
+  "light": {
+    "textStyles": 85,
+    "failingStyles": 3,
+    "failingRuns": 6,
+    "totalRuns": 21370,
+    "worst": [
+      {
+        "key": "SPAN.font-mono.text-[10px].tracking-[0.3em].uppercase|rgb(139, 115, 85)|10",
+        "tag": "span",
+        "cls": "font-mono.text-[10px].tracking-[0.3em].uppercase",
+        "size": 10,
+        "opacity": 1,
+        "ratio": 3.96,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgb(139, 115, 85)",
+        "sample": "Scroll to explore",
+        "count": 4
+      },
+      {
+        "key": "P.text-lg.md:text-xl.text-parchment-dim.font-light|rgb(139, 115, 85)|20",
+        "tag": "p",
+        "cls": "text-lg.md:text-xl.text-parchment-dim.font-light",
+        "size": 20,
+        "opacity": 1,
+        "ratio": 3.98,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgb(139, 115, 85)",
+        "sample": "Seven Million Years of Human History",
+        "count": 1
+      },
+      {
+        "key": "P.font-mono.text-xs.tracking-[0.35em].uppercase|rgb(139, 115, 85)|12",
+        "tag": "p",
+        "cls": "font-mono.text-xs.tracking-[0.35em].uppercase",
+        "size": 12,
+        "opacity": 1,
+        "ratio": 3.99,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgb(139, 115, 85)",
+        "sample": "An Interactive Timeline",
+        "count": 1
+      }
+    ],
+    "under11pxFailing": 1,
+    "transientRuns": 12,
+    "transientFailing": 12,
+    "transientSamples": [
+      {
+        "key": "SPAN.rp-date|color(srgb 0.484314 0.392157 0.20549)|15",
+        "tag": "span",
+        "cls": "rp-date",
+        "size": 15,
+        "opacity": 0.1,
+        "ratio": 1.15,
+        "need": 4.5,
+        "pass": false,
+        "color": "color(srgb 0.484314 0.392157 0.20549)",
+        "sample": "Era 04"
+      },
+      {
+        "key": "SPAN.|rgb(107, 90, 71)|13",
+        "tag": "span",
+        "cls": "",
+        "size": 13,
+        "opacity": 0.27,
+        "ratio": 1.5,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgb(107, 90, 71)",
+        "sample": "1950 - 1990 CE"
+      },
+      {
+        "key": "H2.rp-title.rp-title--era|rgb(74, 64, 56)|36",
+        "tag": "h2",
+        "cls": "rp-title.rp-title--era",
+        "size": 36,
+        "opacity": 0.27,
+        "ratio": 1.61,
+        "need": 3,
+        "pass": false,
+        "color": "rgb(74, 64, 56)",
+        "sample": "Cold War & Space Age"
+      },
+      {
+        "key": "P.rp-brief|rgba(74, 64, 56, 0.9)|17",
+        "tag": "p",
+        "cls": "rp-brief",
+        "size": 17,
+        "opacity": 0.27,
+        "ratio": 1.53,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgba(74, 64, 56, 0.9)",
+        "sample": "Two superpowers, one small step, and the fight f"
+      },
+      {
+        "key": "SPAN.rp-date|color(srgb 0.261961 0.335686 0.44549)|15",
+        "tag": "span",
+        "cls": "rp-date",
+        "size": 15,
+        "opacity": 0.27,
+        "ratio": 1.53,
+        "need": 4.5,
+        "pass": false,
+        "color": "color(srgb 0.261961 0.335686 0.44549)",
+        "sample": "Era 11"
+      },
+      {
+        "key": "P.rp-detail|rgba(74, 64, 56, 0.88)|15",
+        "tag": "p",
+        "cls": "rp-detail",
+        "size": 15,
+        "opacity": 0.27,
+        "ratio": 1.51,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgba(74, 64, 56, 0.88)",
+        "sample": "The world splits into two ideological camps arme"
+      },
+      {
+        "key": "DT.|rgb(107, 90, 71)|13",
+        "tag": "dt",
+        "cls": "",
+        "size": 13,
+        "opacity": 0.27,
+        "ratio": 1.5,
+        "need": 4.5,
+        "pass": false,
+        "color": "rgb(107, 90, 71)",
+        "sample": "Nations Decolonized"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "label": "after-stage-1",
+  "date": "2026-10-17T16:02:27.229Z",
+  "collapsed": {
+    "domNodes": 3677,
+    "svgNodes": 405,
+    "cards": 76,
+    "chronicleRows": 0,
+    "height": 213156
+  },
+  "expanded": {
+    "domNodes": 3716,
+    "svgNodes": 401,
+    "cards": 77,
+    "chronicleRows": 0,
+    "height": 213156
+  }
+}
