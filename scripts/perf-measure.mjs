@@ -403,8 +403,13 @@ function summariseProfile(profile) {
 }
 
 // ── 4. DOM after visiting everything ─────────────────────────────────────
-async function measureFullDom(browser) {
+async function measureFullDom(browser, { expandAll = false } = {}) {
   const { context, page } = await newPage(browser);
+  if (expandAll) {
+    // Every era's full list open: the worst case for event-proportional DOM.
+    await page.evaluate(() => document.querySelectorAll(".chronicle-more").forEach((b) => b.click()));
+    await page.waitForTimeout(500);
+  }
   const eraIds = await page.evaluate(() =>
     [...document.querySelectorAll("section[id^=era-]")].map((s) => s.id)
   );
@@ -431,11 +436,21 @@ async function measureFullDom(browser) {
 }
 
 // ── run ──────────────────────────────────────────────────────────────────
+const DOM_ONLY = args.includes("--dom-only");
 const browser = await chromium.launch({
   executablePath: process.env.CHROME_PATH || undefined,
   headless: !HEADED,
   args: ["--enable-features=EventTiming"],
 });
+if (DOM_ONLY) {
+  const collapsed = await measureFullDom(browser);
+  const expanded = await measureFullDom(browser, { expandAll: true });
+  await browser.close();
+  const file = join(OUT_DIR, `${LABEL}-dom.json`);
+  writeFileSync(file, JSON.stringify({ label: LABEL, date: new Date().toISOString(), collapsed, expanded }, null, 2) + "\n");
+  console.log({ collapsed, expanded });
+  process.exit(0);
+}
 const runs = [];
 for (let i = 0; i < RUNS; i++) {
   console.log(`run ${i + 1}/${RUNS}: load`);

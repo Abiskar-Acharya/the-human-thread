@@ -72,6 +72,8 @@ const AUDIT = (band) => {
     if (el.closest("[aria-hidden=true]") || el.closest("svg") || el.closest("canvas")) continue;
     const own = [...el.childNodes].filter((n) => n.nodeType === 3 && n.textContent.trim()).map((n) => n.textContent.trim()).join(" ");
     if (!own) continue;
+    // Ornament runs ("///", "·", rules) are decoration, not reading text.
+    if (/^[\/·|•—–\-\s]+$/.test(own)) continue;
     const cs = getComputedStyle(el);
     if (cs.visibility === "hidden" || cs.display === "none") continue;
     const rect = el.getBoundingClientRect();
