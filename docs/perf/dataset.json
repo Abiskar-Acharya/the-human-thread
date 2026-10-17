@@ -1,0 +1,220 @@
+{
+  "lengths": {
+    "title": {
+      "min": 13,
+      "p10": 24,
+      "p50": 42,
+      "p90": 56,
+      "p99": 66,
+      "max": 79,
+      "mean": 41
+    },
+    "brief": {
+      "min": 65,
+      "p10": 85,
+      "p50": 120,
+      "p90": 164,
+      "p99": 197,
+      "max": 222,
+      "mean": 123
+    },
+    "detail": {
+      "min": 630,
+      "p10": 780,
+      "p50": 933,
+      "p90": 1137,
+      "p99": 1342,
+      "max": 1446,
+      "mean": 951
+    },
+    "factEach": {
+      "min": 33,
+      "p10": 51,
+      "p50": 111,
+      "p90": 166,
+      "p99": 193,
+      "max": 224,
+      "mean": 104
+    },
+    "date": {
+      "min": 4,
+      "p10": 7,
+      "p50": 10,
+      "p90": 14,
+      "p99": 22,
+      "max": 23,
+      "mean": 10
+    }
+  },
+  "coverage": {
+    "total": 1015,
+    "image": 210,
+    "connectionsOut": 8,
+    "connectionLinks": 10,
+    "connectionTargets": 10,
+    "model3d": 0,
+    "animationExplicit": 46,
+    "animationPath": 0
+  },
+  "perEra": [
+    {
+      "id": 1,
+      "name": "Deep Origins",
+      "events": 89,
+      "image": 13,
+      "animation": 10,
+      "connections": 1,
+      "model3d": 0,
+      "featuredWithImage": 5,
+      "featuredWithAnimation": 7
+    },
+    {
+      "id": 2,
+      "name": "Neanderthals & Early Humans",
+      "events": 76,
+      "image": 2,
+      "animation": 11,
+      "connections": 0,
+      "model3d": 0,
+      "featuredWithImage": 1,
+      "featuredWithAnimation": 7
+    },
+    {
+      "id": 3,
+      "name": "Hunter-Gatherers",
+      "events": 76,
+      "image": 6,
+      "animation": 0,
+      "connections": 0,
+      "model3d": 0,
+      "featuredWithImage": 4,
+      "featuredWithAnimation": 0
+    },
+    {
+      "id": 4,
+      "name": "Agricultural Revolution",
+      "events": 76,
+      "image": 6,
+      "animation": 1,
+      "connections": 1,
+      "model3d": 0,
+      "featuredWithImage": 5,
+      "featuredWithAnimation": 1
+    },
+    {
+      "id": 5,
+      "name": "Ancient Civilizations",
+      "events": 78,
+      "image": 18,
+      "animation": 2,
+      "connections": 1,
+      "model3d": 0,
+      "featuredWithImage": 6,
+      "featuredWithAnimation": 2
+    },
+    {
+      "id": 6,
+      "name": "Classical World",
+      "events": 80,
+      "image": 24,
+      "animation": 14,
+      "connections": 1,
+      "model3d": 0,
+      "featuredWithImage": 3,
+      "featuredWithAnimation": 8
+    },
+    {
+      "id": 7,
+      "name": "Medieval Era",
+      "events": 79,
+      "image": 19,
+      "animation": 0,
+      "connections": 1,
+      "model3d": 0,
+      "featuredWithImage": 10,
+      "featuredWithAnimation": 0
+    },
+    {
+      "id": 8,
+      "name": "Early Modern Period",
+      "events": 77,
+      "image": 22,
+      "animation": 3,
+      "connections": 1,
+      "model3d": 0,
+      "featuredWithImage": 6,
+      "featuredWithAnimation": 3
+    },
+    {
+      "id": 9,
+      "name": "Age of Revolutions",
+      "events": 80,
+      "image": 25,
+      "animation": 0,
+      "connections": 0,
+      "model3d": 0,
+      "featuredWithImage": 8,
+      "featuredWithAnimation": 0
+    },
+    {
+      "id": 10,
+      "name": "World Wars",
+      "events": 76,
+      "image": 23,
+      "animation": 2,
+      "connections": 1,
+      "model3d": 0,
+      "featuredWithImage": 8,
+      "featuredWithAnimation": 2
+    },
+    {
+      "id": 11,
+      "name": "Cold War & Space Age",
+      "events": 77,
+      "image": 14,
+      "animation": 3,
+      "connections": 0,
+      "model3d": 0,
+      "featuredWithImage": 4,
+      "featuredWithAnimation": 3
+    },
+    {
+      "id": 12,
+      "name": "Digital Age",
+      "events": 76,
+      "image": 23,
+      "animation": 0,
+      "connections": 1,
+      "model3d": 0,
+      "featuredWithImage": 10,
+      "featuredWithAnimation": 0
+    },
+    {
+      "id": 13,
+      "name": "Present Day",
+      "events": 75,
+      "image": 15,
+      "animation": 0,
+      "connections": 0,
+      "model3d": 0,
+      "featuredWithImage": 5,
+      "featuredWithAnimation": 0
+    }
+  ],
+  "longest": {
+    "titles": [
+      "13:61 (79) Nuclear Fusion Gets Serious: Billions Pour Into the Promise of Unlimited Energy",
+      "8:5 (72) Fall of Constantinople: The End of the Roman Empire (For Real This Time)",
+      "6:19 (70) Thermopylae and Salamis: Three Hundred and the Fleet That Saved Greece",
+      "7:74 (70) Chinese Naval Innovation: The Ships That Could Have Changed Everything",
+      "8:18 (69) The Fall of Tenochtitlan: An Empire Destroyed by Disease and Betrayal"
+    ],
+    "dates": [
+      "1:85 (23) c. 500,000 – 300,000 YA",
+      "1:87 (23) c. 770,000 – 230,000 YA",
+      "1:88 (23) c. 800,000 – 200,000 YA",
+      "2:7 (23) c. 335,000 – 236,000 YA",
+      "2:11 (23) c. 250,000 – 200,000 YA"
+    ]
+  }
+}
