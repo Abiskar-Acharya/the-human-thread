@@ -253,7 +253,7 @@ dependencies.
 
 **Against the baseline (same machine, same script):**
 - **Scrolling at 1x:** long tasks 344 → 2, dropped frames 87.7 % → 29.5 %,
-  distance actually scrolled 11,950 → 49,200 px of 60,000.
+  distance actually scrolled 12,750 → 49,200 px of 60,000.
 - **Scrolling at 4x:** the page moves 3x further (4,500 → 13,300 px). The
   longest task halves (642 → 311 ms). Main thread busy time drops from
   29.7 s to about 23 s of 30. **The zero-long-task budget is not met.** The
