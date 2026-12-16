@@ -11,40 +11,36 @@ import {
 import AnimatedCounter from "./AnimatedCounter";
 import StarField from "./StarField";
 import RevealText from "./RevealText";
+import ThemeToggle from "./ThemeToggle";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
-import { eras } from "@/data/eras";
-
-const TOTAL_EVENTS = eras.reduce((sum, era) => sum + era.events.length, 0);
+import { curatedEras, TOTAL_CURATED_EVENTS } from "@/lib/curated-eras";
+import { triggerHaptic } from "@/lib/haptics";
 
 export default function Hero() {
   const sectionRef = useRef<HTMLElement>(null);
   const reducedMotion = useReducedMotion();
 
-  // ── Scroll-scrub exit: the hero recedes into the void as you leave it ──
   const { scrollYProgress } = useScroll({
     target: sectionRef,
     offset: ["start start", "end start"],
   });
-  const exitScale = useTransform(scrollYProgress, [0, 1], [1, 0.88]);
-  const exitOpacity = useTransform(scrollYProgress, [0, 0.7], [1, 0]);
-  const exitY = useTransform(scrollYProgress, [0, 1], [0, -80]);
-  const exitBlur = useTransform(scrollYProgress, [0, 0.8], [0, 8]);
-  const exitFilter = useTransform(exitBlur, (b) => `blur(${b.toFixed(2)}px)`);
+  const exitScale = useTransform(scrollYProgress, [0, 1], [1, 0.9]);
+  const exitOpacity = useTransform(scrollYProgress, [0, 0.72], [1, 0]);
+  const exitY = useTransform(scrollYProgress, [0, 1], [0, -64]);
 
-  // ── Pointer parallax: the title leans gently toward the cursor ──
   const pointerX = useMotionValue(0);
   const pointerY = useMotionValue(0);
-  const parallaxX = useSpring(useTransform(pointerX, [-1, 1], [-14, 14]), {
+  const parallaxX = useSpring(useTransform(pointerX, [-1, 1], [-12, 12]), {
     stiffness: 60,
     damping: 20,
   });
-  const parallaxY = useSpring(useTransform(pointerY, [-1, 1], [-10, 10]), {
+  const parallaxY = useSpring(useTransform(pointerY, [-1, 1], [-8, 8]), {
     stiffness: 60,
     damping: 20,
   });
 
   const handlePointerMove = (e: React.PointerEvent) => {
-    if (reducedMotion) return;
+    if (reducedMotion || e.pointerType !== "mouse") return;
     const { innerWidth, innerHeight } = window;
     pointerX.set((e.clientX / innerWidth) * 2 - 1);
     pointerY.set((e.clientY / innerHeight) * 2 - 1);
@@ -52,80 +48,85 @@ export default function Hero() {
 
   const motionStyle = reducedMotion
     ? {}
-    : { scale: exitScale, opacity: exitOpacity, y: exitY, filter: exitFilter };
+    : { scale: exitScale, opacity: exitOpacity, y: exitY };
+
+  const scrollToThread = () => {
+    triggerHaptic("tap");
+    const el = document.getElementById("thread");
+    if (el) el.scrollIntoView({ behavior: "smooth" });
+  };
 
   return (
     <section
       ref={sectionRef}
       onPointerMove={handlePointerMove}
-      className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden px-6"
+      className="relative flex min-h-[100dvh] flex-col items-center justify-center overflow-hidden px-5 py-16 sm:px-8"
     >
-      {/* Interactive star field that follows mouse */}
+      {/* Mobile-accessible theme switch on the hero canvas */}
+      <div className="absolute right-4 top-4 z-20 sm:right-6 sm:top-6">
+        <ThemeToggle inline />
+      </div>
+
       <StarField />
 
-      {/* Subtle radial glow */}
       <div
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            "radial-gradient(ellipse 60% 50% at 50% 40%, rgba(212,165,116,0.12) 0%, transparent 70%)",
+            "radial-gradient(ellipse 70% 50% at 50% 42%, rgba(184,134,79,0.14) 0%, transparent 72%)",
           zIndex: 2,
         }}
       />
 
       <motion.div
         style={motionStyle}
-        className="relative z-10 flex flex-col items-center text-center will-change-transform"
+        className="relative z-10 flex w-full max-w-2xl flex-col items-center text-center will-change-transform"
       >
-        {/* Overline */}
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ duration: 1.2, delay: 0.2 }}
-          className="font-mono text-xs tracking-[0.35em] uppercase text-parchment-dim mb-8"
+          transition={{ duration: 0.9, delay: 0.15 }}
+          className="mb-5 font-mono text-[11px] uppercase tracking-[0.28em] text-parchment-dim sm:mb-7 sm:text-xs"
         >
           An Interactive Timeline
         </motion.p>
 
-        {/* Title — words rise out of a hard mask, leaning toward the cursor */}
         <motion.h1
           style={reducedMotion ? {} : { x: parallaxX, y: parallaxY }}
-          className="font-heading text-hero-title italic tracking-tight text-parchment mb-6"
+          className="font-heading mb-4 text-[2.75rem] italic leading-[1.02] tracking-tight text-parchment sm:mb-6 sm:text-6xl md:text-7xl"
         >
-          <RevealText text="The Human Thread" delay={0.45} stagger={0.14} />
+          <RevealText text="The Human Thread" delay={0.35} stagger={0.12} />
         </motion.h1>
 
-        {/* Subtitle */}
         <motion.p
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 1.1, ease: [0.22, 1, 0.36, 1] }}
-          className="text-lg md:text-xl text-parchment-dim font-light max-w-lg mb-16"
+          transition={{ duration: 0.8, delay: 0.85, ease: [0.22, 1, 0.36, 1] }}
+          className="mb-10 max-w-md text-base font-light text-parchment-dim sm:mb-14 sm:text-lg"
         >
-          Seven Million Years of Human History
+          Seven million years, distilled into 10 defining moments per era.
         </motion.p>
 
-        {/* Stat counters — the numbers are the biggest type on screen */}
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
+          initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 1.5, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-wrap items-start justify-center gap-10 md:gap-20"
+          transition={{ duration: 0.8, delay: 1.15, ease: [0.22, 1, 0.36, 1] }}
+          className="grid w-full max-w-sm grid-cols-3 gap-3 border-y border-parchment/10 py-5 sm:max-w-lg sm:gap-8 sm:py-6"
         >
           {[
-            { target: 13, suffix: "", label: "Eras" },
-            { target: TOTAL_EVENTS, suffix: "", label: "Defining Moments" },
+            { target: curatedEras.length, suffix: "", label: "Eras" },
+            { target: TOTAL_CURATED_EVENTS, suffix: "", label: "Moments" },
             { target: 7, suffix: "M", label: "Years" },
           ].map((stat) => (
-            <div key={stat.label} className="flex flex-col items-center gap-2">
-              <span className="font-mono text-5xl md:text-7xl font-semibold text-parchment tabular-nums leading-none">
+            <div key={stat.label} className="flex flex-col items-center gap-1.5">
+              <span className="font-mono text-3xl font-semibold leading-none tabular-nums text-parchment sm:text-5xl md:text-6xl">
                 <AnimatedCounter
                   target={stat.target}
                   suffix={stat.suffix}
-                  duration={stat.target > 100 ? 2500 : 1800}
+                  duration={stat.target > 100 ? 1800 : 1400}
                 />
               </span>
-              <span className="font-mono text-[10px] tracking-[0.3em] uppercase text-parchment-dim">
+              <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-parchment-dim">
                 {stat.label}
               </span>
             </div>
@@ -133,26 +134,32 @@ export default function Hero() {
         </motion.div>
       </motion.div>
 
-      {/* Scroll indicator */}
-      <motion.div
+      <motion.button
+        type="button"
+        onClick={scrollToThread}
         style={reducedMotion ? {} : { opacity: exitOpacity }}
-        className="absolute bottom-10 z-10"
+        className="absolute bottom-7 z-10 flex min-h-[44px] flex-col items-center justify-center gap-2 px-4 text-parchment-dim transition-colors hover:text-parchment active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brown sm:bottom-10"
+        aria-label="Scroll to timeline"
       >
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 2.4, duration: 1 }}
-        className="flex flex-col items-center gap-3"
-      >
-        <span className="font-mono text-[10px] tracking-[0.3em] uppercase text-parchment-dim">
-          Scroll to explore
-        </span>
+        <span
+          aria-hidden
+          className="h-8 w-px bg-gradient-to-b from-transparent via-brown/70 to-brown"
+        />
+        <motion.span
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 1.5, duration: 0.8 }}
+          className="font-mono text-[10px] uppercase tracking-[0.28em]"
+        >
+          Begin the journey
+        </motion.span>
         <motion.svg
-          width="20"
-          height="20"
+          width="18"
+          height="18"
           viewBox="0 0 20 20"
           fill="none"
-          className="animate-chevron-bounce text-parchment-dim"
+          className="animate-chevron-bounce"
+          aria-hidden
         >
           <path
             d="M4 7L10 13L16 7"
@@ -162,11 +169,9 @@ export default function Hero() {
             strokeLinejoin="round"
           />
         </motion.svg>
-      </motion.div>
-      </motion.div>
+      </motion.button>
 
-      {/* Bottom gradient fade */}
-      <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-void to-transparent z-10" />
+      <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-[5] h-28 bg-gradient-to-t from-void to-transparent" />
     </section>
   );
 }
