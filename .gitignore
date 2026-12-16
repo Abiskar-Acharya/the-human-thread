@@ -48,3 +48,12 @@ claude.md
 /.playwright-mcp/
 /.superpowers/
 skills-lock.json
+
+# Image pipeline temporary scratch outputs (raw copies, contact sheets, logs)
+/scripts/v2-work/out/
+/scripts/v2-work/briefs/
+/scripts/v2-work/sheet*.jpg
+/scripts/v2-work/gen.log
+/scripts/v2-work/events-*.json
+/scripts/v2-work/slugs.txt
+/scripts/hero-images-report.json

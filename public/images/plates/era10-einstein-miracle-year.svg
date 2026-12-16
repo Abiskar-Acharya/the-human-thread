@@ -1,0 +1,372 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="voidBg" cx="54%" cy="46%" r="66%">
+      <stop offset="0%" stop-color="#151914"/>
+      <stop offset="36%" stop-color="#0d0f0d"/>
+      <stop offset="72%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro museum spotlight -->
+    <linearGradient id="spotBeam" x1="55%" y1="0%" x2="50%" y2="90%">
+      <stop offset="0%" stop-color="#dde3c8" stop-opacity="0.16"/>
+      <stop offset="40%" stop-color="#7c9058" stop-opacity="0.08"/>
+      <stop offset="78%" stop-color="#5d7040" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Era 10 olive-sage rim halo -->
+    <radialGradient id="oliveAura" cx="55%" cy="42%" r="38%">
+      <stop offset="0%" stop-color="#87a15d" stop-opacity="0.38"/>
+      <stop offset="42%" stop-color="#5d7040" stop-opacity="0.2"/>
+      <stop offset="78%" stop-color="#333e23" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Edge vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="58%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Starlight incandescent sphere -->
+    <radialGradient id="starCore" cx="44%" cy="40%" r="54%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="22%" stop-color="#fff8d6"/>
+      <stop offset="52%" stop-color="#f0c869"/>
+      <stop offset="80%" stop-color="#b88934"/>
+      <stop offset="100%" stop-color="#5d7040"/>
+    </radialGradient>
+
+    <radialGradient id="starBloom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff6cf" stop-opacity="0.88"/>
+      <stop offset="32%" stop-color="#e5bd62" stop-opacity="0.46"/>
+      <stop offset="65%" stop-color="#7a9154" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Milled dark-brass gradients -->
+    <linearGradient id="brassRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8d08e"/>
+      <stop offset="32%" stop-color="#b08c45"/>
+      <stop offset="68%" stop-color="#6a5428"/>
+      <stop offset="100%" stop-color="#2c2312"/>
+    </linearGradient>
+
+    <linearGradient id="brassDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#362b16"/>
+      <stop offset="45%" stop-color="#9e7f42"/>
+      <stop offset="70%" stop-color="#d4b773"/>
+      <stop offset="100%" stop-color="#3e321a"/>
+    </linearGradient>
+
+    <linearGradient id="watchCaseGold" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#f2dda0"/>
+      <stop offset="30%" stop-color="#ba9449"/>
+      <stop offset="65%" stop-color="#745826"/>
+      <stop offset="100%" stop-color="#2e2310"/>
+    </linearGradient>
+
+    <radialGradient id="watchDial" cx="46%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#262822"/>
+      <stop offset="55%" stop-color="#161816"/>
+      <stop offset="100%" stop-color="#0b0c0e"/>
+    </radialGradient>
+
+    <linearGradient id="watchLidInside" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ebd59a"/>
+      <stop offset="45%" stop-color="#9c7c3e"/>
+      <stop offset="100%" stop-color="#4e3c1b"/>
+    </linearGradient>
+
+    <!-- Crystal photon prism gradients -->
+    <linearGradient id="prismFaceA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef5df" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#9cb578" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#24301f" stop-opacity="0.62"/>
+    </linearGradient>
+
+    <linearGradient id="prismFaceB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7e5ad" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#6d8450" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#141a16" stop-opacity="0.78"/>
+    </linearGradient>
+
+    <linearGradient id="prismRayGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0b8" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#c8a954" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="prismRayOlive" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b4d482" stop-opacity="0.58"/>
+      <stop offset="65%" stop-color="#5d7040" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="prismRayIce" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cce6e8" stop-opacity="0.5"/>
+      <stop offset="65%" stop-color="#567a7e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Polished obsidian museum plinth -->
+    <linearGradient id="plinthTop" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#1c201b"/>
+      <stop offset="48%" stop-color="#121414"/>
+      <stop offset="100%" stop-color="#09090e"/>
+    </linearGradient>
+
+    <linearGradient id="plinthBevel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0b10"/>
+      <stop offset="28%" stop-color="#353c2b"/>
+      <stop offset="56%" stop-color="#5d7040"/>
+      <stop offset="82%" stop-color="#23271e"/>
+      <stop offset="100%" stop-color="#0a0a0f"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="glowLg" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+
+    <filter id="glowMd" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glowSm" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="shadowSoft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  </defs>
+
+  <!-- 1. OBSIDIAN VOID & SPOTLIGHT -->
+  <rect width="1200" height="900" fill="url(#voidBg)"/>
+  <polygon points="520,-20 960,-20 1100,870 140,870" fill="url(#spotBeam)"/>
+  <ellipse cx="628" cy="390" rx="400" ry="260" fill="url(#oliveAura)" filter="url(#glowLg)"/>
+
+  <!-- 2. BEVELED OBSIDIAN MUSEUM PLINTH -->
+  <g id="obsidian-plinth">
+    <ellipse cx="600" cy="776" rx="468" ry="60" fill="#030306" opacity="0.92" filter="url(#shadowSoft)"/>
+    <!-- Isometric elliptical obsidian stage -->
+    <ellipse cx="600" cy="712" rx="458" ry="86" fill="url(#plinthTop)" stroke="#2e3526" stroke-width="1.4"/>
+    <!-- Front vertical bevel lip -->
+    <path d="M142,712 A458,86 0 0,0 1058,712 L1058,732 A458,86 0 0,1 142,732 Z" fill="url(#plinthBevel)" opacity="0.86"/>
+    <!-- Subtle specular reflection of starlight on dark mirror plinth -->
+    <ellipse cx="615" cy="706" rx="185" ry="28" fill="#8fa362" opacity="0.14" filter="url(#shadowSoft)"/>
+    <!-- Cast shadows under spacetime base, watch, and prisms -->
+    <ellipse cx="618" cy="708" rx="120" ry="22" fill="#040407" opacity="0.82" filter="url(#shadowSoft)"/>
+    <ellipse cx="304" cy="692" rx="115" ry="26" fill="#040407" opacity="0.85" filter="url(#shadowSoft)"/>
+    <ellipse cx="905" cy="688" rx="108" ry="24" fill="#040407" opacity="0.82" filter="url(#shadowSoft)"/>
+  </g>
+
+  <!-- 3. HERO SCULPTURE: WARPED DARK-BRASS SPACETIME LATTICE GRAVITY WELL -->
+  <g id="spacetime-lattice">
+    <!-- Outer milled brass frame diamond/perspective rim (tilted plane) -->
+    <path d="M266,434 L624,334 L980,434 L624,552 Z" fill="none" stroke="url(#brassRim)" stroke-width="4.5"/>
+    <path d="M266,434 L624,334 L980,434 L624,552 Z" fill="#10130f" opacity="0.28"/>
+
+    <!-- Deep gravity funnel concentric brass rings descending into center -->
+    <ellipse cx="624" cy="444" rx="228" ry="62" fill="none" stroke="url(#brassDark)" stroke-width="2.1" opacity="0.78"/>
+    <ellipse cx="624" cy="472" rx="164" ry="48" fill="none" stroke="url(#brassRim)" stroke-width="2.3" opacity="0.86"/>
+    <ellipse cx="624" cy="512" rx="114" ry="34" fill="none" stroke="url(#brassRim)" stroke-width="2.4" opacity="0.9"/>
+    <ellipse cx="624" cy="560" rx="76" ry="23" fill="none" stroke="url(#brassRim)" stroke-width="2.2" opacity="0.86"/>
+    <ellipse cx="624" cy="614" rx="46" ry="14" fill="none" stroke="url(#brassRim)" stroke-width="2" opacity="0.78"/>
+    <ellipse cx="624" cy="666" rx="24" ry="7.5" fill="none" stroke="#c8ac64" stroke-width="1.8" opacity="0.7"/>
+
+    <!-- Warped longitudinal brass grid ribs curving down into the gravity well (SW-NE family) -->
+    <g fill="none" stroke="url(#brassRim)" stroke-linecap="round">
+      <path d="M318,420 Q475,382 624,368 Q772,382 928,420" stroke-width="1.4" opacity="0.58"/>
+      <path d="M368,406 Q498,408 552,482 Q624,556 696,482 Q750,408 878,406" stroke-width="1.9" opacity="0.76"/>
+      <path d="M418,392 Q524,434 576,558 Q624,668 672,558 Q724,434 830,392" stroke-width="2.3" opacity="0.88"/>
+      <path d="M472,376 Q558,448 598,608 Q624,700 650,608 Q690,448 776,376" stroke-width="2.4" opacity="0.92"/>
+      <!-- Transverse curving brass ribs (NW-SE family) -->
+      <path d="M314,452 Q462,480 562,556 Q624,622 686,556 Q786,480 934,452" stroke-width="2.1" opacity="0.86"/>
+      <path d="M372,472 Q504,504 584,610 Q624,686 664,610 Q744,504 876,472" stroke-width="2.2" opacity="0.88"/>
+      <path d="M438,494 Q544,524 600,642 Q624,698 648,642 Q704,524 810,494" stroke-width="2" opacity="0.82"/>
+      <path d="M510,518 Q580,542 624,578 Q668,542 738,518" stroke-width="1.6" opacity="0.7"/>
+      <!-- Vertical center gravity plumb axis -->
+      <path d="M624,334 Q624,490 624,682" stroke-width="1.6" opacity="0.62"/>
+      <!-- Horizontal main cross-arch -->
+      <path d="M266,434 Q465,436 558,530 Q624,672 690,530 Q783,436 980,434" stroke-width="2.5" opacity="0.95"/>
+    </g>
+
+    <!-- Specular golden highlights on top curve bends of brass lattice -->
+    <g fill="none" stroke="#f5e3ad" stroke-width="1.1" opacity="0.65">
+      <path d="M418,392 Q500,422 554,496"/>
+      <path d="M830,392 Q748,422 694,496"/>
+      <path d="M314,452 Q430,474 520,520"/>
+      <path d="M934,452 Q818,474 728,520"/>
+    </g>
+
+    <!-- Brass mounting feet resting on obsidian plinth -->
+    <ellipse cx="624" cy="686" rx="34" ry="9" fill="url(#brassDark)" stroke="#d9bc74" stroke-width="1.2"/>
+  </g>
+
+  <!-- 4. FLOATING INCANDESCENT SPHERE OF TRAPPED STARLIGHT -->
+  <g id="starlight-sphere">
+    <!-- Wide warm-olive & golden light bloom -->
+    <circle cx="624" cy="364" r="175" fill="url(#starBloom)" filter="url(#glowLg)"/>
+    <!-- Curved geodesic light-bending trajectories skimming past the mass -->
+    <g fill="none" stroke="#dce8b8" stroke-linecap="round" opacity="0.52" filter="url(#glowSm)">
+      <path d="M430,322 Q545,274 624,274 Q704,274 824,334" stroke-width="1.5"/>
+      <path d="M446,354 Q550,294 624,294 Q698,294 806,368" stroke-width="1.1" opacity="0.7"/>
+      <path d="M458,398 Q556,436 624,442 Q692,436 792,402" stroke-width="1.2" opacity="0.45"/>
+    </g>
+
+    <!-- Subtle optical halo rings around the floating sphere -->
+    <ellipse cx="624" cy="364" rx="92" ry="26" transform="rotate(-18 624 364)" fill="none" stroke="#f0d98b" stroke-width="1.4" opacity="0.62" filter="url(#glowSm)"/>
+    <ellipse cx="624" cy="364" rx="76" ry="20" transform="rotate(24 624 364)" fill="none" stroke="#9ab56d" stroke-width="1.2" opacity="0.58" filter="url(#glowSm)"/>
+
+    <!-- Core incandescent orb -->
+    <circle cx="624" cy="364" r="56" fill="url(#starCore)" filter="url(#glowMd)"/>
+    <circle cx="624" cy="364" r="56" fill="none" stroke="#fff9de" stroke-width="1.4" opacity="0.75"/>
+    <!-- Inner bright specular highlight -->
+    <ellipse cx="606" cy="346" rx="18" ry="12" transform="rotate(-32 606 346)" fill="#ffffff" opacity="0.88"/>
+
+    <!-- Fine four-point diffraction star-glint -->
+    <g stroke="#fffbe6" stroke-linecap="round" opacity="0.72" filter="url(#glowSm)">
+      <line x1="624" y1="274" x2="624" y2="454" stroke-width="1.4"/>
+      <line x1="534" y1="364" x2="714" y2="364" stroke-width="1.4"/>
+      <line x1="572" y1="312" x2="676" y2="416" stroke-width="0.9" opacity="0.55"/>
+      <line x1="676" y1="312" x2="572" y2="416" stroke-width="0.9" opacity="0.55"/>
+    </g>
+  </g>
+
+  <!-- 5. ANTIQUE SWISS MECHANICAL POCKET WATCH (LEFT FOREGROUND, ZERO DIGITS/TEXT) -->
+  <g id="swiss-pocket-watch">
+    <!-- Propped-open hinged gold lid behind watch -->
+    <g transform="translate(262,554) rotate(-28)">
+      <ellipse cx="0" cy="0" rx="84" ry="52" fill="url(#watchCaseGold)" stroke="#4c3917" stroke-width="2.5"/>
+      <ellipse cx="0" cy="0" rx="74" ry="44" fill="url(#watchLidInside)" stroke="#f0d998" stroke-width="1.2"/>
+      <!-- Engraved concentric sunray guilloche rings inside lid -->
+      <ellipse cx="0" cy="0" rx="56" ry="33" fill="none" stroke="#6f5525" stroke-width="1" opacity="0.55"/>
+      <ellipse cx="0" cy="0" rx="36" ry="21" fill="none" stroke="#f5e4b0" stroke-width="0.9" opacity="0.45"/>
+    </g>
+
+    <!-- Knurled winding crown & bow ring -->
+    <g transform="translate(384,600) rotate(26)">
+      <rect x="-8" y="-12" width="16" height="16" rx="3" fill="url(#watchCaseGold)" stroke="#3e2d12" stroke-width="1.4"/>
+      <ellipse cx="14" cy="-4" rx="16" ry="12" fill="none" stroke="url(#watchCaseGold)" stroke-width="4.2"/>
+    </g>
+
+    <!-- Thick turned-brass outer watch body (perspective cylinder) -->
+    <path d="M214,660 A98,58 0 0,0 410,660 L410,678 A98,58 0 0,1 214,678 Z" fill="url(#watchCaseGold)" stroke="#3b2c12" stroke-width="1.5"/>
+    <!-- Main bezel ring -->
+    <ellipse cx="312" cy="658" rx="98" ry="58" fill="url(#watchCaseGold)" stroke="#f6e3aa" stroke-width="1.6"/>
+    <!-- Recessed inner obsidian/enamel dial -->
+    <ellipse cx="312" cy="656" rx="82" ry="48" fill="url(#watchDial)" stroke="#7c622e" stroke-width="2"/>
+    <ellipse cx="312" cy="656" rx="72" ry="42" fill="none" stroke="#b6934b" stroke-width="0.9" opacity="0.6"/>
+
+    <!-- Exposed mechanical skeleton gearwork inside dial -->
+    <g transform="translate(312,656)" opacity="0.9">
+      <!-- Brass main balance wheel -->
+      <ellipse cx="16" cy="-8" rx="22" ry="13" fill="none" stroke="#d9ba71" stroke-width="2.4"/>
+      <line x1="-6" y1="-8" x2="38" y2="-8" stroke="#c09d52" stroke-width="1.3"/>
+      <line x1="16" y1="-21" x2="16" y2="5" stroke="#c09d52" stroke-width="1.3"/>
+      <circle cx="16" cy="-8" r="3.4" fill="#9c2f2f" stroke="#f0d78e" stroke-width="0.9"/>
+      <!-- Secondary escapement cog -->
+      <ellipse cx="-20" cy="6" rx="16" ry="9.5" fill="none" stroke="#a68642" stroke-width="2.2" stroke-dasharray="3.5 2.5"/>
+      <circle cx="-20" cy="6" r="2.8" fill="#8f2929" stroke="#e4c77b" stroke-width="0.8"/>
+      <!-- Brass bridge bar -->
+      <path d="M-46,4 Q-12,-10 34,8" fill="none" stroke="#d8bb74" stroke-width="2.2" opacity="0.72"/>
+    </g>
+
+    <!-- Twelve radial sculpted brass baton markers (ZERO digits/letters) -->
+    <g stroke="#e6cc87" stroke-width="2.2" stroke-linecap="round">
+      <line x1="312" y1="612" x2="312" y2="620"/>
+      <line x1="312" y1="692" x2="312" y2="700"/>
+      <line x1="236" y1="656" x2="248" y2="656"/>
+      <line x1="376" y1="656" x2="388" y2="656"/>
+      <line x1="252" y1="630" x2="260" y2="635"/>
+      <line x1="372" y1="630" x2="364" y2="635"/>
+      <line x1="252" y1="682" x2="260" y2="677"/>
+      <line x1="372" y1="682" x2="364" y2="677"/>
+    </g>
+
+    <!-- Slender blued-steel / ivory Breguet hands -->
+    <line x1="312" y1="656" x2="270" y2="638" stroke="#e4e8d6" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="312" y1="656" x2="358" y2="642" stroke="#c8d6a8" stroke-width="2.1" stroke-linecap="round"/>
+    <circle cx="312" cy="656" r="5" fill="url(#watchCaseGold)" stroke="#fff4cc" stroke-width="1"/>
+    <!-- Subtle domed crystal glass sheen -->
+    <path d="M248,636 Q312,612 372,638" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.22"/>
+  </g>
+
+  <!-- 6. GLOWING CRYSTAL PHOTON PRISMS & REFRACTED RAYS (RIGHT FOREGROUND) -->
+  <g id="photon-prisms">
+    <!-- Incoming luminous light ray from starlight sphere into primary prism -->
+    <polygon points="670,388 892,584 880,602 658,402" fill="url(#prismRayGold)" opacity="0.45"/>
+    <!-- Dispersed refracted spectral beams exiting right (gold, olive-emerald, pale ice) -->
+    <polygon points="926,612 1130,664 1118,690 916,626" fill="url(#prismRayGold)"/>
+    <polygon points="920,624 1122,702 1106,728 910,636" fill="url(#prismRayOlive)"/>
+    <polygon points="914,634 1100,740 1078,760 902,644" fill="url(#prismRayIce)"/>
+
+    <!-- Primary sculpted crystal triangular prism -->
+    <g id="main-prism">
+      <!-- Left lit facet -->
+      <polygon points="884,522 830,676 902,698 926,554" fill="url(#prismFaceA)" stroke="#d6e2bd" stroke-width="1.5"/>
+      <!-- Right faceted refraction plane -->
+      <polygon points="926,554 902,698 968,668 948,540" fill="url(#prismFaceB)" stroke="#9ab073" stroke-width="1.3"/>
+      <!-- Top bevel triangle -->
+      <polygon points="884,522 926,554 948,540" fill="#eef4df" opacity="0.72" stroke="#ffffff" stroke-width="1"/>
+      <!-- Internal bright caustic edge -->
+      <line x1="926" y1="554" x2="902" y2="698" stroke="#fff7d6" stroke-width="2" opacity="0.82" filter="url(#glowSm)"/>
+    </g>
+
+    <!-- Secondary smaller crystal photon prism resting in front -->
+    <g id="small-prism">
+      <polygon points="818,632 782,698 836,712 852,650" fill="url(#prismFaceA)" stroke="#c8d6ac" stroke-width="1.3"/>
+      <polygon points="852,650 836,712 874,694 862,644" fill="url(#prismFaceB)" stroke="#7c9258" stroke-width="1.1"/>
+      <line x1="852" y1="650" x2="836" y2="712" stroke="#f7eed1" stroke-width="1.6" opacity="0.78"/>
+    </g>
+  </g>
+
+  <!-- 7. DRIFTING PHOTON MOTES & STARLIGHT DUST -->
+  <g id="photon-motes">
+    <g fill="#f5e9bd" opacity="0.72">
+      <circle cx="512" cy="224" r="1.6"/>
+      <circle cx="566" cy="196" r="1.4"/>
+      <circle cx="688" cy="188" r="1.8"/>
+      <circle cx="764" cy="232" r="1.5"/>
+      <circle cx="842" cy="272" r="1.3"/>
+      <circle cx="462" cy="296" r="1.4"/>
+      <circle cx="792" cy="322" r="1.6"/>
+      <circle cx="428" cy="368" r="1.3"/>
+      <circle cx="888" cy="392" r="1.5"/>
+      <circle cx="506" cy="494" r="1.4"/>
+      <circle cx="748" cy="516" r="1.6"/>
+      <circle cx="962" cy="508" r="1.3"/>
+      <circle cx="348" cy="534" r="1.2"/>
+      <circle cx="456" cy="614" r="1.4"/>
+      <circle cx="774" cy="616" r="1.5"/>
+      <circle cx="1018" cy="624" r="1.3"/>
+      <circle cx="624" cy="236" r="1.9"/>
+      <circle cx="662" cy="262" r="1.3"/>
+      <circle cx="584" cy="258" r="1.4"/>
+      <circle cx="868" cy="462" r="1.2"/>
+    </g>
+    <g fill="#9ab56d" opacity="0.65" filter="url(#glowSm)">
+      <circle cx="540" cy="322" r="2.3"/>
+      <circle cx="718" cy="314" r="2.2"/>
+      <circle cx="798" cy="486" r="2.1"/>
+      <circle cx="468" cy="542" r="2"/>
+      <circle cx="968" cy="648" r="2.2"/>
+    </g>
+  </g>
+
+  <!-- 8. SEAMLESS MUSEUM CARD VIGNETTE -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

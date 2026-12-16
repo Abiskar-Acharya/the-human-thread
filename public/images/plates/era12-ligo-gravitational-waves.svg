@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Cosmic Void -->
+    <radialGradient id="bgVoid" cx="50%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#111b30"/>
+      <stop offset="44%" stop-color="#090d18"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="70%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.98"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro Spotlight & Cobalt Halo -->
+    <linearGradient id="spotCone" x1="54%" y1="0%" x2="50%" y2="85%">
+      <stop offset="0%" stop-color="#a8ceff" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#3a70b8" stop-opacity="0.1"/>
+      <stop offset="82%" stop-color="#3a70b8" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="inspiralGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7eb8ff" stop-opacity="0.48"/>
+      <stop offset="38%" stop-color="#3a70b8" stop-opacity="0.24"/>
+      <stop offset="76%" stop-color="#18325e" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark Liquid-Mercury Spacetime Mirror Surface -->
+    <radialGradient id="mercurySheet" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#050812"/>
+      <stop offset="22%" stop-color="#121e36"/>
+      <stop offset="48%" stop-color="#182640"/>
+      <stop offset="74%" stop-color="#0e1524"/>
+      <stop offset="100%" stop-color="#080a12"/>
+    </radialGradient>
+
+    <!-- Glossy Jet-Black Obsidian Black Hole Spheres -->
+    <radialGradient id="obsidianSphere1" cx="35%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#283b5c"/>
+      <stop offset="22%" stop-color="#0b101c"/>
+      <stop offset="68%" stop-color="#020306"/>
+      <stop offset="92%" stop-color="#060c18"/>
+      <stop offset="100%" stop-color="#5a9ef2"/>
+    </radialGradient>
+    <radialGradient id="obsidianSphere2" cx="38%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#2c4166"/>
+      <stop offset="24%" stop-color="#0c111f"/>
+      <stop offset="68%" stop-color="#020306"/>
+      <stop offset="92%" stop-color="#070e1c"/>
+      <stop offset="100%" stop-color="#69abfa"/>
+    </radialGradient>
+
+    <!-- Ripple Wave Metallic Shimmer -->
+    <linearGradient id="rippleRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3a70b8" stop-opacity="0.25"/>
+      <stop offset="30%" stop-color="#9ad0ff" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#6ca8f5" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#3a70b8" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <!-- Laser Beam Cobalt Gradient -->
+    <linearGradient id="laserLeft" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="38%" stop-color="#9ad2ff"/>
+      <stop offset="78%" stop-color="#4b94f0"/>
+      <stop offset="100%" stop-color="#d8eeff"/>
+    </linearGradient>
+    <linearGradient id="laserRight" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="38%" stop-color="#9ad2ff"/>
+      <stop offset="78%" stop-color="#4b94f0"/>
+      <stop offset="100%" stop-color="#d8eeff"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="crispGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="heavyBloom" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Cosmic Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Spotlight & Central Inspiral Rim Halo -->
+  <polygon points="340,0 880,0 1050,900 150,900" fill="url(#spotCone)"/>
+  <ellipse cx="600" cy="455" rx="390" ry="230" fill="url(#inspiralGlow)" filter="url(#heavyBloom)"/>
+
+  <!-- ========================================================= -->
+  <!-- VAST DARK LIQUID-MERCURY SPACETIME SURFACE                -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Soft Ground Shadow below Spacetime Disc -->
+    <ellipse cx="600" cy="565" rx="535" ry="235" fill="#020306" opacity="0.92" filter="url(#heavyBloom)"/>
+
+    <!-- Liquid-Mercury Elliptical Spacetime Membrane -->
+    <ellipse cx="600" cy="525" rx="525" ry="222" fill="url(#mercurySheet)" stroke="#3a70b8" stroke-width="1.3" stroke-opacity="0.55"/>
+
+    <!-- Subtle Warped Spacetime Coordinate Rings (Perspective Gravity Funnel) -->
+    <g fill="none" stroke="#3a70b8" stroke-opacity="0.22" stroke-width="1">
+      <ellipse cx="600" cy="518" rx="485" ry="198"/>
+      <ellipse cx="600" cy="510" rx="415" ry="166"/>
+      <ellipse cx="600" cy="502" rx="345" ry="136"/>
+      <ellipse cx="600" cy="494" rx="276" ry="106"/>
+      <ellipse cx="600" cy="486" rx="208" ry="78"/>
+      <ellipse cx="600" cy="478" rx="142" ry="52"/>
+    </g>
+
+    <!-- RAZOR-SHARP CONCENTRIC SPIRAL GRAVITATIONAL WAVE RIPPLES -->
+    <!-- Outer Broad Mercury Wave Crests (Dual-Arm Quadrupole Inspiral) -->
+    <g fill="none" stroke-linecap="round">
+      <!-- Outer Ripples (faint cobalt-silver) -->
+      <ellipse cx="600" cy="516" rx="462" ry="188" stroke="#4f8ee0" stroke-width="1.6" stroke-opacity="0.34"/>
+      <ellipse cx="600" cy="506" rx="392" ry="156" stroke="#6aaeff" stroke-width="2" stroke-opacity="0.46"/>
+      <ellipse cx="600" cy="496" rx="322" ry="126" stroke="#8ec8ff" stroke-width="2.4" stroke-opacity="0.58" filter="url(#crispGlow)"/>
+      <ellipse cx="600" cy="486" rx="252" ry="96" stroke="#b8ddff" stroke-width="2.6" stroke-opacity="0.7" filter="url(#crispGlow)"/>
+      <ellipse cx="600" cy="476" rx="184" ry="68" stroke="url(#rippleRim)" stroke-width="3" filter="url(#crispGlow)"/>
+
+      <!-- Sculpted Spiral Gravitational Wave Arms Sweeping Outward from the Binary -->
+      <!-- Spiral Arm 1 (starts from left sphere -> sweeps clockwise outward) -->
+      <path d="M 548,432 C 510,468 546,515 622,516 C 724,518 796,466 756,412 C 712,354 574,344 468,382 C 344,426 308,522 418,588 C 546,664 785,664 928,586 C 1020,536 1052,462 982,398" fill="none" stroke="url(#rippleRim)" stroke-width="3.2" opacity="0.88" filter="url(#crispGlow)"/>
+      <path d="M 548,432 C 510,468 546,515 622,516 C 724,518 796,466 756,412 C 712,354 574,344 468,382 C 344,426 308,522 418,588 C 546,664 785,664 928,586" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.72"/>
+
+      <!-- Spiral Arm 2 (starts from right sphere -> 180 deg phase opposite) -->
+      <path d="M 656,458 C 692,422 654,376 578,376 C 476,374 404,426 444,480 C 488,538 626,548 732,510 C 856,466 892,370 782,304 C 654,228 415,228 272,306 C 180,356 148,430 218,494" fill="none" stroke="url(#rippleRim)" stroke-width="3.2" opacity="0.85" filter="url(#crispGlow)"/>
+      <path d="M 656,458 C 692,422 654,376 578,376 C 476,374 404,426 444,480 C 488,538 626,548 732,510 C 856,466 892,370 782,304" fill="none" stroke="#ffffff" stroke-width="1.1" opacity="0.68"/>
+    </g>
+
+    <!-- Central Deep Gravity-Well Shadow Funnel -->
+    <ellipse cx="600" cy="462" rx="135" ry="48" fill="#03050c" opacity="0.88" filter="url(#softGlow)"/>
+    <ellipse cx="600" cy="456" rx="115" ry="38" fill="none" stroke="#85c4ff" stroke-width="2" opacity="0.8" filter="url(#crispGlow)"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- HERO CENTERPIECE: TWO GLOSSY JET-BLACK OBSIDIAN SPHERES   -->
+  <!-- Locked in tight final binary black hole inspiral          -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Luminous Orbital Inspiral Wake Ring connecting the two spheres -->
+    <ellipse cx="600" cy="436" rx="92" ry="32" transform="rotate(14 600 436)" fill="none" stroke="#9ad2ff" stroke-width="2.4" opacity="0.72" filter="url(#softGlow)"/>
+    <ellipse cx="600" cy="436" rx="76" ry="24" transform="rotate(14 600 436)" fill="none" stroke="#ffffff" stroke-width="1.3" opacity="0.82" filter="url(#crispGlow)"/>
+
+    <!-- Primary Black Hole Sphere (Left-Upper, slightly larger ~36 solar masses) -->
+    <circle cx="538" cy="414" r="56" fill="url(#obsidianSphere1)"/>
+    <!-- Crisp Gravitational Lensing Cobalt Rim Arc -->
+    <path d="M 488,390 A 56,56 0 0,1 582,380" fill="none" stroke="#bfe0ff" stroke-width="2.8" stroke-linecap="round" filter="url(#crispGlow)"/>
+    <path d="M 588,438 A 56,56 0 0,1 516,465" fill="none" stroke="#3a70b8" stroke-width="2" stroke-linecap="round" opacity="0.78" filter="url(#crispGlow)"/>
+    <!-- Glossy Obsidian Specular Reflection Dot -->
+    <ellipse cx="520" cy="390" rx="14" ry="7" transform="rotate(-32 520 390)" fill="#d8eeff" opacity="0.34"/>
+
+    <!-- Secondary Black Hole Sphere (Right-Lower, ~29 solar masses) -->
+    <circle cx="664" cy="446" r="45" fill="url(#obsidianSphere2)"/>
+    <!-- Crisp Gravitational Lensing Cobalt Rim Arc -->
+    <path d="M 624,424 A 45,45 0 0,1 702,422" fill="none" stroke="#d8eeff" stroke-width="2.6" stroke-linecap="round" filter="url(#crispGlow)"/>
+    <path d="M 704,466 A 45,45 0 0,1 644,488" fill="none" stroke="#4f94f0" stroke-width="2" stroke-linecap="round" opacity="0.82" filter="url(#crispGlow)"/>
+    <!-- Glossy Obsidian Specular Reflection Dot -->
+    <ellipse cx="650" cy="426" rx="11" ry="5.5" transform="rotate(-28 650 426)" fill="#e8f5ff" opacity="0.38"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- FOREGROUND: L-SHAPED LIGO LASER INTERFEROMETER ARMS       -->
+  <!-- Orthogonal twin cobalt laser beams with optics chambers   -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Soft Ground Shadows under L-Shaped Vacuum Arm Enclosures -->
+    <line x1="600" y1="762" x2="188" y2="634" stroke="#020306" stroke-width="24" stroke-linecap="round" opacity="0.85" filter="url(#softGlow)"/>
+    <line x1="600" y1="762" x2="1012" y2="634" stroke="#020306" stroke-width="24" stroke-linecap="round" opacity="0.85" filter="url(#softGlow)"/>
+
+    <!-- Dark Titanium Vacuum Beam-Tube Rails (Left Arm & Right Arm) -->
+    <line x1="600" y1="748" x2="196" y2="622" stroke="#182236" stroke-width="14" stroke-linecap="round"/>
+    <line x1="600" y1="748" x2="1004" y2="622" stroke="#182236" stroke-width="14" stroke-linecap="round"/>
+    <line x1="600" y1="742" x2="196" y2="616" stroke="#3c5680" stroke-width="1.2" opacity="0.7"/>
+    <line x1="600" y1="742" x2="1004" y2="616" stroke="#3c5680" stroke-width="1.2" opacity="0.7"/>
+
+    <!-- BLAZING L-SHAPED COBALT LASER INTERFEROMETER BEAMS -->
+    <!-- Wide Soft Cobalt Laser Aura -->
+    <line x1="600" y1="748" x2="196" y2="622" stroke="#3a70b8" stroke-width="12" opacity="0.65" filter="url(#softGlow)"/>
+    <line x1="600" y1="748" x2="1004" y2="622" stroke="#3a70b8" stroke-width="12" opacity="0.65" filter="url(#softGlow)"/>
+    <!-- Crisp Electric Laser Core -->
+    <line x1="600" y1="748" x2="196" y2="622" stroke="url(#laserLeft)" stroke-width="4.2" filter="url(#crispGlow)"/>
+    <line x1="600" y1="748" x2="1004" y2="622" stroke="url(#laserRight)" stroke-width="4.2" filter="url(#crispGlow)"/>
+    <!-- Pure White Inner Optical Core -->
+    <line x1="600" y1="748" x2="196" y2="622" stroke="#ffffff" stroke-width="1.6"/>
+    <line x1="600" y1="748" x2="1004" y2="622" stroke="#ffffff" stroke-width="1.6"/>
+
+    <!-- Left End-Station Mirror Chamber (x=196, y=622) -->
+    <g transform="translate(196, 622)">
+      <polygon points="-22,-18 22,-18 28,12 -28,12" fill="#182030" stroke="#5c96e3" stroke-width="1.2"/>
+      <ellipse cx="0" cy="-4" rx="14" ry="18" transform="rotate(-18)" fill="#9ad2ff" fill-opacity="0.48" stroke="#ffffff" stroke-width="1.5" filter="url(#crispGlow)"/>
+      <circle cx="0" cy="-4" r="5" fill="#ffffff" filter="url(#crispGlow)"/>
+    </g>
+
+    <!-- Right End-Station Mirror Chamber (x=1004, y=622) -->
+    <g transform="translate(1004, 622)">
+      <polygon points="-22,-18 22,-18 28,12 -28,12" fill="#182030" stroke="#5c96e3" stroke-width="1.2"/>
+      <ellipse cx="0" cy="-4" rx="14" ry="18" transform="rotate(18)" fill="#9ad2ff" fill-opacity="0.48" stroke="#ffffff" stroke-width="1.5" filter="url(#crispGlow)"/>
+      <circle cx="0" cy="-4" r="5" fill="#ffffff" filter="url(#crispGlow)"/>
+    </g>
+
+    <!-- Central Vertex Beam-Splitter Chamber (x=600, y=748) -->
+    <g transform="translate(600, 748)">
+      <!-- Sculpted Dark-Titanium Octagonal Vacuum Hub -->
+      <polygon points="-38,-14 0,-30 38,-14 38,14 0,30 -38,14" fill="#171f2e" stroke="#6aaeff" stroke-width="1.4"/>
+      <polygon points="-30,-10 0,-22 30,-10 0,2" fill="#233047" stroke="#85c4ff" stroke-width="0.9"/>
+      <!-- Glowing 45-Degree Glass Beam Splitter Jewel -->
+      <line x1="-18" y1="-10" x2="18" y2="10" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" filter="url(#crispGlow)"/>
+      <circle cx="0" cy="0" r="14" fill="#7eb8ff" opacity="0.45" filter="url(#softGlow)"/>
+      <circle cx="0" cy="0" r="5.5" fill="#ffffff" filter="url(#crispGlow)"/>
+    </g>
+  </g>
+
+  <!-- Crisp Deep-Space Starfield & Gravitational Light Motes (24 motes) -->
+  <g>
+    <circle cx="485" cy="128" r="1.7" fill="#d9eeff" opacity="0.82"/>
+    <circle cx="628" cy="96" r="1.9" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="772" cy="134" r="1.5" fill="#9bcaff" opacity="0.78"/>
+    <circle cx="892" cy="176" r="1.8" fill="#d8eeff" opacity="0.75"/>
+    <circle cx="1012" cy="235" r="1.4" fill="#82bdff" opacity="0.7"/>
+    <circle cx="1078" cy="348" r="1.6" fill="#ffffff" opacity="0.72"/>
+    <circle cx="965" cy="482" r="1.8" fill="#9ecbff" filter="url(#crispGlow)"/>
+    <circle cx="1085" cy="568" r="1.3" fill="#85beff" opacity="0.62"/>
+    <circle cx="312" cy="172" r="1.6" fill="#c8e4ff" opacity="0.75"/>
+    <circle cx="195" cy="245" r="1.9" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="128" cy="368" r="1.4" fill="#7eb8ff" opacity="0.68"/>
+    <circle cx="218" cy="492" r="1.7" fill="#d9eeff" opacity="0.74"/>
+    <circle cx="132" cy="575" r="1.3" fill="#85beff" opacity="0.62"/>
+    <circle cx="515" cy="212" r="1.5" fill="#b4dbff" opacity="0.8"/>
+    <circle cx="688" cy="198" r="1.7" fill="#ffffff" opacity="0.82"/>
+    <circle cx="825" cy="278" r="1.5" fill="#9bcaff" opacity="0.78"/>
+    <circle cx="378" cy="292" r="1.6" fill="#d8eeff" opacity="0.78"/>
+    <circle cx="468" cy="645" r="1.5" fill="#8cc4ff" opacity="0.75"/>
+    <circle cx="732" cy="645" r="1.5" fill="#8cc4ff" opacity="0.75"/>
+    <circle cx="332" cy="742" r="1.3" fill="#7cb8ff" opacity="0.6"/>
+    <circle cx="868" cy="742" r="1.3" fill="#7cb8ff" opacity="0.6"/>
+    <circle cx="600" cy="825" r="1.4" fill="#a8d4ff" opacity="0.58"/>
+    <circle cx="545" cy="158" r="1.2" fill="#ffffff" opacity="0.75"/>
+    <circle cx="725" cy="162" r="1.3" fill="#d9eeff" opacity="0.72"/>
+  </g>
+
+  <!-- Seamless Obsidian Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

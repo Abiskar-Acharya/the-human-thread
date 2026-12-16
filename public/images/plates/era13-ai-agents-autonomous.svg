@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian orbital void -->
+    <radialGradient id="bgVoid" cx="50%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#1b1433"/>
+      <stop offset="38%" stop-color="#0f0c1d"/>
+      <stop offset="76%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro museum spotlight -->
+    <linearGradient id="spotCone" x1="50%" y1="0%" x2="50%" y2="88%">
+      <stop offset="0%" stop-color="#a574e6" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#7a4ab0" stop-opacity="0.09"/>
+      <stop offset="80%" stop-color="#402469" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Royal violet core aura -->
+    <radialGradient id="violetAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c494ff" stop-opacity="0.56"/>
+      <stop offset="34%" stop-color="#7a4ab0" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#3a1e63" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Central Luminous Violet-Crystal Core -->
+    <radialGradient id="centralCoreSphere" cx="38%" cy="34%" r="64%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="22%" stop-color="#e5ccff"/>
+      <stop offset="52%" stop-color="#9660de"/>
+      <stop offset="82%" stop-color="#4a2287"/>
+      <stop offset="100%" stop-color="#221042"/>
+    </radialGradient>
+
+    <!-- Titanium Dark Metallic Node Facets -->
+    <linearGradient id="titaniumLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9b94bd"/>
+      <stop offset="42%" stop-color="#4d4769"/>
+      <stop offset="100%" stop-color="#221e33"/>
+    </linearGradient>
+    <linearGradient id="titaniumDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3c3752"/>
+      <stop offset="55%" stop-color="#1c192b"/>
+      <stop offset="100%" stop-color="#0d0b14"/>
+    </linearGradient>
+    <linearGradient id="crystalFacet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#efe6ff" stop-opacity="0.82"/>
+      <stop offset="40%" stop-color="#a876e8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#3c216b" stop-opacity="0.82"/>
+    </linearGradient>
+
+    <!-- Golden-White Autonomous Light Trajectory Stroke -->
+    <linearGradient id="goldTrajectory" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffd57a" stop-opacity="0.14"/>
+      <stop offset="35%" stop-color="#ffe5a0" stop-opacity="0.88"/>
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#c392ff" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="goldTrajectoryRev" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ffd57a" stop-opacity="0.14"/>
+      <stop offset="40%" stop-color="#ffe5a0" stop-opacity="0.9"/>
+      <stop offset="72%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#c392ff" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <!-- Orbital Brass-Titanium Track Ring -->
+    <linearGradient id="orbitRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c39eff" stop-opacity="0.58"/>
+      <stop offset="38%" stop-color="#5d428c" stop-opacity="0.26"/>
+      <stop offset="72%" stop-color="#ffe19e" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#8b5cc8" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <!-- Edge vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="strongBloom" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="crispGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Museum Spotlight Cone -->
+  <polygon points="410,0 790,0 1050,870 150,870" fill="url(#spotCone)"/>
+
+  <!-- Central Royal-Violet Core Halo -->
+  <ellipse cx="600" cy="442" rx="310" ry="270" fill="url(#violetAura)" filter="url(#strongBloom)"/>
+
+  <!-- Subtle Floating Ground Cast Shadow & Reflection Glow Below Constellation -->
+  <ellipse cx="600" cy="804" rx="310" ry="34" fill="#030308" opacity="0.88" filter="url(#strongBloom)"/>
+  <ellipse cx="600" cy="800" rx="164" ry="14" fill="#7a4ab0" opacity="0.18" filter="url(#glow)"/>
+
+  <!-- ==================== MULTI-LAYERED CLOCKWORK ORBITAL RINGS ==================== -->
+  <g id="orbital-architecture" transform="translate(600, 442)" fill="none">
+    <!-- Outer Grand Tilted Orbital Ring -->
+    <ellipse cx="0" cy="0" rx="398" ry="164" transform="rotate(-14)" stroke="url(#orbitRing)" stroke-width="2"/>
+    <ellipse cx="0" cy="0" rx="388" ry="158" transform="rotate(-14)" stroke="#8b62c9" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="6 10"/>
+
+    <!-- Secondary Counter-Tilted Clockwork Ring -->
+    <ellipse cx="0" cy="0" rx="328" ry="198" transform="rotate(24)" stroke="url(#orbitRing)" stroke-width="1.8"/>
+    <ellipse cx="0" cy="0" rx="316" ry="190" transform="rotate(24)" stroke="#ffd98a" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="3 12"/>
+
+    <!-- Inner Steep Precision Orbital Ring -->
+    <ellipse cx="0" cy="0" rx="224" ry="246" transform="rotate(-38)" stroke="url(#orbitRing)" stroke-width="1.6" opacity="0.82"/>
+
+    <!-- Precision Equatorial Astrolabe Tick Marks on Core Ring -->
+    <circle cx="0" cy="0" r="144" stroke="#9e74e6" stroke-opacity="0.34" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="134" stroke="#ffe19e" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="2 14"/>
+  </g>
+
+  <!-- ==================== DYNAMIC GOLDEN-WHITE AUTONOMOUS LIGHT TRAJECTORIES ==================== -->
+  <g id="autonomous-trajectories" fill="none" stroke-linecap="round">
+    <!-- Glowing agent-to-agent execution arcs -->
+    <path d="M 326,336 C 430,244 524,264 600,442" stroke="url(#goldTrajectory)" stroke-width="2.6" filter="url(#crispGlow)"/>
+    <path d="M 600,442 C 686,282 782,226 882,276" stroke="url(#goldTrajectory)" stroke-width="2.8" filter="url(#crispGlow)"/>
+    <path d="M 882,276 C 958,368 952,486 864,578" stroke="url(#goldTrajectoryRev)" stroke-width="2.4" filter="url(#crispGlow)"/>
+    <path d="M 864,578 C 756,642 664,578 600,442" stroke="url(#goldTrajectoryRev)" stroke-width="2.6" filter="url(#crispGlow)"/>
+    <path d="M 600,442 C 512,566 418,628 318,572" stroke="url(#goldTrajectoryRev)" stroke-width="2.6" filter="url(#crispGlow)"/>
+    <path d="M 318,572 C 258,484 268,402 326,336" stroke="url(#goldTrajectory)" stroke-width="2.2" filter="url(#crispGlow)"/>
+
+    <!-- Cross-constellation peer-to-peer synchronization arcs -->
+    <path d="M 508,218 C 608,162 764,188 882,276" stroke="#ffe5a0" stroke-opacity="0.56" stroke-width="1.8" stroke-dasharray="10 6" filter="url(#crispGlow)"/>
+    <path d="M 678,674 C 556,712 412,676 318,572" stroke="#ffe5a0" stroke-opacity="0.56" stroke-width="1.8" stroke-dasharray="10 6" filter="url(#crispGlow)"/>
+    <path d="M 326,336 C 392,254 452,228 508,218" stroke="#d5b8ff" stroke-opacity="0.65" stroke-width="1.8"/>
+    <path d="M 864,578 C 814,638 746,668 678,674" stroke="#d5b8ff" stroke-opacity="0.65" stroke-width="1.8"/>
+
+    <!-- Travelling Incandescent Golden-White Light Pulses Along Trajectories -->
+    <g fill="#ffffff" filter="url(#glow)">
+      <circle cx="448" cy="284" r="4.5"/>
+      <circle cx="742" cy="272" r="4.8"/>
+      <circle cx="932" cy="434" r="4.2"/>
+      <circle cx="732" cy="574" r="4.6"/>
+      <circle cx="458" cy="572" r="4.5"/>
+      <circle cx="274" cy="456" r="4.0"/>
+    </g>
+  </g>
+
+  <!-- ==================== CENTRAL LUMINOUS VIOLET CORE (GYROSCOPIC ORCHESTRATOR) ==================== -->
+  <g id="central-agent-core" transform="translate(600, 442)">
+    <!-- Outer Sculpted Titanium Gyroscope Gimbal Rings -->
+    <ellipse cx="0" cy="0" rx="108" ry="38" transform="rotate(-24)" fill="none" stroke="url(#titaniumLight)" stroke-width="7"/>
+    <ellipse cx="0" cy="0" rx="108" ry="38" transform="rotate(-24)" fill="none" stroke="#d9c2ff" stroke-opacity="0.65" stroke-width="1.4"/>
+
+    <ellipse cx="0" cy="0" rx="102" ry="42" transform="rotate(34)" fill="none" stroke="url(#titaniumLight)" stroke-width="6.5"/>
+    <ellipse cx="0" cy="0" rx="102" ry="42" transform="rotate(34)" fill="none" stroke="#ffe5a0" stroke-opacity="0.6" stroke-width="1.3"/>
+
+    <!-- Luminous Violet Crystal Core Sphere -->
+    <circle cx="0" cy="0" r="68" fill="#a876e8" opacity="0.34" filter="url(#glow)"/>
+    <circle cx="0" cy="0" r="56" fill="url(#centralCoreSphere)" stroke="#efe6ff" stroke-opacity="0.82" stroke-width="1.8"/>
+    <!-- Faceted internal geometric crystal diamond inside core -->
+    <polygon points="0,-42 32,0 0,42 -32,0" fill="#ffffff" opacity="0.22" stroke="#fff6d6" stroke-opacity="0.72" stroke-width="1.2"/>
+    <polygon points="0,-24 18,0 0,24 -18,0" fill="#ffffff" opacity="0.78" filter="url(#crispGlow)"/>
+    <!-- Crisp rim highlight -->
+    <path d="M -38,-28 A 48,48 0 0 1 26,-40" fill="none" stroke="#ffffff" stroke-opacity="0.78" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- ==================== SLEEK TITANIUM & CRYSTAL AUTONOMOUS AGENT NODES ==================== -->
+  <!-- Agent Node 1 (Top-Left: Faceted Titanium Octahedron) -->
+  <g id="agent-node-1" transform="translate(326, 336)">
+    <circle cx="0" cy="0" r="44" fill="#9e6ae0" opacity="0.22" filter="url(#glow)"/>
+    <ellipse cx="0" cy="0" rx="46" ry="16" transform="rotate(-26)" fill="none" stroke="#ffe19e" stroke-opacity="0.58" stroke-width="1.4"/>
+    <polygon points="0,-38 30,0 0,10 -30,0" fill="url(#titaniumLight)" stroke="#e5d4ff" stroke-opacity="0.72" stroke-width="1.2"/>
+    <polygon points="0,38 30,0 0,10 -30,0" fill="url(#titaniumDark)" stroke="#9e74e6" stroke-opacity="0.55" stroke-width="1.1"/>
+    <polygon points="0,-38 30,0 0,10" fill="url(#crystalFacet)" opacity="0.62"/>
+    <circle cx="0" cy="0" r="6.5" fill="#fff4cc" filter="url(#crispGlow)"/>
+  </g>
+
+  <!-- Agent Node 2 (Top-Center: Precision Crystal Prism Satellite) -->
+  <g id="agent-node-2" transform="translate(508, 218)">
+    <circle cx="0" cy="0" r="34" fill="#a876e8" opacity="0.2" filter="url(#glow)"/>
+    <polygon points="0,-30 24,-10 18,22 -18,22 -24,-10" fill="url(#titaniumLight)" stroke="#d9c2ff" stroke-opacity="0.7" stroke-width="1.2"/>
+    <polygon points="0,-30 24,-10 0,6" fill="url(#crystalFacet)" opacity="0.72"/>
+    <polygon points="0,6 24,-10 18,22 -18,22" fill="url(#titaniumDark)" opacity="0.82"/>
+    <circle cx="0" cy="-2" r="5" fill="#ffe5a0" filter="url(#crispGlow)"/>
+  </g>
+
+  <!-- Agent Node 3 (Top-Right: Sleek Isometric Titanium Cube with Glowing Core) -->
+  <g id="agent-node-3" transform="translate(882, 276)">
+    <circle cx="0" cy="0" r="46" fill="#9e6ae0" opacity="0.24" filter="url(#glow)"/>
+    <ellipse cx="0" cy="0" rx="50" ry="18" transform="rotate(28)" fill="none" stroke="#c39eff" stroke-opacity="0.62" stroke-width="1.5"/>
+    <!-- Isometric beveled cube -->
+    <polygon points="0,-36 34,-18 0,0 -34,-18" fill="url(#crystalFacet)" stroke="#efe6ff" stroke-opacity="0.78" stroke-width="1.3"/>
+    <polygon points="-34,-18 0,0 0,36 -34,18" fill="url(#titaniumLight)" stroke="#c39eff" stroke-opacity="0.58" stroke-width="1.2"/>
+    <polygon points="34,-18 0,0 0,36 34,18" fill="url(#titaniumDark)" stroke="#7a5bb0" stroke-opacity="0.55" stroke-width="1.2"/>
+    <!-- Glowing autonomous core seam -->
+    <circle cx="0" cy="0" r="6" fill="#fff4cc" filter="url(#crispGlow)"/>
+  </g>
+
+  <!-- Agent Node 4 (Bottom-Right: Dual-Ring Titanium Diamond Node) -->
+  <g id="agent-node-4" transform="translate(864, 578)">
+    <circle cx="0" cy="0" r="44" fill="#9e6ae0" opacity="0.24" filter="url(#glow)"/>
+    <ellipse cx="0" cy="0" rx="48" ry="17" transform="rotate(-22)" fill="none" stroke="#ffe19e" stroke-opacity="0.62" stroke-width="1.5"/>
+    <polygon points="0,-36 28,-4 0,36 -28,-4" fill="url(#titaniumLight)" stroke="#e5d4ff" stroke-opacity="0.72" stroke-width="1.3"/>
+    <polygon points="0,-36 28,-4 0,6" fill="url(#crystalFacet)" opacity="0.68"/>
+    <polygon points="0,6 28,-4 0,36" fill="url(#titaniumDark)" opacity="0.88"/>
+    <circle cx="0" cy="-2" r="6" fill="#ffe5a0" filter="url(#crispGlow)"/>
+  </g>
+
+  <!-- Agent Node 5 (Bottom-Center: Faceted Crystal Sphere Satellite) -->
+  <g id="agent-node-5" transform="translate(678, 674)">
+    <circle cx="0" cy="0" r="34" fill="#9e6ae0" opacity="0.2" filter="url(#glow)"/>
+    <circle cx="0" cy="0" r="22" fill="url(#titaniumLight)" stroke="#e5d4ff" stroke-opacity="0.75" stroke-width="1.4"/>
+    <polygon points="0,-22 18,0 0,22 -18,0" fill="url(#crystalFacet)" opacity="0.62"/>
+    <circle cx="0" cy="0" r="5" fill="#fff4cc" filter="url(#crispGlow)"/>
+  </g>
+
+  <!-- Agent Node 6 (Bottom-Left: Sculpted Hexagonal Titanium Relay Node) -->
+  <g id="agent-node-6" transform="translate(318, 572)">
+    <circle cx="0" cy="0" r="44" fill="#9e6ae0" opacity="0.22" filter="url(#glow)"/>
+    <ellipse cx="0" cy="0" rx="46" ry="16" transform="rotate(24)" fill="none" stroke="#c39eff" stroke-opacity="0.58" stroke-width="1.4"/>
+    <polygon points="0,-34 30,-17 30,17 0,34 -30,17 -30,-17" fill="url(#titaniumDark)" stroke="#d9c2ff" stroke-opacity="0.68" stroke-width="1.3"/>
+    <polygon points="0,-34 30,-17 0,0 -30,-17" fill="url(#crystalFacet)" opacity="0.68"/>
+    <polygon points="-30,-17 0,0 0,34 -30,17" fill="url(#titaniumLight)" opacity="0.78"/>
+    <circle cx="0" cy="0" r="6" fill="#ffe5a0" filter="url(#crispGlow)"/>
+  </g>
+
+  <!-- Secondary Micro-Subagent Satellites Orbiting Outer Tracks -->
+  <g id="micro-agents" filter="url(#crispGlow)">
+    <g transform="translate(972, 392)">
+      <polygon points="0,-13 11,0 0,13 -11,0" fill="url(#crystalFacet)" stroke="#ffffff" stroke-opacity="0.75" stroke-width="1"/>
+    </g>
+    <g transform="translate(226, 464)">
+      <polygon points="0,-12 10,0 0,12 -10,0" fill="url(#crystalFacet)" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1"/>
+    </g>
+    <g transform="translate(752, 186)">
+      <circle cx="0" cy="0" r="9" fill="url(#titaniumLight)" stroke="#ffe5a0" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="3" fill="#ffffff"/>
+    </g>
+    <g transform="translate(462, 686)">
+      <circle cx="0" cy="0" r="9" fill="url(#titaniumLight)" stroke="#c39eff" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="3" fill="#ffe5a0"/>
+    </g>
+  </g>
+
+  <!-- Subtle Floating Orbital Photons & Stardust (24 motes) -->
+  <g id="orbital-motes">
+    <circle cx="468" cy="126" r="1.8" fill="#ffe5a0" opacity="0.64" filter="url(#crispGlow)"/>
+    <circle cx="584" cy="108" r="1.5" fill="#d5b8ff" opacity="0.55"/>
+    <circle cx="692" cy="128" r="2.0" fill="#e8d8ff" opacity="0.62" filter="url(#crispGlow)"/>
+    <circle cx="842" cy="154" r="1.6" fill="#ffe5a0" opacity="0.58"/>
+    <circle cx="954" cy="212" r="1.8" fill="#c392ff" opacity="0.52"/>
+    <circle cx="1028" cy="318" r="1.5" fill="#d5b8ff" opacity="0.46"/>
+    <circle cx="1036" cy="492" r="1.8" fill="#ffe5a0" opacity="0.5"/>
+    <circle cx="964" cy="642" r="1.5" fill="#c392ff" opacity="0.48"/>
+    <circle cx="848" cy="726" r="1.7" fill="#ffe5a0" opacity="0.5"/>
+    <circle cx="628" cy="762" r="1.5" fill="#d5b8ff" opacity="0.46"/>
+    <circle cx="384" cy="734" r="1.8" fill="#c392ff" opacity="0.48"/>
+    <circle cx="242" cy="656" r="1.5" fill="#ffe5a0" opacity="0.46"/>
+    <circle cx="176" cy="542" r="1.6" fill="#d5b8ff" opacity="0.42"/>
+    <circle cx="192" cy="368" r="1.4" fill="#b48cf0" opacity="0.44"/>
+    <circle cx="256" cy="264" r="1.8" fill="#ffe5a0" opacity="0.52" filter="url(#crispGlow)"/>
+    <circle cx="386" cy="196" r="1.5" fill="#d5b8ff" opacity="0.5"/>
+    <circle cx="546" cy="332" r="1.6" fill="#ffe5a0" opacity="0.68"/>
+    <circle cx="678" cy="356" r="1.7" fill="#e8d8ff" opacity="0.66"/>
+    <circle cx="748" cy="482" r="1.6" fill="#ffe5a0" opacity="0.64"/>
+    <circle cx="482" cy="516" r="1.5" fill="#d5b8ff" opacity="0.62"/>
+    <circle cx="624" cy="576" r="1.8" fill="#ffe5a0" opacity="0.66"/>
+    <circle cx="412" cy="422" r="1.4" fill="#e8d8ff" opacity="0.58"/>
+    <circle cx="812" cy="418" r="1.5" fill="#ffe5a0" opacity="0.6"/>
+    <circle cx="912" cy="134" r="1.3" fill="#c392ff" opacity="0.42"/>
+  </g>
+
+  <!-- Seamless Dark Obsidian Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

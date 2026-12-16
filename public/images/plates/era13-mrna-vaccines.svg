@@ -1,0 +1,347 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian void background -->
+    <radialGradient id="bgVoid" cx="52%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#19132e"/>
+      <stop offset="40%" stop-color="#0e0c1b"/>
+      <stop offset="76%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro museum spotlight -->
+    <linearGradient id="spotCone" x1="50%" y1="0%" x2="50%" y2="88%">
+      <stop offset="0%" stop-color="#9e6ae0" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#7a4ab0" stop-opacity="0.09"/>
+      <stop offset="80%" stop-color="#45276e" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Royal violet rim aura -->
+    <radialGradient id="violetAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b484f2" stop-opacity="0.46"/>
+      <stop offset="38%" stop-color="#7a4ab0" stop-opacity="0.24"/>
+      <stop offset="72%" stop-color="#3c2164" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm golden mRNA internal glow -->
+    <radialGradient id="mrnaCoreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe49e" stop-opacity="0.65"/>
+      <stop offset="35%" stop-color="#f2aa4c" stop-opacity="0.32"/>
+      <stop offset="72%" stop-color="#9258d4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0e0a1a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Opalescent lipid nanoparticle outer shell -->
+    <radialGradient id="lnpOuter" cx="34%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#efe8ff" stop-opacity="0.88"/>
+      <stop offset="22%" stop-color="#b8a1e8" stop-opacity="0.72"/>
+      <stop offset="56%" stop-color="#5d4294" stop-opacity="0.74"/>
+      <stop offset="86%" stop-color="#22173d" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#a574e6" stop-opacity="0.85"/>
+    </radialGradient>
+
+    <!-- Cutaway inner dark cavity -->
+    <radialGradient id="lnpCavity" cx="48%" cy="48%" r="54%">
+      <stop offset="0%" stop-color="#281b47"/>
+      <stop offset="65%" stop-color="#130d24"/>
+      <stop offset="100%" stop-color="#090612"/>
+    </radialGradient>
+
+    <!-- Lipid bilayer cutaway ring gradient -->
+    <linearGradient id="bilayerRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5d6ff"/>
+      <stop offset="35%" stop-color="#9c72d9"/>
+      <stop offset="70%" stop-color="#5a398f"/>
+      <stop offset="100%" stop-color="#c9a8fa"/>
+    </linearGradient>
+
+    <!-- Gold-to-violet luminous mRNA ribbon -->
+    <linearGradient id="mrnaGoldViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0b8"/>
+      <stop offset="35%" stop-color="#f7b955"/>
+      <stop offset="70%" stop-color="#c07aff"/>
+      <stop offset="100%" stop-color="#ffe599"/>
+    </linearGradient>
+
+    <!-- Cryo vial crystal glass -->
+    <linearGradient id="vialGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b79ee6" stop-opacity="0.48"/>
+      <stop offset="16%" stop-color="#efe8ff" stop-opacity="0.58"/>
+      <stop offset="34%" stop-color="#564180" stop-opacity="0.22"/>
+      <stop offset="66%" stop-color="#261c3d" stop-opacity="0.32"/>
+      <stop offset="85%" stop-color="#b594eb" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#e2d1ff" stop-opacity="0.62"/>
+    </linearGradient>
+
+    <!-- Cryo liquid inside vial -->
+    <linearGradient id="vialLiquid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b98cf7" stop-opacity="0.64"/>
+      <stop offset="45%" stop-color="#7a4ab0" stop-opacity="0.52"/>
+      <stop offset="82%" stop-color="#3c2366" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#9d6fe0" stop-opacity="0.62"/>
+    </linearGradient>
+
+    <!-- Brushed aluminum cap -->
+    <linearGradient id="aluminumCap" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4e4b5e"/>
+      <stop offset="18%" stop-color="#c4c0d4"/>
+      <stop offset="32%" stop-color="#f2f0fa"/>
+      <stop offset="52%" stop-color="#8b86a1"/>
+      <stop offset="76%" stop-color="#433f52"/>
+      <stop offset="92%" stop-color="#aba5bf"/>
+      <stop offset="100%" stop-color="#5f5a73"/>
+    </linearGradient>
+
+    <!-- Obsidian tabletop / plinth -->
+    <linearGradient id="obsidianSlab" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d1830"/>
+      <stop offset="50%" stop-color="#110f1d"/>
+      <stop offset="100%" stop-color="#090810"/>
+    </linearGradient>
+
+    <!-- Dry-ice mist -->
+    <radialGradient id="cryoMist" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4c7f5" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#8366b8" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Edge vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#08080e" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="strongBloom" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <filter id="crispGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Museum Spotlight Cone -->
+  <polygon points="390,0 820,0 1060,860 150,860" fill="url(#spotCone)"/>
+
+  <!-- Royal Violet Rim-Light Auras -->
+  <ellipse cx="472" cy="430" rx="285" ry="265" fill="url(#violetAura)" filter="url(#strongBloom)"/>
+  <ellipse cx="812" cy="472" rx="180" ry="230" fill="url(#violetAura)" opacity="0.65" filter="url(#strongBloom)"/>
+
+  <!-- ==================== DARK OBSIDIAN LAB PLINTH & REFLECTIONS ==================== -->
+  <g id="obsidian-surface">
+    <!-- Ground shadow -->
+    <ellipse cx="605" cy="762" rx="445" ry="72" fill="#030307" opacity="0.9" filter="url(#strongBloom)"/>
+    <!-- Perspective reflective obsidian pedestal -->
+    <polygon points="170,692 1030,692 1110,772 90,772" fill="url(#obsidianSlab)" stroke="#7a4ab0" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="90" y="772" width="1020" height="24" fill="#0b0913"/>
+    <line x1="170" y1="692" x2="1030" y2="692" stroke="#a876e8" stroke-opacity="0.36" stroke-width="1.4"/>
+
+    <!-- Soft Cast Shadows on Obsidian Surface -->
+    <ellipse cx="478" cy="726" rx="176" ry="24" fill="#040309" opacity="0.82" filter="url(#glow)"/>
+    <ellipse cx="814" cy="722" rx="92" ry="18" fill="#040309" opacity="0.88" filter="url(#glow)"/>
+
+    <!-- Faint Mirror Reflections on Polished Obsidian -->
+    <ellipse cx="476" cy="728" rx="112" ry="14" fill="#d49e50" opacity="0.16" filter="url(#glow)"/>
+    <ellipse cx="814" cy="730" rx="64" ry="12" fill="#9a6ce0" opacity="0.24" filter="url(#glow)"/>
+  </g>
+
+  <!-- Dry-Ice Cryo Mist Layer (Behind Objects) -->
+  <g id="cryo-mist-back" opacity="0.85">
+    <ellipse cx="760" cy="700" rx="260" ry="48" fill="url(#cryoMist)" filter="url(#strongBloom)"/>
+    <ellipse cx="520" cy="712" rx="230" ry="42" fill="url(#cryoMist)" filter="url(#strongBloom)"/>
+  </g>
+
+  <!-- ==================== HERO 1: SECTIONED LIPID NANOPARTICLE WITH mRNA ==================== -->
+  <g id="lipid-nanoparticle" transform="translate(476, 444)">
+    <!-- Outer soft rim halo -->
+    <circle cx="0" cy="0" r="206" fill="none" stroke="#9e6ae0" stroke-opacity="0.28" stroke-width="10" filter="url(#glow)"/>
+
+    <!-- Translucent Opalescent Outer Shell -->
+    <circle cx="0" cy="0" r="196" fill="url(#lnpOuter)" stroke="#cfb4ff" stroke-opacity="0.58" stroke-width="1.8"/>
+
+    <!-- Subtle opalescent highlight sweep on outer left sphere -->
+    <path d="M -154,-92 A 182,182 0 0 1 -18,-180" fill="none" stroke="#f4edff" stroke-opacity="0.58" stroke-width="3.2" stroke-linecap="round"/>
+    <ellipse cx="-82" cy="-84" rx="54" ry="28" transform="rotate(-36 -82 -84)" fill="#ffffff" opacity="0.18" filter="url(#glow)"/>
+
+    <!-- Cutaway Cross-Section Face (tilted 3D elliptical section facing front-right) -->
+    <g transform="translate(20, 6)">
+      <!-- Outer phospholipid bilayer rim -->
+      <ellipse cx="0" cy="0" rx="154" ry="164" fill="url(#bilayerRing)" stroke="#e5d4ff" stroke-opacity="0.72" stroke-width="1.6"/>
+      <!-- Mid hydrophobic lipid layer -->
+      <ellipse cx="0" cy="0" rx="140" ry="149" fill="#2e1f4d" stroke="#8f63cf" stroke-opacity="0.5" stroke-width="1.2"/>
+
+      <!-- Sculpted Lipid Bilayer Head Beads Around Cutaway Rim (24 precision beads) -->
+      <g fill="#dfd0ff" opacity="0.84">
+        <circle cx="0" cy="-156" r="4.8"/><circle cx="38" cy="-151" r="4.6"/><circle cx="74" cy="-136" r="4.6"/>
+        <circle cx="105" cy="-112" r="4.5"/><circle cx="129" cy="-79" r="4.5"/><circle cx="143" cy="-40" r="4.5"/>
+        <circle cx="147" cy="0" r="4.6"/><circle cx="143" cy="40" r="4.5"/><circle cx="129" cy="79" r="4.5"/>
+        <circle cx="105" cy="112" r="4.5"/><circle cx="74" cy="136" r="4.6"/><circle cx="38" cy="151" r="4.6"/>
+        <circle cx="0" cy="156" r="4.8"/><circle cx="-38" cy="151" r="4.6"/><circle cx="-74" cy="136" r="4.6"/>
+        <circle cx="-105" cy="112" r="4.5"/><circle cx="-129" cy="79" r="4.5"/><circle cx="-143" cy="40" r="4.5"/>
+        <circle cx="-147" cy="0" r="4.6"/><circle cx="-143" cy="-40" r="4.5"/><circle cx="-129" cy="-79" r="4.5"/>
+        <circle cx="-105" cy="-112" r="4.5"/><circle cx="-74" cy="-136" r="4.6"/><circle cx="-38" cy="-151" r="4.6"/>
+      </g>
+
+      <!-- Inner Crystal Cavity -->
+      <ellipse cx="0" cy="0" rx="126" ry="135" fill="url(#lnpCavity)" stroke="#9b70de" stroke-opacity="0.45" stroke-width="1.5"/>
+
+      <!-- Warm Golden-Violet Radiance Inside Cavity -->
+      <ellipse cx="0" cy="0" rx="116" ry="122" fill="url(#mrnaCoreGlow)"/>
+
+      <!-- ==================== GLOWING COILED MESSENGER RNA STRAND ==================== -->
+      <g id="mrna-strand">
+        <!-- Soft luminous under-glow for coiled mRNA -->
+        <path d="M -78,-62 C -40,-108 62,-98 76,-46 C 90,6 -72,4 -74,50 C -76,94 46,108 82,60"
+              fill="none" stroke="#ffcf70" stroke-opacity="0.42" stroke-width="18" stroke-linecap="round" filter="url(#glow)"/>
+        <path d="M -64,-22 C -14,-66 78,-34 52,18 C 28,64 -58,28 -40,86"
+              fill="none" stroke="#b678ff" stroke-opacity="0.38" stroke-width="14" stroke-linecap="round" filter="url(#glow)"/>
+
+        <!-- Primary Golden-Violet Sugar-Phosphate Backbone Coil -->
+        <path d="M -78,-62 C -40,-108 62,-98 76,-46 C 90,6 -72,4 -74,50 C -76,94 46,108 82,60"
+              fill="none" stroke="url(#mrnaGoldViolet)" stroke-width="6.5" stroke-linecap="round" filter="url(#crispGlow)"/>
+
+        <!-- Secondary Intertwined Messenger Ribbon -->
+        <path d="M -64,-22 C -14,-66 78,-34 52,18 C 28,64 -58,28 -40,86"
+              fill="none" stroke="#e4c2ff" stroke-width="4.2" stroke-linecap="round" opacity="0.88" filter="url(#crispGlow)"/>
+
+        <!-- Radiant Nucleotide Base Stubs protruding along the mRNA coil -->
+        <g stroke-linecap="round" filter="url(#crispGlow)">
+          <line x1="-56" y1="-80" x2="-46" y2="-62" stroke="#ffe599" stroke-width="3.2"/>
+          <line x1="-22" y1="-93" x2="-18" y2="-72" stroke="#d5a6ff" stroke-width="3.2"/>
+          <line x1="16" y1="-91" x2="10" y2="-70" stroke="#ffe599" stroke-width="3.2"/>
+          <line x1="52" y1="-76" x2="36" y2="-61" stroke="#c388ff" stroke-width="3.2"/>
+          <line x1="74" y1="-44" x2="54" y2="-40" stroke="#ffe599" stroke-width="3.2"/>
+          <line x1="58" y1="-14" x2="40" y2="-22" stroke="#d5a6ff" stroke-width="3.2"/>
+          <line x1="20" y1="-1" x2="18" y2="-20" stroke="#ffe599" stroke-width="3.2"/>
+          <line x1="-22" y1="8" x2="-18" y2="27" stroke="#c388ff" stroke-width="3.2"/>
+          <line x1="-58" y1="22" x2="-40" y2="32" stroke="#ffe599" stroke-width="3.2"/>
+          <line x1="-70" y1="54" x2="-50" y2="54" stroke="#d5a6ff" stroke-width="3.2"/>
+          <line x1="-42" y1="80" x2="-30" y2="63" stroke="#ffe599" stroke-width="3.2"/>
+          <line x1="2" y1="90" x2="4" y2="70" stroke="#c388ff" stroke-width="3.2"/>
+          <line x1="46" y1="84" x2="38" y2="66" stroke="#ffe599" stroke-width="3.2"/>
+          <line x1="74" y1="68" x2="58" y2="56" stroke="#e0b8ff" stroke-width="3.2"/>
+        </g>
+
+        <!-- Tiny Glowing Ribosome/Nucleotide Pearls -->
+        <g fill="#fff6d6" filter="url(#crispGlow)">
+          <circle cx="-46" cy="-62" r="3.4"/>
+          <circle cx="10" cy="-70" r="3.4"/>
+          <circle cx="54" cy="-40" r="3.4"/>
+          <circle cx="18" cy="-20" r="3.4"/>
+          <circle cx="-40" cy="32" r="3.4"/>
+          <circle cx="4" cy="70" r="3.4"/>
+          <circle cx="58" cy="56" r="3.4"/>
+        </g>
+      </g>
+
+      <!-- Subtle glass meniscus reflection curving across cutaway -->
+      <path d="M -98,-72 A 122,130 0 0 1 62,-108" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- ==================== HERO 2: MINIMALIST CRYO-VIAL (ZERO TEXT/LABELS) ==================== -->
+  <g id="cryo-vial" transform="translate(814, 492)">
+    <!-- Soft Violet Rim Glow Behind Vial -->
+    <rect x="-78" y="-176" width="156" height="392" rx="34" fill="#905bd4" opacity="0.16" filter="url(#strongBloom)"/>
+
+    <!-- Vial Glass Body (Outer Silhouette) -->
+    <path d="M -42,-160 L -42,-128 C -42,-108 -74,-96 -74,-62 L -74,186 C -74,210 -56,222 0,222 C 56,222 74,210 74,186 L 74,-62 C 74,-96 42,-108 42,-128 L 42,-160 Z"
+          fill="url(#vialGlass)" stroke="#c7aef5" stroke-opacity="0.58" stroke-width="1.6"/>
+
+    <!-- Thick Crystal Glass Base Thickness -->
+    <path d="M -68,184 C -68,205 -48,216 0,216 C 48,216 68,205 68,184 L 68,196 C 68,212 46,222 0,222 C -46,222 -68,212 -68,196 Z"
+          fill="#d4c2fa" opacity="0.32"/>
+
+    <!-- Luminous Frozen Violet-Crystal Liquid Inside Vial -->
+    <path d="M -66,22 L -66,184 C -66,202 -46,210 0,210 C 46,210 66,202 66,184 L 66,22 Z"
+          fill="url(#vialLiquid)"/>
+    <!-- Liquid Top Meniscus Ellipse -->
+    <ellipse cx="0" cy="22" rx="66" ry="13" fill="#c79eff" opacity="0.62" stroke="#f0e4ff" stroke-opacity="0.6" stroke-width="1.2"/>
+    <ellipse cx="0" cy="22" rx="48" ry="7" fill="#efe2ff" opacity="0.28"/>
+
+    <!-- Subtle Suspended Micro-Bubbles / Cryo Crystals in Liquid -->
+    <g fill="#f2e6ff" opacity="0.58" filter="url(#crispGlow)">
+      <circle cx="-26" cy="78" r="2.6"/>
+      <circle cx="18" cy="114" r="3.2"/>
+      <circle cx="-12" cy="148" r="2.2"/>
+      <circle cx="32" cy="162" r="2.5"/>
+      <circle cx="6" cy="64" r="1.8"/>
+      <circle cx="-34" cy="128" r="1.9"/>
+    </g>
+
+    <!-- Crisp Glass Specular Vertical Highlights -->
+    <path d="M -56,-56 L -56,182" stroke="#ffffff" stroke-opacity="0.48" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M -42,-48 L -42,174" stroke="#e4d6ff" stroke-opacity="0.2" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 54,-56 L 54,182" stroke="#b98cf7" stroke-opacity="0.42" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Shoulder highlight curves -->
+    <path d="M -36,-122 C -36,-104 -60,-92 -60,-64" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 36,-122 C 36,-104 60,-92 60,-64" fill="none" stroke="#c39cf2" stroke-opacity="0.38" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Glass Neck Collar -->
+    <rect x="-46" y="-142" width="92" height="12" rx="4" fill="#c9b4f2" opacity="0.45"/>
+
+    <!-- Brushed-Aluminum Crimp Cap -->
+    <path d="M -52,-192 C -52,-200 -30,-206 0,-206 C 30,-206 52,-200 52,-192 L 52,-142 C 52,-136 30,-132 0,-132 C -30,-132 -52,-136 -52,-142 Z"
+          fill="url(#aluminumCap)" stroke="#ded8f0" stroke-opacity="0.55" stroke-width="1.2"/>
+    <!-- Top Aluminum Rim & Royal-Violet Flip-Off Seal Disc -->
+    <ellipse cx="0" cy="-194" rx="52" ry="11" fill="#d8d2ea" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1"/>
+    <ellipse cx="0" cy="-196" rx="34" ry="6.5" fill="#7a4ab0" stroke="#c79eff" stroke-opacity="0.65" stroke-width="1.2"/>
+    <!-- Subtle crimp rib groove -->
+    <path d="M -52,-152 C -26,-146 26,-146 52,-152" fill="none" stroke="#302b40" stroke-opacity="0.58" stroke-width="2"/>
+  </g>
+
+  <!-- Swirling Foreground Dry-Ice Cryo Mist -->
+  <g id="cryo-mist-front">
+    <ellipse cx="804" cy="718" rx="180" ry="28" fill="url(#cryoMist)" filter="url(#glow)"/>
+    <ellipse cx="645" cy="734" rx="225" ry="30" fill="url(#cryoMist)" filter="url(#glow)"/>
+    <ellipse cx="445" cy="730" rx="175" ry="26" fill="url(#cryoMist)" filter="url(#glow)"/>
+    <path d="M 550,718 C 635,694 720,736 835,708 C 910,690 965,716 1025,706"
+          fill="none" stroke="#d8c8ff" stroke-opacity="0.16" stroke-width="14" stroke-linecap="round" filter="url(#glow)"/>
+  </g>
+
+  <!-- Delicate Luminous Bio-Aerosol & Cryo Motes (22 motes) -->
+  <g id="ambient-motes">
+    <circle cx="485" cy="142" r="2.0" fill="#ffe5a0" opacity="0.68" filter="url(#crispGlow)"/>
+    <circle cx="554" cy="176" r="1.5" fill="#d5b8ff" opacity="0.58"/>
+    <circle cx="646" cy="198" r="2.2" fill="#e6d6ff" opacity="0.64" filter="url(#crispGlow)"/>
+    <circle cx="718" cy="144" r="1.4" fill="#b48cf0" opacity="0.5"/>
+    <circle cx="884" cy="182" r="1.8" fill="#d5b8ff" opacity="0.55" filter="url(#crispGlow)"/>
+    <circle cx="952" cy="248" r="1.4" fill="#9e6ae0" opacity="0.48"/>
+    <circle cx="992" cy="364" r="1.9" fill="#e6d6ff" opacity="0.52"/>
+    <circle cx="944" cy="482" r="1.5" fill="#b48cf0" opacity="0.46"/>
+    <circle cx="988" cy="596" r="2.0" fill="#d5b8ff" opacity="0.44"/>
+    <circle cx="242" cy="284" r="1.6" fill="#c39cf2" opacity="0.5"/>
+    <circle cx="196" cy="412" r="1.8" fill="#ffe5a0" opacity="0.46" filter="url(#crispGlow)"/>
+    <circle cx="236" cy="548" r="1.4" fill="#b48cf0" opacity="0.44"/>
+    <circle cx="310" cy="642" r="1.7" fill="#e6d6ff" opacity="0.48"/>
+    <circle cx="668" cy="364" r="2.1" fill="#ffe5a0" opacity="0.72" filter="url(#crispGlow)"/>
+    <circle cx="696" cy="442" r="1.6" fill="#d5b8ff" opacity="0.6"/>
+    <circle cx="654" cy="566" r="1.8" fill="#ffe5a0" opacity="0.54"/>
+    <circle cx="394" cy="206" r="1.5" fill="#b48cf0" opacity="0.52"/>
+    <circle cx="770" cy="224" r="1.6" fill="#e6d6ff" opacity="0.58"/>
+    <circle cx="916" cy="656" r="1.5" fill="#d5b8ff" opacity="0.42"/>
+    <circle cx="546" cy="676" r="1.4" fill="#ffe5a0" opacity="0.46"/>
+    <circle cx="614" cy="112" r="1.7" fill="#c39cf2" opacity="0.48"/>
+    <circle cx="848" cy="118" r="1.3" fill="#d5b8ff" opacity="0.42"/>
+  </g>
+
+  <!-- Seamless Dark Obsidian Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

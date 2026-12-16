@@ -1,0 +1,441 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Void Background -->
+    <radialGradient id="bgVoid" cx="56%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#141812"/>
+      <stop offset="45%" stop-color="#0b0c10"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Edge Vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="55%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro Spotlight Cone -->
+    <linearGradient id="spotCone" x1="68%" y1="0%" x2="44%" y2="85%">
+      <stop offset="0%" stop-color="#e5d4a1" stop-opacity="0.22"/>
+      <stop offset="35%" stop-color="#9ca970" stop-opacity="0.11"/>
+      <stop offset="75%" stop-color="#6b7a4b" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#6b7a4b" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Olive-Sage Rim Aura Behind Tower -->
+    <radialGradient id="sageRimHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8da062" stop-opacity="0.46"/>
+      <stop offset="42%" stop-color="#6b7a4b" stop-opacity="0.22"/>
+      <stop offset="78%" stop-color="#475232" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Ground Cast Shadow -->
+    <radialGradient id="groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#030306" stop-opacity="0.95"/>
+      <stop offset="62%" stop-color="#040508" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Jordan Valley Earth Island Gradients -->
+    <linearGradient id="earthTop" x1="20%" y1="15%" x2="82%" y2="88%">
+      <stop offset="0%" stop-color="#4e4636"/>
+      <stop offset="38%" stop-color="#3a3326"/>
+      <stop offset="72%" stop-color="#272219"/>
+      <stop offset="100%" stop-color="#17140f"/>
+    </linearGradient>
+    <linearGradient id="earthCutLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e271d"/>
+      <stop offset="55%" stop-color="#1d1812"/>
+      <stop offset="100%" stop-color="#100e0b"/>
+    </linearGradient>
+    <linearGradient id="earthCutRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3c3426"/>
+      <stop offset="50%" stop-color="#231e16"/>
+      <stop offset="100%" stop-color="#12100c"/>
+    </linearGradient>
+    <linearGradient id="ditchShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d0c09"/>
+      <stop offset="100%" stop-color="#1d1912"/>
+    </linearGradient>
+
+    <!-- Monumental Stone Tower Gradients -->
+    <linearGradient id="towerBody" x1="5%" y1="10%" x2="96%" y2="15%">
+      <stop offset="0%" stop-color="#7c8a5a"/>
+      <stop offset="12%" stop-color="#4d4435"/>
+      <stop offset="34%" stop-color="#6b5c44"/>
+      <stop offset="62%" stop-color="#b2986e"/>
+      <stop offset="82%" stop-color="#d4ba8b"/>
+      <stop offset="94%" stop-color="#8b7654"/>
+      <stop offset="100%" stop-color="#433829"/>
+    </linearGradient>
+    <linearGradient id="towerTop" x1="15%" y1="10%" x2="88%" y2="90%">
+      <stop offset="0%" stop-color="#7d7258"/>
+      <stop offset="50%" stop-color="#b9a075"/>
+      <stop offset="100%" stop-color="#5c4e38"/>
+    </linearGradient>
+    <linearGradient id="towerRimHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c3d38f" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#7f9158" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#6b7a4b" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <!-- Perimeter Sandstone Wall Gradients -->
+    <linearGradient id="wallLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bfa67b"/>
+      <stop offset="45%" stop-color="#8b7552"/>
+      <stop offset="100%" stop-color="#4c3e2b"/>
+    </linearGradient>
+    <linearGradient id="wallDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5e513c"/>
+      <stop offset="55%" stop-color="#3a3124"/>
+      <stop offset="100%" stop-color="#1e1912"/>
+    </linearGradient>
+    <linearGradient id="wallTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7b8759"/>
+      <stop offset="50%" stop-color="#b59d74"/>
+      <stop offset="100%" stop-color="#8c7754"/>
+    </linearGradient>
+
+    <!-- Mud-brick Circular Dwellings -->
+    <linearGradient id="hutDome" x1="10%" y1="10%" x2="88%" y2="90%">
+      <stop offset="0%" stop-color="#828d62"/>
+      <stop offset="28%" stop-color="#7e664b"/>
+      <stop offset="68%" stop-color="#b38d63"/>
+      <stop offset="100%" stop-color="#413021"/>
+    </linearGradient>
+    <linearGradient id="hutWall" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4e4434"/>
+      <stop offset="55%" stop-color="#8a6d4c"/>
+      <stop offset="85%" stop-color="#ad895f"/>
+      <stop offset="100%" stop-color="#3c2e20"/>
+    </linearGradient>
+
+    <!-- Oasis Spring Water -->
+    <radialGradient id="oasisWater" cx="48%" cy="44%" r="55%">
+      <stop offset="0%" stop-color="#6c9a7e"/>
+      <stop offset="35%" stop-color="#386152"/>
+      <stop offset="72%" stop-color="#1b342d"/>
+      <stop offset="100%" stop-color="#0d1a17"/>
+    </radialGradient>
+    <linearGradient id="oasisBank" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6b7a4b"/>
+      <stop offset="55%" stop-color="#424e2f"/>
+      <stop offset="100%" stop-color="#222819"/>
+    </linearGradient>
+    <linearGradient id="palmFrond" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9cb26b"/>
+      <stop offset="55%" stop-color="#647843"/>
+      <stop offset="100%" stop-color="#2d381d"/>
+    </linearGradient>
+
+    <!-- Soft Glow Filters -->
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="subtleBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="moteGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Atmospheric Olive-Sage Rim Aura -->
+  <ellipse cx="555" cy="420" rx="370" ry="290" fill="url(#sageRimHalo)" filter="url(#subtleBlur)"/>
+
+  <!-- Overhead Chiaroscuro Museum Spotlight Cone -->
+  <polygon points="730,-30 1120,-30 790,770 220,740" fill="url(#spotCone)"/>
+
+  <!-- Cast Ground Shadow Beneath Terrain Diorama -->
+  <ellipse cx="600" cy="742" rx="465" ry="96" fill="url(#groundShadow)"/>
+  <ellipse cx="595" cy="726" rx="390" ry="68" fill="#040407" opacity="0.88"/>
+
+  <!-- Sculpted Jordan Valley Terrain Island (Diorama Plinth) -->
+  <g id="terrain-island">
+    <!-- Stratified Rocky Base Cutaway -->
+    <path d="M168,582 L212,644 C315,716 490,750 676,736 C820,726 958,684 1024,620 L1046,568 C972,626 830,668 654,678 C466,688 286,650 168,582 Z" fill="url(#earthCutLeft)"/>
+    <path d="M620,678 C808,672 958,632 1046,568 L1024,620 C948,686 806,728 632,738 Z" fill="url(#earthCutRight)"/>
+    <!-- Strata Lines on Cutaway -->
+    <path d="M225,638 C365,702 535,720 715,708 C836,700 946,668 1018,610" fill="none" stroke="#574b39" stroke-width="2" opacity="0.35"/>
+    <path d="M250,656 C392,714 556,730 732,718 C842,710 940,680 1006,626" fill="none" stroke="#120f0b" stroke-width="3" opacity="0.7"/>
+
+    <!-- Top Plateau Surface -->
+    <path d="M168,582 C204,504 332,456 508,442 C682,428 872,452 996,516 C1038,538 1052,556 1046,568 C972,626 830,668 654,678 C466,688 286,650 168,582 Z" fill="url(#earthTop)"/>
+    <!-- Olive-Sage Rim Edge Catchlight on Plateau -->
+    <path d="M174,578 C210,504 338,458 508,444 C664,432 842,450 974,506" fill="none" stroke="#85975c" stroke-width="2.5" opacity="0.45"/>
+
+    <!-- Rock-Cut Defensive Ditch Trench in Foreground -->
+    <path d="M262,598 C372,642 528,658 692,646 C776,640 842,622 886,600 L862,584 C812,606 742,620 662,625 C516,635 376,620 286,584 Z" fill="url(#ditchShadow)"/>
+    <path d="M286,584 C376,620 516,635 662,625 C742,620 812,606 862,584" fill="none" stroke="#7d6c52" stroke-width="1.5" opacity="0.4"/>
+  </g>
+
+  <!-- Background Neolithic Circular Mud-Brick Dwellings (PPNA Huts) -->
+  <g id="mudbrick-dwellings">
+    <!-- Far Left Dwelling -->
+    <g transform="translate(278,484)">
+      <ellipse cx="44" cy="54" rx="46" ry="15" fill="#0d0b08" opacity="0.7"/>
+      <path d="M8,46 L8,26 C8,10 24,0 44,0 C64,0 80,10 80,26 L80,46 C80,55 64,61 44,61 C24,61 8,55 8,46 Z" fill="url(#hutWall)"/>
+      <path d="M8,28 C12,6 28,-4 44,-4 C60,-4 76,6 80,28 C68,34 20,34 8,28 Z" fill="url(#hutDome)"/>
+      <path d="M12,24 C18,6 30,-2 44,-2" fill="none" stroke="#99ab6d" stroke-width="1.8" opacity="0.55"/>
+      <path d="M46,59 L46,38 C46,32 58,32 58,38 L58,58 Z" fill="#16100b"/>
+    </g>
+
+    <!-- Mid-Left Dwelling -->
+    <g transform="translate(342,520)">
+      <ellipse cx="48" cy="60" rx="52" ry="16" fill="#0d0b08" opacity="0.72"/>
+      <path d="M8,52 L8,28 C8,12 26,0 48,0 C70,0 88,12 88,28 L88,52 C88,61 70,68 48,68 C26,68 8,61 8,52 Z" fill="url(#hutWall)"/>
+      <path d="M8,30 C12,6 28,-6 48,-6 C68,-6 84,6 88,30 C74,37 22,37 8,30 Z" fill="url(#hutDome)"/>
+      <path d="M12,26 C18,6 32,-4 48,-4" fill="none" stroke="#9eb170" stroke-width="2" opacity="0.6"/>
+      <path d="M52,66 L52,42 C52,35 66,35 66,42 L66,65 Z" fill="#140e09"/>
+      <ellipse cx="28" cy="40" rx="5" ry="4" fill="#1d150e"/>
+    </g>
+
+    <!-- Rear-Center Small Dwelling Behind Wall -->
+    <g transform="translate(652,456)">
+      <ellipse cx="36" cy="44" rx="38" ry="12" fill="#0c0b08" opacity="0.65"/>
+      <path d="M6,38 L6,20 C6,8 20,0 36,0 C52,0 66,8 66,20 L66,38 C66,45 52,50 36,50 C20,50 6,45 6,38 Z" fill="url(#hutWall)"/>
+      <path d="M6,22 C10,4 22,-4 36,-4 C50,-4 62,4 66,22 C54,28 18,28 6,22 Z" fill="url(#hutDome)"/>
+      <path d="M40,48 L40,32 C40,27 50,27 50,32 L50,47 Z" fill="#16100b"/>
+    </g>
+
+    <!-- Front-Left Small Granary Hut -->
+    <g transform="translate(244,538)">
+      <ellipse cx="32" cy="40" rx="34" ry="11" fill="#0b0907" opacity="0.72"/>
+      <path d="M6,34 L6,18 C6,7 18,0 32,0 C46,0 58,7 58,18 L58,34 C58,41 46,45 32,45 C18,45 6,41 6,34 Z" fill="url(#hutWall)"/>
+      <path d="M6,20 C10,4 20,-3 32,-3 C44,-3 54,4 58,20 C48,25 16,25 6,20 Z" fill="url(#hutDome)"/>
+      <path d="M34,43 L34,29 C34,24 44,24 44,29 L44,42 Z" fill="#140e09"/>
+    </g>
+  </g>
+
+  <!-- Lush Spring Oasis (Ain es-Sultan) on Right Side -->
+  <g id="spring-oasis">
+    <!-- Mossy Terraced Oasis Rim -->
+    <ellipse cx="835" cy="540" rx="134" ry="52" fill="url(#oasisBank)"/>
+    <ellipse cx="835" cy="542" rx="116" ry="42" fill="#151b14"/>
+    <!-- Mirror-Still Spring Pool -->
+    <ellipse cx="836" cy="544" rx="108" ry="37" fill="url(#oasisWater)"/>
+    <!-- Specular Water Ripples & Shimmer -->
+    <ellipse cx="818" cy="537" rx="56" ry="11" fill="#9bc29e" opacity="0.24"/>
+    <path d="M768,546 Q816,538 866,547" fill="none" stroke="#c7deb3" stroke-width="1.6" opacity="0.45"/>
+    <path d="M788,556 Q836,551 888,557" fill="none" stroke="#99ba88" stroke-width="1.2" opacity="0.35"/>
+    <path d="M846,532 Q882,528 912,534" fill="none" stroke="#d5e5be" stroke-width="1.2" opacity="0.4"/>
+
+    <!-- Tiny Reed Tufts Around Water -->
+    <g stroke="#7c9652" stroke-width="1.8" stroke-linecap="round" fill="none" opacity="0.85">
+      <path d="M738,538 Q733,522 728,514 M742,540 Q742,524 745,515 M746,541 Q752,527 756,521"/>
+      <path d="M926,536 Q931,520 936,512 M922,538 Q922,522 920,514"/>
+      <path d="M762,566 Q758,554 753,548 M768,568 Q770,555 774,549"/>
+    </g>
+
+    <!-- Sculptural Miniature Date Palms -->
+    <!-- Palm 1 (Tallest, Right-Back) -->
+    <g id="palm-1">
+      <path d="M902,516 Q914,468 928,426" fill="none" stroke="#574530" stroke-width="7.5" stroke-linecap="round"/>
+      <path d="M902,516 Q914,468 928,426" fill="none" stroke="#8f7553" stroke-width="2.5" stroke-dasharray="3 5" stroke-linecap="round" opacity="0.7"/>
+      <g transform="translate(928,424)">
+        <path d="M0,0 Q-28,-22 -58,-8 Q-32,-8 0,2 Z" fill="url(#palmFrond)"/>
+        <path d="M0,0 Q-18,-34 -42,-36 Q-18,-22 0,2 Z" fill="url(#palmFrond)"/>
+        <path d="M0,0 Q8,-38 36,-32 Q16,-20 2,2 Z" fill="url(#palmFrond)"/>
+        <path d="M0,0 Q34,-20 56,2 Q28,-6 2,3 Z" fill="url(#palmFrond)"/>
+        <path d="M0,0 Q26,4 44,26 Q22,12 1,4 Z" fill="#46572f"/>
+        <path d="M0,0 Q-22,6 -42,24 Q-18,12 -1,4 Z" fill="#46572f"/>
+        <circle cx="-4" cy="4" r="3" fill="#c79547"/>
+        <circle cx="4" cy="5" r="2.8" fill="#b47e33"/>
+      </g>
+    </g>
+
+    <!-- Palm 2 (Mid-Back of Oasis) -->
+    <g id="palm-2">
+      <path d="M846,506 Q840,468 830,434" fill="none" stroke="#4f3e2b" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M846,506 Q840,468 830,434" fill="none" stroke="#856d4c" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round" opacity="0.65"/>
+      <g transform="translate(830,432)">
+        <path d="M0,0 Q-26,-18 -48,-4 Q-24,-6 0,2 Z" fill="url(#palmFrond)"/>
+        <path d="M0,0 Q-12,-30 -32,-32 Q-12,-18 0,2 Z" fill="url(#palmFrond)"/>
+        <path d="M0,0 Q14,-30 38,-22 Q18,-14 2,2 Z" fill="url(#palmFrond)"/>
+        <path d="M0,0 Q28,-12 46,8 Q22,-2 2,3 Z" fill="url(#palmFrond)"/>
+        <path d="M0,0 Q-16,8 -32,20 Q-14,10 -1,4 Z" fill="#3f4f2a"/>
+      </g>
+    </g>
+
+    <!-- Palm 3 (Smaller Front-Right) -->
+    <g id="palm-3">
+      <path d="M936,544 Q948,512 956,482" fill="none" stroke="#4b3c2a" stroke-width="5.5" stroke-linecap="round"/>
+      <g transform="translate(956,480)">
+        <path d="M0,0 Q-22,-16 -42,-4 Q-20,-4 0,2 Z" fill="url(#palmFrond)"/>
+        <path d="M0,0 Q-8,-26 -24,-28 Q-10,-16 0,2 Z" fill="url(#palmFrond)"/>
+        <path d="M0,0 Q14,-24 34,-14 Q14,-10 2,2 Z" fill="url(#palmFrond)"/>
+        <path d="M0,0 Q24,-6 36,12 Q18,2 2,3 Z" fill="#4f6134"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Thick Rugged Sandstone Perimeter Walls -->
+  <g id="perimeter-walls">
+    <!-- Left Defensive Wall Segment Extending Toward Back-Left -->
+    <path d="M210,554 L224,486 L396,466 L396,536 Z" fill="url(#wallDark)"/>
+    <path d="M224,486 L246,474 L414,456 L396,466 Z" fill="url(#wallTop)"/>
+    <!-- Dry-stone Masonry Courses on Left Wall -->
+    <g stroke="#1b1610" stroke-width="1.4" opacity="0.65">
+      <line x1="220" y1="504" x2="396" y2="486"/>
+      <line x1="216" y1="522" x2="396" y2="504"/>
+      <line x1="213" y1="538" x2="396" y2="520"/>
+      <line x1="262" y1="482" x2="258" y2="548"/>
+      <line x1="308" y1="477" x2="305" y2="544"/>
+      <line x1="354" y1="472" x2="352" y2="539"/>
+    </g>
+
+    <!-- Main Front-Right Defensive Wall Joined to Watchtower -->
+    <path d="M594,540 L792,584 L792,626 L594,586 Z" fill="url(#wallLit)"/>
+    <path d="M594,540 L618,526 L814,568 L792,584 Z" fill="url(#wallTop)"/>
+    <path d="M792,584 L814,568 L814,610 L792,626 Z" fill="#2c2419"/>
+
+    <!-- Wall Buttress Bastions -->
+    <path d="M680,560 L708,566 L708,616 L680,610 Z" fill="#9c855e"/>
+    <path d="M680,560 L692,553 L720,559 L708,566 Z" fill="#bca47a"/>
+    <path d="M708,566 L720,559 L720,609 L708,616 Z" fill="#3b3022"/>
+
+    <!-- Dry-stone Courses on Front-Right Wall -->
+    <g stroke="#2a2117" stroke-width="1.4" opacity="0.58">
+      <line x1="596" y1="556" x2="790" y2="598"/>
+      <line x1="596" y1="572" x2="790" y2="613"/>
+      <line x1="636" y1="549" x2="636" y2="594"/>
+      <line x1="748" y1="574" x2="748" y2="617"/>
+    </g>
+
+    <!-- Lower Foreground Curved Perimeter Wall Left of Tower -->
+    <path d="M294,584 L416,608 L416,562 L294,538 Z" fill="url(#wallLit)"/>
+    <path d="M294,538 L314,528 L434,551 L416,562 Z" fill="url(#wallTop)"/>
+    <g stroke="#292016" stroke-width="1.3" opacity="0.55">
+      <line x1="295" y1="554" x2="415" y2="578"/>
+      <line x1="295" y1="570" x2="415" y2="593"/>
+      <line x1="336" y1="547" x2="336" y2="592"/>
+      <line x1="378" y1="555" x2="378" y2="600"/>
+    </g>
+  </g>
+
+  <!-- Monumental Cylindrical Dry-Stone Neolithic Watchtower (Tell es-Sultan Hero) -->
+  <g id="jericho-tower">
+    <!-- Tower Cast Shadow onto Ground -->
+    <ellipse cx="486" cy="594" rx="134" ry="42" fill="#090806" opacity="0.82"/>
+
+    <!-- Battered Tapered Cylindrical Tower Body -->
+    <path d="M402,578 L428,256 C428,236 476,222 536,222 C596,222 644,236 644,256 L668,578 C668,610 609,634 535,634 C461,634 402,610 402,578 Z" fill="url(#towerBody)"/>
+
+    <!-- Left Olive-Sage Rim-Light Edge Glow on Tower Silhouette -->
+    <path d="M404,576 L430,256" fill="none" stroke="url(#towerRimHighlight)" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Horizontal Curved Dry-Stone Masonry Courses (10 tiers) -->
+    <g fill="none" stroke="#2c2319" stroke-width="1.8" opacity="0.55">
+      <path d="M426,288 C452,306 620,306 646,288"/>
+      <path d="M423,322 C450,341 622,341 649,322"/>
+      <path d="M420,356 C448,376 624,376 652,356"/>
+      <path d="M417,392 C446,412 626,412 655,392"/>
+      <path d="M414,428 C444,449 628,449 658,428"/>
+      <path d="M411,464 C442,486 630,486 661,464"/>
+      <path d="M408,500 C440,523 632,523 664,500"/>
+      <path d="M405,538 C438,562 634,562 666,538"/>
+    </g>
+
+    <!-- Highlighted Individual Dressed Sandstone Blocks (Sculptural Texture) -->
+    <g opacity="0.42">
+      <path d="M518,302 L564,303 L566,334 L518,334 Z" fill="#dec594"/>
+      <path d="M578,335 L622,331 L625,363 L580,367 Z" fill="#e6cfa0"/>
+      <path d="M474,368 L522,371 L522,404 L473,401 Z" fill="#c7ad7f"/>
+      <path d="M542,405 L592,403 L594,437 L543,439 Z" fill="#dfc796"/>
+      <path d="M598,437 L638,431 L642,464 L601,470 Z" fill="#ecd5a6"/>
+      <path d="M494,474 L548,476 L548,512 L494,510 Z" fill="#cfb585"/>
+      <path d="M562,512 L614,507 L617,542 L564,547 Z" fill="#e2ca9b"/>
+      <path d="M454,544 L506,549 L505,584 L452,579 Z" fill="#a89066"/>
+    </g>
+    <!-- Deep Shadowed Masonry Blocks on Left Side -->
+    <g opacity="0.45">
+      <path d="M432,324 L468,332 L466,364 L429,356 Z" fill="#2c241b"/>
+      <path d="M446,396 L486,403 L485,436 L444,429 Z" fill="#352b1f"/>
+      <path d="M420,468 L462,476 L460,510 L417,502 Z" fill="#251e16"/>
+      <path d="M432,538 L472,547 L470,582 L429,574 Z" fill="#292118"/>
+    </g>
+
+    <!-- Vertical Staggered Stone Mortar Joints -->
+    <g stroke="#221b13" stroke-width="1.4" opacity="0.52">
+      <line x1="472" y1="296" x2="470" y2="330"/>
+      <line x1="538" y1="302" x2="538" y2="336"/>
+      <line x1="600" y1="296" x2="602" y2="330"/>
+      <line x1="452" y1="330" x2="450" y2="365"/>
+      <line x1="510" y1="336" x2="510" y2="371"/>
+      <line x1="572" y1="335" x2="574" y2="370"/>
+      <line x1="628" y1="328" x2="630" y2="362"/>
+      <line x1="482" y1="370" x2="481" y2="406"/>
+      <line x1="546" y1="372" x2="546" y2="408"/>
+      <line x1="610" y1="366" x2="612" y2="402"/>
+      <line x1="460" y1="406" x2="458" y2="442"/>
+      <line x1="522" y1="410" x2="522" y2="446"/>
+      <line x1="588" y1="405" x2="590" y2="441"/>
+      <line x1="490" y1="446" x2="489" y2="482"/>
+      <line x1="556" y1="446" x2="556" y2="482"/>
+      <line x1="620" y1="438" x2="623" y2="474"/>
+      <line x1="466" y1="480" x2="464" y2="518"/>
+      <line x1="530" y1="484" x2="530" y2="522"/>
+      <line x1="598" y1="478" x2="600" y2="516"/>
+      <line x1="498" y1="520" x2="497" y2="558"/>
+      <line x1="566" y1="520" x2="567" y2="558"/>
+      <line x1="630" y1="510" x2="633" y2="548"/>
+    </g>
+
+    <!-- Recessed Dark Vertical Entryway at Base of Tower -->
+    <path d="M518,632 L518,566 C518,554 552,554 552,566 L552,632 Z" fill="#120e0a"/>
+    <path d="M518,566 C518,554 552,554 552,566" fill="none" stroke="#c8b082" stroke-width="2.2" opacity="0.65"/>
+    <rect x="524" y="576" width="22" height="56" fill="#090705"/>
+
+    <!-- Top Crown & Internal Stairwell Opening -->
+    <ellipse cx="536" cy="256" rx="108" ry="34" fill="url(#towerTop)"/>
+    <ellipse cx="536" cy="256" rx="108" ry="34" fill="none" stroke="#e5d0a1" stroke-width="2" opacity="0.55"/>
+    <!-- Inner Recessed Platform Ring -->
+    <ellipse cx="536" cy="257" rx="84" ry="24" fill="#685942"/>
+    <!-- Famous Internal Neolithic Staircase Hatch Opening -->
+    <path d="M506,246 L562,244 L574,266 L516,269 Z" fill="#17120c"/>
+    <path d="M518,266 L554,264 M522,259 L556,257 M526,252 L558,250" stroke="#7c694c" stroke-width="2" opacity="0.7"/>
+    <!-- Sunlit Top Rim Bevel -->
+    <path d="M446,242 C486,222 588,222 628,242" fill="none" stroke="#f0dfb6" stroke-width="2.5" opacity="0.6"/>
+  </g>
+
+  <!-- Subtle Floating Dust Motes & Warm Desert Atmospheric Particles -->
+  <g filter="url(#moteGlow)">
+    <circle cx="485" cy="182" r="2.2" fill="#d8c896" opacity="0.65"/>
+    <circle cx="590" cy="156" r="1.8" fill="#a8ba7a" opacity="0.7"/>
+    <circle cx="672" cy="204" r="2.6" fill="#e6d49f" opacity="0.55"/>
+    <circle cx="744" cy="258" r="1.6" fill="#9fb270" opacity="0.6"/>
+    <circle cx="384" cy="282" r="2.1" fill="#8ea162" opacity="0.55"/>
+    <circle cx="718" cy="342" r="2.4" fill="#e3cf9a" opacity="0.5"/>
+    <circle cx="808" cy="316" r="1.7" fill="#a9bc7b" opacity="0.65"/>
+    <circle cx="332" cy="364" r="1.8" fill="#86995b" opacity="0.5"/>
+    <circle cx="688" cy="402" r="2.0" fill="#dfc992" opacity="0.52"/>
+    <circle cx="892" cy="378" r="1.5" fill="#9cb06d" opacity="0.58"/>
+    <circle cx="964" cy="412" r="2.2" fill="#e4d09b" opacity="0.46"/>
+    <circle cx="256" cy="436" r="1.6" fill="#8ea162" opacity="0.45"/>
+    <circle cx="762" cy="462" r="1.9" fill="#c7d598" opacity="0.5"/>
+    <circle cx="442" cy="198" r="1.4" fill="#b4c485" opacity="0.55"/>
+    <circle cx="634" cy="134" r="1.6" fill="#e6d6a6" opacity="0.48"/>
+    <circle cx="848" cy="244" r="1.5" fill="#97a968" opacity="0.42"/>
+    <circle cx="988" cy="492" r="1.8" fill="#8fa264" opacity="0.48"/>
+    <circle cx="378" cy="422" r="1.5" fill="#d9c692" opacity="0.45"/>
+    <circle cx="650" cy="518" r="1.6" fill="#e8d6a3" opacity="0.42"/>
+    <circle cx="524" cy="144" r="1.9" fill="#b8c98a" opacity="0.52"/>
+    <circle cx="784" cy="186" r="1.4" fill="#d9c793" opacity="0.45"/>
+    <circle cx="916" cy="458" r="1.7" fill="#c4d494" opacity="0.5"/>
+  </g>
+
+  <!-- Seamless Outer Card Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

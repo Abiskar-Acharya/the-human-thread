@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Solemn Midnight Obsidian Sky Void -->
+    <radialGradient id="bgSky" cx="50%" cy="46%" r="70%">
+      <stop offset="0%" stop-color="#111a2e"/>
+      <stop offset="42%" stop-color="#090d18"/>
+      <stop offset="78%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="70%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.98"/>
+    </radialGradient>
+
+    <!-- Twin Searchlight Beam Vertical Gradients -->
+    <linearGradient id="beamCore" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="35%" stop-color="#e8f4ff" stop-opacity="0.88"/>
+      <stop offset="72%" stop-color="#b4d9ff" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#7eb8ff" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <linearGradient id="beamMid" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#9ed0ff" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#4e8be0" stop-opacity="0.42"/>
+      <stop offset="85%" stop-color="#3a70b8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3a70b8" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <linearGradient id="beamMistHalo" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#5a9af0" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#3a70b8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1e3c70" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <!-- Water Pool Reflection Beams -->
+    <linearGradient id="poolReflectBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8f5ff" stop-opacity="0.82"/>
+      <stop offset="42%" stop-color="#69a8f5" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#1a3460" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <!-- Dark Honed Obsidian Granite Coping & Plinth -->
+    <linearGradient id="graniteTop" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#1f2636"/>
+      <stop offset="50%" stop-color="#131722"/>
+      <stop offset="100%" stop-color="#0b0e15"/>
+    </linearGradient>
+    <linearGradient id="graniteBasin" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#0c1526"/>
+      <stop offset="45%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#04060b"/>
+    </linearGradient>
+
+    <!-- Weathered Bronze-Toned Architectural Steel I-Beam -->
+    <linearGradient id="bronzeFlangeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8c6a4d"/>
+      <stop offset="42%" stop-color="#5c4330"/>
+      <stop offset="78%" stop-color="#3a2a1e"/>
+      <stop offset="100%" stop-color="#241912"/>
+    </linearGradient>
+    <linearGradient id="bronzeWeb" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#221710"/>
+      <stop offset="45%" stop-color="#4d3726"/>
+      <stop offset="100%" stop-color="#1b120c"/>
+    </linearGradient>
+    <linearGradient id="bronzeEnd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9e7a5a"/>
+      <stop offset="55%" stop-color="#523b29"/>
+      <stop offset="100%" stop-color="#21160f"/>
+    </linearGradient>
+
+    <!-- Soft Night Mist Gradient -->
+    <radialGradient id="nightMist" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4e89db" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#294e85" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="crispGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="heavyBloom" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <!-- Solemn Midnight Obsidian Sky -->
+  <rect width="1200" height="900" fill="url(#bgSky)"/>
+
+  <!-- Atmospheric Nocturnal Mist Layers illuminated gently by Twin Beams -->
+  <g>
+    <ellipse cx="600" cy="360" rx="460" ry="110" fill="url(#nightMist)" filter="url(#heavyBloom)"/>
+    <ellipse cx="620" cy="200" rx="390" ry="85" fill="url(#nightMist)" filter="url(#heavyBloom)"/>
+    <ellipse cx="600" cy="540" rx="410" ry="95" fill="url(#nightMist)" filter="url(#heavyBloom)"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- DARK POLISHED OBSIDIAN GRANITE MEMORIAL POOL & PLINTH     -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Ground Ambient Shadow -->
+    <ellipse cx="600" cy="805" rx="475" ry="52" fill="#020306" opacity="0.94" filter="url(#heavyBloom)"/>
+
+    <!-- Outer Honed Black Granite Memorial Plaza Slab -->
+    <polygon points="105,642 600,536 1095,642 600,795" fill="url(#graniteTop)" stroke="#324669" stroke-width="1.3"/>
+    <!-- Slab Front-Left Vertical Granite Face -->
+    <polygon points="105,642 600,795 600,824 105,670" fill="#10141f"/>
+    <!-- Slab Front-Right Vertical Granite Face -->
+    <polygon points="600,795 1095,642 1095,670 600,824" fill="#090c13"/>
+
+    <!-- Subtle Architectural Coping Rim Highlight -->
+    <polyline points="105,642 600,795 1095,642" fill="none" stroke="#5388d4" stroke-width="1.2" opacity="0.48"/>
+
+    <!-- Recessed Dark Mirror Obsidian Reflecting Pool Basin -->
+    <polygon points="248,638 600,564 952,638 600,742" fill="url(#graniteBasin)" stroke="#3a70b8" stroke-width="1.2"/>
+    <!-- Recessed Inner Vertical Basin Walls (architectural depth) -->
+    <polygon points="248,638 600,564 600,582 276,646" fill="#172032" opacity="0.88"/>
+    <polygon points="600,564 952,638 924,646 600,582" fill="#0e1421" opacity="0.88"/>
+
+    <!-- Subtle Pool Water Shimmer & Reflected Cobalt Radiance -->
+    <ellipse cx="600" cy="648" rx="225" ry="38" fill="#3a70b8" opacity="0.22" filter="url(#heavyBloom)"/>
+
+    <!-- Twin Mirror Reflections of the Columns descending in the Dark Pool -->
+    <polygon points="520,618 552,618 558,722 514,722" fill="url(#poolReflectBeam)" filter="url(#softGlow)"/>
+    <polygon points="648,618 680,618 686,722 642,722" fill="url(#poolReflectBeam)" filter="url(#softGlow)"/>
+    <rect x="528" y="618" width="16" height="96" fill="url(#poolReflectBeam)" opacity="0.85"/>
+    <rect x="656" y="618" width="16" height="96" fill="url(#poolReflectBeam)" opacity="0.85"/>
+
+    <!-- Ultra-Fine Still Water Ripple Lines across Pool Reflections -->
+    <g stroke="#080c16" stroke-width="1.4" opacity="0.55">
+      <line x1="490" y1="646" x2="710" y2="646"/>
+      <line x1="502" y1="664" x2="698" y2="664"/>
+      <line x1="514" y1="684" x2="686" y2="684"/>
+      <line x1="528" y1="702" x2="672" y2="702"/>
+    </g>
+    <g stroke="#9ecbff" stroke-width="0.8" opacity="0.32">
+      <line x1="512" y1="636" x2="562" y2="636"/>
+      <line x1="638" y1="636" x2="688" y2="636"/>
+      <line x1="518" y1="656" x2="556" y2="656"/>
+      <line x1="644" y1="656" x2="682" y2="656"/>
+    </g>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- HERO SUBJECT: TWIN TRIBUTE IN LIGHT SEARCHLIGHT COLUMNS   -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Wide Soft Volumetric Outer Mist Halo around Both Beams -->
+    <polygon points="484,618 588,618 602,0 470,0" fill="url(#beamMistHalo)" filter="url(#heavyBloom)"/>
+    <polygon points="612,618 716,618 730,0 598,0" fill="url(#beamMistHalo)" filter="url(#heavyBloom)"/>
+
+    <!-- Mid Luminous Sapphire Column Aura -->
+    <polygon points="512,618 560,618 568,0 504,0" fill="url(#beamMid)" filter="url(#softGlow)"/>
+    <polygon points="640,618 688,618 696,0 632,0" fill="url(#beamMid)" filter="url(#softGlow)"/>
+
+    <!-- Razor-Straight Pure Sapphire-White Searchlight Columns -->
+    <polygon points="525,618 547,618 551,0 521,0" fill="url(#beamCore)"/>
+    <polygon points="653,618 675,618 679,0 649,0" fill="url(#beamCore)"/>
+
+    <!-- Blinding Inner White Filament Shafts -->
+    <rect x="532" y="0" width="8" height="618" fill="#ffffff" opacity="0.72" filter="url(#crispGlow)"/>
+    <rect x="660" y="0" width="8" height="618" fill="#ffffff" opacity="0.72" filter="url(#crispGlow)"/>
+
+    <!-- Recessed Luminous Architectural Light-Well Bases in the Pool -->
+    <polygon points="514,614 536,608 558,614 536,621" fill="#ffffff" filter="url(#softGlow)"/>
+    <polygon points="642,614 664,608 686,614 664,621" fill="#ffffff" filter="url(#softGlow)"/>
+    <polygon points="518,614 536,609 554,614 536,619" fill="#ffffff"/>
+    <polygon points="646,614 664,609 682,614 664,619" fill="#ffffff"/>
+
+    <!-- Subtle Horizontal High-Altitude Mist Wisps catching the Twin Beams -->
+    <ellipse cx="600" cy="185" rx="185" ry="14" fill="#8cc4ff" opacity="0.14" filter="url(#softGlow)"/>
+    <ellipse cx="600" cy="312" rx="165" ry="12" fill="#a8d4ff" opacity="0.12" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- FOREGROUND RELIC: WEATHERED BRONZE ARCHITECTURAL I-BEAM   -->
+  <!-- Resting quietly at the granite memorial pool's edge       -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Soft Cast Shadow on Dark Granite Coping -->
+    <polygon points="240,680 468,756 496,746 274,672" fill="#030408" opacity="0.9" filter="url(#softGlow)"/>
+
+    <!-- Lower Steel Flange (resting on granite slab) -->
+    <polygon points="256,668 470,736 470,746 256,678" fill="#2e2117" stroke="#18100b" stroke-width="0.9"/>
+    <polygon points="256,668 282,660 494,726 470,736" fill="#4f3928"/>
+
+    <!-- Recessed Central Structural Web of the I-Beam -->
+    <polygon points="266,646 480,712 480,734 266,668" fill="url(#bronzeWeb)"/>
+    <!-- Subtle Rivet / Weathered Patina Striations along Web -->
+    <g stroke="#785940" stroke-width="1" opacity="0.35">
+      <line x1="296" y1="658" x2="296" y2="675"/>
+      <line x1="348" y1="674" x2="348" y2="691"/>
+      <line x1="402" y1="691" x2="402" y2="708"/>
+      <line x1="448" y1="705" x2="448" y2="722"/>
+    </g>
+
+    <!-- Upper Steel Flange (catching warm bronze sheen + cool cobalt rim light) -->
+    <polygon points="254,638 282,630 496,696 470,706" fill="url(#bronzeFlangeTop)" stroke="#8c6d52" stroke-width="0.9"/>
+    <polygon points="254,638 470,706 470,714 254,646" fill="#3a291c"/>
+
+    <!-- Sculpted Cross-Sectional "I" End Face of the Beam (front-right end) -->
+    <path d="M 470,706 L 496,696 L 496,704 L 486,708 L 486,730 L 496,726 L 496,735 L 470,746 L 470,737 L 480,733 L 480,711 L 470,714 Z" fill="url(#bronzeEnd)" stroke="#a38262" stroke-width="0.8"/>
+
+    <!-- Cool Cobalt-Blue Rim Light reflected from the Twin Beams onto the Bronze Steel -->
+    <polyline points="282,630 496,696" fill="none" stroke="#8ec4ff" stroke-width="1.8" opacity="0.82" filter="url(#crispGlow)"/>
+    <line x1="254" y1="638" x2="470" y2="706" stroke="#b8dcff" stroke-width="1" opacity="0.55"/>
+  </g>
+
+  <!-- Serene Drifting Night-Mist Motes & Distant Quiet Stars (24 motes) -->
+  <g>
+    <circle cx="482" cy="142" r="1.4" fill="#d9eeff" opacity="0.72"/>
+    <circle cx="538" cy="112" r="1.8" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="598" cy="86" r="1.3" fill="#9bcaff" opacity="0.65"/>
+    <circle cx="662" cy="148" r="1.9" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="728" cy="126" r="1.4" fill="#b4dbff" opacity="0.7"/>
+    <circle cx="845" cy="182" r="1.5" fill="#d8eeff" opacity="0.62"/>
+    <circle cx="962" cy="245" r="1.2" fill="#8cc4ff" opacity="0.55"/>
+    <circle cx="768" cy="272" r="1.6" fill="#e6f4ff" opacity="0.72"/>
+    <circle cx="542" cy="264" r="1.7" fill="#ffffff" opacity="0.88"/>
+    <circle cx="668" cy="298" r="1.6" fill="#ffffff" opacity="0.85"/>
+    <circle cx="445" cy="292" r="1.4" fill="#9bcaff" opacity="0.65"/>
+    <circle cx="332" cy="238" r="1.3" fill="#b4dbff" opacity="0.58"/>
+    <circle cx="242" cy="368" r="1.2" fill="#82bdff" opacity="0.52"/>
+    <circle cx="485" cy="412" r="1.5" fill="#d9eeff" opacity="0.75"/>
+    <circle cx="536" cy="456" r="1.8" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="664" cy="422" r="1.7" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="745" cy="442" r="1.4" fill="#9ecbff" opacity="0.7"/>
+    <circle cx="888" cy="382" r="1.3" fill="#7eb8ff" opacity="0.58"/>
+    <circle cx="985" cy="472" r="1.2" fill="#b4d8ff" opacity="0.5"/>
+    <circle cx="602" cy="356" r="1.5" fill="#d8eeff" opacity="0.76"/>
+    <circle cx="598" cy="492" r="1.4" fill="#a8d4ff" opacity="0.72"/>
+    <circle cx="458" cy="518" r="1.3" fill="#85beff" opacity="0.62"/>
+    <circle cx="742" cy="524" r="1.3" fill="#85beff" opacity="0.62"/>
+    <circle cx="600" cy="212" r="1.6" fill="#ffffff" opacity="0.78"/>
+  </g>
+
+  <!-- Seamless Obsidian Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

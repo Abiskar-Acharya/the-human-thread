@@ -1,0 +1,353 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep twilight obsidian void -->
+    <radialGradient id="tm-bg" cx="50%" cy="44%" r="68%">
+      <stop offset="0%" stop-color="#221422"/>
+      <stop offset="44%" stop-color="#110c16"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Museum twilight spotlight -->
+    <linearGradient id="tm-spot" x1="50%" y1="0%" x2="50%" y2="85%">
+      <stop offset="0%" stop-color="#efc0d4" stop-opacity="0.24"/>
+      <stop offset="38%" stop-color="#8a5068" stop-opacity="0.16"/>
+      <stop offset="76%" stop-color="#8a5068" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Rich mauve-rose twilight rim aura behind marble dome -->
+    <radialGradient id="tm-rim-halo" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#d484a4" stop-opacity="0.42"/>
+      <stop offset="46%" stop-color="#8a5068" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#8a5068" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Translucent creamy-white Makrana marble (lit, mid, shadow) -->
+    <linearGradient id="tm-marble-dome" x1="22%" y1="10%" x2="88%" y2="95%">
+      <stop offset="0%" stop-color="#fffdf8"/>
+      <stop offset="32%" stop-color="#f2e6dc"/>
+      <stop offset="68%" stop-color="#c4aeb4"/>
+      <stop offset="92%" stop-color="#7c6272"/>
+      <stop offset="100%" stop-color="#533d4e"/>
+    </linearGradient>
+    <linearGradient id="tm-marble-front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcf7f0"/>
+      <stop offset="42%" stop-color="#e5d5cc"/>
+      <stop offset="82%" stop-color="#ad949e"/>
+      <stop offset="100%" stop-color="#6b5262"/>
+    </linearGradient>
+    <linearGradient id="tm-marble-shade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ccb6be"/>
+      <stop offset="52%" stop-color="#8e7482"/>
+      <stop offset="100%" stop-color="#483644"/>
+    </linearGradient>
+    <linearGradient id="tm-arch-depth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c1d2a"/>
+      <stop offset="55%" stop-color="#5a3f50"/>
+      <stop offset="100%" stop-color="#211622"/>
+    </linearGradient>
+
+    <!-- Gilded bronze kalasha spire -->
+    <linearGradient id="tm-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fce5a8"/>
+      <stop offset="45%" stop-color="#d49e4c"/>
+      <stop offset="100%" stop-color="#7c521c"/>
+    </linearGradient>
+
+    <!-- Dark obsidian-mirror reflecting pool & diorama base -->
+    <linearGradient id="tm-plinth-top" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1726"/>
+      <stop offset="55%" stop-color="#100e18"/>
+      <stop offset="100%" stop-color="#090910"/>
+    </linearGradient>
+    <linearGradient id="tm-plinth-side" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090910"/>
+      <stop offset="30%" stop-color="#241928"/>
+      <stop offset="70%" stop-color="#301e2e"/>
+      <stop offset="100%" stop-color="#090910"/>
+    </linearGradient>
+    <linearGradient id="tm-pool-water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c1526"/>
+      <stop offset="45%" stop-color="#0e0c16"/>
+      <stop offset="100%" stop-color="#07070d"/>
+    </linearGradient>
+    <linearGradient id="tm-reflection" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2dce4" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#c48ba4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#8a5068" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Miniature deep-emerald cypress trees -->
+    <linearGradient id="tm-cypress" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#385248"/>
+      <stop offset="50%" stop-color="#1d302c"/>
+      <stop offset="100%" stop-color="#0d1818"/>
+    </linearGradient>
+
+    <filter id="tm-blur-lg" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="tm-blur-sm" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="tm-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep twilight obsidian void -->
+  <rect width="1200" height="900" fill="url(#tm-bg)"/>
+  <polygon points="440,0 760,0 1060,840 140,840" fill="url(#tm-spot)"/>
+
+  <!-- Rich mauve-rose twilight glow behind the Taj Mahal -->
+  <ellipse cx="600" cy="400" rx="410" ry="255" fill="url(#tm-rim-halo)" filter="url(#tm-blur-lg)"/>
+
+  <!-- Ground cast shadow under diorama plinth -->
+  <ellipse cx="600" cy="780" rx="468" ry="62" fill="#030306" opacity="0.92" filter="url(#tm-blur-sm)"/>
+
+  <!-- SCULPTED DARK OBSIDIAN GARDEN & REFLECTING POOL DIORAMA PLINTH -->
+  <g id="garden-plinth">
+    <!-- Beveled plinth side -->
+    <path d="M 152,664 L 600,776 L 1048,664 L 1048,692 L 600,804 L 152,692 Z" fill="url(#tm-plinth-side)"/>
+    <!-- Sculpted obsidian terrace surface (perspective diamond/trapezoid garden courtyard) -->
+    <polygon points="274,562 926,562 1048,664 600,776 152,664" fill="url(#tm-plinth-top)" stroke="#5c3c50" stroke-width="1.3"/>
+
+    <!-- CENTRAL DARK OBSIDIAN-MIRROR REFLECTING POOL -->
+    <polygon points="552,584 648,584 686,756 514,756" fill="url(#tm-pool-water)" stroke="#a87c92" stroke-width="1.8"/>
+    <!-- White marble raised curb edging around reflecting pool -->
+    <polygon points="544,584 552,584 514,756 502,754" fill="#c7b2bc" opacity="0.65"/>
+    <polygon points="648,584 656,584 698,754 686,756" fill="#9c8290" opacity="0.65"/>
+    <!-- Central marble raised lotus fountain basin (Hawz-i-Kawsar) -->
+    <polygon points="570,650 630,650 638,674 562,674" fill="#d9c6cf" stroke="#7c5d6d" stroke-width="1" opacity="0.72"/>
+    <polygon points="578,654 622,654 628,670 572,670" fill="#14101c"/>
+
+    <!-- MIRRORED TAJ MAHAL REFLECTION SHIMMER IN DARK POOL -->
+    <g id="pool-reflection" opacity="0.85">
+      <!-- Inverted main facade & arches shimmer -->
+      <polygon points="554,590 646,590 656,648 544,648" fill="url(#tm-reflection)"/>
+      <!-- Inverted bulbous onion dome reflection -->
+      <path d="M 570,676 C 562,704 578,728 600,746 C 622,728 638,704 630,676 Z" fill="url(#tm-reflection)" filter="url(#tm-blur-sm)"/>
+      <!-- Horizontal water ripple specular glints -->
+      <g stroke="#f5dce6" stroke-width="1.1" opacity="0.32">
+        <line x1="556" y1="604" x2="644" y2="604"/>
+        <line x1="548" y1="622" x2="652" y2="622"/>
+        <line x1="564" y1="690" x2="636" y2="690"/>
+        <line x1="572" y1="712" x2="628" y2="712"/>
+        <line x1="582" y1="734" x2="618" y2="734"/>
+      </g>
+    </g>
+
+    <!-- MINIATURE CYPRESS TREES LINING THE REFLECTING POOL -->
+    <g id="cypress-trees">
+      <!-- Left avenue (far to near) -->
+      <path d="M 516,586 C 510,564 514,548 518,538 C 522,548 526,564 520,586 Z" fill="url(#tm-cypress)" stroke="#6c8c7c" stroke-width="0.6"/>
+      <path d="M 498,616 C 490,588 495,568 501,554 C 507,568 512,588 504,616 Z" fill="url(#tm-cypress)" stroke="#6c8c7c" stroke-width="0.7"/>
+      <path d="M 476,656 C 466,622 472,596 480,578 C 488,596 494,622 484,656 Z" fill="url(#tm-cypress)" stroke="#7c9e8c" stroke-width="0.8"/>
+      <path d="M 450,704 C 438,664 446,632 456,610 C 466,632 474,664 462,704 Z" fill="url(#tm-cypress)" stroke="#88ac98" stroke-width="0.9"/>
+      <!-- Right avenue (far to near) -->
+      <path d="M 684,586 C 678,564 682,548 686,538 C 690,548 694,564 688,586 Z" fill="url(#tm-cypress)" stroke="#6c8c7c" stroke-width="0.6"/>
+      <path d="M 702,616 C 694,588 699,568 705,554 C 711,568 716,588 708,616 Z" fill="url(#tm-cypress)" stroke="#6c8c7c" stroke-width="0.7"/>
+      <path d="M 724,656 C 714,622 720,596 728,578 C 736,596 742,622 732,656 Z" fill="url(#tm-cypress)" stroke="#7c9e8c" stroke-width="0.8"/>
+      <path d="M 750,704 C 738,664 746,632 756,610 C 766,632 774,664 762,704 Z" fill="url(#tm-cypress)" stroke="#88ac98" stroke-width="0.9"/>
+    </g>
+  </g>
+
+  <!-- THE TAJ MAHAL — TRANSLUCENT MAKRANA WHITE MARBLE ARCHITECTURAL MINIATURE -->
+  <g id="taj-mahal">
+    <!-- Elevated white Makrana marble platform plinth -->
+    <polygon points="274,536 926,536 926,574 274,574" fill="url(#tm-marble-front)" stroke="#9e8290" stroke-width="1"/>
+    <polygon points="274,536 306,522 894,522 926,536" fill="#fffaf4" opacity="0.85"/>
+    <!-- Subtle blind arcade niches carved along marble plinth face -->
+    <g fill="#5e4656" opacity="0.52">
+      <path d="M 314,572 L 314,552 A 9,10 0 0 1 332,552 L 332,572 Z"/>
+      <path d="M 352,572 L 352,552 A 9,10 0 0 1 370,552 L 370,572 Z"/>
+      <path d="M 390,572 L 390,552 A 9,10 0 0 1 408,552 L 408,572 Z"/>
+      <path d="M 428,572 L 428,552 A 9,10 0 0 1 446,552 L 446,572 Z"/>
+      <path d="M 466,572 L 466,552 A 9,10 0 0 1 484,552 L 484,572 Z"/>
+      <path d="M 504,572 L 504,552 A 9,10 0 0 1 522,552 L 522,572 Z"/>
+      <path d="M 542,572 L 542,552 A 9,10 0 0 1 560,552 L 560,572 Z"/>
+      <path d="M 640,572 L 640,552 A 9,10 0 0 1 658,552 L 658,572 Z"/>
+      <path d="M 678,572 L 678,552 A 9,10 0 0 1 696,552 L 696,572 Z"/>
+      <path d="M 716,572 L 716,552 A 9,10 0 0 1 734,552 L 734,572 Z"/>
+      <path d="M 754,572 L 754,552 A 9,10 0 0 1 772,552 L 772,572 Z"/>
+      <path d="M 792,572 L 792,552 A 9,10 0 0 1 810,552 L 810,572 Z"/>
+      <path d="M 830,572 L 830,552 A 9,10 0 0 1 848,552 L 848,572 Z"/>
+      <path d="M 868,572 L 868,552 A 9,10 0 0 1 886,552 L 886,572 Z"/>
+    </g>
+
+    <!-- TWO REAR SLENDER MINARETS (slightly further back, softer luminance) -->
+    <!-- Back-left minaret -->
+    <g transform="translate(364, 526) rotate(-1.6)">
+      <polygon points="-10,0 10,0 6,-190 -6,-190" fill="url(#tm-marble-shade)" stroke="#d9c2cc" stroke-width="0.8"/>
+      <rect x="-12" y="-66" width="24" height="5" rx="1" fill="#e5d0d8"/>
+      <rect x="-10" y="-128" width="20" height="5" rx="1" fill="#e5d0d8"/>
+      <rect x="-9" y="-190" width="18" height="5" rx="1" fill="#f0dee4"/>
+      <path d="M -7,-190 L -7,-206 L 7,-206 L 7,-190" fill="none" stroke="#e5d2da" stroke-width="1.5"/>
+      <path d="M -8,-206 Q 0,-224 8,-206 Z" fill="url(#tm-marble-dome)"/>
+      <line x1="0" y1="-218" x2="0" y2="-230" stroke="url(#tm-gold)" stroke-width="1.5"/>
+    </g>
+    <!-- Back-right minaret -->
+    <g transform="translate(836, 526) rotate(1.6)">
+      <polygon points="-10,0 10,0 6,-190 -6,-190" fill="url(#tm-marble-shade)" stroke="#d9c2cc" stroke-width="0.8"/>
+      <rect x="-12" y="-66" width="24" height="5" rx="1" fill="#e5d0d8"/>
+      <rect x="-10" y="-128" width="20" height="5" rx="1" fill="#e5d0d8"/>
+      <rect x="-9" y="-190" width="18" height="5" rx="1" fill="#f0dee4"/>
+      <path d="M -7,-190 L -7,-206 L 7,-206 L 7,-190" fill="none" stroke="#e5d2da" stroke-width="1.5"/>
+      <path d="M -8,-206 Q 0,-224 8,-206 Z" fill="url(#tm-marble-dome)"/>
+      <line x1="0" y1="-218" x2="0" y2="-230" stroke="url(#tm-gold)" stroke-width="1.5"/>
+    </g>
+
+    <!-- TWO FRONT SLENDER TILTED MINARETS (iconic slight outward cant!) -->
+    <!-- Front-left minaret -->
+    <g transform="translate(296, 536) rotate(-2.2)">
+      <polygon points="-14,0 14,0 8.5,-248 -8.5,-248" fill="url(#tm-marble-front)" stroke="#fff7ef" stroke-width="0.9"/>
+      <rect x="-16" y="-82" width="32" height="6" rx="1.5" fill="#fff4ea" stroke="#8c6d7c" stroke-width="0.8"/>
+      <rect x="-14" y="-164" width="28" height="6" rx="1.5" fill="#fff4ea" stroke="#8c6d7c" stroke-width="0.8"/>
+      <rect x="-12" y="-248" width="24" height="6" rx="1.5" fill="#fff4ea" stroke="#8c6d7c" stroke-width="0.8"/>
+      <!-- Open chhatri kiosk crown -->
+      <path d="M -9,-248 L -9,-268 L 9,-268 L 9,-248 M -3,-248 L -3,-268 M 3,-248 L 3,-268" fill="none" stroke="#f5e6de" stroke-width="1.6"/>
+      <path d="M -11,-268 Q 0,-292 11,-268 Z" fill="url(#tm-marble-dome)"/>
+      <line x1="0" y1="-282" x2="0" y2="-298" stroke="url(#tm-gold)" stroke-width="1.8"/>
+    </g>
+    <!-- Front-right minaret -->
+    <g transform="translate(904, 536) rotate(2.2)">
+      <polygon points="-14,0 14,0 8.5,-248 -8.5,-248" fill="url(#tm-marble-front)" stroke="#fff7ef" stroke-width="0.9"/>
+      <rect x="-16" y="-82" width="32" height="6" rx="1.5" fill="#fff4ea" stroke="#8c6d7c" stroke-width="0.8"/>
+      <rect x="-14" y="-164" width="28" height="6" rx="1.5" fill="#fff4ea" stroke="#8c6d7c" stroke-width="0.8"/>
+      <rect x="-12" y="-248" width="24" height="6" rx="1.5" fill="#fff4ea" stroke="#8c6d7c" stroke-width="0.8"/>
+      <path d="M -9,-248 L -9,-268 L 9,-268 L 9,-248 M -3,-248 L -3,-268 M 3,-248 L 3,-268" fill="none" stroke="#f5e6de" stroke-width="1.6"/>
+      <path d="M -11,-268 Q 0,-292 11,-268 Z" fill="url(#tm-marble-dome)"/>
+      <line x1="0" y1="-282" x2="0" y2="-298" stroke="url(#tm-gold)" stroke-width="1.8"/>
+    </g>
+
+    <!-- SIDE CHHATRI PAVILION DOMES flanking the central bulbous dome -->
+    <!-- Left chhatri -->
+    <g transform="translate(490, 356)">
+      <rect x="-24" y="-24" width="48" height="24" fill="#3a2838" opacity="0.7"/>
+      <g stroke="#f5e6de" stroke-width="3">
+        <line x1="-22" y1="0" x2="-22" y2="-24"/><line x1="-8" y1="0" x2="-8" y2="-24"/>
+        <line x1="8" y1="0" x2="8" y2="-24"/><line x1="22" y1="0" x2="22" y2="-24"/>
+      </g>
+      <path d="M -30,-22 L 30,-22 L 26,-28 L -26,-28 Z" fill="#fff6ed"/>
+      <path d="M -25,-28 C -28,-54 -14,-68 0,-76 C 14,-68 28,-54 25,-28 Z" fill="url(#tm-marble-dome)" stroke="#fff7ef" stroke-width="0.8"/>
+      <line x1="0" y1="-76" x2="0" y2="-92" stroke="url(#tm-gold)" stroke-width="1.8"/>
+    </g>
+    <!-- Right chhatri -->
+    <g transform="translate(710, 356)">
+      <rect x="-24" y="-24" width="48" height="24" fill="#3a2838" opacity="0.7"/>
+      <g stroke="#f5e6de" stroke-width="3">
+        <line x1="-22" y1="0" x2="-22" y2="-24"/><line x1="-8" y1="0" x2="-8" y2="-24"/>
+        <line x1="8" y1="0" x2="8" y2="-24"/><line x1="22" y1="0" x2="22" y2="-24"/>
+      </g>
+      <path d="M -30,-22 L 30,-22 L 26,-28 L -26,-28 Z" fill="#fff6ed"/>
+      <path d="M -25,-28 C -28,-54 -14,-68 0,-76 C 14,-68 28,-54 25,-28 Z" fill="url(#tm-marble-dome)" stroke="#fff7ef" stroke-width="0.8"/>
+      <line x1="0" y1="-76" x2="0" y2="-92" stroke="url(#tm-gold)" stroke-width="1.8"/>
+    </g>
+
+    <!-- ICONIC CENTRAL BULBOUS ONION DOME & HIGH MARBLE DRUM -->
+    <!-- High cylindrical drum -->
+    <rect x="526" y="302" width="148" height="58" fill="url(#tm-marble-front)" stroke="#c2a8b2" stroke-width="1"/>
+    <!-- Subtle pietra dura lapis & carnelian chevron inlay frieze along drum -->
+    <g stroke="#2c58a8" stroke-width="1.4" opacity="0.7" fill="none">
+      <polyline points="530,316 544,308 558,316 572,308 586,316 600,308 614,316 628,308 642,316 656,308 670,316"/>
+    </g>
+    <!-- Bulbous double-curved Makrana marble onion dome -->
+    <path d="M 526,304
+             C 502,258 518,202 558,174
+             C 578,160 594,152 600,138
+             C 606,152 622,160 642,174
+             C 682,202 698,258 674,304 Z"
+          fill="url(#tm-marble-dome)" stroke="#fff9f2" stroke-width="1.3"/>
+    <!-- Sunlit specular crescent on left curve of onion dome -->
+    <path d="M 538,284 C 522,248 534,204 576,174" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity="0.72"/>
+    <!-- Inverted carved lotus crown & gilded kalasha finial spire -->
+    <path d="M 584,152 Q 600,142 616,152 Q 600,160 584,152 Z" fill="#f7e8dc"/>
+    <line x1="600" y1="146" x2="600" y2="96" stroke="url(#tm-gold)" stroke-width="3.4" stroke-linecap="round"/>
+    <circle cx="600" cy="134" r="5.5" fill="url(#tm-gold)"/>
+    <circle cx="600" cy="121" r="4.2" fill="url(#tm-gold)"/>
+    <path d="M 592,108 A 8,8 0 1 0 608,108 A 6,6 0 1 1 592,108 Z" fill="url(#tm-gold)"/>
+
+    <!-- MAIN MAUSOLEUM MARBLE BODY WITH CHAMFERED CORNERS & GRAND PISHTAQ -->
+    <!-- Left chamfered wing -->
+    <polygon points="418,376 462,366 462,536 418,536" fill="url(#tm-marble-shade)" stroke="#d9c2cc" stroke-width="0.9"/>
+    <!-- Right chamfered wing -->
+    <polygon points="738,366 782,376 782,536 738,536" fill="url(#tm-marble-shade)" stroke="#d9c2cc" stroke-width="0.9"/>
+    <!-- Main front facade wings -->
+    <rect x="462" y="366" width="276" height="170" fill="url(#tm-marble-front)" stroke="#fff5eb" stroke-width="1"/>
+    <!-- Elevated central grand pishtaq frame -->
+    <rect x="526" y="346" width="148" height="190" fill="url(#tm-marble-front)" stroke="#fff8f0" stroke-width="1.3"/>
+    <!-- Delicate corner marble guldasta pinnacles flanking pishtaq -->
+    <g stroke="#f5e6de" stroke-width="3.5" stroke-linecap="round">
+      <line x1="526" y1="346" x2="526" y2="320"/>
+      <line x1="674" y1="346" x2="674" y2="320"/>
+      <line x1="462" y1="366" x2="462" y2="346"/>
+      <line x1="738" y1="366" x2="738" y2="346"/>
+    </g>
+
+    <!-- GRAND CENTRAL POINTED IWAN ARCH (vaulted shadowy recess) -->
+    <path d="M 546,536 L 546,434 C 546,396 574,376 600,362 C 626,376 654,396 654,434 L 654,536 Z" fill="url(#tm-arch-depth)" stroke="#d4b8c4" stroke-width="1.2"/>
+    <!-- Inner sanctuary recessed pointed portal & delicate warm inner candlelight glow -->
+    <path d="M 578,536 L 578,480 C 578,464 590,456 600,448 C 610,456 622,464 622,480 L 622,536 Z" fill="#18101a"/>
+    <ellipse cx="600" cy="512" rx="14" ry="18" fill="#f7c474" opacity="0.38" filter="url(#tm-blur-sm)"/>
+
+    <!-- STACKED SIDE POINTED ARCHED ALCOVES (Left & Right) -->
+    <g fill="url(#tm-arch-depth)" stroke="#ccb2be" stroke-width="0.9">
+      <!-- Left upper & lower -->
+      <path d="M 476,442 L 476,404 C 476,390 488,384 494,378 C 500,384 512,390 512,404 L 512,442 Z"/>
+      <path d="M 476,536 L 476,482 C 476,468 488,462 494,456 C 500,462 512,468 512,482 L 512,536 Z"/>
+      <!-- Right upper & lower -->
+      <path d="M 688,442 L 688,404 C 688,390 700,384 706,378 C 712,384 724,390 724,404 L 724,442 Z"/>
+      <path d="M 688,536 L 688,482 C 688,468 700,462 706,456 C 712,462 724,468 724,482 L 724,536 Z"/>
+      <!-- Chamfer corner narrow alcoves -->
+      <path d="M 428,444 L 428,406 C 428,396 436,390 440,386 C 444,390 452,396 452,406 L 452,444 Z"/>
+      <path d="M 428,536 L 428,484 C 428,474 436,468 440,464 C 444,468 452,474 452,484 L 452,536 Z"/>
+      <path d="M 748,444 L 748,406 C 748,396 756,390 760,386 C 764,390 772,396 772,406 L 772,444 Z"/>
+      <path d="M 748,536 L 748,484 C 748,474 756,468 760,464 C 764,468 772,474 772,484 L 772,536 Z"/>
+    </g>
+
+    <!-- TINY PIETRA DURA JEWEL FLECKS OF LAPIS LAZULI & CARNELIAN ON PISHTAQ SPANDRELS (pure decorative dots/arabesques, zero text) -->
+    <g id="pietra-dura-inlay">
+      <circle cx="548" cy="368" r="2.4" fill="#b8443a"/>
+      <circle cx="562" cy="362" r="2" fill="#2c58a8"/>
+      <circle cx="542" cy="382" r="2" fill="#2c58a8"/>
+      <circle cx="652" cy="368" r="2.4" fill="#b8443a"/>
+      <circle cx="638" cy="362" r="2" fill="#2c58a8"/>
+      <circle cx="658" cy="382" r="2" fill="#2c58a8"/>
+      <path d="M 536,356 L 664,356" stroke="#2c58a8" stroke-width="1.3" stroke-dasharray="4 4" opacity="0.65"/>
+      <path d="M 534,356 L 534,534 M 666,356 L 666,534" stroke="#b8443a" stroke-width="1.1" stroke-dasharray="3 5" opacity="0.58"/>
+    </g>
+  </g>
+
+  <!-- 24 Twilight fireflies, stars & drifting rose-gold dust motes -->
+  <g id="twilight-motes">
+    <circle cx="486" cy="142" r="1.8" fill="#fff0d0" opacity="0.72" filter="url(#tm-glow)"/>
+    <circle cx="718" cy="128" r="2" fill="#ebb4ca" opacity="0.65" filter="url(#tm-glow)"/>
+    <circle cx="826" cy="186" r="1.6" fill="#fff0d0" opacity="0.68"/>
+    <circle cx="944" cy="242" r="1.9" fill="#d994af" opacity="0.58"/>
+    <circle cx="1012" cy="348" r="1.5" fill="#fff0d0" opacity="0.52"/>
+    <circle cx="988" cy="488" r="1.8" fill="#e5b0c4" opacity="0.55"/>
+    <circle cx="928" cy="604" r="2" fill="#f7d89c" opacity="0.68" filter="url(#tm-glow)"/>
+    <circle cx="372" cy="192" r="1.7" fill="#d994af" opacity="0.56"/>
+    <circle cx="256" cy="268" r="1.8" fill="#fff0d0" opacity="0.52"/>
+    <circle cx="204" cy="396" r="1.5" fill="#c7829e" opacity="0.45"/>
+    <circle cx="238" cy="522" r="1.7" fill="#e5b0c4" opacity="0.5"/>
+    <circle cx="294" cy="616" r="1.9" fill="#f7d89c" opacity="0.65" filter="url(#tm-glow)"/>
+    <circle cx="422" cy="634" r="1.5" fill="#f7d89c" opacity="0.7"/>
+    <circle cx="776" cy="636" r="1.6" fill="#f7d89c" opacity="0.7"/>
+    <circle cx="546" cy="212" r="1.5" fill="#ffffff" opacity="0.62"/>
+    <circle cx="662" cy="198" r="1.6" fill="#ebb4ca" opacity="0.64"/>
+    <circle cx="436" cy="296" r="1.4" fill="#fff0d0" opacity="0.58"/>
+    <circle cx="764" cy="288" r="1.5" fill="#fff0d0" opacity="0.58"/>
+    <circle cx="1048" cy="422" r="1.4" fill="#c7829e" opacity="0.4"/>
+    <circle cx="164" cy="488" r="1.4" fill="#b8738f" opacity="0.38"/>
+    <circle cx="386" cy="708" r="1.6" fill="#e5b0c4" opacity="0.52"/>
+    <circle cx="818" cy="704" r="1.6" fill="#e5b0c4" opacity="0.52"/>
+    <circle cx="512" cy="108" r="1.4" fill="#e5b0c4" opacity="0.46"/>
+    <circle cx="688" cy="96" r="1.5" fill="#fff0d0" opacity="0.52"/>
+  </g>
+</svg>

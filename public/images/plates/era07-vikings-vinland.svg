@@ -1,0 +1,314 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep North Atlantic obsidian void -->
+    <radialGradient id="bgVoid" cx="50%" cy="46%" r="66%">
+      <stop offset="0%" stop-color="#171514"/>
+      <stop offset="46%" stop-color="#0c0c10"/>
+      <stop offset="82%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro museum spotlight -->
+    <linearGradient id="spotCone" x1="46%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#cfc1a8" stop-opacity="0.14"/>
+      <stop offset="48%" stop-color="#6b5d4b" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Warm antique umber-bronze #6b5d4b rim-light halo -->
+    <radialGradient id="rimHalo" cx="46%" cy="44%" r="38%">
+      <stop offset="0%" stop-color="#c49d68" stop-opacity="0.28"/>
+      <stop offset="42%" stop-color="#6b5d4b" stop-opacity="0.22"/>
+      <stop offset="76%" stop-color="#2e2923" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Weathered tarred Viking oak timber -->
+    <linearGradient id="oakLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9e8260"/>
+      <stop offset="35%" stop-color="#664f38"/>
+      <stop offset="72%" stop-color="#37281b"/>
+      <stop offset="100%" stop-color="#18120d"/>
+    </linearGradient>
+    <linearGradient id="oakDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5d4935"/>
+      <stop offset="55%" stop-color="#2f2318"/>
+      <stop offset="100%" stop-color="#140f0b"/>
+    </linearGradient>
+
+    <!-- Carved dragon prow highlight gradient -->
+    <linearGradient id="dragonOak" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#c8a87e"/>
+      <stop offset="32%" stop-color="#7c6042"/>
+      <stop offset="72%" stop-color="#3f2f20"/>
+      <stop offset="100%" stop-color="#1a130d"/>
+    </linearGradient>
+
+    <!-- Norse turf roof mossy green -->
+    <linearGradient id="turfRoof" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4e6b48"/>
+      <stop offset="52%" stop-color="#2c412a"/>
+      <stop offset="100%" stop-color="#162116"/>
+    </linearGradient>
+    <!-- Stacked peat-sod wall -->
+    <linearGradient id="peatWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4d3d2f"/>
+      <stop offset="60%" stop-color="#2a211a"/>
+      <stop offset="100%" stop-color="#15110e"/>
+    </linearGradient>
+
+    <!-- Gleaming Viking bronze ringed cloak pin -->
+    <linearGradient id="bronzePin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7df9d"/>
+      <stop offset="28%" stop-color="#c5974e"/>
+      <stop offset="65%" stop-color="#745427"/>
+      <stop offset="100%" stop-color="#2f200e"/>
+    </linearGradient>
+
+    <!-- Dark pebbled Newfoundland shore & slate plinth -->
+    <linearGradient id="shoreSurface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2d2c30"/>
+      <stop offset="48%" stop-color="#1d1b1d"/>
+      <stop offset="100%" stop-color="#101014"/>
+    </linearGradient>
+    <linearGradient id="coldWater" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#141e26"/>
+      <stop offset="50%" stop-color="#23323d"/>
+      <stop offset="100%" stop-color="#0f151c"/>
+    </linearGradient>
+    <linearGradient id="mistBand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b8b2a6" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#c9bfa9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#b8b2a6" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadowBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- 1. Obsidian northern sky void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <polygon points="400,0 740,0 1050,900 130,900" fill="url(#spotCone)"/>
+  <ellipse cx="560" cy="430" rx="420" ry="290" fill="url(#rimHalo)"/>
+
+  <!-- 2. Sculpted Newfoundland Coastal Terrain Plinth -->
+  <ellipse cx="600" cy="774" rx="448" ry="52" fill="#030306" opacity="0.9" filter="url(#shadowBlur)"/>
+  <g id="coastal-plinth">
+    <!-- Stepped dark basalt slab -->
+    <polygon points="184,704 1016,704 1048,744 152,744" fill="url(#shoreSurface)" stroke="#54493c" stroke-width="1"/>
+    <polygon points="152,744 1048,744 1028,784 172,784" fill="#131216"/>
+    <!-- Dark icy fjord water lapping left edge -->
+    <path d="M 184,704 L 462,704 C 440,680 412,664 384,650 L 240,650 Z" fill="url(#coldWater)"/>
+    <path d="M 218,684 Q 304,678 396,686" fill="none" stroke="#6f8799" stroke-width="1.2" opacity="0.45"/>
+    <path d="M 254,668 Q 320,664 382,668" fill="none" stroke="#8ea6b8" stroke-width="1" opacity="0.35"/>
+
+    <!-- Gently rising Newfoundland coastal headland & pebbled shore -->
+    <path d="M 272,704 C 344,648 456,612 586,608 C 724,604 868,582 992,642 L 1016,704 Z" fill="url(#shoreSurface)"/>
+    <path d="M 380,694 C 470,636 620,620 778,616 C 884,614 956,638 1002,694 Z" fill="#232120"/>
+
+    <!-- Sculpted dark coastal beach pebbles -->
+    <g fill="#363230" stroke="#5b5044" stroke-width="0.7">
+      <ellipse cx="364" cy="692" rx="14" ry="6"/>
+      <ellipse cx="408" cy="686" rx="18" ry="7"/>
+      <ellipse cx="456" cy="698" rx="15" ry="6"/>
+      <ellipse cx="510" cy="690" rx="20" ry="7"/>
+      <ellipse cx="556" cy="702" rx="14" ry="5"/>
+      <ellipse cx="628" cy="706" rx="16" ry="6"/>
+      <ellipse cx="836" cy="696" rx="18" ry="6"/>
+      <ellipse cx="892" cy="704" rx="15" ry="5"/>
+      <ellipse cx="946" cy="694" rx="14" ry="5"/>
+      <ellipse cx="436" cy="674" rx="12" ry="5"/>
+      <ellipse cx="586" cy="678" rx="14" ry="5"/>
+    </g>
+  </g>
+
+  <!-- 3. RIGHT MIDGROUND: Low Green-Roofed Norse Turf Longhouses (L'Anse aux Meadows) -->
+  <g id="norse-turf-halls">
+    <!-- Secondary smaller smithy/hall behind -->
+    <path d="M 792,588 C 824,548 906,546 952,588 L 964,638 L 780,638 Z" fill="url(#peatWall)"/>
+    <path d="M 784,590 C 822,538 910,536 958,590 C 920,582 824,582 784,590 Z" fill="url(#turfRoof)" stroke="#62805a" stroke-width="0.9"/>
+
+    <!-- Primary Viking turf longhouse -->
+    <ellipse cx="826" cy="648" rx="135" ry="18" fill="#070709" opacity="0.75" filter="url(#shadowBlur)"/>
+    <!-- Stacked dark sod/peat curved walls -->
+    <path d="M 678,596 L 948,596 L 966,646 L 664,646 Z" fill="url(#peatWall)" stroke="#4c3e31" stroke-width="1"/>
+    <!-- Peat block course lines -->
+    <g stroke="#1b1510" stroke-width="1" opacity="0.6">
+      <line x1="674" y1="612" x2="954" y2="612"/>
+      <line x1="669" y1="628" x2="960" y2="628"/>
+    </g>
+    <!-- Arched lush green mossy turf roof -->
+    <path d="M 668,598 C 708,528 764,510 818,510 C 874,510 924,534 958,598 C 896,590 732,590 668,598 Z" fill="url(#turfRoof)" stroke="#6a8a5f" stroke-width="1.2"/>
+    <!-- Roof ridge timber & smoke vent -->
+    <path d="M 744,516 Q 818,506 892,516" fill="none" stroke="#7d6447" stroke-width="2.4"/>
+    <ellipse cx="818" cy="513" rx="14" ry="4" fill="#18120e"/>
+    <!-- Subtle curling hearth smoke -->
+    <path d="M 818,510 C 810,484 832,462 822,434 C 814,412 830,392 824,370" fill="none" stroke="#b9b1a3" stroke-width="3" opacity="0.18" filter="url(#softGlow)"/>
+
+    <!-- Recessed timber doorway with warm amber hearthfire glow spilling out -->
+    <polygon points="752,646 752,586 792,586 792,646" fill="#2a1d13" stroke="#7c6348" stroke-width="2"/>
+    <polygon points="758,646 758,592 786,592 786,646" fill="#e89a38" opacity="0.88" filter="url(#softGlow)"/>
+    <polygon points="764,646 764,600 780,600 780,646" fill="#ffe194"/>
+    <!-- Warm light spill onto ground outside doorway -->
+    <polygon points="754,646 790,646 822,672 722,672" fill="#e69e42" opacity="0.22" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- 4. HERO CENTERPIECE: Clinker-Built Viking Knarr / Longship Dragon-Head Prow -->
+  <g id="viking-longship">
+    <!-- Cast ground shadow under beached hull -->
+    <ellipse cx="478" cy="662" rx="196" ry="24" fill="#050507" opacity="0.86" filter="url(#shadowBlur)"/>
+
+    <!-- Sweeping Clinker-Built Hull (drawn up onto the dark pebbled beach) -->
+    <!-- Interior dark hull shadow -->
+    <path d="M 358,488 C 430,524 556,544 686,542 L 664,610 L 392,616 Z" fill="#140f0c"/>
+
+    <!-- Overlapping clinker oak strakes (5 sculpted horizontal planks with bevel highlights) -->
+    <path d="M 354,492 C 440,534 568,554 692,548 L 682,570 C 562,576 442,556 364,514 Z" fill="url(#oakLit)" stroke="#9e8260" stroke-width="1"/>
+    <path d="M 364,514 C 442,556 562,576 682,570 L 672,592 C 556,598 446,578 378,538 Z" fill="url(#oakDark)" stroke="#7c6348" stroke-width="0.9"/>
+    <path d="M 378,538 C 446,578 556,598 672,592 L 660,614 C 548,620 450,600 394,562 Z" fill="url(#oakLit)" stroke="#886d4f" stroke-width="0.9"/>
+    <path d="M 394,562 C 450,600 548,620 660,614 L 646,636 C 542,642 456,622 414,588 Z" fill="url(#oakDark)" stroke="#68523b" stroke-width="0.9"/>
+    <path d="M 414,588 C 456,622 542,642 646,636 L 626,656 C 534,662 464,644 434,616 Z" fill="#211811" stroke="#54422f" stroke-width="0.8"/>
+
+    <!-- Iron clinker rivet dots along strake seams -->
+    <g fill="#c8a87e" opacity="0.65">
+      <circle cx="394" cy="524" r="1.7"/>
+      <circle cx="432" cy="542" r="1.7"/>
+      <circle cx="474" cy="556" r="1.7"/>
+      <circle cx="518" cy="566" r="1.7"/>
+      <circle cx="564" cy="572" r="1.7"/>
+      <circle cx="610" cy="574" r="1.7"/>
+      <circle cx="652" cy="572" r="1.7"/>
+      <circle cx="420" cy="562" r="1.6"/>
+      <circle cx="468" cy="580" r="1.6"/>
+      <circle cx="520" cy="592" r="1.6"/>
+      <circle cx="574" cy="596" r="1.6"/>
+      <circle cx="626" cy="595" r="1.6"/>
+    </g>
+
+    <!-- Mast stump & furled wool sail bundle resting inside ship -->
+    <path d="M 594,548 L 606,422 L 622,424 L 612,548 Z" fill="url(#oakDark)" stroke="#7c6348" stroke-width="0.9"/>
+    <path d="M 550,536 C 584,520 638,518 678,532 L 672,548 C 632,542 586,542 552,546 Z" fill="#6b4432" stroke="#9e6d53" stroke-width="0.9"/>
+
+    <!-- Round Wooden Viking Shields mounted along the gunwale -->
+    <g id="viking-shields">
+      <!-- Shield 1 (Weathered oxblood & ochre) -->
+      <ellipse cx="478" cy="544" rx="34" ry="36" fill="#5e2820" stroke="#9e8260" stroke-width="3"/>
+      <path d="M 478,508 A 34,36 0 0,1 512,544 L 478,544 Z" fill="#8b6b3a"/>
+      <path d="M 478,580 A 34,36 0 0,1 444,544 L 478,544 Z" fill="#8b6b3a"/>
+      <circle cx="478" cy="544" r="10" fill="#706b65" stroke="#d8cfc0" stroke-width="1.2"/>
+      <circle cx="476" cy="541" r="3" fill="#e8e2d5" opacity="0.7"/>
+
+      <!-- Shield 2 (Charcoal & dark bronze-ochre) -->
+      <ellipse cx="556" cy="558" rx="34" ry="36" fill="#2c2824" stroke="#8c7355" stroke-width="3"/>
+      <path d="M 556,522 A 34,36 0 0,1 590,558 L 556,558 Z" fill="#6b5234"/>
+      <path d="M 556,594 A 34,36 0 0,1 522,558 L 556,558 Z" fill="#6b5234"/>
+      <circle cx="556" cy="558" r="10" fill="#68635d" stroke="#cfc6b8" stroke-width="1.2"/>
+      <circle cx="554" cy="555" r="3" fill="#e8e2d5" opacity="0.65"/>
+    </g>
+
+    <!-- SWEEPING CARVED OAK STEMPOST & FIERCE DRAGON-HEAD PROW -->
+    <path d="M 426,608
+             C 372,566 334,514 316,442
+             C 300,378 312,306 346,246
+             C 362,218 384,202 414,204
+             C 432,206 446,216 452,226
+             C 432,226 418,228 408,236
+             C 424,240 436,248 446,260
+             C 424,264 402,260 388,252
+             C 366,278 352,320 356,372
+             C 360,428 386,478 442,518 Z"
+          fill="url(#dragonOak)" stroke="#c8a87e" stroke-width="1.5"/>
+
+    <!-- Sculpted dragon-head details: open snarling jaws, fangs, curled nostril, fierce eye & spiral mane crest -->
+    <!-- Upper snout curl & nostrils -->
+    <path d="M 346,246 C 354,218 378,194 416,192 C 436,192 454,204 462,218 C 446,222 432,218 424,212 C 408,214 396,222 390,232" fill="url(#dragonOak)" stroke="#dfbe91" stroke-width="1.4"/>
+    <!-- Lower jaw & carved fangs -->
+    <path d="M 384,252 C 404,268 430,274 452,266 C 442,256 426,252 408,246 Z" fill="#5e4630" stroke="#b6936a" stroke-width="1"/>
+    <polygon points="434,222 440,236 446,222" fill="#e6d3b3"/>
+    <polygon points="418,224 423,235 428,224" fill="#d9c39e"/>
+    <polygon points="432,262 436,250 442,260" fill="#d9c39e"/>
+    <!-- Carved forked tongue -->
+    <path d="M 398,242 L 434,244 L 444,239 M 434,244 L 444,249" fill="none" stroke="#a66844" stroke-width="2"/>
+    <!-- Carved spiral crest & ears sweeping back from head -->
+    <path d="M 358,216 C 334,196 306,196 294,216 C 286,230 296,248 314,246 C 326,244 328,230 318,224" fill="none" stroke="#c8a87e" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M 358,216 C 334,196 306,196 294,216 C 286,230 296,248 314,246 C 326,244 328,230 318,224" fill="none" stroke="#f2dab0" stroke-width="1.4" stroke-linecap="round" opacity="0.75"/>
+    <!-- Fierce carved dragon eye -->
+    <ellipse cx="386" cy="218" rx="8" ry="5" transform="rotate(-12 386 218)" fill="#1d140e" stroke="#e5c592" stroke-width="1.2"/>
+    <circle cx="387" cy="217" r="2.2" fill="#f3d69c"/>
+
+    <!-- Oseberg/Urnes carved oak knotwork relief tracing the sweeping stempost -->
+    <g fill="none" stroke="#d8b88a" stroke-width="1.5" opacity="0.7">
+      <path d="M 332,292 C 320,316 346,336 334,362 C 322,388 352,412 342,438 C 334,462 364,484 362,506"/>
+      <path d="M 344,288 C 352,312 326,334 342,360 C 356,384 328,412 348,438 C 364,460 342,482 372,508"/>
+    </g>
+    <!-- Rim specular highlight along outer prow curve -->
+    <path d="M 316,442 C 300,378 312,306 346,246" fill="none" stroke="#f0d5a8" stroke-width="2.2" opacity="0.65"/>
+  </g>
+
+  <!-- 5. FOREGROUND HERO ARTIFACT: Gleaming Bronze Ring-Headed Viking Cloak Pin (L'Anse aux Meadows Find) -->
+  <g id="bronze-cloak-pin" transform="translate(598, 694) rotate(-8)">
+    <!-- Soft shadow on dark wet pebbles -->
+    <ellipse cx="14" cy="18" rx="142" ry="14" fill="#040406" opacity="0.85" filter="url(#shadowBlur)"/>
+    <!-- Subtle golden-bronze rim aura -->
+    <ellipse cx="-68" cy="0" rx="52" ry="34" fill="#d4a456" opacity="0.22" filter="url(#softGlow)"/>
+
+    <!-- Tapered cast-bronze pin shaft extending right -->
+    <path d="M -68,-6 L 148,-2 L 164,1 L 148,4 L -68,7 Z" fill="url(#bronzePin)" stroke="#f6dd9c" stroke-width="0.8"/>
+    <!-- Specular ridge along bronze pin shaft -->
+    <line x1="-58" y1="-2" x2="146" y2="0" stroke="#fff3c9" stroke-width="1.4" opacity="0.85"/>
+
+    <!-- Faceted polyhedral pinhead loop -->
+    <polygon points="-84,-10 -60,-10 -54,0 -60,10 -84,10 -90,0" fill="url(#bronzePin)" stroke="#ffe8aa" stroke-width="1.2"/>
+    <!-- Geometric stamped dots on pinhead -->
+    <circle cx="-72" cy="0" r="2.2" fill="#4a3114"/>
+    <circle cx="-64" cy="-4" r="1.4" fill="#4a3114"/>
+    <circle cx="-64" cy="4" r="1.4" fill="#4a3114"/>
+
+    <!-- Swiveling Heavy Bronze Ring threaded through the pinhead -->
+    <ellipse cx="-102" cy="0" rx="34" ry="26" fill="none" stroke="#3b2811" stroke-width="11"/>
+    <ellipse cx="-102" cy="0" rx="34" ry="26" fill="none" stroke="url(#bronzePin)" stroke-width="8"/>
+    <ellipse cx="-102" cy="0" rx="34" ry="26" fill="none" stroke="#fff1c4" stroke-width="1.3" opacity="0.78"/>
+    <!-- Decorative incised notches around bronze ring -->
+    <g stroke="#4a3114" stroke-width="1.5" opacity="0.7">
+      <line x1="-136" y1="-4" x2="-128" y2="-4"/>
+      <line x1="-136" y1="4" x2="-128" y2="4"/>
+      <line x1="-102" y1="-29" x2="-102" y2="-22"/>
+      <line x1="-102" y1="22" x2="-102" y2="29"/>
+    </g>
+  </g>
+
+  <!-- 6. Drifting Newfoundland Coastal Mist Wisps & Hearth-Ember Motes -->
+  <g id="coastal-mist">
+    <ellipse cx="450" cy="642" rx="220" ry="26" fill="url(#mistBand)"/>
+    <ellipse cx="720" cy="668" rx="240" ry="22" fill="url(#mistBand)"/>
+    <ellipse cx="320" cy="596" rx="160" ry="18" fill="url(#mistBand)"/>
+  </g>
+  <g id="dust-motes" fill="#e8cfa0">
+    <circle cx="486" cy="182" r="1.6" opacity="0.55"/>
+    <circle cx="548" cy="226" r="1.9" opacity="0.62"/>
+    <circle cx="624" cy="272" r="1.5" opacity="0.5"/>
+    <circle cx="712" cy="316" r="1.7" opacity="0.52"/>
+    <circle cx="798" cy="364" r="2.0" opacity="0.65"/>
+    <circle cx="848" cy="436" r="1.8" opacity="0.6"/>
+    <circle cx="888" cy="312" r="1.4" opacity="0.45"/>
+    <circle cx="964" cy="396" r="1.5" opacity="0.48"/>
+    <circle cx="446" cy="298" r="1.6" opacity="0.52"/>
+    <circle cx="288" cy="346" r="1.5" opacity="0.46"/>
+    <circle cx="246" cy="442" r="1.4" opacity="0.42"/>
+    <circle cx="514" cy="364" r="1.8" opacity="0.58"/>
+    <circle cx="672" cy="412" r="1.5" opacity="0.5"/>
+    <circle cx="764" cy="542" r="2.1" opacity="0.72" filter="url(#softGlow)"/>
+    <circle cx="808" cy="482" r="1.6" opacity="0.56"/>
+    <circle cx="924" cy="484" r="1.3" opacity="0.42"/>
+    <circle cx="548" cy="648" r="1.7" opacity="0.54"/>
+    <circle cx="662" cy="666" r="1.5" opacity="0.48"/>
+  </g>
+</svg>

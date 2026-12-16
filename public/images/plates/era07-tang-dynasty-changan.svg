@@ -1,0 +1,318 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum backdrop -->
+    <radialGradient id="bgVoid" cx="52%" cy="46%" r="64%">
+      <stop offset="0%" stop-color="#191410"/>
+      <stop offset="45%" stop-color="#0d0b0d"/>
+      <stop offset="82%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro overhead spotlight cone -->
+    <linearGradient id="spotCone" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#d7b98c" stop-opacity="0.15"/>
+      <stop offset="48%" stop-color="#6b5d4b" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Warm umber-bronze #6b5d4b rim-light halo -->
+    <radialGradient id="rimHalo" cx="52%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#c99a5b" stop-opacity="0.28"/>
+      <stop offset="42%" stop-color="#6b5d4b" stop-opacity="0.22"/>
+      <stop offset="76%" stop-color="#33291f" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Sancai ceramic amber-chestnut glaze -->
+    <linearGradient id="sancaiAmber" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#f2ba6d"/>
+      <stop offset="28%" stop-color="#cf7c2b"/>
+      <stop offset="65%" stop-color="#8b4614"/>
+      <stop offset="100%" stop-color="#3e1d08"/>
+    </linearGradient>
+
+    <!-- Sancai ceramic cream-ivory glaze -->
+    <linearGradient id="sancaiCream" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#fcf4df"/>
+      <stop offset="40%" stop-color="#e3d2b0"/>
+      <stop offset="78%" stop-color="#9e8763"/>
+      <stop offset="100%" stop-color="#524330"/>
+    </linearGradient>
+
+    <!-- Sancai ceramic emerald-green glaze drip -->
+    <linearGradient id="sancaiGreen" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#61b586"/>
+      <stop offset="38%" stop-color="#2c7a53"/>
+      <stop offset="78%" stop-color="#15472f"/>
+      <stop offset="100%" stop-color="#0a2418"/>
+    </linearGradient>
+
+    <!-- Brocade silk bolts -->
+    <linearGradient id="silkCrimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b6463a"/>
+      <stop offset="50%" stop-color="#7c261f"/>
+      <stop offset="100%" stop-color="#3b110e"/>
+    </linearGradient>
+    <linearGradient id="silkIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4e759c"/>
+      <stop offset="50%" stop-color="#294461"/>
+      <stop offset="100%" stop-color="#132133"/>
+    </linearGradient>
+    <linearGradient id="silkGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0cb78"/>
+      <stop offset="50%" stop-color="#b8883b"/>
+      <stop offset="100%" stop-color="#5d4119"/>
+    </linearGradient>
+
+    <!-- Luminous white Xing porcelain ewer -->
+    <linearGradient id="xingPorcelain" x1="18%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#ede9df"/>
+      <stop offset="65%" stop-color="#b8b0a1"/>
+      <stop offset="100%" stop-color="#59534a"/>
+    </linearGradient>
+
+    <!-- Persian fluted hammered silver goblet -->
+    <linearGradient id="persianSilver" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5a5652"/>
+      <stop offset="22%" stop-color="#e9e4dc"/>
+      <stop offset="48%" stop-color="#9e978d"/>
+      <stop offset="72%" stop-color="#d8d1c5"/>
+      <stop offset="100%" stop-color="#383431"/>
+    </linearGradient>
+
+    <!-- Dark carved lacquer dais -->
+    <linearGradient id="lacquerTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#311f1b"/>
+      <stop offset="50%" stop-color="#1d1211"/>
+      <stop offset="100%" stop-color="#100a0b"/>
+    </linearGradient>
+    <linearGradient id="lacquerFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#180e0e"/>
+      <stop offset="35%" stop-color="#2f1c18"/>
+      <stop offset="70%" stop-color="#1d1110"/>
+      <stop offset="100%" stop-color="#0c0809"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadowBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- 1. Obsidian void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <polygon points="430,0 770,0 1060,900 140,900" fill="url(#spotCone)"/>
+  <ellipse cx="610" cy="450" rx="400" ry="290" fill="url(#rimHalo)"/>
+
+  <!-- 2. Dark Carved Tang Lacquer Plinth -->
+  <ellipse cx="600" cy="762" rx="435" ry="52" fill="#030306" opacity="0.88" filter="url(#shadowBlur)"/>
+  <g id="lacquer-plinth">
+    <!-- Glossy lacquer tabletop -->
+    <polygon points="215,668 985,668 1035,716 165,716" fill="url(#lacquerTop)" stroke="#5c4235" stroke-width="1.2"/>
+    <!-- Subtle specular reflection on lacquer surface -->
+    <ellipse cx="600" cy="692" rx="330" ry="18" fill="#6b5d4b" opacity="0.18"/>
+    <!-- Lacquer waisted apron & carved corner feet -->
+    <polygon points="165,716 1035,716 1020,746 180,746" fill="url(#lacquerFront)"/>
+    <polygon points="196,746 254,746 246,776 188,776" fill="#1b100e" stroke="#4d362b" stroke-width="0.9"/>
+    <polygon points="946,746 1004,746 1012,776 954,776" fill="#1b100e" stroke="#4d362b" stroke-width="0.9"/>
+    <!-- Carved fretwork gold-lacquer trim -->
+    <line x1="184" y1="726" x2="1016" y2="726" stroke="#8f6d4a" stroke-width="1.2" opacity="0.55"/>
+    <path d="M 270,736 L 340,736 L 340,729 L 364,729 L 364,736 L 520,736 M 680,736 L 836,736 L 836,729 L 860,729 L 860,736 L 930,736" fill="none" stroke="#7a5b3e" stroke-width="1.2" opacity="0.55"/>
+    <ellipse cx="600" cy="734" rx="48" ry="6" fill="none" stroke="#99734d" stroke-width="1.1" opacity="0.5"/>
+  </g>
+
+  <!-- 3. Cast ground shadows beneath all 3 hero artifacts -->
+  <ellipse cx="605" cy="686" rx="185" ry="22" fill="#060405" opacity="0.82" filter="url(#shadowBlur)"/>
+  <ellipse cx="328" cy="692" rx="74" ry="15" fill="#060405" opacity="0.78" filter="url(#shadowBlur)"/>
+  <ellipse cx="892" cy="692" rx="68" ry="14" fill="#060405" opacity="0.78" filter="url(#shadowBlur)"/>
+
+  <!-- 4. LEFT COMPANION: Glowing White Xing Porcelain Ewer -->
+  <g id="xing-porcelain-ewer">
+    <!-- Soft lunar rim-glow behind porcelain -->
+    <ellipse cx="328" cy="566" rx="72" ry="102" fill="#e8e2d5" opacity="0.11" filter="url(#softGlow)"/>
+    <!-- Splayed foot ring -->
+    <path d="M 294,686 L 362,686 L 352,664 L 304,664 Z" fill="url(#xingPorcelain)" stroke="#9a9184" stroke-width="0.8"/>
+    <!-- High gracefully curved spout (left) -->
+    <path d="M 284,562 C 254,544 246,506 250,478 C 258,476 263,480 264,486 C 261,510 269,532 292,544 Z" fill="url(#xingPorcelain)" stroke="#8c8377" stroke-width="0.9"/>
+    <!-- Arched double-strap handle (right) -->
+    <path d="M 344,488 C 388,488 400,542 374,586 C 366,584 364,578 368,572 C 386,542 378,504 344,502 Z" fill="url(#xingPorcelain)" stroke="#8c8377" stroke-width="0.9"/>
+    <!-- Lobed ovoid porcelain body -->
+    <path d="M 304,664 C 276,632 268,582 284,538 C 294,512 310,498 314,470 L 342,470 C 346,498 362,512 372,538 C 388,582 380,632 352,664 Z" fill="url(#xingPorcelain)"/>
+    <!-- Delicate melon-lobed vertical flutes -->
+    <path d="M 314,506 C 296,554 294,614 314,660" fill="none" stroke="#9d9589" stroke-width="1" opacity="0.48"/>
+    <path d="M 328,504 C 326,556 326,614 328,662" fill="none" stroke="#9d9589" stroke-width="1" opacity="0.38"/>
+    <path d="M 342,506 C 358,554 360,614 342,660" fill="none" stroke="#857d71" stroke-width="1" opacity="0.48"/>
+    <!-- Flared lotus lip & tall neck -->
+    <path d="M 304,458 C 314,466 342,466 352,458 L 344,474 L 312,474 Z" fill="url(#xingPorcelain)"/>
+    <ellipse cx="328" cy="458" rx="24" ry="6" fill="#d8d2c6" stroke="#ffffff" stroke-width="0.9"/>
+    <!-- Crisp glossy specular porcelain highlight -->
+    <path d="M 300,536 C 290,566 292,608 306,638" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+  </g>
+
+  <!-- 5. RIGHT COMPANION: Fluted Persian Silver Goblet & Tang Coins -->
+  <g id="persian-silver-goblet">
+    <!-- Stemmed foot -->
+    <ellipse cx="892" cy="686" rx="38" ry="9" fill="#504b47" stroke="#b5ada1" stroke-width="0.9"/>
+    <path d="M 862,684 C 874,672 882,660 884,640 L 900,640 C 902,660 910,672 922,684 Z" fill="url(#persianSilver)"/>
+    <!-- Beaded knop on stem -->
+    <ellipse cx="892" cy="638" rx="14" ry="7" fill="#c7b07b" stroke="#f2db9b" stroke-width="0.8"/>
+    <!-- Fluted repousse silver cup bowl -->
+    <path d="M 838,540 C 836,596 858,632 892,634 C 926,632 948,596 946,540 Z" fill="url(#persianSilver)" stroke="#7c756c" stroke-width="1"/>
+    <!-- Vertical repousse flutes -->
+    <g stroke="#2c2826" stroke-width="1.3" opacity="0.55" fill="none">
+      <path d="M 854,544 C 853,588 866,618 880,628"/>
+      <path d="M 872,545 C 871,590 878,620 886,631"/>
+      <path d="M 892,546 L 892,632"/>
+      <path d="M 912,545 C 913,590 906,620 898,631"/>
+      <path d="M 930,544 C 931,588 918,618 904,628"/>
+    </g>
+    <!-- Specular highlights on flutes -->
+    <g stroke="#ffffff" stroke-width="1.6" opacity="0.65" stroke-linecap="round">
+      <path d="M 862,554 C 861,584 868,606 876,618"/>
+      <path d="M 881,556 C 881,586 884,608 888,622"/>
+      <path d="M 920,554 C 921,584 914,606 906,618"/>
+    </g>
+    <!-- Parcel-gilt rim -->
+    <ellipse cx="892" cy="540" rx="54" ry="12" fill="#2c251d" stroke="#e5c174" stroke-width="2.6"/>
+    <ellipse cx="892" cy="540" rx="49" ry="9" fill="#171310"/>
+
+    <!-- Tang bronze cash coins (round with square center hole, no text) -->
+    <g id="tang-coins">
+      <ellipse cx="812" cy="686" rx="18" ry="7" fill="#7c633b" stroke="#cfa968" stroke-width="1"/>
+      <polygon points="807,684 817,684 816,688 808,688" fill="#1a1110"/>
+      <ellipse cx="842" cy="695" rx="16" ry="6" fill="#6b5431" stroke="#b99356" stroke-width="0.9"/>
+      <polygon points="838,693 846,693 845,697 839,697" fill="#1a1110"/>
+      <ellipse cx="826" cy="679" rx="15" ry="6" fill="#8b6f42" stroke="#dfbb77" stroke-width="1"/>
+      <polygon points="822,677 830,677 829,681 823,681" fill="#1a1110"/>
+    </g>
+  </g>
+
+  <!-- 6. HERO CENTERPIECE: Tang Sancai Glazed Ceramic Bactrian Camel laden with Silk Bolts -->
+  <g id="sancai-camel">
+    <!-- Glazed rectangular ceramic statue base -->
+    <polygon points="462,664 748,664 764,686 446,686" fill="url(#sancaiCream)" stroke="#8c7555" stroke-width="1"/>
+    <polygon points="446,686 764,686 760,698 450,698" fill="#6e5a40"/>
+
+    <!-- Back far legs (darker glaze in shadow) -->
+    <path d="M 526,488 L 516,574 L 510,668 L 532,668 L 538,578 L 548,494 Z" fill="#5e3214"/>
+    <path d="M 672,482 L 686,570 L 694,668 L 716,668 L 708,568 L 696,478 Z" fill="#5e3214"/>
+
+    <!-- Front near legs with lustrous cream & dripping amber/green glaze -->
+    <path d="M 498,484 C 492,538 486,604 484,672 L 512,672 C 516,612 522,554 532,492 Z" fill="url(#sancaiCream)" stroke="#6e5638" stroke-width="0.9"/>
+    <!-- Amber & emerald glaze streaks on front leg -->
+    <path d="M 504,488 C 500,536 498,582 496,626 C 506,620 510,564 518,496 Z" fill="url(#sancaiAmber)" opacity="0.82"/>
+    <path d="M 516,496 C 514,528 510,554 508,576 C 514,572 520,540 524,500 Z" fill="url(#sancaiGreen)" opacity="0.72"/>
+
+    <!-- Hind near leg -->
+    <path d="M 664,474 C 680,530 698,596 716,672 L 742,672 C 728,596 716,530 704,468 Z" fill="url(#sancaiCream)" stroke="#6e5638" stroke-width="0.9"/>
+    <path d="M 678,478 C 692,526 704,578 716,626 C 724,616 714,554 700,476 Z" fill="url(#sancaiAmber)" opacity="0.84"/>
+
+    <!-- Sculpted splayed camel feet -->
+    <ellipse cx="498" cy="673" rx="18" ry="6" fill="#6b4523"/>
+    <ellipse cx="522" cy="670" rx="16" ry="5" fill="#462b16"/>
+    <ellipse cx="728" cy="673" rx="18" ry="6" fill="#6b4523"/>
+    <ellipse cx="705" cy="670" rx="16" ry="5" fill="#462b16"/>
+
+    <!-- Camel tail -->
+    <path d="M 716,422 C 742,438 750,472 744,506 C 736,498 730,468 712,442 Z" fill="url(#sancaiAmber)"/>
+
+    <!-- Main sculpted ceramic torso, sweeping S-curve neck & raised head -->
+    <path d="M 484,484
+             C 462,456 442,418 430,368
+             C 420,326 426,274 446,238
+             C 452,226 446,216 436,212
+             C 420,206 398,214 388,224
+             C 382,230 388,242 400,244
+             C 412,246 426,246 434,252
+             C 444,260 448,290 456,334
+             C 464,376 482,396 508,392
+             C 538,386 558,348 584,344
+             C 608,340 622,366 644,364
+             C 666,362 678,334 700,342
+             C 726,352 738,398 726,446
+             C 716,482 692,502 652,506
+             C 600,512 542,508 484,484 Z"
+          fill="url(#sancaiAmber)" stroke="#5c3010" stroke-width="1.2"/>
+
+    <!-- Shaggy sculpted neck mane tufts (glazed amber-cream) -->
+    <path d="M 428,368 C 406,356 402,324 416,294 C 408,274 418,248 438,242 C 436,278 440,326 458,376 Z" fill="url(#sancaiCream)" opacity="0.88"/>
+    <!-- Camel head sculptural details: open calling mouth, ear, brow, ceramic sheen -->
+    <path d="M 388,224 C 396,210 416,198 440,198 C 454,198 466,208 468,220 C 458,236 444,244 432,246" fill="url(#sancaiAmber)"/>
+    <path d="M 392,232 L 414,234 L 404,242 Z" fill="#2b1408"/>
+    <ellipse cx="436" cy="212" rx="4.5" ry="3" fill="#231209"/>
+    <circle cx="435" cy="211" r="1.2" fill="#fff2cf"/>
+    <path d="M 454,202 L 466,188 L 468,208 Z" fill="#a85e20"/>
+
+    <!-- Lustrous Sancai tri-color glaze drips cascading across torso & neck -->
+    <path d="M 464,370 C 482,398 490,446 496,484 C 512,482 518,440 508,392 Z" fill="url(#sancaiCream)" opacity="0.76"/>
+    <path d="M 526,406 C 534,448 538,482 544,502 C 560,498 564,458 558,412 Z" fill="url(#sancaiGreen)" opacity="0.82"/>
+    <path d="M 642,410 C 648,452 652,486 660,502 C 674,496 678,456 670,414 Z" fill="url(#sancaiGreen)" opacity="0.78"/>
+    <path d="M 588,426 C 594,462 598,494 604,508 C 618,504 622,468 616,426 Z" fill="url(#sancaiCream)" opacity="0.72"/>
+
+    <!-- Ornate Tang saddle blanket & emerald-glazed saddleboards straddling the two humps -->
+    <path d="M 520,382 C 556,356 656,356 694,382 L 702,448 C 652,468 558,468 512,448 Z" fill="url(#sancaiGreen)" stroke="#95d9b2" stroke-width="1"/>
+    <!-- Decorative beaded cream border on saddle blanket -->
+    <path d="M 516,442 C 562,460 650,460 698,442" fill="none" stroke="#f2dfb8" stroke-width="3" stroke-dasharray="6,5"/>
+    <!-- Sculpted ceramic saddle frame & protruding humps -->
+    <ellipse cx="578" cy="346" rx="26" ry="30" fill="url(#sancaiAmber)" stroke="#f0be74" stroke-width="0.9"/>
+    <ellipse cx="648" cy="348" rx="25" ry="28" fill="url(#sancaiAmber)" stroke="#f0be74" stroke-width="0.9"/>
+
+    <!-- ROLLED BROCADE SILK BOLTS & SILK ROAD CARGO lashed to saddle -->
+    <g id="silk-cargo">
+      <!-- Crimson brocade silk bolt -->
+      <rect x="526" y="344" width="138" height="30" rx="14" transform="rotate(-10 595 359)" fill="url(#silkCrimson)" stroke="#e28b79" stroke-width="1"/>
+      <ellipse cx="660" cy="348" rx="9" ry="15" transform="rotate(-10 660 348)" fill="#f0c878" stroke="#852c22" stroke-width="1.2"/>
+      <ellipse cx="660" cy="348" rx="4" ry="8" transform="rotate(-10 660 348)" fill="#6e2018"/>
+      <!-- Indigo brocade silk bolt -->
+      <rect x="542" y="370" width="144" height="28" rx="13" transform="rotate(6 614 384)" fill="url(#silkIndigo)" stroke="#8cb3d8" stroke-width="1"/>
+      <ellipse cx="684" cy="391" rx="8" ry="14" transform="rotate(6 684 391)" fill="#e8c882" stroke="#223a54" stroke-width="1.2"/>
+      <!-- Gold brocade silk bolt -->
+      <rect x="518" y="388" width="132" height="26" rx="12" transform="rotate(-4 584 401)" fill="url(#silkGold)" stroke="#ffeaad" stroke-width="1"/>
+      <ellipse cx="648" cy="396" rx="8" ry="13" transform="rotate(-4 648 396)" fill="#fff2c9" stroke="#8f6324" stroke-width="1.2"/>
+      <!-- Woven rope lashing cords -->
+      <path d="M 556,348 L 548,426 M 622,346 L 616,428" stroke="#d9bd8c" stroke-width="2.4" opacity="0.88"/>
+      <!-- Hanging glazed pilgrim flask -->
+      <ellipse cx="584" cy="436" rx="20" ry="22" fill="url(#sancaiAmber)" stroke="#f6ce84" stroke-width="1.2"/>
+      <ellipse cx="584" cy="436" rx="11" ry="13" fill="none" stroke="#ffe7a8" stroke-width="1" opacity="0.7"/>
+      <rect x="579" y="408" width="10" height="8" rx="2" fill="#8b4614"/>
+    </g>
+
+    <!-- Glossy ceramic specular reflections across the sancai glaze -->
+    <path d="M 442,270 C 438,300 442,334 452,360" fill="none" stroke="#fff4d6" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+    <path d="M 710,368 C 722,392 722,422 714,446" fill="none" stroke="#ffe5b2" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+    <path d="M 574,428 C 570,434 570,442 576,448" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.62"/>
+  </g>
+
+  <!-- 7. Delicate drifting incense wisps & golden dust motes (top-left clear) -->
+  <g stroke="#d2b48c" fill="none" opacity="0.2">
+    <path d="M 328,448 C 314,412 342,374 324,332 C 312,304 334,274 326,246" stroke-width="2"/>
+    <path d="M 890,524 C 906,482 878,440 898,396 C 910,368 888,334 902,298" stroke-width="1.6"/>
+  </g>
+  <g id="dust-motes" fill="#ebd09e">
+    <circle cx="486" cy="186" r="1.8" opacity="0.62"/>
+    <circle cx="542" cy="162" r="1.4" opacity="0.5"/>
+    <circle cx="628" cy="192" r="2.1" opacity="0.7"/>
+    <circle cx="718" cy="214" r="1.6" opacity="0.55"/>
+    <circle cx="786" cy="264" r="1.9" opacity="0.6"/>
+    <circle cx="842" cy="336" r="1.5" opacity="0.48"/>
+    <circle cx="956" cy="390" r="1.8" opacity="0.52"/>
+    <circle cx="988" cy="482" r="1.4" opacity="0.42"/>
+    <circle cx="388" cy="322" r="1.6" opacity="0.5"/>
+    <circle cx="268" cy="404" r="1.5" opacity="0.44"/>
+    <circle cx="222" cy="496" r="1.3" opacity="0.38"/>
+    <circle cx="520" cy="296" r="1.7" opacity="0.56"/>
+    <circle cx="680" cy="288" r="2.0" opacity="0.65"/>
+    <circle cx="764" cy="462" r="1.5" opacity="0.46"/>
+    <circle cx="432" cy="542" r="1.6" opacity="0.5"/>
+    <circle cx="586" cy="244" r="2.2" opacity="0.72" filter="url(#softGlow)"/>
+    <circle cx="814" cy="412" r="1.4" opacity="0.48"/>
+    <circle cx="932" cy="248" r="1.6" opacity="0.45"/>
+  </g>
+</svg>

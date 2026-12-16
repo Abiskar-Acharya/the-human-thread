@@ -1,0 +1,381 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian lunar space background -->
+    <radialGradient id="bgVoid" cx="56%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#18132d"/>
+      <stop offset="40%" stop-color="#0d0b1a"/>
+      <stop offset="76%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro museum spotlight -->
+    <linearGradient id="spotCone" x1="58%" y1="0%" x2="48%" y2="85%">
+      <stop offset="0%" stop-color="#9e6ae0" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#7a4ab0" stop-opacity="0.09"/>
+      <stop offset="80%" stop-color="#3c2261" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Royal violet rim aura behind Vikram lander -->
+    <radialGradient id="violetAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b484f2" stop-opacity="0.44"/>
+      <stop offset="40%" stop-color="#7a4ab0" stop-opacity="0.22"/>
+      <stop offset="74%" stop-color="#3a1e63" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Lunar South-Pole Regolith Diorama Island -->
+    <linearGradient id="regolithTop" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#433e59"/>
+      <stop offset="35%" stop-color="#2c293d"/>
+      <stop offset="72%" stop-color="#1b1929"/>
+      <stop offset="100%" stop-color="#11101a"/>
+    </linearGradient>
+    <linearGradient id="regolithEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221e33"/>
+      <stop offset="50%" stop-color="#141221"/>
+      <stop offset="100%" stop-color="#090810"/>
+    </linearGradient>
+
+    <!-- Crater interior shadow & south-pole water-ice frost glint -->
+    <radialGradient id="craterShadow" cx="42%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#0a0912"/>
+      <stop offset="68%" stop-color="#151324"/>
+      <stop offset="100%" stop-color="#3c3654"/>
+    </radialGradient>
+    <radialGradient id="waterIceGlint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d6f4ff" stop-opacity="0.92"/>
+      <stop offset="42%" stop-color="#79c8f5" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#3060a8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Crinkled Kapton Gold Foil Multi-Facet Gradients -->
+    <linearGradient id="goldFoilLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0b3"/>
+      <stop offset="32%" stop-color="#e8b443"/>
+      <stop offset="70%" stop-color="#a87018"/>
+      <stop offset="100%" stop-color="#f2c45a"/>
+    </linearGradient>
+    <linearGradient id="goldFoilMid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dba437"/>
+      <stop offset="48%" stop-color="#996414"/>
+      <stop offset="100%" stop-color="#5e3a09"/>
+    </linearGradient>
+    <linearGradient id="goldFoilDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8c5c12"/>
+      <stop offset="55%" stop-color="#523208"/>
+      <stop offset="100%" stop-color="#2e1b04"/>
+    </linearGradient>
+
+    <!-- Solar Panel Photovoltaic Deep Indigo-Violet -->
+    <linearGradient id="solarPanel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3e397a"/>
+      <stop offset="45%" stop-color="#1c1c45"/>
+      <stop offset="85%" stop-color="#10102b"/>
+      <stop offset="100%" stop-color="#5d42a6"/>
+    </linearGradient>
+
+    <!-- Titanium Metallic Ramp & Struts -->
+    <linearGradient id="titaniumMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d8d4eb"/>
+      <stop offset="45%" stop-color="#8882a6"/>
+      <stop offset="100%" stop-color="#3d3952"/>
+    </linearGradient>
+
+    <!-- Edge vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="strongBloom" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="crispGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Space Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Museum Spotlight Cone -->
+  <polygon points="440,0 850,0 1070,860 150,860" fill="url(#spotCone)"/>
+
+  <!-- Distant Crisp Stars & Subtle Crescent Earth in Lunar Sky (keeping top-left dark & uncluttered) -->
+  <g id="lunar-sky">
+    <circle cx="878" cy="148" r="24" fill="#13162b" stroke="#85a6f5" stroke-opacity="0.32" stroke-width="1"/>
+    <path d="M 870,126 A 24,24 0 0 1 898,162 A 20,20 0 0 0 870,126 Z" fill="#9bc7ff" opacity="0.72" filter="url(#crispGlow)"/>
+    <g fill="#e6dcff">
+      <circle cx="512" cy="96" r="1.4" opacity="0.6"/>
+      <circle cx="614" cy="134" r="1.1" opacity="0.5"/>
+      <circle cx="718" cy="88" r="1.6" opacity="0.72"/>
+      <circle cx="786" cy="176" r="1.2" opacity="0.52"/>
+      <circle cx="956" cy="118" r="1.5" opacity="0.65"/>
+      <circle cx="1018" cy="196" r="1.3" opacity="0.55"/>
+      <circle cx="932" cy="248" r="1.1" opacity="0.48"/>
+      <circle cx="1054" cy="312" r="1.4" opacity="0.46"/>
+      <circle cx="468" cy="188" r="1.2" opacity="0.5"/>
+      <circle cx="348" cy="242" r="1.3" opacity="0.42"/>
+      <circle cx="242" cy="316" r="1.2" opacity="0.38"/>
+      <circle cx="814" cy="256" r="1.1" opacity="0.44"/>
+    </g>
+  </g>
+
+  <!-- Royal Violet Rim-Light Halo Behind Vikram Lander -->
+  <ellipse cx="645" cy="405" rx="280" ry="230" fill="url(#violetAura)" filter="url(#strongBloom)"/>
+
+  <!-- ==================== LUNAR SOUTH-POLE REGOLITH DIORAMA ISLAND ==================== -->
+  <g id="lunar-terrain-diorama">
+    <!-- Ground Cast Shadow Under Diorama Slab -->
+    <ellipse cx="600" cy="792" rx="460" ry="72" fill="#030307" opacity="0.92" filter="url(#strongBloom)"/>
+
+    <!-- Sculpted Beveled Diorama Terrain Base -->
+    <path d="M 138,632 C 254,562 438,532 628,536 C 818,540 976,574 1068,638 C 1020,722 830,782 602,784 C 374,786 196,730 138,632 Z"
+          fill="url(#regolithTop)" stroke="#8b63c7" stroke-opacity="0.36" stroke-width="1.4"/>
+    <!-- Lower beveled cliff thickness of museum diorama island -->
+    <path d="M 138,632 C 196,730 374,786 602,784 C 830,782 1020,722 1068,638 L 1054,678 C 1002,758 820,816 602,818 C 382,820 206,766 152,672 Z"
+          fill="url(#regolithEdge)" stroke="#4c3573" stroke-opacity="0.32" stroke-width="1"/>
+
+    <!-- Deeply Shadowed South-Pole Craters with Subtle Shimmering Water-Ice Frost -->
+    <!-- Large Foreground Left Crater -->
+    <g id="crater-south-west">
+      <ellipse cx="322" cy="656" rx="108" ry="38" fill="url(#craterShadow)" stroke="#615882" stroke-opacity="0.42" stroke-width="1.4"/>
+      <path d="M 228,660 C 266,684 374,686 416,660 C 378,642 266,640 228,660 Z" fill="#080710" opacity="0.88"/>
+      <!-- Shimmering water-ice frost glints in permanent crater shadow -->
+      <ellipse cx="298" cy="664" rx="28" ry="7" fill="url(#waterIceGlint)" opacity="0.65" filter="url(#crispGlow)"/>
+      <circle cx="288" cy="662" r="2.2" fill="#e6f9ff" filter="url(#crispGlow)"/>
+      <circle cx="312" cy="667" r="1.8" fill="#bfefff" filter="url(#crispGlow)"/>
+      <circle cx="332" cy="661" r="1.5" fill="#e6f9ff"/>
+    </g>
+
+    <!-- Back-Right Shadowed Crater -->
+    <g id="crater-north-east">
+      <ellipse cx="888" cy="614" rx="84" ry="27" fill="url(#craterShadow)" stroke="#5b5278" stroke-opacity="0.38" stroke-width="1.2"/>
+      <path d="M 818,618 C 848,634 926,636 958,616 C 928,604 850,602 818,618 Z" fill="#080710" opacity="0.86"/>
+      <ellipse cx="876" cy="620" rx="22" ry="5.5" fill="url(#waterIceGlint)" opacity="0.58" filter="url(#crispGlow)"/>
+      <circle cx="868" cy="619" r="1.9" fill="#e6f9ff" filter="url(#crispGlow)"/>
+      <circle cx="888" cy="622" r="1.5" fill="#bfefff"/>
+    </g>
+
+    <!-- Front-Right Small Crater with Ice Glint -->
+    <g id="crater-south-east">
+      <ellipse cx="776" cy="726" rx="64" ry="20" fill="url(#craterShadow)" stroke="#564e73" stroke-opacity="0.36" stroke-width="1.1"/>
+      <ellipse cx="764" cy="728" rx="16" ry="4.5" fill="url(#waterIceGlint)" opacity="0.52"/>
+      <circle cx="762" cy="728" r="1.7" fill="#e6f9ff" filter="url(#crispGlow)"/>
+    </g>
+
+    <!-- Small Lunar Boulders & Regolith Pebbles -->
+    <g fill="#2b273d" stroke="#7d72a6" stroke-opacity="0.38" stroke-width="0.9">
+      <polygon points="214,616 232,606 248,614 238,624 218,622"/>
+      <polygon points="942,668 962,658 976,668 964,678 946,674"/>
+      <polygon points="482,732 496,725 508,732 498,740"/>
+      <polygon points="846,568 858,561 868,568 860,574"/>
+    </g>
+
+    <!-- Long Oblique South-Pole Cast Shadows on Regolith -->
+    <ellipse cx="640" cy="616" rx="154" ry="30" fill="#06050c" opacity="0.82" filter="url(#glow)"/>
+    <polygon points="478,644 378,708 424,724 522,658" fill="#07060f" opacity="0.62"/>
+
+    <!-- Twin Crisp Rover Wheel Tracks Left in Lunar Regolith -->
+    <g fill="none" stroke="#12101d" stroke-opacity="0.88" stroke-width="4.5" stroke-dasharray="5 3">
+      <path d="M 552,626 L 444,696"/>
+      <path d="M 578,638 L 470,710"/>
+    </g>
+    <g fill="none" stroke="#7d72a6" stroke-opacity="0.34" stroke-width="1.2" stroke-dasharray="5 3">
+      <path d="M 550,624 L 442,694"/>
+      <path d="M 576,636 L 468,708"/>
+    </g>
+  </g>
+
+  <!-- ==================== HERO 1: VIKRAM LANDER (GOLD-FOIL WRAPPED) ==================== -->
+  <g id="vikram-lander" transform="translate(658, 454)">
+    <!-- Back Landing Struts (behind body) -->
+    <g stroke="url(#titaniumMetal)" stroke-width="5" stroke-linecap="round">
+      <line x1="-62" y1="42" x2="-126" y2="128"/>
+      <line x1="-88" y1="92" x2="-46" y2="62" stroke-width="3"/>
+      <line x1="68" y1="42" x2="142" y2="128"/>
+      <line x1="104" y1="88" x2="54" y2="62" stroke-width="3"/>
+    </g>
+    <!-- Back Footpads -->
+    <ellipse cx="-126" cy="130" rx="19" ry="6.5" fill="#4f4a66" stroke="#b4a8d9" stroke-opacity="0.5" stroke-width="1"/>
+    <ellipse cx="142" cy="130" rx="19" ry="6.5" fill="#3a364d" stroke="#8b82ad" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- Underbelly Descent Thruster Nozzles (4 corner engines) -->
+    <g fill="#2e2a40" stroke="#998ec2" stroke-opacity="0.45" stroke-width="1">
+      <path d="M -52,72 L -58,92 L -36,92 L -42,72 Z"/>
+      <path d="M 42,72 L 36,92 L 58,92 L 52,72 Z"/>
+      <path d="M -10,80 L -16,100 L 10,100 L 4,80 Z"/>
+    </g>
+
+    <!-- Main Boxy Gold-Foil-Wrapped Lander Chassis (Multi-Faceted Crinkled Kapton Foil) -->
+    <!-- Top Deck (slightly octagonal isometric top) -->
+    <polygon points="-86,-96 64,-114 114,-74 -36,-56" fill="url(#goldFoilLight)" stroke="#fff4cc" stroke-opacity="0.62" stroke-width="1.3"/>
+    <!-- Front-Left Sunlit Gold-Foil Wall -->
+    <polygon points="-86,-96 -36,-56 -36,78 -86,38" fill="url(#goldFoilLight)" stroke="#ffe599" stroke-opacity="0.52" stroke-width="1.2"/>
+    <!-- Front-Right Gold-Foil Wall (with solar array panel) -->
+    <polygon points="-36,-56 114,-74 114,58 -36,78" fill="url(#goldFoilMid)" stroke="#d9a43b" stroke-opacity="0.48" stroke-width="1.2"/>
+
+    <!-- Sculpted Crinkled Foil Facet Highlights (authentic Kapton MLI texture!) -->
+    <g opacity="0.58">
+      <polygon points="-84,-92 -56,-72 -62,-26 -84,-42" fill="#fff2bd" opacity="0.42"/>
+      <polygon points="-62,-26 -38,-48 -38,18 -64,-2" fill="#7d500d" opacity="0.45"/>
+      <polygon points="-84,4 -60,24 -38,74 -84,36" fill="#ffe082" opacity="0.34"/>
+      <polygon points="-32,-52 38,-60 12,-14 -32,-8" fill="#ffe699" opacity="0.28"/>
+      <polygon points="38,-60 110,-70 86,-18 12,-14" fill="#633c09" opacity="0.42"/>
+      <polygon points="-32,12 24,4 48,46 -32,74" fill="#4f2f06" opacity="0.38"/>
+      <polygon points="24,4 110,-8 110,56 48,46" fill="#e6b03e" opacity="0.24"/>
+    </g>
+
+    <!-- Side-Mounted Dark Photovoltaic Solar Panel Arrays -->
+    <!-- Right-facing main solar panel -->
+    <polygon points="-16,-38 96,-52 96,36 -16,50" fill="url(#solarPanel)" stroke="#9e8ce6" stroke-opacity="0.62" stroke-width="1.3"/>
+    <!-- Photovoltaic cell grid lines -->
+    <g stroke="#6c5cb8" stroke-opacity="0.42" stroke-width="0.8">
+      <line x1="12" y1="-41" x2="12" y2="46"/>
+      <line x1="40" y1="-45" x2="40" y2="43"/>
+      <line x1="68" y1="-48" x2="68" y2="39"/>
+      <line x1="-16" y1="-8" x2="96" y2="-22"/>
+      <line x1="-16" y1="20" x2="96" y2="6"/>
+    </g>
+
+    <!-- Left-facing side solar strip -->
+    <polygon points="-78,-62 -44,-36 -44,24 -78,-2" fill="url(#solarPanel)" stroke="#a894f0" stroke-opacity="0.55" stroke-width="1.1"/>
+    <g stroke="#6c5cb8" stroke-opacity="0.4" stroke-width="0.7">
+      <line x1="-61" y1="-49" x2="-61" y2="11"/>
+      <line x1="-78" y1="-32" x2="-44" y2="-6"/>
+    </g>
+
+    <!-- Top Scientific Instruments, High-Gain Dish Antenna & Sensors -->
+    <!-- High-gain parabolic communication dish -->
+    <g transform="translate(46, -112)">
+      <line x1="0" y1="18" x2="0" y2="0" stroke="#b4aed4" stroke-width="3"/>
+      <ellipse cx="0" cy="-4" rx="28" ry="12" transform="rotate(-16)" fill="#dfdcf0" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2"/>
+      <ellipse cx="0" cy="-4" rx="18" ry="7" transform="rotate(-16)" fill="#8c86ad"/>
+      <line x1="0" y1="-4" x2="-4" y2="-20" stroke="#ffffff" stroke-width="1.6"/>
+      <circle cx="-4" cy="-21" r="2.8" fill="#ffe5a0" filter="url(#crispGlow)"/>
+    </g>
+    <!-- Laser Retroreflector Array & Star Sensor Box on top deck -->
+    <polygon points="-44,-92 -12,-96 -2,-84 -34,-80" fill="#c7c2de" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1"/>
+    <polygon points="-34,-80 -2,-84 -2,-68 -34,-64" fill="#6d678a"/>
+    <!-- Vertical S-band rod antenna -->
+    <line x1="-68" y1="-90" x2="-74" y2="-134" stroke="#d8d4eb" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="-74" cy="-136" r="3" fill="#c392ff" filter="url(#crispGlow)"/>
+
+    <!-- Front Landing Struts (Foreground, crisp metallic shading) -->
+    <g stroke="url(#titaniumMetal)" stroke-width="6" stroke-linecap="round">
+      <!-- Front-Left Strut -->
+      <line x1="-76" y1="42" x2="-106" y2="164"/>
+      <line x1="-90" y1="108" x2="-36" y2="74" stroke-width="3.5"/>
+      <!-- Front-Right Strut -->
+      <line x1="106" y1="54" x2="128" y2="168"/>
+      <line x1="118" y1="112" x2="64" y2="66" stroke-width="3.5"/>
+    </g>
+    <!-- Foreground Round Landing Footpads -->
+    <ellipse cx="-106" cy="166" rx="22" ry="7.5" fill="#706a8c" stroke="#dfd8f5" stroke-opacity="0.65" stroke-width="1.2"/>
+    <ellipse cx="128" cy="170" rx="22" ry="7.5" fill="#5e5878" stroke="#c3b8e6" stroke-opacity="0.58" stroke-width="1.2"/>
+
+    <!-- Deployed Two-Segment Titanium Rover Ramp Extending Front-Left to Regolith -->
+    <g id="deployed-ramp">
+      <polygon points="-74,34 -36,64 -116,178 -156,148" fill="url(#titaniumMetal)" stroke="#efeaff" stroke-opacity="0.65" stroke-width="1.3"/>
+      <!-- Ramp structural rails & traction rungs -->
+      <line x1="-74" y1="34" x2="-156" y2="148" stroke="#ffffff" stroke-opacity="0.72" stroke-width="2.4"/>
+      <line x1="-36" y1="64" x2="-116" y2="178" stroke="#423d59" stroke-width="2.6"/>
+      <g stroke="#3c3752" stroke-opacity="0.58" stroke-width="1.4">
+        <line x1="-84" y1="48" x2="-46" y2="78"/>
+        <line x1="-98" y1="68" x2="-60" y2="98"/>
+        <line x1="-112" y1="88" x2="-74" y2="118"/>
+        <line x1="-126" y1="108" x2="-88" y2="138"/>
+        <line x1="-140" y1="128" x2="-102" y2="158"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== HERO 2: PRAGYAN SIX-WHEELED SOLAR ROVER ==================== -->
+  <g id="pragyan-rover" transform="translate(476, 654)">
+    <!-- Rover ground shadow -->
+    <ellipse cx="2" cy="36" rx="58" ry="15" fill="#05040a" opacity="0.82" filter="url(#glow)"/>
+
+    <!-- Back 3 Wheels (occluded side) -->
+    <g fill="#2b273d" stroke="#8f86b8" stroke-width="1.2">
+      <circle cx="-26" cy="10" r="10"/>
+      <circle cx="0" cy="4" r="10"/>
+      <circle cx="26" cy="-2" r="10"/>
+    </g>
+
+    <!-- Gold-Foil Wrapped Rectangular Rover Chassis -->
+    <polygon points="-40,-16 26,-30 50,-16 -16,-2" fill="url(#goldFoilLight)" stroke="#fff0ba" stroke-opacity="0.7" stroke-width="1.1"/>
+    <polygon points="-40,-16 -16,-2 -16,18 -40,4" fill="url(#goldFoilLight)" stroke="#ffe599" stroke-opacity="0.55" stroke-width="1"/>
+    <polygon points="-16,-2 50,-16 50,4 -16,18" fill="url(#goldFoilMid)" stroke="#d9a43b" stroke-opacity="0.5" stroke-width="1"/>
+
+    <!-- Raised Tilted Solar Panel Fin (iconic Pragyan silhouette!) -->
+    <polygon points="-14,-16 44,-28 60,-72 2,-60" fill="url(#solarPanel)" stroke="#c7b5ff" stroke-opacity="0.78" stroke-width="1.4"/>
+    <!-- Solar cell grid on rover fin -->
+    <g stroke="#7a6bc7" stroke-opacity="0.5" stroke-width="0.8">
+      <line x1="15" y1="-22" x2="31" y2="-66"/>
+      <line x1="-6" y1="-38" x2="52" y2="-50"/>
+    </g>
+    <!-- Tiny front stereo navigation cameras -->
+    <rect x="-34" y="-12" width="12" height="7" rx="2" fill="#1b182e" stroke="#d5c8ff" stroke-width="0.9"/>
+    <circle cx="-30" cy="-8.5" r="1.6" fill="#9be0ff" filter="url(#crispGlow)"/>
+    <circle cx="-25" cy="-8.5" r="1.6" fill="#9be0ff" filter="url(#crispGlow)"/>
+
+    <!-- Rocker-Bogie Suspension Struts -->
+    <g stroke="#d4cee8" stroke-width="2.4" stroke-linecap="round">
+      <line x1="-22" y1="8" x2="-34" y2="28"/>
+      <line x1="4" y1="10" x2="2" y2="24"/>
+      <line x1="28" y1="2" x2="36" y2="18"/>
+      <line x1="-22" y1="8" x2="28" y2="2" stroke-width="1.8"/>
+    </g>
+
+    <!-- Front 3 Precision Cleated Lunar Wheels -->
+    <g fill="#453f5e" stroke="#dfd8f5" stroke-width="1.6">
+      <circle cx="-34" cy="28" r="11"/>
+      <circle cx="2" cy="24" r="11"/>
+      <circle cx="36" cy="18" r="11"/>
+    </g>
+    <g fill="#c3b8e6">
+      <circle cx="-34" cy="28" r="3.5"/>
+      <circle cx="2" cy="24" r="3.5"/>
+      <circle cx="36" cy="18" r="3.5"/>
+    </g>
+  </g>
+
+  <!-- Subtle Electrostatic Lunar Dust Motes & Rim Sparkles (18 particles) -->
+  <g id="lunar-dust-motes">
+    <circle cx="486" cy="286" r="1.6" fill="#ffe5a0" opacity="0.58" filter="url(#crispGlow)"/>
+    <circle cx="548" cy="236" r="1.4" fill="#d5b8ff" opacity="0.54"/>
+    <circle cx="774" cy="282" r="1.8" fill="#e8d8ff" opacity="0.56" filter="url(#crispGlow)"/>
+    <circle cx="852" cy="364" r="1.5" fill="#c392ff" opacity="0.5"/>
+    <circle cx="912" cy="462" r="1.6" fill="#d5b8ff" opacity="0.48"/>
+    <circle cx="436" cy="412" r="1.5" fill="#ffe5a0" opacity="0.52"/>
+    <circle cx="384" cy="494" r="1.7" fill="#c392ff" opacity="0.48"/>
+    <circle cx="322" cy="568" r="1.4" fill="#bfefff" opacity="0.55" filter="url(#crispGlow)"/>
+    <circle cx="268" cy="642" r="1.6" fill="#d6f4ff" opacity="0.58"/>
+    <circle cx="524" cy="702" r="1.5" fill="#ffe5a0" opacity="0.44"/>
+    <circle cx="672" cy="734" r="1.4" fill="#d5b8ff" opacity="0.46"/>
+    <circle cx="826" cy="696" r="1.6" fill="#bfefff" opacity="0.52"/>
+    <circle cx="964" cy="568" r="1.3" fill="#c392ff" opacity="0.42"/>
+    <circle cx="592" cy="184" r="1.5" fill="#e8d8ff" opacity="0.5"/>
+    <circle cx="732" cy="196" r="1.4" fill="#ffe5a0" opacity="0.48"/>
+    <circle cx="388" cy="738" r="1.5" fill="#bfefff" opacity="0.44"/>
+    <circle cx="614" cy="542" r="1.4" fill="#ffe5a0" opacity="0.52"/>
+    <circle cx="812" cy="482" r="1.5" fill="#d5b8ff" opacity="0.48"/>
+  </g>
+
+  <!-- Seamless Dark Obsidian Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

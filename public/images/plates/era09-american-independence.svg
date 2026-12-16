@@ -1,0 +1,432 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="bgVoid" cx="55%" cy="46%" r="65%" fx="58%" fy="40%">
+      <stop offset="0%" stop-color="#1d1112"/>
+      <stop offset="32%" stop-color="#120c10"/>
+      <stop offset="68%" stop-color="#09080f"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Edge vignette into #08080e -->
+    <radialGradient id="vignette" cx="50%" cy="50%" r="58%">
+      <stop offset="55%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro spotlight cone from upper right -->
+    <linearGradient id="spotCone" x1="78%" y1="0%" x2="38%" y2="85%">
+      <stop offset="0%" stop-color="#e37962" stop-opacity="0.22"/>
+      <stop offset="35%" stop-color="#b04a3a" stop-opacity="0.11"/>
+      <stop offset="75%" stop-color="#b04a3a" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Crimson rim aura behind hero objects -->
+    <radialGradient id="crimsonHalo" cx="52%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#c95a46" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#b04a3a" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#b04a3a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Mahogany tabletop surface -->
+    <linearGradient id="mahoganyTop" x1="15%" y1="0%" x2="88%" y2="100%">
+      <stop offset="0%" stop-color="#2a1312"/>
+      <stop offset="35%" stop-color="#3c1b18"/>
+      <stop offset="68%" stop-color="#241010"/>
+      <stop offset="100%" stop-color="#11080b"/>
+    </linearGradient>
+    <linearGradient id="mahoganyBevel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14080a"/>
+      <stop offset="30%" stop-color="#5d2820"/>
+      <stop offset="62%" stop-color="#b04a3a" stop-opacity="0.7"/>
+      <stop offset="85%" stop-color="#3a1614"/>
+      <stop offset="100%" stop-color="#0d070a"/>
+    </linearGradient>
+    <linearGradient id="mahoganySide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#261010"/>
+      <stop offset="40%" stop-color="#160a0d"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </linearGradient>
+
+    <!-- Dark oak yoke & timber stand -->
+    <linearGradient id="oakWood" x1="0%" y1="0%" x2="100%" y2="25%">
+      <stop offset="0%" stop-color="#19100e"/>
+      <stop offset="30%" stop-color="#3b231b"/>
+      <stop offset="65%" stop-color="#2b1914"/>
+      <stop offset="92%" stop-color="#5d2c22"/>
+      <stop offset="100%" stop-color="#9e4334"/>
+    </linearGradient>
+    <linearGradient id="oakDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#120b0b"/>
+      <stop offset="50%" stop-color="#271713"/>
+      <stop offset="100%" stop-color="#4e241d"/>
+    </linearGradient>
+
+    <!-- Heavy patinated colonial bronze bell -->
+    <linearGradient id="bronzeBody" x1="8%" y1="12%" x2="96%" y2="82%">
+      <stop offset="0%" stop-color="#1d1814"/>
+      <stop offset="18%" stop-color="#3b3225"/>
+      <stop offset="36%" stop-color="#5c4b33"/>
+      <stop offset="56%" stop-color="#876b47"/>
+      <stop offset="76%" stop-color="#624632"/>
+      <stop offset="90%" stop-color="#b65b44"/>
+      <stop offset="100%" stop-color="#f29b79"/>
+    </linearGradient>
+    <linearGradient id="bronzePatina" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4e6353" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#364a3f" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8c4232" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="bronzeLip" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#161210"/>
+      <stop offset="28%" stop-color="#4a3d2b"/>
+      <stop offset="58%" stop-color="#9b7c52"/>
+      <stop offset="82%" stop-color="#d47b5c"/>
+      <stop offset="100%" stop-color="#ffbfa0"/>
+    </linearGradient>
+    <linearGradient id="bellInterior" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090709"/>
+      <stop offset="65%" stop-color="#1a1211"/>
+      <stop offset="100%" stop-color="#3a231c"/>
+    </linearGradient>
+
+    <!-- Wrought iron hardware -->
+    <linearGradient id="ironStrap" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b1b20"/>
+      <stop offset="55%" stop-color="#3a373b"/>
+      <stop offset="90%" stop-color="#7c4239"/>
+      <stop offset="100%" stop-color="#c46552"/>
+    </linearGradient>
+
+    <!-- Cream vellum parchment scroll -->
+    <linearGradient id="parchmentMain" x1="10%" y1="5%" x2="90%" y2="95%">
+      <stop offset="0%" stop-color="#cbb896"/>
+      <stop offset="24%" stop-color="#eee0c2"/>
+      <stop offset="54%" stop-color="#f6ebd3"/>
+      <stop offset="78%" stop-color="#d8be98"/>
+      <stop offset="100%" stop-color="#9d775b"/>
+    </linearGradient>
+    <linearGradient id="parchmentRoll" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7d5c46"/>
+      <stop offset="30%" stop-color="#e9d8b7"/>
+      <stop offset="62%" stop-color="#fff4dd"/>
+      <stop offset="88%" stop-color="#b08b6a"/>
+      <stop offset="100%" stop-color="#5d3f32"/>
+    </linearGradient>
+
+    <!-- Pewter inkstand -->
+    <linearGradient id="pewterGrad" x1="0%" y1="0%" x2="100%" y2="15%">
+      <stop offset="0%" stop-color="#24272f"/>
+      <stop offset="25%" stop-color="#5b616e"/>
+      <stop offset="48%" stop-color="#aeb4bf"/>
+      <stop offset="68%" stop-color="#626874"/>
+      <stop offset="88%" stop-color="#8c5851"/>
+      <stop offset="100%" stop-color="#e3947e"/>
+    </linearGradient>
+
+    <!-- White goose quill feather -->
+    <linearGradient id="quillVane" x1="0%" y1="0%" x2="100%" y2="95%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#efe8dc"/>
+      <stop offset="80%" stop-color="#cbbdb0"/>
+      <stop offset="100%" stop-color="#b06556"/>
+    </linearGradient>
+    <linearGradient id="quillShaft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff8ee"/>
+      <stop offset="60%" stop-color="#d4c6b2"/>
+      <stop offset="100%" stop-color="#6e5a4b"/>
+    </linearGradient>
+
+    <!-- Brass seal stamp & crimson wax -->
+    <linearGradient id="brassSeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4e351e"/>
+      <stop offset="35%" stop-color="#cfa05b"/>
+      <stop offset="60%" stop-color="#fce0a2"/>
+      <stop offset="85%" stop-color="#a8643a"/>
+      <stop offset="100%" stop-color="#5c2a1e"/>
+    </linearGradient>
+    <radialGradient id="waxSeal" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#e56651"/>
+      <stop offset="48%" stop-color="#b04a3a"/>
+      <stop offset="85%" stop-color="#6d2219"/>
+      <stop offset="100%" stop-color="#3f110d"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="emberGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="castBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="fineBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <!-- 1. Deep Obsidian Museum Backdrop -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <ellipse cx="620" cy="450" rx="450" ry="330" fill="url(#crimsonHalo)"/>
+  <polygon points="730,-20 1160,-20 780,820 190,820" fill="url(#spotCone)"/>
+
+  <!-- 2. Sculpted Dark Mahogany Diorama Plinth / Tabletop -->
+  <g id="mahogany-plinth">
+    <!-- Ground ambient drop shadow -->
+    <ellipse cx="605" cy="795" rx="495" ry="56" fill="#040408" opacity="0.92" filter="url(#castBlur)"/>
+    <!-- Front vertical apron -->
+    <polygon points="128,708 1072,708 1048,796 152,796" fill="url(#mahoganySide)"/>
+    <!-- Beveled mahogany front trim -->
+    <polygon points="122,692 1078,692 1072,714 128,714" fill="url(#mahoganyBevel)"/>
+    <!-- Perspective tabletop surface -->
+    <polygon points="215,576 985,576 1078,692 122,692" fill="url(#mahoganyTop)"/>
+    <!-- Subtle wood grain shimmer lines -->
+    <path d="M 240,602 Q 520,596 960,604" stroke="#6b2f26" stroke-width="1.2" opacity="0.22" fill="none"/>
+    <path d="M 195,634 Q 580,626 1005,636" stroke="#7d362b" stroke-width="1.4" opacity="0.2" fill="none"/>
+    <path d="M 162,664 Q 610,658 1038,666" stroke="#b04a3a" stroke-width="1" opacity="0.18" fill="none"/>
+    <!-- Specular tabletop sheen under parchment and bell -->
+    <ellipse cx="660" cy="645" rx="290" ry="42" fill="#b04a3a" opacity="0.09" filter="url(#castBlur)"/>
+    <!-- Crisp rim highlight along front edge -->
+    <line x1="125" y1="692" x2="1075" y2="692" stroke="#df7a63" stroke-width="1.4" opacity="0.45"/>
+  </g>
+
+  <!-- 3. Cast Shadows on Mahogany Surface -->
+  <g id="surface-shadows" filter="url(#castBlur)" opacity="0.78">
+    <ellipse cx="445" cy="642" rx="195" ry="40" fill="#050306"/>
+    <ellipse cx="755" cy="654" rx="185" ry="34" fill="#050306"/>
+    <ellipse cx="890" cy="616" rx="68" ry="20" fill="#050306"/>
+  </g>
+
+  <!-- 4. Heavy Patinated Colonial Bronze Bell & Carved Oak Yoke (Left-Center Hero) -->
+  <g id="liberty-bell-assembly">
+    <!-- Rear timber stanchion posts supporting yoke -->
+    <polygon points="262,270 294,270 282,638 242,638" fill="url(#oakDark)"/>
+    <polygon points="294,270 306,274 294,638 282,638" fill="#5e2d23" opacity="0.7"/>
+    <polygon points="598,270 630,270 648,638 608,638" fill="url(#oakWood)"/>
+    <!-- Base timber feet on mahogany -->
+    <polygon points="222,626 312,626 322,648 212,648" fill="url(#oakWood)"/>
+    <polygon points="578,626 668,626 678,648 568,648" fill="url(#oakWood)"/>
+    <line x1="215" y1="627" x2="310" y2="627" stroke="#c86853" stroke-width="1.2" opacity="0.4"/>
+    <line x1="580" y1="627" x2="668" y2="627" stroke="#e07e66" stroke-width="1.3" opacity="0.55"/>
+
+    <!-- Heavy carved dark oak yoke beam -->
+    <path d="M 244,242 L 646,242 L 656,284 L 598,306 L 292,306 L 234,284 Z" fill="url(#oakWood)"/>
+    <path d="M 244,242 L 646,242 L 640,256 L 250,256 Z" fill="#70352a" opacity="0.55"/>
+    <!-- Woodgrain carving grooves on yoke -->
+    <path d="M 264,264 Q 445,256 626,264" stroke="#140a09" stroke-width="2" fill="none" opacity="0.65"/>
+    <path d="M 272,282 Q 445,274 618,282" stroke="#140a09" stroke-width="1.8" fill="none" opacity="0.6"/>
+    <!-- Forged iron yoke mounting straps & bolt heads -->
+    <rect x="366" y="236" width="22" height="76" rx="3" fill="url(#ironStrap)"/>
+    <rect x="502" y="236" width="22" height="76" rx="3" fill="url(#ironStrap)"/>
+    <circle cx="377" cy="252" r="4.5" fill="#7c473e"/>
+    <circle cx="377" cy="296" r="4.5" fill="#7c473e"/>
+    <circle cx="513" cy="252" r="4.5" fill="#d47b63"/>
+    <circle cx="513" cy="296" r="4.5" fill="#d47b63"/>
+    <!-- Top yoke crimson rim highlight -->
+    <path d="M 250,243 L 645,243 L 654,282" stroke="#f08f72" stroke-width="1.8" fill="none" opacity="0.6"/>
+
+    <!-- Bell cannon (crown mounting loops) -->
+    <path d="M 402,302 C 402,282 422,282 428,304 L 462,304 C 468,282 488,282 488,302 L 494,324 L 396,324 Z" fill="url(#bronzeBody)"/>
+
+    <!-- Bell interior underside shadow & clapper -->
+    <ellipse cx="445" cy="574" rx="154" ry="30" fill="url(#bellInterior)"/>
+    <!-- Clapper stem & spherical striker ball -->
+    <path d="M 440,542 L 450,542 L 453,588 L 437,588 Z" fill="#2c211b"/>
+    <circle cx="445" cy="596" r="22" fill="url(#bronzeBody)"/>
+    <path d="M 455,580 A 18,18 0 0,1 463,604" stroke="#f29a78" stroke-width="2" fill="none" opacity="0.7"/>
+
+    <!-- Main Sculpted Bell Silhouette -->
+    <path d="M 382,318
+             C 344,322 326,356 320,404
+             C 312,468 294,518 268,554
+             C 262,562 266,574 282,580
+             C 326,596 384,604 445,604
+             C 506,604 564,596 608,580
+             C 624,574 628,562 622,554
+             C 596,518 578,468 570,404
+             C 564,356 546,322 508,318 Z"
+          fill="url(#bronzeBody)"/>
+
+    <!-- Subtle verdigris bronze patina overlay -->
+    <path d="M 382,318 C 344,322 326,356 320,404 C 312,468 294,518 268,554 C 262,562 266,574 282,580 C 326,596 384,604 445,604 C 506,604 564,596 608,580 C 624,574 628,562 622,554 C 596,518 578,468 570,404 C 564,356 546,322 508,318 Z"
+          fill="url(#bronzePatina)"/>
+
+    <!-- Sculpted broad vertical highlight sheen on bell body -->
+    <path d="M 468,324 C 492,350 502,428 522,516 C 529,548 538,572 548,584 L 512,592 C 498,568 486,510 476,434 C 468,376 456,342 444,324 Z"
+          fill="#d9a676" opacity="0.22" filter="url(#fineBlur)"/>
+
+    <!-- Raised decorative double molding bands (shoulder & sound bow) -->
+    <path d="M 326,374 Q 445,392 564,374" stroke="#241c14" stroke-width="5" fill="none" opacity="0.72"/>
+    <path d="M 325,378 Q 445,396 565,378" stroke="#c89b6e" stroke-width="2" fill="none" opacity="0.65"/>
+    <path d="M 322,390 Q 445,408 568,390" stroke="#241c14" stroke-width="4" fill="none" opacity="0.65"/>
+    <path d="M 321,393 Q 445,411 569,393" stroke="#e89a78" stroke-width="1.6" fill="none" opacity="0.55"/>
+
+    <path d="M 284,536 Q 445,562 606,536" stroke="#1e1511" stroke-width="5.5" fill="none" opacity="0.78"/>
+    <path d="M 282,541 Q 445,567 608,541" stroke="url(#bronzeLip)" stroke-width="3" fill="none" opacity="0.88"/>
+    <path d="M 271,564 Q 445,594 619,564" stroke="url(#bronzeLip)" stroke-width="3.2" fill="none" opacity="0.92"/>
+
+    <!-- Iconic jagged Liberty Bell crack with deep shadow & bright fractured edge -->
+    <path d="M 488,598 L 484,562 L 494,544 L 478,512 L 488,486 L 474,458 L 486,434 L 478,412 L 485,394"
+          stroke="#0a0607" stroke-width="6.5" stroke-linejoin="bevel" stroke-linecap="round" fill="none"/>
+    <path d="M 491,598 L 487,562 L 497,544 L 481,512 L 491,486 L 477,458 L 489,434 L 481,412"
+          stroke="#f3a682" stroke-width="1.8" stroke-linejoin="bevel" fill="none" opacity="0.85"/>
+    <!-- Two historical repair rivet pins bridging the crack -->
+    <circle cx="481" cy="524" r="3" fill="#c98e62" stroke="#1b120e" stroke-width="1"/>
+    <circle cx="491" cy="521" r="3" fill="#e89f78" stroke="#1b120e" stroke-width="1"/>
+    <circle cx="477" cy="472" r="2.8" fill="#c98e62" stroke="#1b120e" stroke-width="1"/>
+    <circle cx="487" cy="469" r="2.8" fill="#e89f78" stroke="#1b120e" stroke-width="1"/>
+
+    <!-- Fiery brick-crimson right-edge rim light on bell silhouette -->
+    <path d="M 510,320 C 546,324 563,358 569,405 C 577,469 595,519 621,555 C 625,562 622,572 608,578"
+          stroke="#ff9c7a" stroke-width="3" fill="none" opacity="0.82" filter="url(#emberGlow)"/>
+  </g>
+
+  <!-- 5. Unfurled Blank Cream Parchment Scroll (Right-Center Foreground) -->
+  <g id="parchment-scroll">
+    <!-- Cast shadow directly beneath curled sheet -->
+    <path d="M 596,650 C 668,622 778,610 886,618 L 938,676 C 836,688 712,692 612,676 Z"
+          fill="#060408" opacity="0.72" filter="url(#fineBlur)"/>
+
+    <!-- Far rolled parchment cylinder (upper edge) -->
+    <path d="M 632,576 L 866,576 C 878,576 882,598 866,604 L 632,604 C 618,600 618,580 632,576 Z"
+          fill="url(#parchmentRoll)"/>
+    <ellipse cx="632" cy="590" rx="8" ry="14" fill="#6b4b38"/>
+    <ellipse cx="632" cy="590" rx="4.5" ry="9" fill="#2e1d16"/>
+    <ellipse cx="866" cy="590" rx="8" ry="14" fill="#d9be9a"/>
+    <ellipse cx="866" cy="590" rx="4" ry="8" fill="#704c39"/>
+
+    <!-- Unfurled blank cream parchment body (NO TEXT) -->
+    <path d="M 636,596
+             C 716,592 794,594 868,598
+             C 896,626 916,646 934,668
+             C 832,684 708,684 596,668
+             C 614,644 624,622 636,596 Z"
+          fill="url(#parchmentMain)"/>
+
+    <!-- Subtle warm vellum fold shading (organic paper wave, zero text) -->
+    <path d="M 622,638 C 722,626 822,630 912,642" stroke="#bda17c" stroke-width="18" opacity="0.16" fill="none" filter="url(#fineBlur)"/>
+    <path d="M 602,664 C 712,678 828,678 930,664" stroke="#fff7e6" stroke-width="1.6" opacity="0.65" fill="none"/>
+
+    <!-- Front curled scroll lip -->
+    <path d="M 588,656 C 594,646 616,648 626,658 C 726,674 824,674 924,658 C 936,656 942,672 928,680 C 824,696 708,696 594,680 C 584,676 582,664 588,656 Z"
+          fill="url(#parchmentRoll)"/>
+    <ellipse cx="592" cy="668" rx="7" ry="12" fill="#5e4031"/>
+    <ellipse cx="592" cy="668" rx="3.5" ry="6.5" fill="#231410"/>
+
+    <!-- Crimson Wax Seal Pool on lower-right corner of parchment -->
+    <path d="M 852,646 C 862,638 880,639 890,646 C 899,652 896,664 884,668 C 872,672 854,670 846,662 C 841,656 845,650 852,646 Z"
+          fill="url(#waxSeal)"/>
+    <ellipse cx="870" cy="655" rx="16" ry="9" fill="none" stroke="#ff9d82" stroke-width="1.3" opacity="0.65"/>
+    <ellipse cx="870" cy="655" rx="9" ry="5" fill="#8e2c20"/>
+  </g>
+
+  <!-- 6. Gleaming Pewter Inkstand & Tall White Goose-Quill Pen (Right Hero) -->
+  <g id="inkstand-and-quill">
+    <!-- Pewter inkstand wide saucer tray -->
+    <ellipse cx="888" cy="610" rx="64" ry="18" fill="#181a21"/>
+    <ellipse cx="888" cy="606" rx="64" ry="17" fill="url(#pewterGrad)"/>
+    <ellipse cx="888" cy="605" rx="50" ry="12" fill="#22252e"/>
+    <!-- Fluted pewter inkwell body -->
+    <path d="M 856,554 C 856,544 920,544 920,554 L 926,596 C 926,608 850,608 850,596 Z" fill="url(#pewterGrad)"/>
+    <!-- Decorative turned waist ring -->
+    <path d="M 852,576 Q 888,586 924,576" stroke="#dce2ec" stroke-width="2" fill="none" opacity="0.65"/>
+    <path d="M 851,580 Q 888,590 925,580" stroke="#1e2028" stroke-width="2" fill="none" opacity="0.7"/>
+    <!-- Inkwell rim & dark ink pool -->
+    <ellipse cx="888" cy="554" rx="32" ry="10" fill="url(#pewterGrad)"/>
+    <ellipse cx="888" cy="554" rx="22" ry="6.5" fill="#090910"/>
+    <ellipse cx="885" cy="553" rx="10" ry="2.2" fill="#6b5c78" opacity="0.45"/>
+    <!-- Hinged pewter lid flipped open on right -->
+    <path d="M 918,552 C 930,536 952,538 954,554 C 950,564 932,564 920,558 Z" fill="url(#pewterGrad)"/>
+    <circle cx="944" cy="542" r="4" fill="#d48978"/>
+    <!-- Pewter rim highlight -->
+    <path d="M 918,554 L 924,596" stroke="#ffa588" stroke-width="1.8" opacity="0.75"/>
+
+    <!-- Tall Sculptural White Goose-Quill Pen rising gracefully from inkwell -->
+    <!-- Plume vane outer silhouette (sweeping upward right) -->
+    <path d="M 896,512
+             C 902,462 918,396 948,334
+             C 968,292 996,264 1024,248
+             C 1034,268 1030,304 1018,342
+             C 1004,386 984,424 958,464
+             C 940,492 918,510 904,518 Z"
+          fill="url(#quillVane)"/>
+    <!-- Delicate feather barb notches cut into vane -->
+    <path d="M 956,320 L 972,334 L 950,338 Z" fill="#130c10"/>
+    <path d="M 1012,356 L 992,366 L 1006,374 Z" fill="#130c10"/>
+    <path d="M 982,426 L 966,428 L 976,440 Z" fill="#130c10"/>
+    <path d="M 936,380 L 952,388 L 932,394 Z" fill="#130c10"/>
+    <!-- Silky feather barb striations -->
+    <g stroke="#d2c3b3" stroke-width="1" opacity="0.55" fill="none">
+      <path d="M 962,340 L 1016,312"/>
+      <path d="M 950,368 L 1008,342"/>
+      <path d="M 940,396 L 994,374"/>
+      <path d="M 928,426 L 976,410"/>
+      <path d="M 918,458 L 956,446"/>
+      <path d="M 962,340 L 946,304"/>
+      <path d="M 950,368 L 932,336"/>
+      <path d="M 940,396 L 920,372"/>
+      <path d="M 928,426 L 910,410"/>
+    </g>
+    <!-- Crimson rim glow along sunward quill edge -->
+    <path d="M 1024,248 C 1034,268 1030,304 1018,342 C 1004,386 984,424 958,464"
+          stroke="#ffae90" stroke-width="2.2" fill="none" opacity="0.8" filter="url(#emberGlow)"/>
+    <!-- Curved quill rachis & barrel dipping into dark ink -->
+    <path d="M 886,556 C 896,500 918,424 958,344 C 978,304 1000,272 1022,250"
+          stroke="url(#quillShaft)" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+    <path d="M 886,556 C 896,500 918,424 958,344"
+          stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" fill="none" opacity="0.7"/>
+  </g>
+
+  <!-- 7. Turned Mahogany & Brass Wax Seal Stamp (Foreground Right) -->
+  <g id="brass-seal-stamp">
+    <ellipse cx="964" cy="656" rx="28" ry="9" fill="#060408" opacity="0.8" filter="url(#fineBlur)"/>
+    <!-- Flared brass stamp base -->
+    <path d="M 944,650 C 944,658 984,658 984,650 L 976,626 C 976,620 952,620 952,626 Z" fill="url(#brassSeal)"/>
+    <ellipse cx="964" cy="625" rx="12" ry="4" fill="#f7d28d"/>
+    <!-- Turned brass collar -->
+    <ellipse cx="964" cy="619" rx="9" ry="3.5" fill="url(#brassSeal)"/>
+    <!-- Turned dark mahogany bulbous handle -->
+    <path d="M 956,618 C 944,602 946,574 964,568 C 982,574 984,602 972,618 Z" fill="url(#oakWood)"/>
+    <path d="M 971,574 C 979,584 979,602 971,615" stroke="#ee8f72" stroke-width="1.6" fill="none" opacity="0.75"/>
+  </g>
+
+  <!-- 8. Atmospheric Dust Motes & Warm Ember Sparks (Top-left pill zone x:0..420 y:0..110 kept dark & clean) -->
+  <g id="atmosphere-motes" filter="url(#emberGlow)">
+    <circle cx="520" cy="186" r="2.2" fill="#f5a587" opacity="0.65"/>
+    <circle cx="645" cy="142" r="1.8" fill="#ffd1b5" opacity="0.58"/>
+    <circle cx="718" cy="212" r="2.6" fill="#e67558" opacity="0.72"/>
+    <circle cx="786" cy="168" r="1.6" fill="#ffd9c2" opacity="0.52"/>
+    <circle cx="842" cy="245" r="2.4" fill="#f0896b" opacity="0.68"/>
+    <circle cx="912" cy="192" r="1.5" fill="#ffcdb0" opacity="0.48"/>
+    <circle cx="662" cy="318" r="2.8" fill="#f59575" opacity="0.76"/>
+    <circle cx="734" cy="378" r="1.9" fill="#ffd5bc" opacity="0.58"/>
+    <circle cx="804" cy="310" r="2.1" fill="#d9644c" opacity="0.64"/>
+    <circle cx="878" cy="406" r="1.7" fill="#ffbfa0" opacity="0.55"/>
+    <circle cx="964" cy="452" r="2.3" fill="#e87a5e" opacity="0.68"/>
+    <circle cx="1048" cy="348" r="1.6" fill="#ffd1b5" opacity="0.46"/>
+    <circle cx="614" cy="442" r="2.0" fill="#f28d6e" opacity="0.62"/>
+    <circle cx="696" cy="488" r="1.5" fill="#ffdbc4" opacity="0.52"/>
+    <circle cx="776" cy="456" r="2.4" fill="#e06b52" opacity="0.66"/>
+    <circle cx="294" cy="412" r="1.6" fill="#e0745a" opacity="0.42"/>
+    <circle cx="242" cy="508" r="1.8" fill="#c95a46" opacity="0.38"/>
+    <circle cx="1014" cy="534" r="2.0" fill="#f08f72" opacity="0.58"/>
+    <circle cx="548" cy="264" r="1.5" fill="#ffd4ba" opacity="0.54"/>
+    <circle cx="836" cy="118" r="1.4" fill="#f5a587" opacity="0.45"/>
+    <circle cx="468" cy="158" r="1.5" fill="#e87a5e" opacity="0.44"/>
+  </g>
+
+  <!-- Seamless Obsidian Card Vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="bgVoid" cx="50%" cy="54%" r="70%">
+      <stop offset="0%" stop-color="#111d25"/>
+      <stop offset="44%" stop-color="#0a0f16"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#05060b"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="52%" cy="50%" r="64%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.93"/>
+    </radialGradient>
+
+    <!-- Cool slate-teal overhead museum light -->
+    <linearGradient id="spotCone" x1="62%" y1="0%" x2="46%" y2="85%">
+      <stop offset="0%" stop-color="#86c9d9" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#4a8898" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#4a8898" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Uncanny Electric-Cyan Cherenkov Under-Glow seeping from below -->
+    <radialGradient id="cherenkovUnder" cx="48%" cy="68%" r="44%">
+      <stop offset="0%" stop-color="#6efbff" stop-opacity="0.52"/>
+      <stop offset="32%" stop-color="#28d4f0" stop-opacity="0.28"/>
+      <stop offset="68%" stop-color="#4a8898" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="boreGlow" cx="50%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#e3ffff"/>
+      <stop offset="38%" stop-color="#45ebff"/>
+      <stop offset="76%" stop-color="#137896"/>
+      <stop offset="100%" stop-color="#051c26"/>
+    </radialGradient>
+
+    <!-- Darkened Industrial Graphite Moderator Block Facets -->
+    <linearGradient id="graphiteTop" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#4e5b64"/>
+      <stop offset="45%" stop-color="#2a3238"/>
+      <stop offset="100%" stop-color="#151a1f"/>
+    </linearGradient>
+
+    <linearGradient id="graphiteLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#354048"/>
+      <stop offset="55%" stop-color="#1b2126"/>
+      <stop offset="88%" stop-color="#142d38"/>
+      <stop offset="100%" stop-color="#2fa7bf"/>
+    </linearGradient>
+
+    <linearGradient id="graphiteFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3c4750"/>
+      <stop offset="48%" stop-color="#20262c"/>
+      <stop offset="82%" stop-color="#132b36"/>
+      <stop offset="100%" stop-color="#45d2eb"/>
+    </linearGradient>
+
+    <linearGradient id="graphiteRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#29323a"/>
+      <stop offset="52%" stop-color="#14191e"/>
+      <stop offset="88%" stop-color="#163b47"/>
+      <stop offset="100%" stop-color="#4ae0fa"/>
+    </linearGradient>
+
+    <!-- Charred Concrete Plinth -->
+    <linearGradient id="charredConcrete" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#2b333a"/>
+      <stop offset="48%" stop-color="#171c21"/>
+      <stop offset="100%" stop-color="#0b0e12"/>
+    </linearGradient>
+
+    <!-- Vintage Analog Dosimeter Olive-Steel Case -->
+    <linearGradient id="meterCase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#607378"/>
+      <stop offset="35%" stop-color="#354348"/>
+      <stop offset="75%" stop-color="#1a2328"/>
+      <stop offset="100%" stop-color="#0f1519"/>
+    </linearGradient>
+
+    <!-- Weathered Brass Geiger-Müller Probe Tube -->
+    <linearGradient id="geigerBrass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff0bc"/>
+      <stop offset="28%" stop-color="#c99c4a"/>
+      <stop offset="68%" stop-color="#6e4e1c"/>
+      <stop offset="100%" stop-color="#2b2b2c"/>
+    </linearGradient>
+
+    <linearGradient id="glassTube" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c9f7ff" stop-opacity="0.58"/>
+      <stop offset="45%" stop-color="#4a8898" stop-opacity="0.22"/>
+      <stop offset="82%" stop-color="#3ee8ff" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0d222b" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <filter id="cherenkovBloom" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <filter id="cyanGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Obsidian Void & Subtle Spotlight -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <polygon points="480,0 880,0 760,820 220,820" fill="url(#spotCone)" filter="url(#cherenkovBloom)"/>
+
+  <!-- Eerie Luminous Electric-Cyan Cherenkov Glow Radiating from Below -->
+  <ellipse cx="520" cy="635" rx="410" ry="240" fill="url(#cherenkovUnder)"/>
+
+  <!-- CHARRED, CRACKED CONCRETE DIORAMA PLINTH -->
+  <g id="charred-concrete">
+    <ellipse cx="595" cy="806" rx="445" ry="44" fill="#030408" opacity="0.95"/>
+    <!-- Charred slab top -->
+    <polygon points="180,664 935,626 1020,736 268,786" fill="url(#charredConcrete)" stroke="#4a8898" stroke-opacity="0.32" stroke-width="1.2"/>
+    <!-- Slab side thickness -->
+    <polygon points="180,664 268,786 268,816 180,694" fill="#0b0e13"/>
+    <polygon points="268,786 1020,736 1020,766 268,816" fill="#11171d"/>
+    <line x1="268" y1="786" x2="1020" y2="736" stroke="#5cc4d6" stroke-opacity="0.38" stroke-width="1.2"/>
+
+    <!-- Eerie Electric-Cyan Cherenkov Fissures Cracking Through Charred Concrete -->
+    <g filter="url(#cyanGlow)" fill="none" stroke-linecap="round">
+      <polyline points="295,692 384,682 448,696 542,678 622,692 678,668" stroke="#5ef4ff" stroke-width="3.2" stroke-opacity="0.88"/>
+      <polyline points="448,696 426,742 464,768" stroke="#3be2fa" stroke-width="2.6" stroke-opacity="0.78"/>
+      <polyline points="542,678 584,724 558,756" stroke="#45e8ff" stroke-width="2.4" stroke-opacity="0.72"/>
+      <polyline points="384,682 342,648" stroke="#2fcce6" stroke-width="2.0" stroke-opacity="0.65"/>
+    </g>
+
+    <!-- Heavy Cast Shadow beneath Graphite Core Block -->
+    <ellipse cx="478" cy="672" rx="188" ry="44" fill="#020508" opacity="0.78"/>
+  </g>
+
+  <!-- CRACKED HEXAGONAL INDUSTRIAL GRAPHITE MODERATOR CORE BLOCK -->
+  <g id="graphite-core-block">
+    <!-- Subtle Cherenkov shaft rising vertically out of central reactor fuel channel -->
+    <polygon points="418,120 538,120 518,325 438,325" fill="#4af0ff" opacity="0.11" filter="url(#cherenkovBloom)"/>
+
+    <!-- Left Facet of Hexagonal Graphite Prism -->
+    <polygon points="304,332 396,386 396,658 304,602" fill="url(#graphiteLeft)" stroke="#4a8898" stroke-width="1" stroke-opacity="0.45"/>
+    <!-- Front Main Facet (deeply fractured down the right side) -->
+    <polygon points="396,386 558,386 548,478 564,538 552,658 396,658" fill="url(#graphiteFront)" stroke="#5398ab" stroke-width="1" stroke-opacity="0.42"/>
+    <!-- Right Recessed Fracture Interior Face (glowing cyan Cherenkov core inside the crack!) -->
+    <polygon points="558,386 644,332 644,602 552,658 564,538 548,478" fill="url(#graphiteRight)" stroke="#62c4d6" stroke-width="1" stroke-opacity="0.45"/>
+
+    <!-- Top Beveled Hexagonal Face of the Graphite Core Block -->
+    <polygon points="304,332 396,274 558,274 644,332 558,386 396,386" fill="url(#graphiteTop)" stroke="#7ac4d6" stroke-width="1.4" stroke-opacity="0.58"/>
+
+    <!-- Iconic Central Circular Reactor Fuel-Channel Bore Hole with Eerie Cyan Cherenkov Radiance -->
+    <ellipse cx="476" cy="330" rx="56" ry="26" fill="#060c11" stroke="#6ec8db" stroke-width="1.8" stroke-opacity="0.65"/>
+    <ellipse cx="476" cy="334" rx="44" ry="19" fill="url(#boreGlow)" filter="url(#cyanGlow)"/>
+    <ellipse cx="476" cy="334" rx="22" ry="9" fill="#e8ffff" opacity="0.82"/>
+
+    <!-- Dramatic Jagged Structural Cracks Running Across the Graphite Block -->
+    <g fill="none" stroke-linecap="round">
+      <!-- Primary vertical fracture cleft emitting cyan glow from within -->
+      <polyline points="558,386 546,438 562,482 544,536 560,594 548,658" stroke="#06090d" stroke-width="6.5"/>
+      <polyline points="558,386 546,438 562,482 544,536 560,594 548,658" stroke="#62f2ff" stroke-width="2" filter="url(#cyanGlow)"/>
+      <!-- Secondary top-face fracture radiating from central bore hole -->
+      <polyline points="528,338 568,354 558,386" stroke="#06090d" stroke-width="4.5"/>
+      <polyline points="528,338 568,354 558,386" stroke="#5ceeff" stroke-width="1.4"/>
+      <polyline points="424,322 366,312 328,342" stroke="#070a0f" stroke-width="3.2"/>
+      <polyline points="396,472 446,512 432,576 462,626" stroke="#06090d" stroke-width="2.8"/>
+      <polyline points="396,472 446,512 432,576" stroke="#4adcf2" stroke-width="0.9" stroke-opacity="0.55"/>
+    </g>
+
+    <!-- Sheared-Off Graphite Corner Chunk resting displaced beside the core -->
+    <g transform="translate(18, 12)">
+      <polygon points="622,554 676,536 694,598 638,634 608,604" fill="#1c242b" stroke="#5cc4d6" stroke-width="1" stroke-opacity="0.55"/>
+      <polygon points="622,554 676,536 648,578 608,604" fill="#323e47"/>
+      <line x1="638" y1="634" x2="694" y2="598" stroke="#62f2ff" stroke-width="2" stroke-opacity="0.72"/>
+    </g>
+
+    <!-- Subtle Matte Machined Striations on Graphite Face -->
+    <g stroke="#0e1318" stroke-width="1.1" stroke-opacity="0.45">
+      <line x1="396" y1="432" x2="546" y2="432"/>
+      <line x1="396" y1="528" x2="544" y2="528"/>
+      <line x1="396" y1="612" x2="552" y2="612"/>
+    </g>
+    <!-- Crisp Cyan Cherenkov Bounce Rim along bottom edges of block -->
+    <polyline points="304,602 396,658 552,658 644,602" fill="none" stroke="#6ef4ff" stroke-width="2.2" stroke-opacity="0.78" filter="url(#cyanGlow)"/>
+  </g>
+
+  <!-- VINTAGE ANALOG RADIATION DOSIMETER & BRASS GEIGER PROBE -->
+  <g id="geiger-counter">
+    <!-- Cast shadow on charred concrete -->
+    <ellipse cx="816" cy="656" rx="135" ry="26" fill="#030508" opacity="0.82"/>
+
+    <!-- Shielded Dark Coiled Cable connecting Meter Box to Brass Geiger Probe -->
+    <path d="M 762,598 C 718,620 694,656 716,684 C 736,708 708,728 656,708" fill="none" stroke="#161f26" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M 762,598 C 718,620 694,656 716,684 C 736,708 708,728 656,708" fill="none" stroke="#538fa1" stroke-width="1.4" stroke-opacity="0.48" stroke-linecap="round"/>
+
+    <!-- Vintage Weathered Analog Radiation Dosimeter Box (right) -->
+    <!-- Side depth -->
+    <polygon points="732,508 756,496 756,634 732,648" fill="#151d22" stroke="#4a8898" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Top beveled lid -->
+    <polygon points="732,508 898,488 922,504 756,524" fill="#46575e" stroke="#8bc4d4" stroke-opacity="0.45" stroke-width="1"/>
+    <!-- Main front beveled housing -->
+    <polygon points="756,524 922,504 922,638 756,658" fill="url(#meterCase)" stroke="#6ea5b5" stroke-opacity="0.48" stroke-width="1.2"/>
+
+    <!-- Recessed Circular Analog Meter Dial (ZERO text or digits!) -->
+    <circle cx="834" cy="566" r="42" fill="#091116" stroke="#85bac9" stroke-width="2.4"/>
+    <circle cx="834" cy="566" r="36" fill="#101e24"/>
+    <!-- Curved analog graduated scale arc (danger segment in glowing amber-red) -->
+    <path d="M 804,572 A 30,30 0 0,1 852,542" fill="none" stroke="#82d9eb" stroke-width="2.2" stroke-opacity="0.82"/>
+    <path d="M 852,542 A 30,30 0 0,1 864,572" fill="none" stroke="#ff6b4a" stroke-width="3.2" filter="url(#cyanGlow)"/>
+    <!-- Pure geometric scale tick dashes -->
+    <g stroke="#b6edf7" stroke-width="1.2" opacity="0.72">
+      <line x1="808" y1="564" x2="813" y2="565"/>
+      <line x1="814" y1="550" x2="818" y2="554"/>
+      <line x1="826" y1="540" x2="828" y2="546"/>
+      <line x1="840" y1="538" x2="839" y2="544"/>
+      <line x1="853" y1="545" x2="849" y2="550"/>
+      <line x1="861" y1="558" x2="855" y2="560"/>
+    </g>
+    <!-- Analog Needle Pinned High into Danger Zone -->
+    <line x1="834" y1="584" x2="860" y2="556" stroke="#ff7a59" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="834" cy="584" r="4.5" fill="#d9eef5" stroke="#18252d" stroke-width="1"/>
+    <!-- Curved glass dial reflection -->
+    <path d="M 806,548 Q 828,530 858,542 Q 832,544 812,562 Z" fill="#ffffff" opacity="0.18"/>
+
+    <!-- Knurled Bakelite Selector Knob & Brass Zeroing Screw -->
+    <circle cx="888" cy="614" r="14" fill="#182228" stroke="#6aa0b0" stroke-width="1.4"/>
+    <line x1="888" y1="602" x2="888" y2="616" stroke="#e2f6fc" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="788" cy="626" r="8" fill="url(#geigerBrass)" stroke="#3d2a0c" stroke-width="1"/>
+
+    <!-- Vintage Cylindrical Brass-and-Glass Geiger-Müller Probe Tube (Foreground Right) -->
+    <g transform="translate(725, 704) rotate(-11)">
+      <!-- Drop shadow under tube -->
+      <ellipse cx="0" cy="24" rx="126" ry="12" fill="#020508" opacity="0.8"/>
+      <!-- Rear rubberized cable boot -->
+      <rect x="-132" y="-12" width="32" height="24" rx="5" fill="#161f26" stroke="#4a8898" stroke-width="1"/>
+      <!-- Machined brass rear knurled collar -->
+      <rect x="-102" y="-16" width="44" height="32" rx="3" fill="url(#geigerBrass)" stroke="#3a270a" stroke-width="1.2"/>
+      <line x1="-90" y1="-15" x2="-90" y2="15" stroke="#3a270a" stroke-width="1.2"/>
+      <line x1="-82" y1="-15" x2="-82" y2="15" stroke="#3a270a" stroke-width="1.2"/>
+      <line x1="-74" y1="-15" x2="-74" y2="15" stroke="#3a270a" stroke-width="1.2"/>
+
+      <!-- Translucent Glass Geiger-Müller Ionization Tube Sleeve -->
+      <rect x="-58" y="-14" width="134" height="28" rx="4" fill="url(#glassTube)" stroke="#9beeff" stroke-width="1.2" stroke-opacity="0.72"/>
+      <!-- Internal central anode wire & helical metal mesh cathode -->
+      <line x1="-54" y1="0" x2="72" y2="0" stroke="#ffe5a3" stroke-width="1.6"/>
+      <path d="M -46,-9 L -36,9 L -26,-9 L -16,9 L -6,-9 L 4,9 L 14,-9 L 24,9 L 34,-9 L 44,9 L 54,-9 L 64,9" fill="none" stroke="#8ceaff" stroke-width="1.1" stroke-opacity="0.62"/>
+      <!-- Glass highlight stripe -->
+      <line x1="-52" y1="-8" x2="68" y2="-8" stroke="#ffffff" stroke-width="2" stroke-opacity="0.58" stroke-linecap="round"/>
+
+      <!-- Front Machined Brass End Cap & Mica Window -->
+      <rect x="74" y="-16" width="36" height="32" rx="3" fill="url(#geigerBrass)" stroke="#3a270a" stroke-width="1.2"/>
+      <ellipse cx="110" cy="0" rx="6" ry="15" fill="#543c14" stroke="#ffe8a6" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- Floating Ash Specks & Eerie Electric-Cyan Ionized Scintillation Motes (clear of top-left 0..420 x 0..110) -->
+  <g>
+    <circle cx="476" cy="242" r="2.0" fill="#82f6ff" opacity="0.75"/>
+    <circle cx="512" cy="186" r="1.5" fill="#82f6ff" opacity="0.68"/>
+    <circle cx="446" cy="154" r="1.4" fill="#7beeff" opacity="0.58"/>
+    <circle cx="556" cy="222" r="1.8" fill="#82f6ff" opacity="0.62"/>
+    <circle cx="628" cy="264" r="1.4" fill="#9cd8e6" opacity="0.52"/>
+    <circle cx="688" cy="342" r="1.8" fill="#82f6ff" opacity="0.55"/>
+    <circle cx="764" cy="268" r="1.5" fill="#9cd8e6" opacity="0.48"/>
+    <circle cx="848" cy="312" r="1.9" fill="#9cd8e6" opacity="0.45"/>
+    <circle cx="916" cy="396" r="1.4" fill="#9cd8e6" opacity="0.42"/>
+    <circle cx="978" cy="462" r="1.6" fill="#9cd8e6" opacity="0.38"/>
+    <circle cx="242" cy="368" r="1.6" fill="#82f6ff" opacity="0.5"/>
+    <circle cx="212" cy="462" r="1.4" fill="#9cd8e6" opacity="0.42"/>
+    <circle cx="268" cy="542" r="1.8" fill="#6ef4ff" opacity="0.65"/>
+    <circle cx="338" cy="642" r="2.1" fill="#82f6ff" opacity="0.78"/>
+    <circle cx="604" cy="698" r="1.8" fill="#82f6ff" opacity="0.72"/>
+    <circle cx="516" cy="726" r="1.5" fill="#82f6ff" opacity="0.68"/>
+    <circle cx="634" cy="142" r="1.3" fill="#9cd8e6" opacity="0.44"/>
+    <circle cx="742" cy="176" r="1.4" fill="#9cd8e6" opacity="0.42"/>
+  </g>
+
+  <!-- Seamless Card Vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

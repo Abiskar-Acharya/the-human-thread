@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="voidBg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#1a1c14"/>
+      <stop offset="36%" stop-color="#0e0f0d"/>
+      <stop offset="72%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Overhead chiaroscuro spotlight -->
+    <linearGradient id="spotCone" x1="52%" y1="0%" x2="50%" y2="88%">
+      <stop offset="0%" stop-color="#e3e6cc" stop-opacity="0.16"/>
+      <stop offset="40%" stop-color="#87985d" stop-opacity="0.08"/>
+      <stop offset="76%" stop-color="#5d7040" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Olive-amber outer aura -->
+    <radialGradient id="oliveAmberAura" cx="50%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#fff4c4" stop-opacity="0.62"/>
+      <stop offset="24%" stop-color="#d6b963" stop-opacity="0.36"/>
+      <stop offset="56%" stop-color="#5d7040" stop-opacity="0.22"/>
+      <stop offset="84%" stop-color="#2c351e" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Fierce pale-gold fission core -->
+    <radialGradient id="fissionCoreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#fff9db"/>
+      <stop offset="58%" stop-color="#f2d279"/>
+      <stop offset="85%" stop-color="#9e994b" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#5d7040" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Etched brass shockwave ring metallic gradient -->
+    <linearGradient id="etchedBrass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5e3ac"/>
+      <stop offset="35%" stop-color="#bd9b4f"/>
+      <stop offset="70%" stop-color="#6b5829"/>
+      <stop offset="100%" stop-color="#312814"/>
+    </linearGradient>
+
+    <!-- Gunmetal-and-glass fission hemisphere cradle -->
+    <linearGradient id="coreShellLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a2b086"/>
+      <stop offset="32%" stop-color="#4e5942"/>
+      <stop offset="72%" stop-color="#222622"/>
+      <stop offset="100%" stop-color="#0f1113"/>
+    </linearGradient>
+
+    <linearGradient id="coreShellRight" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5e6b8"/>
+      <stop offset="36%" stop-color="#6e7c52"/>
+      <stop offset="75%" stop-color="#252a25"/>
+      <stop offset="100%" stop-color="#0e1013"/>
+    </linearGradient>
+
+    <!-- Dark obsidian slate museum plinth -->
+    <linearGradient id="obsidianTop" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#1e221c"/>
+      <stop offset="48%" stop-color="#121415"/>
+      <stop offset="100%" stop-color="#08090d"/>
+    </linearGradient>
+
+    <linearGradient id="obsidianBevel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0a0b0f"/>
+      <stop offset="30%" stop-color="#38402b"/>
+      <stop offset="52%" stop-color="#768553"/>
+      <stop offset="78%" stop-color="#24291f"/>
+      <stop offset="100%" stop-color="#090a0e"/>
+    </linearGradient>
+
+    <!-- Delicate white origami paper crane facets -->
+    <linearGradient id="paperLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#eeeae0"/>
+      <stop offset="100%" stop-color="#cbc4b2"/>
+    </linearGradient>
+
+    <linearGradient id="paperMid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dcd7c8"/>
+      <stop offset="55%" stop-color="#b2ac9c"/>
+      <stop offset="100%" stop-color="#7a796a"/>
+    </linearGradient>
+
+    <linearGradient id="paperShadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9e9c8c"/>
+      <stop offset="55%" stop-color="#696d5c"/>
+      <stop offset="100%" stop-color="#3b4034"/>
+    </linearGradient>
+
+    <!-- Vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="58%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="blurLg" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="blurMd" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="intenseGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. OBSIDIAN VOID & FIERCE PALE-GOLD / OLIVE-AMBER LUMINESCENCE -->
+  <rect width="1200" height="900" fill="url(#voidBg)"/>
+  <polygon points="480,-20 920,-20 1120,880 120,880" fill="url(#spotCone)"/>
+  <circle cx="585" cy="358" r="370" fill="url(#oliveAmberAura)" filter="url(#blurLg)"/>
+
+  <!-- 2. DARK REFLECTIVE OBSIDIAN SLATE MUSEUM PLINTH -->
+  <g id="obsidian-slate">
+    <ellipse cx="600" cy="784" rx="474" ry="58" fill="#030306" opacity="0.94" filter="url(#blurMd)"/>
+    <!-- Perspective polished dark slate slab -->
+    <polygon points="154,682 326,574 878,574 1052,682 1018,764 188,764" fill="url(#obsidianTop)" stroke="#353d2c" stroke-width="1.4"/>
+    <polygon points="188,764 1018,764 1018,784 188,784" fill="url(#obsidianBevel)" opacity="0.9"/>
+    <polygon points="154,682 188,764 188,784 154,702" fill="#101213"/>
+    <polygon points="1052,682 1018,764 1018,784 1052,702" fill="#0d0e11"/>
+
+    <!-- Pale-gold and olive mirror reflection of the suspended fission core on obsidian stone -->
+    <ellipse cx="585" cy="648" rx="184" ry="34" fill="#d9c67a" opacity="0.18" filter="url(#blurMd)"/>
+    <ellipse cx="585" cy="648" rx="92" ry="15" fill="#fff6cc" opacity="0.22" filter="url(#blurMd)"/>
+
+    <!-- Crisp delicate cast shadow beneath the white paper crane -->
+    <ellipse cx="648" cy="726" rx="134" ry="22" fill="#030306" opacity="0.86" filter="url(#blurMd)"/>
+  </g>
+
+  <!-- 3. SUSPENDED GLOWING CRYSTALLINE FISSIONING CORE & CONCENTRIC SHOCKWAVE RINGS -->
+  <g id="atomic-fission-sculpture" transform="translate(585,358)">
+    <!-- Outer expanding translucent glass shockwave ripple shells -->
+    <circle cx="0" cy="0" r="248" fill="none" stroke="#859c5e" stroke-width="1.2" opacity="0.24"/>
+    <circle cx="0" cy="0" r="214" fill="none" stroke="#c8bc7a" stroke-width="1.4" opacity="0.34" stroke-dasharray="18 8"/>
+    <circle cx="0" cy="0" r="176" fill="none" stroke="#f5e6b2" stroke-width="1.6" opacity="0.46"/>
+
+    <!-- Concentric etched brass-and-glass orbital shockwave rings (3 tilted 3D planes) -->
+    <!-- Orbital Ring 1 (wide equatorial etched brass-glass ring) -->
+    <g transform="rotate(-14)">
+      <ellipse cx="0" cy="0" rx="284" ry="84" fill="none" stroke="#2c2414" stroke-width="10" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="284" ry="84" fill="none" stroke="url(#etchedBrass)" stroke-width="4.2"/>
+      <ellipse cx="0" cy="0" rx="272" ry="79" fill="none" stroke="#eef5df" stroke-width="1.2" opacity="0.62"/>
+      <!-- Precision engraved radial degree tick marks (ZERO numbers/letters) -->
+      <ellipse cx="0" cy="0" rx="292" ry="88" fill="none" stroke="#d9c17a" stroke-width="2" stroke-dasharray="2 14" opacity="0.58"/>
+    </g>
+
+    <!-- Orbital Ring 2 (steeply pitched glass-and-brass shock ring) -->
+    <g transform="rotate(34)">
+      <ellipse cx="0" cy="0" rx="242" ry="72" fill="none" stroke="url(#etchedBrass)" stroke-width="3.6" opacity="0.88"/>
+      <ellipse cx="0" cy="0" rx="232" ry="67" fill="none" stroke="#fff7d4" stroke-width="1.2" opacity="0.68"/>
+      <ellipse cx="0" cy="0" rx="250" ry="76" fill="none" stroke="#8da664" stroke-width="1.8" stroke-dasharray="2 12" opacity="0.55"/>
+    </g>
+
+    <!-- Orbital Ring 3 (counter-tilted inner translucent shock ring) -->
+    <g transform="rotate(-52)">
+      <ellipse cx="0" cy="0" rx="212" ry="62" fill="none" stroke="url(#etchedBrass)" stroke-width="3" opacity="0.82"/>
+      <ellipse cx="0" cy="0" rx="204" ry="58" fill="none" stroke="#f7eed0" stroke-width="1.1" opacity="0.58"/>
+    </g>
+
+    <!-- Fierce pale-gold central energy radiance -->
+    <circle cx="0" cy="0" r="138" fill="url(#fissionCoreGlow)" filter="url(#blurLg)"/>
+
+    <!-- FISSIONING CRYSTALLINE HEMISPHERES PULLING APART (LEFT & RIGHT HALVES) -->
+    <!-- Left splitting hemisphere (faceted dark gunmetal-brass neutron cradle + glowing crystal interior) -->
+    <g transform="translate(-14,-4) rotate(-8)">
+      <!-- Glowing crystalline inner split face -->
+      <ellipse cx="0" cy="0" rx="24" ry="68" fill="#fffbe6" filter="url(#intenseGlow)"/>
+      <!-- Outer sculpted faceted metallic-glass hemisphere -->
+      <path d="M0,-70 C-56,-68 -86,-34 -86,0 C-86,34 -56,68 0,70 C-18,44 -20,-44 0,-70 Z" fill="url(#coreShellLeft)" stroke="#d9cf98" stroke-width="1.8"/>
+      <!-- Precision milled spherical lens facets -->
+      <path d="M-24,-62 C-62,-44 -68,44 -24,62" fill="none" stroke="#b6c794" stroke-width="1.4" opacity="0.65"/>
+      <path d="M-54,-46 C-74,-22 -74,22 -54,46" fill="none" stroke="#7d945c" stroke-width="1.2" opacity="0.55"/>
+      <line x1="-84" y1="0" x2="-16" y2="0" stroke="#e6d69c" stroke-width="1.2" opacity="0.5"/>
+    </g>
+
+    <!-- Right splitting hemisphere (pulling apart to right) -->
+    <g transform="translate(14,4) rotate(-8)">
+      <ellipse cx="0" cy="0" rx="24" ry="68" fill="#fffbe6" filter="url(#intenseGlow)"/>
+      <path d="M0,-70 C56,-68 86,-34 86,0 C86,34 56,68 0,70 C18,44 20,-44 0,-70 Z" fill="url(#coreShellRight)" stroke="#f6e7b8" stroke-width="1.8"/>
+      <path d="M24,-62 C62,-44 68,44 24,62" fill="none" stroke="#fff3c4" stroke-width="1.4" opacity="0.68"/>
+      <path d="M54,-46 C74,-22 74,22 54,46" fill="none" stroke="#9eb572" stroke-width="1.2" opacity="0.55"/>
+      <line x1="84" y1="0" x2="16" y2="0" stroke="#f5e3a6" stroke-width="1.2" opacity="0.55"/>
+    </g>
+
+    <!-- Blinding fission flash seam & delicate plasma arcs bridging the split core -->
+    <ellipse cx="0" cy="0" rx="18" ry="86" transform="rotate(-8)" fill="#ffffff" opacity="0.92" filter="url(#intenseGlow)"/>
+    <g stroke="#fffbe6" stroke-linecap="round" opacity="0.88" filter="url(#softGlow)">
+      <line x1="-18" y1="-26" x2="18" y2="-18" stroke-width="2.2"/>
+      <line x1="-16" y1="0" x2="16" y2="4" stroke-width="3"/>
+      <line x1="-18" y1="24" x2="18" y2="28" stroke-width="2"/>
+      <!-- Sharp diffraction flare rays -->
+      <line x1="0" y1="-156" x2="0" y2="156" stroke-width="1.4" opacity="0.68"/>
+      <line x1="-172" y1="0" x2="172" y2="0" stroke-width="1.4" opacity="0.68"/>
+    </g>
+
+    <!-- 4 Radiant speeding neutron crystal spheres along orbital shock rings -->
+    <g filter="url(#softGlow)">
+      <circle cx="-254" cy="48" r="7.5" fill="#fff7d6" stroke="#c8ab5c" stroke-width="1.5"/>
+      <circle cx="246" cy="-58" r="8" fill="#fff7d6" stroke="#c8ab5c" stroke-width="1.5"/>
+      <circle cx="148" cy="134" r="6.5" fill="#e8f2d4" stroke="#7c9654" stroke-width="1.4"/>
+      <circle cx="-132" cy="-142" r="6.5" fill="#e8f2d4" stroke="#7c9654" stroke-width="1.4"/>
+    </g>
+  </g>
+
+  <!-- 4. POIGNANT FOREGROUND SYMBOL: DELICATE FOLDED WHITE ORIGAMI PAPER CRANE (ORIZURU) -->
+  <g id="origami-paper-crane" transform="translate(646,668)">
+    <!-- Subtle luminous olive-gold rim glow kissing the upper white paper wing edges -->
+    <ellipse cx="0" cy="12" rx="116" ry="38" fill="#d9cf98" opacity="0.12" filter="url(#blurMd)"/>
+
+    <!-- Far right outstretched folded wing (slightly recessed in warm shadow) -->
+    <polygon points="-8,8 48,-24 146,-46 66,20" fill="url(#paperShadow)" stroke="#8c8c78" stroke-width="1.2"/>
+    <polygon points="48,-24 146,-46 92,-4 38,6" fill="url(#paperMid)" stroke="#b5b2a0" stroke-width="1"/>
+
+    <!-- Slender raised origami tail rising up-right -->
+    <polygon points="24,18 68,20 116,-56 54,6" fill="url(#paperMid)" stroke="#9a9886" stroke-width="1.1"/>
+    <polygon points="54,6 116,-56 82,12 44,24" fill="url(#paperLight)" stroke="#e6e1d4" stroke-width="1"/>
+
+    <!-- Central geometric folded diamond body & faceted chest -->
+    <polygon points="-58,28 -10,-12 48,14 26,48 -38,52" fill="url(#paperMid)" stroke="#828270" stroke-width="1.3"/>
+    <!-- Lower seated base crease facet resting on obsidian slate -->
+    <polygon points="-38,52 26,48 56,36 -18,56" fill="#5e6254" stroke="#3c4036" stroke-width="1"/>
+    <!-- Illuminated upper central back saddle ridge -->
+    <polygon points="-10,-12 48,14 14,24 -36,12" fill="url(#paperLight)" stroke="#fffdf5" stroke-width="1.2"/>
+
+    <!-- Slender angled origami neck rising gracefully up-left + bowed folded head & beak -->
+    <polygon points="-56,30 -24,18 -76,-62 -86,-42" fill="url(#paperMid)" stroke="#969482" stroke-width="1.2"/>
+    <polygon points="-56,30 -86,-42 -76,-62 -52,8" fill="url(#paperLight)" stroke="#fffdf7" stroke-width="1.2"/>
+    <!-- Folded crane head & delicate downturned paper beak -->
+    <polygon points="-76,-62 -86,-42 -118,-36 -92,-56" fill="url(#paperLight)" stroke="#d9d3c4" stroke-width="1.1"/>
+    <polygon points="-86,-42 -118,-36 -94,-46" fill="url(#paperShadow)"/>
+
+    <!-- Near left dramatically swept outstretched origami wing (hero illuminated facet) -->
+    <polygon points="-24,14 -138,-36 -18,36 22,26" fill="url(#paperLight)" stroke="#ffffff" stroke-width="1.4"/>
+    <!-- Sculpted inner crease shadow facet along near wing fold -->
+    <polygon points="-24,14 -138,-36 -62,8 -14,24" fill="url(#paperMid)" opacity="0.58"/>
+    <!-- Crisp sunlit golden-white top wing ridge -->
+    <line x1="-24" y1="14" x2="-138" y2="-36" stroke="#fffbe8" stroke-width="2" opacity="0.92"/>
+    <line x1="48" y1="-24" x2="146" y2="-46" stroke="#fff7d6" stroke-width="1.8" opacity="0.82"/>
+    <line x1="54" y1="6" x2="116" y2="-56" stroke="#fff9de" stroke-width="1.6" opacity="0.78"/>
+  </g>
+
+  <!-- 5. SUSPENDED LUMINOUS QUANTUM / ASH MOTES -->
+  <g id="atmosphere">
+    <g fill="#f2ead0" opacity="0.68">
+      <circle cx="486" cy="148" r="1.6"/>
+      <circle cx="624" cy="126" r="1.8"/>
+      <circle cx="748" cy="164" r="1.4"/>
+      <circle cx="862" cy="196" r="1.6"/>
+      <circle cx="388" cy="222" r="1.4"/>
+      <circle cx="812" cy="252" r="1.5"/>
+      <circle cx="932" cy="276" r="1.4"/>
+      <circle cx="312" cy="312" r="1.5"/>
+      <circle cx="964" cy="348" r="1.6"/>
+      <circle cx="242" cy="396" r="1.3"/>
+      <circle cx="912" cy="434" r="1.5"/>
+      <circle cx="286" cy="486" r="1.4"/>
+      <circle cx="848" cy="512" r="1.5"/>
+      <circle cx="364" cy="542" r="1.4"/>
+      <circle cx="764" cy="548" r="1.5"/>
+      <circle cx="978" cy="564" r="1.3"/>
+      <circle cx="222" cy="612" r="1.2"/>
+      <circle cx="936" cy="642" r="1.3"/>
+      <circle cx="442" cy="624" r="1.4"/>
+      <circle cx="512" cy="686" r="1.3"/>
+    </g>
+    <g fill="#a6bf74" opacity="0.68" filter="url(#softGlow)">
+      <circle cx="462" cy="258" r="2.2"/>
+      <circle cx="718" cy="242" r="2.3"/>
+      <circle cx="774" cy="436" r="2.1"/>
+      <circle cx="408" cy="448" r="2"/>
+      <circle cx="584" cy="552" r="2.2"/>
+    </g>
+  </g>
+
+  <!-- 6. SEAMLESS MUSEUM CARD VIGNETTE -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

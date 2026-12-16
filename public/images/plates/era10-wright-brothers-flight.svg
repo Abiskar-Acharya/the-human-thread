@@ -1,0 +1,506 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="voidBg" cx="55%" cy="48%" r="65%" fx="55%" fy="42%">
+      <stop offset="0%" stop-color="#151813"/>
+      <stop offset="35%" stop-color="#0d0f0d"/>
+      <stop offset="72%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro overhead spotlight cone -->
+    <linearGradient id="spotCone" x1="56%" y1="0%" x2="48%" y2="85%">
+      <stop offset="0%" stop-color="#d7ddc4" stop-opacity="0.16"/>
+      <stop offset="35%" stop-color="#8b9c69" stop-opacity="0.09"/>
+      <stop offset="70%" stop-color="#5d7040" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Era 10 olive-khaki rim halo -->
+    <radialGradient id="oliveRimHalo" cx="54%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#7c9457" stop-opacity="0.42"/>
+      <stop offset="38%" stop-color="#5d7040" stop-opacity="0.24"/>
+      <stop offset="72%" stop-color="#3b4729" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Vignette mask to melt edges cleanly into #08080e -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="58%">
+      <stop offset="55%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#08080e" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Kitty Hawk dark coastal sand dune gradients -->
+    <linearGradient id="duneBase" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#4e4b3a"/>
+      <stop offset="28%" stop-color="#333126"/>
+      <stop offset="65%" stop-color="#1b1a16"/>
+      <stop offset="100%" stop-color="#09090d"/>
+    </linearGradient>
+
+    <linearGradient id="duneRidgeLight" x1="0%" y1="0%" x2="100%" y2="40%">
+      <stop offset="0%" stop-color="#22211b"/>
+      <stop offset="32%" stop-color="#6b674d"/>
+      <stop offset="55%" stop-color="#968f68"/>
+      <stop offset="78%" stop-color="#5d7040"/>
+      <stop offset="100%" stop-color="#181814"/>
+    </linearGradient>
+
+    <linearGradient id="duneFore" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#3a382b"/>
+      <stop offset="40%" stop-color="#23221c"/>
+      <stop offset="80%" stop-color="#111114"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </linearGradient>
+
+    <!-- Plinth obsidian lip -->
+    <linearGradient id="plinthEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#101016"/>
+      <stop offset="28%" stop-color="#2a2d24"/>
+      <stop offset="52%" stop-color="#455033"/>
+      <stop offset="78%" stop-color="#1d201a"/>
+      <stop offset="100%" stop-color="#09090e"/>
+    </linearGradient>
+
+    <!-- Unbleached cream muslin wing surfaces -->
+    <linearGradient id="muslinTop" x1="12%" y1="0%" x2="88%" y2="100%">
+      <stop offset="0%" stop-color="#f2ead4"/>
+      <stop offset="26%" stop-color="#dfd3b4"/>
+      <stop offset="58%" stop-color="#b4a482"/>
+      <stop offset="84%" stop-color="#7c7356"/>
+      <stop offset="100%" stop-color="#58593d"/>
+    </linearGradient>
+
+    <linearGradient id="muslinUnder" x1="0%" y1="15%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#70664d"/>
+      <stop offset="38%" stop-color="#968968"/>
+      <stop offset="70%" stop-color="#5d6846"/>
+      <stop offset="100%" stop-color="#2f3224"/>
+    </linearGradient>
+
+    <linearGradient id="muslinCanard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ebe1c8"/>
+      <stop offset="48%" stop-color="#bfaf8a"/>
+      <stop offset="100%" stop-color="#696348"/>
+    </linearGradient>
+
+    <!-- Varnished spruce wood struts & rail -->
+    <linearGradient id="spruceWood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3a2414"/>
+      <stop offset="35%" stop-color="#8b5d33"/>
+      <stop offset="65%" stop-color="#c08c53"/>
+      <stop offset="100%" stop-color="#4d311a"/>
+    </linearGradient>
+
+    <linearGradient id="railTimber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6b4929"/>
+      <stop offset="45%" stop-color="#4a311a"/>
+      <stop offset="100%" stop-color="#1c120b"/>
+    </linearGradient>
+
+    <linearGradient id="ironStrip" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3c4238"/>
+      <stop offset="45%" stop-color="#b7c2a3"/>
+      <stop offset="75%" stop-color="#6e7a5c"/>
+      <stop offset="100%" stop-color="#222520"/>
+    </linearGradient>
+
+    <!-- Brass engine & copper radiator -->
+    <linearGradient id="engineBrass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2c987"/>
+      <stop offset="45%" stop-color="#9b7b3e"/>
+      <stop offset="100%" stop-color="#382a13"/>
+    </linearGradient>
+
+    <linearGradient id="propBlade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c99559"/>
+      <stop offset="50%" stop-color="#7a4c25"/>
+      <stop offset="100%" stop-color="#2d1a0c"/>
+    </linearGradient>
+
+    <linearGradient id="mistWisp" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5d7040" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#8b9c6e" stop-opacity="0.16"/>
+      <stop offset="68%" stop-color="#b9c2a3" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#5d7040" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="heavyBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+
+    <filter id="shadowBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+
+    <filter id="subtleGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. OBSIDIAN VOID & ATMOSPHERIC LIGHTING -->
+  <rect width="1200" height="900" fill="url(#voidBg)"/>
+
+  <!-- Angled chiaroscuro spotlight cone (leaves top-left x:0..420,y:0..110 completely dark) -->
+  <polygon points="560,-20 960,-20 1120,860 120,860" fill="url(#spotCone)"/>
+
+  <!-- Warm olive-khaki rim aura behind the Wright Flyer -->
+  <ellipse cx="625" cy="410" rx="430" ry="230" fill="url(#oliveRimHalo)" filter="url(#heavyBlur)"/>
+  <ellipse cx="645" cy="395" rx="260" ry="110" fill="#7d9655" opacity="0.14" filter="url(#heavyBlur)"/>
+
+  <!-- 2. KITTY HAWK SCULPTURAL SAND DUNE DIORAMA ISLAND -->
+  <g id="kitty-hawk-dunes">
+    <!-- Deep museum base cast shadow -->
+    <ellipse cx="605" cy="768" rx="475" ry="62" fill="#030306" opacity="0.92" filter="url(#shadowBlur)"/>
+
+    <!-- Sculpted obsidian diorama island underside lip -->
+    <path d="M135,688 Q360,762 615,768 Q870,762 1072,684 L1056,712 Q855,792 612,796 Q360,792 156,716 Z" fill="url(#plinthEdge)" opacity="0.88"/>
+
+    <!-- Back dune mass -->
+    <path d="M135,688 C210,636 320,602 452,588 C588,574 715,594 848,582 C948,573 1020,618 1072,684 C935,738 770,764 612,766 C440,768 265,738 135,688 Z" fill="url(#duneBase)"/>
+
+    <!-- Wind-rippled secondary dune ridge -->
+    <path d="M210,656 C332,616 462,608 594,614 C724,620 842,598 980,638 C890,664 762,676 618,672 C466,668 338,672 210,656 Z" fill="url(#duneRidgeLight)" opacity="0.46"/>
+
+    <!-- Crisp sand ripple crests catching olive-gold rim light -->
+    <path d="M242,642 C355,612 490,612 630,619 C760,625 874,606 968,628" fill="none" stroke="#9ea47e" stroke-width="2" opacity="0.45"/>
+    <path d="M192,674 C328,645 478,648 642,654 C792,660 912,644 1018,664" fill="none" stroke="#7d8960" stroke-width="1.8" opacity="0.42"/>
+    <path d="M276,704 C422,684 576,690 734,692 C845,693 930,680 996,688" fill="none" stroke="#5d7040" stroke-width="1.6" opacity="0.38"/>
+    <path d="M358,728 C495,716 646,720 792,718 C865,717 918,708 955,712" fill="none" stroke="#7c8563" stroke-width="1.2" opacity="0.28"/>
+
+    <!-- Foreground sculpted dune crest -->
+    <path d="M155,694 C285,664 410,676 556,694 C714,714 868,706 1044,694 C935,742 778,766 614,768 C438,768 275,742 155,694 Z" fill="url(#duneFore)" opacity="0.86"/>
+
+    <!-- Subtle dune micro-ripples -->
+    <g stroke="#8e9471" stroke-linecap="round" opacity="0.26" fill="none">
+      <path d="M280,628 Q355,618 420,624" stroke-width="1.2"/>
+      <path d="M472,632 Q560,626 655,634" stroke-width="1.1"/>
+      <path d="M725,634 Q820,624 910,632" stroke-width="1.2"/>
+      <path d="M312,682 Q405,674 495,682" stroke-width="1.1"/>
+      <path d="M620,704 Q725,696 835,702" stroke-width="1.1"/>
+      <path d="M410,742 Q530,736 665,742" stroke-width="1"/>
+    </g>
+
+    <!-- Sparse wind-bent coastal sea-oat tufts on left & right dune flanks -->
+    <g stroke="#5d7040" fill="none" stroke-linecap="round" opacity="0.58">
+      <path d="M236,680 Q218,658 202,646" stroke-width="1.4"/>
+      <path d="M242,682 Q232,654 220,638" stroke-width="1.2"/>
+      <path d="M248,684 Q246,660 238,644" stroke-width="1.1"/>
+      <path d="M962,672 Q948,648 932,636" stroke-width="1.4"/>
+      <path d="M970,674 Q962,646 950,632" stroke-width="1.2"/>
+      <path d="M978,676 Q975,654 966,642" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- 3. WOODEN KITTY HAWK MONORAIL LAUNCH TRACK -->
+  <g id="launch-rail">
+    <!-- Wooden cross-ties sunken in sand -->
+    <g fill="#2b1e12" stroke="#5b4328" stroke-width="0.8">
+      <polygon points="948,644 978,650 966,657 936,651"/>
+      <polygon points="884,654 918,661 904,669 870,662"/>
+      <polygon points="814,665 852,673 837,682 799,674"/>
+      <polygon points="738,677 780,686 764,696 722,687"/>
+      <polygon points="656,690 702,700 685,711 639,701"/>
+      <polygon points="566,704 617,715 599,727 548,716"/>
+      <polygon points="468,720 524,732 504,745 448,733"/>
+    </g>
+    <!-- Rail side timber beam -->
+    <polygon points="982,638 432,728 432,742 982,648" fill="url(#railTimber)"/>
+    <!-- Rail top iron running strip -->
+    <polygon points="982,635 432,724 440,729 984,639" fill="url(#ironStrip)"/>
+    <!-- Specular glint along iron rail -->
+    <line x1="978" y1="636" x2="438" y2="725" stroke="#d5dec2" stroke-width="1.2" opacity="0.68"/>
+  </g>
+
+  <!-- 4. SOFT AIRBORNE CAST SHADOW ON SAND (SHOWS HOVERING INCHES ABOVE DUNE) -->
+  <g id="ground-shadow" opacity="0.68" filter="url(#shadowBlur)">
+    <polygon points="278,660 890,598 945,634 338,704" fill="#040407"/>
+    <ellipse cx="385" cy="696" rx="115" ry="20" fill="#050508"/>
+    <ellipse cx="835" cy="616" rx="95" ry="16" fill="#050508"/>
+  </g>
+
+  <!-- 5. HERO SUBJECT: 1903 WRIGHT FLYER (3D SCULPTURAL MUSEUM MODEL) -->
+  <g id="wright-flyer">
+
+    <!-- A. REAR OUTRIGGER BOOMS & TWIN VERTICAL RUDDERS -->
+    <g id="rear-rudder">
+      <!-- Outrigger spruce booms extending back-right -->
+      <line x1="726" y1="366" x2="942" y2="334" stroke="url(#spruceWood)" stroke-width="3.6" stroke-linecap="round"/>
+      <line x1="710" y1="452" x2="932" y2="412" stroke="url(#spruceWood)" stroke-width="3.6" stroke-linecap="round"/>
+      <line x1="752" y1="376" x2="968" y2="344" stroke="url(#spruceWood)" stroke-width="3" stroke-linecap="round"/>
+      <line x1="738" y1="460" x2="958" y2="420" stroke="url(#spruceWood)" stroke-width="3" stroke-linecap="round"/>
+      <!-- Cross-wire bracing on rudder booms -->
+      <line x1="726" y1="366" x2="932" y2="412" stroke="#9aa88a" stroke-width="0.8" opacity="0.55"/>
+      <line x1="710" y1="452" x2="942" y2="334" stroke="#9aa88a" stroke-width="0.8" opacity="0.55"/>
+      <!-- Far rudder vane -->
+      <polygon points="944,322 978,316 972,418 938,425" fill="url(#muslinUnder)" stroke="#5c472c" stroke-width="1.5"/>
+      <!-- Near rudder vane -->
+      <polygon points="916,326 952,320 946,424 910,432" fill="url(#muslinTop)" stroke="#7a5832" stroke-width="1.8"/>
+      <!-- Rudder vertical spruce spars & ribs -->
+      <line x1="933" y1="323" x2="928" y2="428" stroke="#6f4a27" stroke-width="1.4" opacity="0.65"/>
+      <line x1="915" y1="358" x2="950" y2="352" stroke="#857555" stroke-width="1" opacity="0.5"/>
+      <line x1="913" y1="392" x2="948" y2="386" stroke="#857555" stroke-width="1" opacity="0.5"/>
+    </g>
+
+    <!-- B. TWIN LANDING SKIDS (EXTENDING FORWARD TO CANARD) -->
+    <g id="landing-skids">
+      <!-- Far right curved skid -->
+      <path d="M684,522 L426,564 Q366,574 338,546 L278,488" fill="none" stroke="#5c3d20" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M684,522 L426,564 Q366,574 338,546 L278,488" fill="none" stroke="#a67948" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+      <!-- Near left curved skid -->
+      <path d="M618,540 L356,584 Q292,594 260,564 L198,504" fill="none" stroke="#472d16" stroke-width="7.5" stroke-linecap="round"/>
+      <path d="M618,540 L356,584 Q292,594 260,564 L198,504" fill="none" stroke="#c7955c" stroke-width="2.4" stroke-linecap="round" opacity="0.82"/>
+      <!-- Skid crossbars -->
+      <line x1="598" y1="538" x2="664" y2="524" stroke="url(#spruceWood)" stroke-width="4.5"/>
+      <line x1="485" y1="558" x2="554" y2="544" stroke="url(#spruceWood)" stroke-width="4.5"/>
+      <line x1="362" y1="578" x2="432" y2="562" stroke="url(#spruceWood)" stroke-width="4"/>
+      <!-- Vertical struts from skids up to lower wing -->
+      <line x1="588" y1="539" x2="574" y2="486" stroke="url(#spruceWood)" stroke-width="4"/>
+      <line x1="658" y1="524" x2="644" y2="472" stroke="url(#spruceWood)" stroke-width="4"/>
+      <line x1="488" y1="556" x2="498" y2="496" stroke="url(#spruceWood)" stroke-width="4"/>
+      <line x1="556" y1="542" x2="564" y2="484" stroke="url(#spruceWood)" stroke-width="4"/>
+    </g>
+
+    <!-- C. LOWER MAIN MUSLIN WING -->
+    <g id="lower-wing">
+      <!-- Shadowed trailing edge camber lip -->
+      <path d="M294,492 C466,464 686,434 912,412 L944,432 C720,456 502,488 336,520 Z" fill="#2e2d22"/>
+      <!-- Main lower wing fabric surface -->
+      <path d="M286,486 C462,456 684,426 914,404 L942,426 C714,450 494,484 328,516 Z" fill="url(#muslinTop)" stroke="#8a724b" stroke-width="1.6"/>
+      <!-- Lower wing stitched muslin rib pockets -->
+      <g stroke="#7a6847" stroke-width="1.15" opacity="0.58" fill="none">
+        <path d="M326,480 Q346,494 366,508"/>
+        <path d="M366,474 Q386,488 406,501"/>
+        <path d="M408,468 Q428,482 446,494"/>
+        <path d="M450,462 Q470,475 488,488"/>
+        <path d="M492,456 Q512,469 530,481"/>
+        <path d="M536,450 Q555,462 572,475"/>
+        <path d="M580,444 Q598,456 616,468"/>
+        <path d="M624,438 Q642,450 660,462"/>
+        <path d="M668,432 Q686,444 703,456"/>
+        <path d="M712,427 Q730,439 747,450"/>
+        <path d="M756,422 Q774,433 790,444"/>
+        <path d="M800,417 Q818,428 834,439"/>
+        <path d="M844,412 Q862,423 878,433"/>
+        <path d="M886,407 Q904,418 919,428"/>
+      </g>
+      <!-- Bright leading-edge specular highlight -->
+      <path d="M288,486 C462,456 684,426 912,404" fill="none" stroke="#f6f0de" stroke-width="2" opacity="0.72"/>
+    </g>
+
+    <!-- D. TWIN COUNTER-ROTATING PUSHER PROPELLERS & ENGINE BAY -->
+    <g id="propulsion">
+      <!-- Subtle motion-blur swept arcs behind wing -->
+      <ellipse cx="642" cy="400" rx="18" ry="62" transform="rotate(-14 642 400)" fill="none" stroke="#b9c3a2" stroke-width="2" opacity="0.22" filter="url(#subtleGlow)"/>
+      <ellipse cx="754" cy="382" rx="16" ry="58" transform="rotate(-14 754 382)" fill="none" stroke="#b9c3a2" stroke-width="2" opacity="0.22" filter="url(#subtleGlow)"/>
+
+      <!-- Left pusher propeller (carved laminated spruce) -->
+      <g transform="translate(642,400) rotate(-28)">
+        <path d="M-3,-6 C-10,-28 -11,-50 -4,-64 C3,-52 7,-30 3,-6 Z" fill="url(#propBlade)" stroke="#d3a367" stroke-width="0.9"/>
+        <path d="M3,6 C10,28 11,50 4,64 C-3,52 -7,30 -3,6 Z" fill="url(#propBlade)" stroke="#d3a367" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="6" fill="url(#engineBrass)" stroke="#2c2110" stroke-width="1.2"/>
+      </g>
+
+      <!-- Right pusher propeller (counter-rotating angle) -->
+      <g transform="translate(754,382) rotate(24)">
+        <path d="M-3,-6 C-9,-26 -10,-48 -4,-60 C2,-48 6,-28 3,-6 Z" fill="url(#propBlade)" stroke="#d3a367" stroke-width="0.9"/>
+        <path d="M3,6 C9,26 10,48 4,60 C-2,48 -6,28 -3,6 Z" fill="url(#propBlade)" stroke="#d3a367" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="5.5" fill="url(#engineBrass)" stroke="#2c2110" stroke-width="1.2"/>
+      </g>
+
+      <!-- Chain drive guide tubes -->
+      <line x1="598" y1="448" x2="642" y2="400" stroke="#7d8471" stroke-width="2.2"/>
+      <line x1="604" y1="452" x2="754" y2="382" stroke="#6c7361" stroke-width="2"/>
+
+      <!-- 1903 custom aluminum-brass 4-cylinder engine block & flywheel -->
+      <polygon points="586,436 626,429 634,458 594,466" fill="url(#engineBrass)" stroke="#332610" stroke-width="1.4"/>
+      <ellipse cx="590" cy="452" rx="8" ry="15" fill="#4f5446" stroke="#c9be93" stroke-width="1.2"/>
+      <!-- Vertical copper radiator tube rack -->
+      <rect x="618" y="388" width="12" height="54" rx="2" fill="#7c5234" stroke="#cfa173" stroke-width="1.1"/>
+      <line x1="622" y1="390" x2="622" y2="440" stroke="#e4bc90" stroke-width="0.9" opacity="0.7"/>
+      <line x1="626" y1="390" x2="626" y2="440" stroke="#e4bc90" stroke-width="0.9" opacity="0.7"/>
+
+      <!-- Prone pilot cradle frame (sculptural dark timber) -->
+      <polygon points="502,464 568,454 576,472 510,484" fill="#3a291a" stroke="#8a653d" stroke-width="1.2"/>
+    </g>
+
+    <!-- E. INTERPLANE SPRUCE STRUTS & FINE STEEL CROSS-BRACING WIRES -->
+    <g id="struts-and-rigging">
+      <!-- Fine steel cross-bracing rigging wires -->
+      <g stroke="#b8c4a6" stroke-width="0.85" opacity="0.56">
+        <!-- Bay 1 -->
+        <line x1="306" y1="484" x2="384" y2="365"/>
+        <line x1="394" y1="471" x2="296" y2="379"/>
+        <!-- Bay 2 -->
+        <line x1="394" y1="471" x2="478" y2="351"/>
+        <line x1="486" y1="457" x2="384" y2="365"/>
+        <!-- Bay 3 -->
+        <line x1="486" y1="457" x2="572" y2="337"/>
+        <line x1="580" y1="444" x2="478" y2="351"/>
+        <!-- Bay 4 -->
+        <line x1="580" y1="444" x2="668" y2="323"/>
+        <line x1="674" y1="432" x2="572" y2="337"/>
+        <!-- Bay 5 -->
+        <line x1="674" y1="432" x2="762" y2="310"/>
+        <line x1="766" y1="421" x2="668" y2="323"/>
+        <!-- Bay 6 -->
+        <line x1="766" y1="421" x2="854" y2="298"/>
+        <line x1="858" y1="411" x2="762" y2="310"/>
+        <!-- Rear bay diagonals -->
+        <line x1="342" y1="508" x2="424" y2="388"/>
+        <line x1="430" y1="494" x2="514" y2="374"/>
+        <line x1="520" y1="481" x2="606" y2="360"/>
+        <line x1="612" y1="468" x2="700" y2="346"/>
+        <line x1="704" y1="456" x2="792" y2="334"/>
+        <line x1="796" y1="444" x2="884" y2="321"/>
+      </g>
+
+      <!-- Rear row spruce struts (darker, slightly recessed) -->
+      <g stroke="#6a4827" stroke-width="3.6" stroke-linecap="round">
+        <line x1="334" y1="400" x2="344" y2="508"/>
+        <line x1="422" y1="387" x2="432" y2="494"/>
+        <line x1="512" y1="373" x2="522" y2="481"/>
+        <line x1="604" y1="359" x2="614" y2="468"/>
+        <line x1="698" y1="346" x2="706" y2="455"/>
+        <line x1="790" y1="333" x2="798" y2="443"/>
+        <line x1="882" y1="321" x2="890" y2="431"/>
+      </g>
+
+      <!-- Front row varnished spruce struts with bright highlight -->
+      <g stroke="url(#spruceWood)" stroke-width="4.4" stroke-linecap="round">
+        <line x1="296" y1="378" x2="306" y2="484"/>
+        <line x1="384" y1="364" x2="394" y2="471"/>
+        <line x1="478" y1="350" x2="486" y2="457"/>
+        <line x1="572" y1="336" x2="580" y2="444"/>
+        <line x1="668" y1="322" x2="674" y2="432"/>
+        <line x1="762" y1="309" x2="766" y2="421"/>
+        <line x1="854" y1="297" x2="858" y2="411"/>
+        <line x1="908" y1="291" x2="912" y2="405"/>
+      </g>
+      <!-- Tiny dark metal strut sockets -->
+      <g fill="#2b2f26">
+        <circle cx="296" cy="378" r="2.6"/><circle cx="306" cy="484" r="2.6"/>
+        <circle cx="384" cy="364" r="2.6"/><circle cx="394" cy="471" r="2.6"/>
+        <circle cx="478" cy="350" r="2.6"/><circle cx="486" cy="457" r="2.6"/>
+        <circle cx="572" cy="336" r="2.6"/><circle cx="580" cy="444" r="2.6"/>
+        <circle cx="668" cy="322" r="2.6"/><circle cx="674" cy="432" r="2.6"/>
+        <circle cx="762" cy="309" r="2.6"/><circle cx="766" cy="421" r="2.6"/>
+        <circle cx="854" cy="297" r="2.6"/><circle cx="858" cy="411" r="2.6"/>
+      </g>
+    </g>
+
+    <!-- F. UPPER MAIN MUSLIN WING (HERO CATCHING MUSEUM SPOTLIGHT) -->
+    <g id="upper-wing">
+      <!-- Underside cambered wing shadow -->
+      <path d="M276,374 C458,342 686,308 922,286 L954,312 C724,336 498,370 324,404 Z" fill="url(#muslinUnder)"/>
+      <!-- Upper sunlit taut unbleached muslin surface -->
+      <path d="M268,368 C452,334 684,300 924,278 L952,304 C720,328 492,364 316,398 Z" fill="url(#muslinTop)" stroke="#8f7850" stroke-width="1.8"/>
+
+      <!-- Fine stitched spruce rib pockets across upper wing -->
+      <g stroke="#85714c" stroke-width="1.2" opacity="0.62" fill="none">
+        <path d="M306,362 Q328,376 350,390"/>
+        <path d="M348,354 Q370,368 392,382"/>
+        <path d="M392,347 Q414,361 434,375"/>
+        <path d="M436,340 Q458,354 478,368"/>
+        <path d="M480,333 Q502,347 522,360"/>
+        <path d="M524,327 Q546,340 566,354"/>
+        <path d="M570,320 Q591,333 610,347"/>
+        <path d="M616,314 Q637,327 656,340"/>
+        <path d="M662,308 Q683,320 701,333"/>
+        <path d="M708,302 Q728,314 746,327"/>
+        <path d="M754,296 Q774,308 792,321"/>
+        <path d="M800,291 Q820,303 837,315"/>
+        <path d="M846,286 Q865,297 882,310"/>
+        <path d="M890,281 Q908,292 926,304"/>
+      </g>
+
+      <!-- Warm cream-ivory leading-edge spotlight specular highlight -->
+      <path d="M270,368 C452,334 684,300 922,278" fill="none" stroke="#faf5e6" stroke-width="2.5" opacity="0.88"/>
+      <!-- Olive-khaki rim reflection on trailing edge -->
+      <path d="M316,398 C492,364 720,328 952,304" fill="none" stroke="#859f5c" stroke-width="1.6" opacity="0.72"/>
+    </g>
+
+    <!-- G. FORWARD DOUBLE-DECK CANARD ELEVATOR (ICONIC WRIGHT SILHOUETTE) -->
+    <g id="forward-canard">
+      <!-- Forward outrigger struts connecting wings/skids to canard -->
+      <line x1="296" y1="378" x2="210" y2="466" stroke="url(#spruceWood)" stroke-width="3.2"/>
+      <line x1="384" y1="364" x2="292" y2="452" stroke="url(#spruceWood)" stroke-width="3.2"/>
+      <line x1="306" y1="484" x2="206" y2="508" stroke="url(#spruceWood)" stroke-width="3"/>
+      <line x1="394" y1="471" x2="290" y2="494" stroke="url(#spruceWood)" stroke-width="3"/>
+
+      <!-- Lower canard plane -->
+      <polygon points="168,510 318,484 342,500 194,528" fill="url(#muslinUnder)" stroke="#705937" stroke-width="1.5"/>
+      <!-- Tiny vertical canard struts -->
+      <line x1="186" y1="478" x2="190" y2="512" stroke="url(#spruceWood)" stroke-width="2.6"/>
+      <line x1="244" y1="468" x2="248" y2="502" stroke="url(#spruceWood)" stroke-width="2.6"/>
+      <line x1="304" y1="458" x2="308" y2="492" stroke="url(#spruceWood)" stroke-width="2.6"/>
+      <!-- Upper canard plane -->
+      <polygon points="162,476 312,450 338,468 188,494" fill="url(#muslinCanard)" stroke="#8c724a" stroke-width="1.6"/>
+      <!-- Canard ribs & leading edge glint -->
+      <line x1="200" y1="470" x2="222" y2="487" stroke="#7d6948" stroke-width="1" opacity="0.55"/>
+      <line x1="244" y1="462" x2="266" y2="479" stroke="#7d6948" stroke-width="1" opacity="0.55"/>
+      <line x1="286" y1="454" x2="308" y2="471" stroke="#7d6948" stroke-width="1" opacity="0.55"/>
+      <line x1="162" y1="476" x2="312" y2="450" stroke="#f5eedb" stroke-width="1.8" opacity="0.8"/>
+    </g>
+  </g>
+
+  <!-- 6. COASTAL MIST WISPS & WIND-BLOWN SAND / DUST MOTES -->
+  <g id="atmosphere">
+    <!-- Subtle mist wisps gliding over sand hollows -->
+    <ellipse cx="420" cy="638" rx="220" ry="18" fill="url(#mistWisp)" filter="url(#softGlow)"/>
+    <ellipse cx="790" cy="596" rx="250" ry="20" fill="url(#mistWisp)" filter="url(#softGlow)"/>
+
+    <!-- Wind-streaked coastal sand particles & museum spotlight dust motes -->
+    <g fill="#d7dfc2" opacity="0.65">
+      <circle cx="512" cy="212" r="1.5"/>
+      <circle cx="634" cy="186" r="1.8"/>
+      <circle cx="748" cy="218" r="1.3"/>
+      <circle cx="852" cy="196" r="1.6"/>
+      <circle cx="468" cy="284" r="1.2"/>
+      <circle cx="592" cy="264" r="1.9"/>
+      <circle cx="712" cy="244" r="1.4"/>
+      <circle cx="886" cy="256" r="1.5"/>
+      <circle cx="962" cy="288" r="1.3"/>
+      <circle cx="432" cy="436" r="1.2"/>
+      <circle cx="242" cy="548" r="1.6"/>
+      <circle cx="326" cy="596" r="1.4"/>
+      <circle cx="496" cy="584" r="1.8"/>
+      <circle cx="678" cy="562" r="1.5"/>
+      <circle cx="842" cy="534" r="1.7"/>
+      <circle cx="984" cy="486" r="1.4"/>
+      <circle cx="1032" cy="564" r="1.2"/>
+      <circle cx="212" cy="614" r="1.3"/>
+      <circle cx="554" cy="642" r="1.4"/>
+      <circle cx="772" cy="624" r="1.5"/>
+      <circle cx="912" cy="612" r="1.3"/>
+      <circle cx="628" cy="138" r="1.2"/>
+      <circle cx="794" cy="152" r="1.4"/>
+      <circle cx="1014" cy="396" r="1.5"/>
+    </g>
+    <!-- Olive-gold glowing motes near rim light -->
+    <g fill="#9ab56d" opacity="0.58" filter="url(#subtleGlow)">
+      <circle cx="546" cy="304" r="2.2"/>
+      <circle cx="688" cy="272" r="2.1"/>
+      <circle cx="822" cy="268" r="2"/>
+      <circle cx="378" cy="418" r="1.8"/>
+      <circle cx="938" cy="458" r="2.2"/>
+    </g>
+  </g>
+
+  <!-- 7. SEAMLESS MUSEUM CARD VIGNETTE -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

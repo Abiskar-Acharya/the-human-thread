@@ -1,0 +1,339 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Solstice Night Void -->
+    <radialGradient id="bgVoid" cx="56%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#141914"/>
+      <stop offset="46%" stop-color="#0b0c11"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Moss-Olive Atmospheric Rim Halo -->
+    <radialGradient id="mossAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#879c60" stop-opacity="0.44"/>
+      <stop offset="46%" stop-color="#6b7a4b" stop-opacity="0.21"/>
+      <stop offset="82%" stop-color="#354025" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Delicate Solstice Golden Light Shaft Piercing Mist -->
+    <linearGradient id="solsticeShaft" x1="88%" y1="0%" x2="26%" y2="95%">
+      <stop offset="0%" stop-color="#fff4c4" stop-opacity="0.44"/>
+      <stop offset="35%" stop-color="#f2d685" stop-opacity="0.24"/>
+      <stop offset="72%" stop-color="#c4be78" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#6b7a4b" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="solsticePool" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff2bd" stop-opacity="0.52"/>
+      <stop offset="48%" stop-color="#d4be74" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#6b7a4b" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Ground Cast Shadow -->
+    <radialGradient id="groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#020305" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#040508" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Sculpted Circular Chalk & Moss Turf Plateau -->
+    <radialGradient id="turfTop" cx="52%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#58693b"/>
+      <stop offset="46%" stop-color="#3c4928"/>
+      <stop offset="82%" stop-color="#252e1a"/>
+      <stop offset="100%" stop-color="#151b10"/>
+    </radialGradient>
+    <linearGradient id="chalkRimLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6e716a"/>
+      <stop offset="32%" stop-color="#4e524c"/>
+      <stop offset="75%" stop-color="#262926"/>
+      <stop offset="100%" stop-color="#111314"/>
+    </linearGradient>
+    <linearGradient id="chalkRimRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b8e84"/>
+      <stop offset="42%" stop-color="#5d6159"/>
+      <stop offset="80%" stop-color="#2c2f2c"/>
+      <stop offset="100%" stop-color="#131516"/>
+    </linearGradient>
+
+    <!-- Lichen-Dappled Grey Sarsen Megaliths -->
+    <linearGradient id="sarsenLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#aeb0a4"/>
+      <stop offset="38%" stop-color="#7c8075"/>
+      <stop offset="76%" stop-color="#53574f"/>
+      <stop offset="100%" stop-color="#2e312d"/>
+    </linearGradient>
+    <linearGradient id="sarsenSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5e6456"/>
+      <stop offset="48%" stop-color="#383c36"/>
+      <stop offset="100%" stop-color="#1c1f1d"/>
+    </linearGradient>
+    <linearGradient id="sarsenLintelTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8d9972"/>
+      <stop offset="52%" stop-color="#c6c4b2"/>
+      <stop offset="100%" stop-color="#7d8074"/>
+    </linearGradient>
+
+    <!-- Blue-Grey Welsh Preseli Bluestones -->
+    <linearGradient id="bluestoneLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#88a1b2"/>
+      <stop offset="45%" stop-color="#526a7a"/>
+      <stop offset="100%" stop-color="#22303b"/>
+    </linearGradient>
+    <linearGradient id="bluestoneDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#485d6c"/>
+      <stop offset="100%" stop-color="#19232b"/>
+    </linearGradient>
+
+    <!-- Low Solstice Mist Band -->
+    <linearGradient id="mistWisp" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b8c9a8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#c9d8ba" stop-opacity="0.18"/>
+      <stop offset="68%" stop-color="#e8e2be" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#b8c9a8" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="mistBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="moteGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Moss-Olive Rim Aura -->
+  <ellipse cx="600" cy="430" rx="410" ry="275" fill="url(#mossAura)" filter="url(#softGlow)"/>
+
+  <!-- Cast Ground Shadow Beneath Circular Plateau -->
+  <ellipse cx="600" cy="744" rx="468" ry="96" fill="url(#groundShadow)"/>
+
+  <!-- Sculpted Circular Chalk-and-Moss Turf Plateau Island -->
+  <g id="chalk-turf-plateau">
+    <!-- Pale Chalk Bedrock Cutaway Edge -->
+    <path d="M158,568 L178,622 C248,700 416,746 600,746 C784,746 952,700 1022,622 L1042,568 C972,642 798,686 600,686 C402,686 228,642 158,568 Z" fill="url(#chalkRimLeft)"/>
+    <path d="M600,686 C798,686 972,642 1042,568 L1022,622 C952,700 784,746 600,746 Z" fill="url(#chalkRimRight)"/>
+    <!-- Chalk Strata Banding -->
+    <path d="M188,616 C296,684 448,714 600,714 C752,714 904,684 1012,616" fill="none" stroke="#c5c9be" stroke-width="2" opacity="0.32"/>
+    <path d="M210,636 C318,700 458,728 600,728 C742,728 882,700 990,636" fill="none" stroke="#181b18" stroke-width="2.5" opacity="0.55"/>
+
+    <!-- Top Circular Mossy Turf Plateau -->
+    <ellipse cx="600" cy="566" rx="442" ry="124" fill="url(#turfTop)"/>
+    <!-- Outer Henge Earthwork Ditch & Bank Ring -->
+    <ellipse cx="600" cy="566" rx="396" ry="104" fill="none" stroke="#1d2414" stroke-width="14" opacity="0.68"/>
+    <ellipse cx="600" cy="566" rx="382" ry="98" fill="none" stroke="#7c8f58" stroke-width="2.5" opacity="0.42"/>
+    <!-- Moss-Olive Rim Catchlight on Back Plateau Edge -->
+    <path d="M174,552 C232,474 402,442 600,442 C798,442 968,474 1026,552" fill="none" stroke="#9ab06e" stroke-width="2.5" opacity="0.48"/>
+
+    <!-- Golden Solstice Light Pool on Central Turf -->
+    <ellipse cx="566" cy="566" rx="146" ry="42" fill="url(#solsticePool)"/>
+  </g>
+
+  <!-- BACK RING: Towering Outer Sarsen Trilithons & Mortise-and-Tenon Lintels -->
+  <g id="back-sarsen-arc">
+    <!-- Far Back-Left Trilithon Pair -->
+    <g>
+      <polygon points="354,504 374,504 378,368 358,368" fill="url(#sarsenSide)"/>
+      <polygon points="374,504 398,500 400,366 378,368" fill="url(#sarsenLit)"/>
+      <polygon points="418,494 438,494 440,362 420,362" fill="url(#sarsenSide)"/>
+      <polygon points="438,494 462,490 462,360 440,362" fill="url(#sarsenLit)"/>
+      <!-- Curved Horizontal Lintel Bridging Back-Left Pair -->
+      <polygon points="348,370 468,362 468,340 348,348" fill="url(#sarsenLit)"/>
+      <polygon points="348,348 364,340 478,332 468,340" fill="url(#sarsenLintelTop)"/>
+    </g>
+
+    <!-- Far Back-Right Trilithon Pair -->
+    <g>
+      <polygon points="724,492 746,496 746,364 724,362" fill="url(#sarsenLit)"/>
+      <polygon points="746,496 766,494 764,366 746,364" fill="url(#sarsenSide)"/>
+      <polygon points="788,502 812,506 810,372 788,370" fill="url(#sarsenLit)"/>
+      <polygon points="812,506 832,502 828,374 810,372" fill="url(#sarsenSide)"/>
+      <!-- Curved Horizontal Lintel Bridging Back-Right Pair -->
+      <polygon points="718,366 836,376 836,352 718,342" fill="url(#sarsenLit)"/>
+      <polygon points="718,342 732,334 846,344 836,352" fill="url(#sarsenLintelTop)"/>
+    </g>
+  </g>
+
+  <!-- MONUMENTAL CENTRAL GREAT TRILITHON (Hero Back-Center Framing Solstice Beam) -->
+  <g id="great-trilithon">
+    <!-- Cast Shadows on Turf -->
+    <polygon points="494,518 412,556 462,566 534,524" fill="#0d110a" opacity="0.72"/>
+    <polygon points="622,518 544,558 594,568 666,524" fill="#0d110a" opacity="0.72"/>
+
+    <!-- Left Great Upright Sarsen -->
+    <polygon points="484,522 510,526 514,274 488,272" fill="url(#sarsenSide)"/>
+    <polygon points="510,526 546,520 546,272 514,274" fill="url(#sarsenLit)"/>
+    <!-- Right Great Upright Sarsen -->
+    <polygon points="616,522 652,526 654,272 620,274" fill="url(#sarsenLit)"/>
+    <polygon points="652,526 676,520 676,276 654,272" fill="url(#sarsenSide)"/>
+
+    <!-- Massive Mortise-and-Tenon Crown Lintel Over Great Trilithon -->
+    <polygon points="472,276 686,276 686,238 472,238" fill="url(#sarsenLit)"/>
+    <polygon points="472,238 494,224 702,224 686,238" fill="url(#sarsenLintelTop)"/>
+    <polygon points="686,238 702,224 702,262 686,276" fill="url(#sarsenSide)"/>
+    <!-- Golden Solstice Rim Catchlight Inside Trilithon Portal Edges -->
+    <line x1="546" y1="274" x2="546" y2="520" stroke="#fae29c" stroke-width="2.6" opacity="0.78"/>
+    <line x1="620" y1="274" x2="616" y2="522" stroke="#f7df94" stroke-width="2.2" opacity="0.7"/>
+    <line x1="484" y1="274" x2="484" y2="522" stroke="#99b06d" stroke-width="2.2" opacity="0.65"/>
+
+    <!-- Lichen Mottling Patches on Great Trilithon -->
+    <g fill="#8ea162" opacity="0.34">
+      <ellipse cx="526" cy="342" rx="11" ry="18"/>
+      <ellipse cx="534" cy="436" rx="9" ry="14"/>
+      <ellipse cx="634" cy="368" rx="12" ry="16"/>
+      <ellipse cx="578" cy="256" rx="22" ry="9"/>
+      <ellipse cx="644" cy="458" rx="8" ry="12"/>
+    </g>
+    <!-- Weathered Stone Fissures -->
+    <g stroke="#2a2d28" stroke-width="1.4" opacity="0.45" fill="none">
+      <path d="M524,292 L528,378 L522,456"/>
+      <path d="M636,286 L632,364 L640,468"/>
+      <path d="M518,244 L524,274"/>
+      <path d="M634,242 L628,274"/>
+    </g>
+  </g>
+
+  <!-- SOLSTICE GOLDEN LIGHT SHAFT PIERCING THROUGH GREAT TRILITHON PORTAL -->
+  <polygon points="736,-30 914,-30 624,626 446,596" fill="url(#solsticeShaft)" filter="url(#softGlow)"/>
+  <polygon points="776,-30 858,-30 598,588 518,572" fill="url(#solsticeShaft)" opacity="0.75"/>
+
+  <!-- INNER HORSESHOE OF WELSH PRESELI BLUESTONES & CENTRAL ALTAR STONE -->
+  <g id="welsh-bluestones">
+    <!-- Recumbent Central Altar Stone Bathing in Golden Beam -->
+    <polygon points="536,568 624,552 646,564 558,582" fill="#6f8796"/>
+    <polygon points="536,568 558,582 558,592 536,578" fill="#2c3a45"/>
+    <polygon points="558,582 646,564 646,574 558,592" fill="#3f5260"/>
+    <line x1="538" y1="568" x2="624" y2="552" stroke="#fff0bd" stroke-width="2" opacity="0.78"/>
+
+    <!-- Slender Upright Blue-Grey Welsh Bluestones -->
+    <g>
+      <!-- Left-Back Bluestone -->
+      <polygon points="446,544 460,546 462,458 448,456" fill="url(#bluestoneDark)"/>
+      <polygon points="460,546 476,542 476,458 462,458" fill="url(#bluestoneLit)"/>
+      <!-- Mid-Left Bluestone -->
+      <polygon points="402,566 416,568 418,482 404,480" fill="url(#bluestoneDark)"/>
+      <polygon points="416,568 432,564 432,482 418,482" fill="url(#bluestoneLit)"/>
+      <!-- Center-Back Bluestone Pair -->
+      <polygon points="558,528 570,530 572,448 560,446" fill="url(#bluestoneDark)"/>
+      <polygon points="570,530 584,526 584,448 572,448" fill="url(#bluestoneLit)"/>
+      <!-- Right-Back Bluestone -->
+      <polygon points="692,542 708,546 708,458 694,458" fill="url(#bluestoneLit)"/>
+      <polygon points="708,546 722,542 720,460 708,458" fill="url(#bluestoneDark)"/>
+      <!-- Mid-Right Bluestone -->
+      <polygon points="746,564 762,568 762,482 748,482" fill="url(#bluestoneLit)"/>
+      <polygon points="762,568 776,564 774,484 762,482" fill="url(#bluestoneDark)"/>
+      <!-- Front-Left Leaning Bluestone -->
+      <polygon points="466,608 480,610 486,528 472,526" fill="url(#bluestoneDark)"/>
+      <polygon points="480,610 494,606 498,528 486,528" fill="url(#bluestoneLit)"/>
+      <!-- Front-Right Bluestone -->
+      <polygon points="684,604 700,608 700,526 686,526" fill="url(#bluestoneLit)"/>
+      <polygon points="700,608 712,604 710,528 700,526" fill="url(#bluestoneDark)"/>
+    </g>
+  </g>
+
+  <!-- FOREGROUND OUTER SARSEN TRILITHON ARCHES (Flanking Left & Right) -->
+  <g id="front-sarsen-arches">
+    <!-- Left Foreground Sarsen Trilithon Arch -->
+    <g>
+      <!-- Cast Shadows -->
+      <polygon points="274,586 208,618 258,628 318,592" fill="#0b0e09" opacity="0.78"/>
+      <polygon points="354,616 296,646 346,656 400,622" fill="#0b0e09" opacity="0.78"/>
+      <!-- Left Upright -->
+      <polygon points="262,588 292,594 294,408 266,406" fill="url(#sarsenSide)"/>
+      <polygon points="292,594 324,588 324,408 294,408" fill="url(#sarsenLit)"/>
+      <!-- Right Upright -->
+      <polygon points="348,618 378,624 380,434 350,432" fill="url(#sarsenSide)"/>
+      <polygon points="378,624 410,618 410,434 380,434" fill="url(#sarsenLit)"/>
+      <!-- Slanted Perspective Lintel Joining Left Arch -->
+      <polygon points="254,408 422,436 422,402 254,376" fill="url(#sarsenLit)"/>
+      <polygon points="254,376 276,364 440,390 422,402" fill="url(#sarsenLintelTop)"/>
+      <polygon points="422,402 440,390 440,424 422,436" fill="url(#sarsenSide)"/>
+      <!-- Moss-Olive Left Edge Rim Light -->
+      <line x1="264" y1="408" x2="262" y2="588" stroke="#9bb26e" stroke-width="2.4" opacity="0.7"/>
+      <ellipse cx="308" cy="486" rx="10" ry="16" fill="#889c5e" opacity="0.34"/>
+      <ellipse cx="394" cy="528" rx="9" ry="15" fill="#889c5e" opacity="0.32"/>
+    </g>
+
+    <!-- Right Foreground Sarsen Arch & Iconic Exposed Mortise-and-Tenon Peg -->
+    <g>
+      <!-- Cast Shadows -->
+      <polygon points="824,616 766,646 816,656 870,622" fill="#0b0e09" opacity="0.76"/>
+      <polygon points="902,582 848,612 894,622 944,588" fill="#0b0e09" opacity="0.76"/>
+      <!-- Left Upright of Right Foreground Arch -->
+      <polygon points="814,618 848,624 850,434 816,432" fill="url(#sarsenLit)"/>
+      <polygon points="848,624 876,618 874,436 850,434" fill="url(#sarsenSide)"/>
+      <!-- Right Upright of Right Foreground Arch -->
+      <polygon points="894,586 926,592 928,406 896,404" fill="url(#sarsenLit)"/>
+      <polygon points="926,592 952,584 950,408 928,406" fill="url(#sarsenSide)"/>
+      <!-- Lintel Spanning Right Foreground Arch -->
+      <polygon points="804,436 960,408 960,376 804,402" fill="url(#sarsenLit)"/>
+      <polygon points="804,402 790,390 942,364 960,376" fill="url(#sarsenLintelTop)"/>
+      <!-- Single Un-linteled Standing Sarsen on Front-Right Showing Carved Tenon Peg -->
+      <polygon points="736,634 764,638 766,488 738,486" fill="url(#sarsenLit)"/>
+      <polygon points="764,638 784,632 782,490 766,488" fill="url(#sarsenSide)"/>
+      <!-- Sculpted Carved Protruding Stone Tenon Knob on Top -->
+      <ellipse cx="758" cy="484" rx="11" ry="6" fill="#c6c4b2"/>
+      <ellipse cx="832" cy="516" rx="10" ry="15" fill="#8ea162" opacity="0.32"/>
+      <ellipse cx="912" cy="484" rx="9" ry="14" fill="#8ea162" opacity="0.3"/>
+    </g>
+
+    <!-- Fallen Weathered Sarsen Stone in Front-Center Turf -->
+    <polygon points="502,638 594,626 614,640 524,654" fill="url(#sarsenLit)"/>
+    <polygon points="502,638 524,654 524,664 502,648" fill="url(#sarsenSide)"/>
+    <polygon points="524,654 614,640 614,650 524,664" fill="#2c302b"/>
+  </g>
+
+  <!-- Low Drifting Solstice Mist Wisps Wrapping Stone Ankles -->
+  <g filter="url(#mistBlur)">
+    <ellipse cx="520" cy="574" rx="340" ry="26" fill="url(#mistWisp)"/>
+    <ellipse cx="674" cy="608" rx="310" ry="24" fill="url(#mistWisp)"/>
+    <ellipse cx="436" cy="624" rx="220" ry="18" fill="url(#mistWisp)"/>
+  </g>
+
+  <!-- Floating Solstice Light Motes & Cool Mist Droplets -->
+  <g filter="url(#moteGlow)">
+    <circle cx="716" cy="148" r="2.4" fill="#fff2bd" opacity="0.75"/>
+    <circle cx="678" cy="206" r="2.1" fill="#f7df94" opacity="0.68"/>
+    <circle cx="752" cy="236" r="1.9" fill="#e6d69a" opacity="0.62"/>
+    <circle cx="628" cy="296" r="2.5" fill="#fff4c4" opacity="0.72"/>
+    <circle cx="586" cy="348" r="2.2" fill="#fae296" opacity="0.76"/>
+    <circle cx="612" cy="412" r="2.0" fill="#fff2bd" opacity="0.72"/>
+    <circle cx="556" cy="462" r="2.4" fill="#f5dc8c" opacity="0.7"/>
+    <circle cx="578" cy="518" r="1.9" fill="#fff4c4" opacity="0.75"/>
+    <circle cx="478" cy="238" r="1.8" fill="#a2b874" opacity="0.58"/>
+    <circle cx="384" cy="288" r="2.0" fill="#95ab68" opacity="0.54"/>
+    <circle cx="316" cy="354" r="1.7" fill="#c7d6a8" opacity="0.5"/>
+    <circle cx="836" cy="276" r="1.8" fill="#d9e2be" opacity="0.52"/>
+    <circle cx="912" cy="336" r="2.0" fill="#a4b876" opacity="0.48"/>
+    <circle cx="868" cy="422" r="1.7" fill="#e8dcb2" opacity="0.5"/>
+    <circle cx="436" cy="424" r="1.6" fill="#b4c88c" opacity="0.52"/>
+    <circle cx="268" cy="458" r="1.6" fill="#94aa68" opacity="0.45"/>
+    <circle cx="956" cy="462" r="1.8" fill="#c4d2a6" opacity="0.45"/>
+    <circle cx="792" cy="184" r="2.0" fill="#fff0b8" opacity="0.65"/>
+    <circle cx="534" cy="186" r="1.7" fill="#a8bc7a" opacity="0.52"/>
+    <circle cx="646" cy="168" r="1.8" fill="#f2da8e" opacity="0.58"/>
+    <circle cx="518" cy="542" r="1.8" fill="#fff2bd" opacity="0.68"/>
+    <circle cx="662" cy="508" r="1.6" fill="#d7e0b8" opacity="0.5"/>
+  </g>
+
+  <!-- Seamless Outer Card Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

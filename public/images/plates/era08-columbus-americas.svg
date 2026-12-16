@@ -1,0 +1,371 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian void -->
+    <radialGradient id="ca-bg" cx="52%" cy="48%" r="66%">
+      <stop offset="0%" stop-color="#1b121c"/>
+      <stop offset="44%" stop-color="#0f0b14"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro museum spotlight -->
+    <linearGradient id="ca-spot" x1="50%" y1="0%" x2="54%" y2="86%">
+      <stop offset="0%" stop-color="#e2b4c6" stop-opacity="0.22"/>
+      <stop offset="38%" stop-color="#8a5068" stop-opacity="0.14"/>
+      <stop offset="76%" stop-color="#8a5068" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Mauve-rose rim halo -->
+    <radialGradient id="ca-rim-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bc7290" stop-opacity="0.33"/>
+      <stop offset="50%" stop-color="#8a5068" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#8a5068" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark sculpted Atlantic slate plinth -->
+    <linearGradient id="ca-plinth-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#211c29"/>
+      <stop offset="52%" stop-color="#13111a"/>
+      <stop offset="100%" stop-color="#0a0a11"/>
+    </linearGradient>
+    <linearGradient id="ca-plinth-side" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090910"/>
+      <stop offset="32%" stop-color="#201826"/>
+      <stop offset="68%" stop-color="#2c1d2b"/>
+      <stop offset="100%" stop-color="#090910"/>
+    </linearGradient>
+
+    <!-- Dark ocean swell -->
+    <linearGradient id="ca-ocean" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d263b"/>
+      <stop offset="48%" stop-color="#161422"/>
+      <stop offset="100%" stop-color="#0b0b13"/>
+    </linearGradient>
+
+    <!-- Caravel walnut hull -->
+    <linearGradient id="ca-hull" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#6c4530"/>
+      <stop offset="35%" stop-color="#40261b"/>
+      <stop offset="78%" stop-color="#211311"/>
+      <stop offset="100%" stop-color="#120b0d"/>
+    </linearGradient>
+
+    <!-- Billowing cream parchment sail -->
+    <linearGradient id="ca-sail" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2e4d4"/>
+      <stop offset="38%" stop-color="#ccb6a6"/>
+      <stop offset="76%" stop-color="#7f6466"/>
+      <stop offset="100%" stop-color="#3c2a33"/>
+    </linearGradient>
+    <linearGradient id="ca-sail-back" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4ae9f"/>
+      <stop offset="50%" stop-color="#7a6164"/>
+      <stop offset="100%" stop-color="#35252e"/>
+    </linearGradient>
+
+    <!-- Gleaming cast brass (astrolabe & dividers) -->
+    <linearGradient id="ca-brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fce4a8"/>
+      <stop offset="28%" stop-color="#d4a254"/>
+      <stop offset="58%" stop-color="#8b6027"/>
+      <stop offset="84%" stop-color="#e5bc73"/>
+      <stop offset="100%" stop-color="#5c3d19"/>
+    </linearGradient>
+    <linearGradient id="ca-brass-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b8853d"/>
+      <stop offset="50%" stop-color="#6b481d"/>
+      <stop offset="100%" stop-color="#38230f"/>
+    </linearGradient>
+
+    <!-- Golden maize & husks -->
+    <linearGradient id="ca-maize" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe180"/>
+      <stop offset="45%" stop-color="#d89d32"/>
+      <stop offset="100%" stop-color="#7a4c14"/>
+    </linearGradient>
+    <linearGradient id="ca-husk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6b8252"/>
+      <stop offset="50%" stop-color="#3d5232"/>
+      <stop offset="100%" stop-color="#1e2b1b"/>
+    </linearGradient>
+
+    <!-- Crimson-mahogany cacao pod -->
+    <linearGradient id="ca-cacao" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a84846"/>
+      <stop offset="42%" stop-color="#6e2830"/>
+      <stop offset="85%" stop-color="#38141c"/>
+      <stop offset="100%" stop-color="#220c13"/>
+    </linearGradient>
+
+    <!-- Tarnished hammered silver coin -->
+    <radialGradient id="ca-silver" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#eef0f7"/>
+      <stop offset="40%" stop-color="#a8acb8"/>
+      <stop offset="78%" stop-color="#595b68"/>
+      <stop offset="100%" stop-color="#2d2d38"/>
+    </radialGradient>
+
+    <filter id="ca-blur-lg" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="ca-blur-sm" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="ca-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Obsidian void -->
+  <rect width="1200" height="900" fill="url(#ca-bg)"/>
+  <polygon points="440,0 820,0 1080,840 120,840" fill="url(#ca-spot)"/>
+
+  <!-- Mauve-rose chiaroscuro rim halo -->
+  <ellipse cx="595" cy="465" rx="385" ry="245" fill="url(#ca-rim-halo)" filter="url(#ca-blur-lg)"/>
+
+  <!-- Cast ground shadow -->
+  <ellipse cx="600" cy="774" rx="445" ry="60" fill="#030306" opacity="0.92" filter="url(#ca-blur-sm)"/>
+
+  <!-- Sculpted dark slate museum diorama plinth -->
+  <g id="diorama-plinth">
+    <path d="M 178,686 C 178,738 368,778 600,778 C 832,778 1022,738 1022,686 L 1022,714 C 1022,766 832,806 600,806 C 368,806 178,766 178,714 Z" fill="url(#ca-plinth-side)"/>
+    <ellipse cx="600" cy="686" rx="422" ry="92" fill="url(#ca-plinth-top)" stroke="#4c3342" stroke-width="1.3"/>
+  </g>
+
+  <!-- Sculpted dark Atlantic wave swell base on left half of plinth -->
+  <g id="atlantic-swells">
+    <path d="M 206,668 C 254,624 338,616 426,634 C 508,650 584,620 656,646 C 632,688 532,718 424,716 C 312,714 234,696 206,668 Z" fill="url(#ca-ocean)"/>
+    <path d="M 230,656 Q 312,626 398,644 T 566,638 T 648,652" fill="none" stroke="#c88ca4" stroke-width="1.6" opacity="0.52"/>
+  </g>
+
+  <!-- Shadow under Caravel -->
+  <ellipse cx="430" cy="648" rx="168" ry="26" fill="#05040a" opacity="0.88" filter="url(#ca-blur-sm)"/>
+
+  <!-- 15TH-CENTURY WOODEN CARAVEL MINIATURE (Center-left) -->
+  <g id="caravel-ship">
+    <!-- Rear mizzen mast & lateen sail -->
+    <line x1="322" y1="536" x2="314" y2="342" stroke="#4c3022" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="256" y1="454" x2="386" y2="326" stroke="#5b3a28" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 382,330 C 378,396 364,458 342,494 L 258,456 C 296,420 342,374 382,330 Z" fill="url(#ca-sail-back)" stroke="#d8b4be" stroke-width="1" stroke-opacity="0.6"/>
+
+    <!-- Fore mast & billowing square sail -->
+    <line x1="518" y1="538" x2="528" y2="306" stroke="#523324" stroke-width="5" stroke-linecap="round"/>
+    <line x1="472" y1="336" x2="588" y2="332" stroke="#623e2c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 476,338 C 516,386 520,442 496,494 L 598,484 C 618,434 610,380 584,334 Z" fill="url(#ca-sail-back)" stroke="#e5c8d0" stroke-width="1.1" stroke-opacity="0.65"/>
+
+    <!-- Main mast (tallest) with crow's nest & grand billowing square sail -->
+    <line x1="422" y1="546" x2="424" y2="196" stroke="#5c3a29" stroke-width="6.5" stroke-linecap="round"/>
+    <!-- Crow's nest -->
+    <path d="M 410,248 L 438,248 L 434,264 L 414,264 Z" fill="#462b1d" stroke="#c89452" stroke-width="1"/>
+    <!-- Upper topsail -->
+    <line x1="388" y1="266" x2="462" y2="262" stroke="#5d3b29" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M 390,268 C 414,296 416,322 402,344 L 474,340 C 484,314 478,288 460,264 Z" fill="url(#ca-sail)" stroke="#f5dfd2" stroke-width="1"/>
+    <!-- Main yardarm & huge billowing mainsail -->
+    <line x1="336" y1="322" x2="514" y2="316" stroke="#68432e" stroke-width="4.8" stroke-linecap="round"/>
+    <path d="M 340,324 C 392,390 398,464 368,526 L 522,516 C 552,452 544,380 510,318 Z" fill="url(#ca-sail)" stroke="#f7e5d6" stroke-width="1.3"/>
+    <!-- Subtle crimson geometric cross emblem (Order of Christ geometric motif, zero text) -->
+    <g fill="#8c2536" opacity="0.82">
+      <path d="M 442,374 L 464,374 L 460,468 L 446,468 Z"/>
+      <path d="M 414,412 L 492,410 L 490,430 L 416,432 Z"/>
+      <polygon points="436,374 470,374 453,388"/>
+      <polygon points="438,468 468,468 453,454"/>
+    </g>
+    <!-- Masthead pennant -->
+    <path d="M 424,196 Q 468,188 504,202 Q 466,210 424,206 Z" fill="#9c2c42"/>
+
+    <!-- Bowsprit & spritsail -->
+    <line x1="554" y1="538" x2="646" y2="458" stroke="#5a3827" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Rigging shrouds & stays -->
+    <g stroke="#c49e84" stroke-width="0.95" opacity="0.52">
+      <line x1="424" y1="248" x2="352" y2="544"/>
+      <line x1="424" y1="248" x2="386" y2="546"/>
+      <line x1="424" y1="248" x2="528" y2="306"/>
+      <line x1="528" y1="306" x2="644" y2="460"/>
+      <line x1="424" y1="248" x2="314" y2="342"/>
+      <line x1="314" y1="342" x2="262" y2="508"/>
+    </g>
+
+    <!-- Wooden caravel hull with raised stern castle & forecastle -->
+    <path d="M 262,494 L 352,518 L 368,546 C 430,554 495,552 544,536 L 594,514 L 580,564 C 556,612 508,644 434,648 C 354,652 296,626 274,580 Z" fill="url(#ca-hull)" stroke="#8b5d4c" stroke-width="1.2"/>
+    <!-- Curved hull plank wales & ribs -->
+    <path d="M 268,534 C 362,566 476,570 584,536" fill="none" stroke="#9e6d4b" stroke-width="2.2" opacity="0.78"/>
+    <path d="M 276,568 C 368,598 474,600 572,568" fill="none" stroke="#22120e" stroke-width="2"/>
+    <path d="M 294,602 C 378,626 472,628 552,598" fill="none" stroke="#180d0b" stroke-width="1.8"/>
+    <!-- Stern castle cabin rail & tiny amber stern lantern -->
+    <path d="M 262,494 L 352,518 L 352,530 L 264,506 Z" fill="#6b4432" stroke="#d4a254" stroke-width="0.9"/>
+    <circle cx="258" cy="482" r="5" fill="#f7cb7c" filter="url(#ca-glow)"/>
+
+    <!-- Foreground wave crest lapping the caravel bow -->
+    <path d="M 228,668 C 288,634 366,646 436,668 C 508,690 576,650 638,666 C 594,698 504,712 414,708 C 322,704 256,690 228,668 Z" fill="#171423"/>
+    <path d="M 252,662 Q 338,638 424,662 T 618,662" fill="none" stroke="#d89fb4" stroke-width="1.7" opacity="0.65"/>
+  </g>
+
+  <!-- GLEAMING BRASS MARINER'S ASTROLABE (Center-right hero instrument) -->
+  <g id="brass-astrolabe">
+    <!-- Cast shadow beneath astrolabe -->
+    <ellipse cx="774" cy="648" rx="126" ry="30" fill="#040308" opacity="0.88" filter="url(#ca-blur-sm)"/>
+
+    <g transform="translate(768, 496) rotate(8)">
+      <!-- Top suspension throne & thumb ring -->
+      <path d="M -26,-142 L 0,-176 L 26,-142 Z" fill="url(#ca-brass)" stroke="#5c3d19" stroke-width="1.2"/>
+      <circle cx="0" cy="-196" r="22" fill="none" stroke="url(#ca-brass)" stroke-width="8"/>
+      <circle cx="0" cy="-196" r="22" fill="none" stroke="#fff0c4" stroke-width="1.3" opacity="0.65"/>
+
+      <!-- Thick 3D cast brass outer rim (bevel depth) -->
+      <circle cx="8" cy="8" r="146" fill="none" stroke="url(#ca-brass-dark)" stroke-width="26"/>
+      <circle cx="0" cy="0" r="146" fill="none" stroke="url(#ca-brass)" stroke-width="24"/>
+      <circle cx="0" cy="0" r="157" fill="none" stroke="#fce8b2" stroke-width="1.4" opacity="0.72"/>
+      <circle cx="0" cy="0" r="134" fill="none" stroke="#4e3315" stroke-width="1.6"/>
+
+      <!-- Pure geometric degree tick marks around bezel (ZERO digits or letters!) -->
+      <g stroke="#3d2710" stroke-width="1.5" opacity="0.82">
+        <line x1="0" y1="-156" x2="0" y2="-136"/>
+        <line x1="0" y1="136" x2="0" y2="156"/>
+        <line x1="-156" y1="0" x2="-136" y2="0"/>
+        <line x1="136" y1="0" x2="156" y2="0"/>
+        <line x1="78" y1="-135" x2="68" y2="-118"/>
+        <line x1="135" y1="-78" x2="118" y2="-68"/>
+        <line x1="135" y1="78" x2="118" y2="68"/>
+        <line x1="78" y1="135" x2="68" y2="118"/>
+        <line x1="-78" y1="135" x2="-68" y2="118"/>
+        <line x1="-135" y1="78" x2="-118" y2="68"/>
+        <line x1="-135" y1="-78" x2="-118" y2="-68"/>
+        <line x1="-78" y1="-135" x2="-68" y2="-118"/>
+        <line x1="39" y1="-150" x2="35" y2="-137"/>
+        <line x1="109" y1="-109" x2="99" y2="-99"/>
+        <line x1="150" y1="-39" x2="137" y2="-35"/>
+        <line x1="150" y1="39" x2="137" y2="35"/>
+        <line x1="109" y1="109" x2="99" y2="99"/>
+        <line x1="39" y1="150" x2="35" y2="137"/>
+        <line x1="-39" y1="150" x2="-35" y2="137"/>
+        <line x1="-109" y1="109" x2="-99" y2="99"/>
+        <line x1="-150" y1="39" x2="-137" y2="35"/>
+        <line x1="-150" y1="-39" x2="-137" y2="-35"/>
+        <line x1="-109" y1="-109" x2="-99" y2="-99"/>
+        <line x1="-39" y1="-150" x2="-35" y2="-137"/>
+      </g>
+
+      <!-- Open cutaway mariner wheel spokes (4 curved heavy ballast spokes) -->
+      <path d="M -18,-134 L 18,-134 L 12,-28 L -12,-28 Z" fill="url(#ca-brass)" stroke="#4c3114" stroke-width="1"/>
+      <path d="M -14,28 L 14,28 L 28,134 L -28,134 Z" fill="url(#ca-brass)" stroke="#4c3114" stroke-width="1"/>
+      <path d="M -134,-14 L -28,-10 L -28,10 L -134,14 Z" fill="url(#ca-brass)" stroke="#4c3114" stroke-width="1"/>
+      <path d="M 28,-10 L 134,-14 L 134,14 L 28,10 Z" fill="url(#ca-brass)" stroke="#4c3114" stroke-width="1"/>
+      <!-- Inner decorative brass ecliptic ring -->
+      <circle cx="0" cy="0" r="78" fill="none" stroke="url(#ca-brass)" stroke-width="6.5" opacity="0.9"/>
+
+      <!-- Rotating alidade sighting bar with twin pinhole vanes -->
+      <g transform="rotate(-34)">
+        <polygon points="-148,-4 -128,-11 128,-11 148,-4 148,4 128,11 -128,11 -148,4" fill="url(#ca-brass)" stroke="#4c3214" stroke-width="1.2"/>
+        <!-- Sighting vanes (pinnules) -->
+        <rect x="-86" y="-26" width="12" height="32" rx="2" fill="url(#ca-brass-dark)" stroke="#f8dca0" stroke-width="1"/>
+        <rect x="74" y="-26" width="12" height="32" rx="2" fill="url(#ca-brass-dark)" stroke="#f8dca0" stroke-width="1"/>
+        <circle cx="-80" cy="-14" r="2.2" fill="#0b0810"/>
+        <circle cx="80" cy="-14" r="2.2" fill="#0b0810"/>
+      </g>
+
+      <!-- Central pivot horse-pin boss -->
+      <circle cx="0" cy="0" r="24" fill="url(#ca-brass)" stroke="#4a3014" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="10" fill="#fff0c6" stroke="#855a24" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- BRASS NAVIGATIONAL DIVIDERS (resting on right slate ledge) -->
+  <g id="brass-dividers">
+    <ellipse cx="916" cy="698" rx="68" ry="12" fill="#040308" opacity="0.82" filter="url(#ca-blur-sm)"/>
+    <g transform="translate(894, 668) rotate(-18)">
+      <path d="M -52,-34 L 62,14 L 54,20 L -56,-22 Z" fill="url(#ca-brass)" stroke="#4c3114" stroke-width="0.9"/>
+      <path d="M -52,-34 L 22,52 L 14,54 L -58,-24 Z" fill="url(#ca-brass)" stroke="#4c3114" stroke-width="0.9"/>
+      <circle cx="-54" cy="-28" r="13" fill="url(#ca-brass)" stroke="#5c3d19" stroke-width="1.4"/>
+      <circle cx="-54" cy="-28" r="5" fill="#462d13"/>
+    </g>
+  </g>
+
+  <!-- BOTANICAL TREASURES OF TWO COLLIDING WORLDS (Foreground ledger) -->
+  <g id="columbian-exchange-treasures">
+    <!-- Cast shadows -->
+    <ellipse cx="378" cy="726" rx="98" ry="18" fill="#040308" opacity="0.86" filter="url(#ca-blur-sm)"/>
+    <ellipse cx="642" cy="730" rx="84" ry="18" fill="#040308" opacity="0.86" filter="url(#ca-blur-sm)"/>
+
+    <!-- GOLDEN EAR OF MAIZE with peeling emerald-olive husks (Foreground left) -->
+    <g transform="translate(372, 706) rotate(-12)">
+      <!-- Back husk leaf -->
+      <path d="M -78,6 C -48,-30 22,-36 86,-16 C 48,4 -16,18 -78,6 Z" fill="url(#ca-husk)" stroke="#88a46c" stroke-width="0.9" stroke-opacity="0.5"/>
+      <!-- Golden cob body -->
+      <ellipse cx="2" cy="2" rx="68" ry="22" fill="url(#ca-maize)" stroke="#7a4c14" stroke-width="1"/>
+      <!-- Gleaming kernel rows -->
+      <g fill="#ffea99" stroke="#a66c1a" stroke-width="0.8" opacity="0.9">
+        <ellipse cx="-42" cy="-6" rx="7" ry="4.5"/><ellipse cx="-26" cy="-8" rx="7.5" ry="4.8"/><ellipse cx="-10" cy="-9" rx="7.5" ry="4.8"/><ellipse cx="6" cy="-9" rx="7.5" ry="4.8"/><ellipse cx="22" cy="-8" rx="7.5" ry="4.5"/><ellipse cx="38" cy="-6" rx="6.5" ry="4"/>
+        <ellipse cx="-46" cy="3" rx="7" ry="4.8"/><ellipse cx="-30" cy="3" rx="7.5" ry="5"/><ellipse cx="-14" cy="3" rx="7.8" ry="5"/><ellipse cx="2" cy="3" rx="7.8" ry="5"/><ellipse cx="18" cy="3" rx="7.5" ry="5"/><ellipse cx="34" cy="3" rx="7" ry="4.6"/><ellipse cx="48" cy="2" rx="6" ry="3.8"/>
+        <ellipse cx="-38" cy="12" rx="7" ry="4.2"/><ellipse cx="-22" cy="13" rx="7.5" ry="4.5"/><ellipse cx="-6" cy="14" rx="7.5" ry="4.5"/><ellipse cx="10" cy="13" rx="7.5" ry="4.5"/><ellipse cx="26" cy="12" rx="7" ry="4.2"/>
+      </g>
+      <!-- Curled front peeling husk leaves -->
+      <path d="M -78,10 C -44,28 18,36 74,22 C 26,44 -40,42 -84,20 Z" fill="url(#ca-husk)" stroke="#92b076" stroke-width="0.9" stroke-opacity="0.6"/>
+      <path d="M -82,12 C -58,-8 -28,-14 -6,-12 C -32,6 -52,18 -82,12 Z" fill="#4f663c"/>
+    </g>
+
+    <!-- RIBBED CRIMSON-MAHOGANY CACAO PODS (Foreground center-right) -->
+    <g transform="translate(618, 708) rotate(14)">
+      <!-- Whole ribbed cacao pod -->
+      <path d="M -62,0 C -42,-28 24,-32 64,-4 C 34,26 -30,30 -62,0 Z" fill="url(#ca-cacao)" stroke="#c77d8a" stroke-width="1" stroke-opacity="0.65"/>
+      <!-- Deep longitudinal ribs -->
+      <path d="M -52,-4 Q 2,-18 54,-4" fill="none" stroke="#c96b6b" stroke-width="1.6" opacity="0.6"/>
+      <path d="M -54,3 Q 2,0 56,-1" fill="none" stroke="#2c0e15" stroke-width="2"/>
+      <path d="M -48,12 Q 2,18 48,8" fill="none" stroke="#260c12" stroke-width="1.8"/>
+    </g>
+    <!-- Second half-split cacao pod showing ivory-violet seeds -->
+    <g transform="translate(702, 720) rotate(-18)">
+      <path d="M -48,0 C -30,-22 20,-24 50,-2 C 26,22 -24,24 -48,0 Z" fill="#5e212b" stroke="#d4909e" stroke-width="1"/>
+      <path d="M -38,0 C -22,-13 16,-14 38,-1 C 18,14 -20,14 -38,0 Z" fill="#2c1018"/>
+      <!-- Ivory-rose cacao beans nestled inside -->
+      <g fill="#eddcd2" stroke="#8a5068" stroke-width="0.9">
+        <ellipse cx="-20" cy="0" rx="8.5" ry="5.5"/>
+        <ellipse cx="-5" cy="-2" rx="9" ry="5.8"/>
+        <ellipse cx="10" cy="1" rx="8.8" ry="5.6"/>
+        <ellipse cx="24" cy="-1" rx="7.5" ry="4.8"/>
+      </g>
+    </g>
+
+    <!-- TARNISHED HAMMERED SILVER COLONIAL COIN (Foreground center, pure geometric crest, no text) -->
+    <g transform="translate(520, 728)">
+      <ellipse cx="2" cy="5" rx="28" ry="13" fill="#050409" opacity="0.8"/>
+      <ellipse cx="0" cy="2" rx="25" ry="11.5" fill="#474957"/>
+      <ellipse cx="0" cy="-1" rx="25" ry="11.5" fill="url(#ca-silver)" stroke="#e4e8f2" stroke-width="1"/>
+      <!-- Embossed geometric cross & dots (no text) -->
+      <ellipse cx="0" cy="-1" rx="18" ry="7.8" fill="none" stroke="#5c5e6c" stroke-width="0.9"/>
+      <line x1="-10" y1="-1" x2="10" y2="-1" stroke="#5c5e6c" stroke-width="1.8"/>
+      <line x1="0" y1="-5.5" x2="0" y2="3.5" stroke="#5c5e6c" stroke-width="1.8"/>
+    </g>
+  </g>
+
+  <!-- 22 Atmospheric dust motes & golden sparkles -->
+  <g id="dust-motes">
+    <circle cx="484" cy="176" r="1.8" fill="#f7df9d" opacity="0.65" filter="url(#ca-glow)"/>
+    <circle cx="622" cy="198" r="2.1" fill="#dfa2ba" opacity="0.58" filter="url(#ca-glow)"/>
+    <circle cx="718" cy="248" r="1.6" fill="#f7df9d" opacity="0.72"/>
+    <circle cx="848" cy="276" r="2" fill="#e2a8bf" opacity="0.55"/>
+    <circle cx="932" cy="364" r="1.8" fill="#f7df9d" opacity="0.65"/>
+    <circle cx="976" cy="488" r="1.7" fill="#c985a1" opacity="0.5"/>
+    <circle cx="944" cy="596" r="2" fill="#f7df9d" opacity="0.68" filter="url(#ca-glow)"/>
+    <circle cx="644" cy="368" r="1.5" fill="#e5b0c4" opacity="0.6"/>
+    <circle cx="578" cy="442" r="1.8" fill="#f7df9d" opacity="0.58"/>
+    <circle cx="344" cy="246" r="1.7" fill="#d994af" opacity="0.5"/>
+    <circle cx="268" cy="342" r="1.9" fill="#f3d6a4" opacity="0.48"/>
+    <circle cx="218" cy="456" r="1.5" fill="#c7829e" opacity="0.45"/>
+    <circle cx="242" cy="586" r="1.8" fill="#e5b0c4" opacity="0.52"/>
+    <circle cx="478" cy="672" r="1.5" fill="#f7df9d" opacity="0.55"/>
+    <circle cx="688" cy="634" r="1.6" fill="#f7df9d" opacity="0.62"/>
+    <circle cx="848" cy="608" r="1.8" fill="#e5b0c4" opacity="0.55"/>
+    <circle cx="1018" cy="396" r="1.5" fill="#b8738f" opacity="0.4"/>
+    <circle cx="554" cy="128" r="1.6" fill="#e5b0c4" opacity="0.45"/>
+    <circle cx="776" cy="176" r="1.8" fill="#f7df9d" opacity="0.52"/>
+    <circle cx="894" cy="444" r="1.5" fill="#f7df9d" opacity="0.65"/>
+    <circle cx="312" cy="612" r="1.6" fill="#d994af" opacity="0.48"/>
+    <circle cx="748" cy="696" r="1.4" fill="#f7df9d" opacity="0.55"/>
+  </g>
+</svg>

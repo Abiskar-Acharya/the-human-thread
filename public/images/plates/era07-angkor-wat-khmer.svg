@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian Angkor dusk backdrop -->
+    <radialGradient id="bgVoid" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#1b1510"/>
+      <stop offset="46%" stop-color="#0d0b0d"/>
+      <stop offset="82%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Golden-hour museum spotlight cone -->
+    <linearGradient id="spotCone" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#e3be84" stop-opacity="0.18"/>
+      <stop offset="45%" stop-color="#6b5d4b" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Warm bronze-umber #6b5d4b golden-hour halo behind the 5 lotus towers -->
+    <radialGradient id="goldenHalo" cx="50%" cy="46%" r="40%">
+      <stop offset="0%" stop-color="#f2c472" stop-opacity="0.38"/>
+      <stop offset="35%" stop-color="#9e7646" stop-opacity="0.24"/>
+      <stop offset="68%" stop-color="#6b5d4b" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Carved Khmer sandstone gradients -->
+    <linearGradient id="sandstoneLit" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#cfb289"/>
+      <stop offset="34%" stop-color="#8b7254"/>
+      <stop offset="72%" stop-color="#4e3e2d"/>
+      <stop offset="100%" stop-color="#221a13"/>
+    </linearGradient>
+    <linearGradient id="sandstoneMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3c2f23"/>
+      <stop offset="32%" stop-color="#9c805e"/>
+      <stop offset="62%" stop-color="#6b563e"/>
+      <stop offset="100%" stop-color="#241c15"/>
+    </linearGradient>
+    <linearGradient id="sandstoneDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5d4c39"/>
+      <stop offset="60%" stop-color="#30261d"/>
+      <stop offset="100%" stop-color="#16110e"/>
+    </linearGradient>
+
+    <!-- Dark obsidian perimeter moat mirror water -->
+    <linearGradient id="obsidianMoat" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151212"/>
+      <stop offset="45%" stop-color="#0c0c12"/>
+      <stop offset="100%" stop-color="#07070c"/>
+    </linearGradient>
+
+    <!-- Emerald jungle moss gradient -->
+    <linearGradient id="jungleMoss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4e7d52"/>
+      <stop offset="55%" stop-color="#26472c"/>
+      <stop offset="100%" stop-color="#102114"/>
+    </linearGradient>
+
+    <!-- Soft golden reflection gradient -->
+    <linearGradient id="waterRefl" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b89460" stop-opacity="0.42"/>
+      <stop offset="65%" stop-color="#6b5d4b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadowBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+
+    <!-- Reusable Khmer tiered lotus-bud prang tower template -->
+    <g id="lotus-tower">
+      <!-- Base sanctuary chamber -->
+      <polygon points="-44,0 44,0 40,-42 -40,-42" fill="url(#sandstoneMid)" stroke="#bfa076" stroke-width="0.9"/>
+      <rect x="-12" y="-36" width="24" height="36" fill="#17120e"/>
+      <!-- Tier 1 -->
+      <polygon points="-48,-42 48,-42 38,-68 -38,-68" fill="url(#sandstoneLit)" stroke="#d4b588" stroke-width="0.9"/>
+      <!-- Tier 2 -->
+      <polygon points="-41,-68 41,-68 33,-94 -33,-94" fill="url(#sandstoneMid)" stroke="#c8a77b" stroke-width="0.9"/>
+      <!-- Tier 3 -->
+      <polygon points="-35,-94 35,-94 27,-120 -27,-120" fill="url(#sandstoneLit)" stroke="#d8b98c" stroke-width="0.9"/>
+      <!-- Tier 4 -->
+      <polygon points="-29,-120 29,-120 21,-146 -21,-146" fill="url(#sandstoneMid)" stroke="#c8a77b" stroke-width="0.8"/>
+      <!-- Tier 5 -->
+      <polygon points="-23,-146 23,-146 15,-172 -15,-172" fill="url(#sandstoneLit)" stroke="#dfc194" stroke-width="0.8"/>
+      <!-- Tier 6 -->
+      <polygon points="-16,-172 16,-172 9,-196 -9,-196" fill="url(#sandstoneMid)" stroke="#d4b588" stroke-width="0.8"/>
+      <!-- Crown lotus-bud finial spire -->
+      <path d="M -9,-196 C -6,-212 -2,-224 0,-234 C 2,-224 6,-212 9,-196 Z" fill="#e5c896"/>
+      <!-- Vertical carved sandstone flutes & lotus-petal antefixes -->
+      <g stroke="#292017" stroke-width="1" opacity="0.65">
+        <line x1="-18" y1="-42" x2="-10" y2="-172"/>
+        <line x1="0" y1="-42" x2="0" y2="-196"/>
+        <line x1="18" y1="-42" x2="10" y2="-172"/>
+      </g>
+      <!-- Highlighted sculpted antefix edge tips -->
+      <g fill="#ebd0a2" opacity="0.72">
+        <polygon points="-48,-42 -44,-50 -40,-42"/>
+        <polygon points="48,-42 44,-50 40,-42"/>
+        <polygon points="-41,-68 -37,-76 -33,-68"/>
+        <polygon points="41,-68 37,-76 33,-68"/>
+        <polygon points="-35,-94 -31,-102 -27,-94"/>
+        <polygon points="35,-94 31,-102 27,-94"/>
+        <polygon points="-29,-120 -25,-128 -21,-120"/>
+        <polygon points="29,-120 25,-128 21,-120"/>
+        <polygon points="-23,-146 -19,-153 -15,-146"/>
+        <polygon points="23,-146 19,-153 15,-146"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- 1. Deep obsidian backdrop & golden-hour Angkor backlight -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <polygon points="420,0 780,0 1070,900 130,900" fill="url(#spotCone)"/>
+  <ellipse cx="600" cy="430" rx="440" ry="290" fill="url(#goldenHalo)"/>
+
+  <!-- 2. Dark Obsidian Perimeter Moat & Stepped Diorama Base -->
+  <ellipse cx="600" cy="792" rx="465" ry="48" fill="#030306" opacity="0.92" filter="url(#shadowBlur)"/>
+  <g id="moat-base">
+    <!-- Stepped stone outer frame -->
+    <polygon points="154,606 1046,606 1076,748 124,748" fill="#1b1715" stroke="#5e4e3d" stroke-width="1.2"/>
+    <polygon points="124,748 1076,748 1054,786 146,786" fill="#110f12"/>
+    <!-- Mirror-like dark obsidian moat surface -->
+    <polygon points="182,616 1018,616 1044,736 156,736" fill="url(#obsidianMoat)" stroke="#4c3f32" stroke-width="1"/>
+  </g>
+
+  <!-- 3. Mirror Reflection of the 5 Lotus-Bud Towers inside the Dark Obsidian Moat -->
+  <g id="moat-reflection" opacity="0.62">
+    <!-- Central tower reflection -->
+    <polygon points="562,616 638,616 614,724 600,734 586,724" fill="url(#waterRefl)"/>
+    <!-- Inner flanking tower reflections -->
+    <polygon points="462,616 518,616 500,702 490,710 480,702" fill="url(#waterRefl)"/>
+    <polygon points="682,616 738,616 720,702 710,710 700,702" fill="url(#waterRefl)"/>
+    <!-- Outer flanking tower reflections -->
+    <polygon points="354,616 400,616 386,684 377,690 368,684" fill="url(#waterRefl)"/>
+    <polygon points="800,616 846,616 832,684 823,690 814,684" fill="url(#waterRefl)"/>
+    <!-- Horizontal golden water-ripple shimmer lines across moat -->
+    <g stroke="#c7a572" stroke-width="1" opacity="0.34">
+      <line x1="330" y1="630" x2="870" y2="630"/>
+      <line x1="364" y1="648" x2="836" y2="648"/>
+      <line x1="418" y1="668" x2="782" y2="668"/>
+      <line x1="472" y1="688" x2="728" y2="688"/>
+      <line x1="538" y1="708" x2="662" y2="708"/>
+      <line x1="564" y1="722" x2="636" y2="722"/>
+    </g>
+    <!-- Delicate floating water-lily pads & tiny glowing lotus buds on moat -->
+    <g>
+      <ellipse cx="268" cy="686" rx="22" ry="6" fill="#1e3c25" stroke="#3c6642" stroke-width="0.8"/>
+      <ellipse cx="304" cy="698" rx="16" ry="4.5" fill="#1a3420"/>
+      <path d="M 268,685 L 262,676 L 268,679 L 274,676 Z" fill="#e8c8c0" opacity="0.82"/>
+      <ellipse cx="924" cy="684" rx="24" ry="6" fill="#1e3c25" stroke="#3c6642" stroke-width="0.8"/>
+      <ellipse cx="888" cy="702" rx="17" ry="4.5" fill="#1a3420"/>
+      <path d="M 924,683 L 918,674 L 924,677 L 930,674 Z" fill="#e8c8c0" opacity="0.82"/>
+    </g>
+  </g>
+
+  <!-- 4. HERO ARCHITECTURAL MINIATURE: Angkor Wat (5 Lotus-Bud Prang Towers & Concentric Galleries) -->
+  <g id="angkor-wat-temple">
+    <!-- Stepped laterite & sandstone embankment wall at moat edge -->
+    <polygon points="214,588 986,588 996,616 204,616" fill="url(#sandstoneDark)" stroke="#7c664c" stroke-width="1"/>
+    <line x1="214" y1="598" x2="986" y2="598" stroke="#9e825f" stroke-width="1" opacity="0.5"/>
+
+    <!-- Delicate emerald jungle moss & tropical foliage tufting the outer stone embankments -->
+    <g id="jungle-moss-edge" fill="url(#jungleMoss)">
+      <path d="M 192,616 C 198,588 224,578 244,588 C 254,574 280,578 292,596 L 292,616 Z"/>
+      <path d="M 908,616 C 918,582 946,574 964,588 C 978,576 1002,586 1008,616 Z"/>
+      <ellipse cx="238" cy="614" rx="34" ry="8" fill="#1f3b24"/>
+      <ellipse cx="962" cy="614" rx="34" ry="8" fill="#1f3b24"/>
+      <path d="M 304,588 C 314,574 334,576 342,588 Z" opacity="0.85"/>
+      <path d="M 858,588 C 868,574 888,576 896,588 Z" opacity="0.85"/>
+    </g>
+
+    <!-- Outer Concentric Gallery Courtyard (Level 1) -->
+    <rect x="272" y="534" width="656" height="54" fill="url(#sandstoneDark)" stroke="#8b7254" stroke-width="1"/>
+    <!-- Corbeled terracotta-sandstone gallery roofs -->
+    <polygon points="264,534 936,534 922,516 278,516" fill="url(#sandstoneLit)" stroke="#c8a87a" stroke-width="1"/>
+    <!-- Rhythmic gallery colonnade openings -->
+    <g fill="#120e0b">
+      <rect x="294" y="544" width="12" height="36"/>
+      <rect x="316" y="544" width="12" height="36"/>
+      <rect x="338" y="544" width="12" height="36"/>
+      <rect x="360" y="544" width="12" height="36"/>
+      <rect x="382" y="544" width="12" height="36"/>
+      <rect x="404" y="544" width="12" height="36"/>
+      <rect x="426" y="544" width="12" height="36"/>
+      <rect x="448" y="544" width="12" height="36"/>
+      <rect x="470" y="544" width="12" height="36"/>
+      <rect x="718" y="544" width="12" height="36"/>
+      <rect x="740" y="544" width="12" height="36"/>
+      <rect x="762" y="544" width="12" height="36"/>
+      <rect x="784" y="544" width="12" height="36"/>
+      <rect x="806" y="544" width="12" height="36"/>
+      <rect x="828" y="544" width="12" height="36"/>
+      <rect x="850" y="544" width="12" height="36"/>
+      <rect x="872" y="544" width="12" height="36"/>
+      <rect x="894" y="544" width="12" height="36"/>
+    </g>
+
+    <!-- Second Stepped Gallery Platform (Level 2) -->
+    <rect x="338" y="468" width="524" height="50" fill="url(#sandstoneMid)" stroke="#9e825f" stroke-width="1"/>
+    <polygon points="330,468 870,468 854,452 346,452" fill="url(#sandstoneLit)" stroke="#d4b588" stroke-width="1"/>
+    <!-- Recessed inner pilasters -->
+    <g fill="#16110d">
+      <rect x="360" y="478" width="10" height="30"/>
+      <rect x="382" y="478" width="10" height="30"/>
+      <rect x="404" y="478" width="10" height="30"/>
+      <rect x="426" y="478" width="10" height="30"/>
+      <rect x="764" y="478" width="10" height="30"/>
+      <rect x="786" y="478" width="10" height="30"/>
+      <rect x="808" y="478" width="10" height="30"/>
+      <rect x="830" y="478" width="10" height="30"/>
+    </g>
+
+    <!-- Third High Bakan Sanctuary Terrace (Level 3) -->
+    <polygon points="444,452 756,452 742,404 458,404" fill="url(#sandstoneLit)" stroke="#d9bc8e" stroke-width="1.2"/>
+    <!-- Central grand steep Khmer stairway ascending to the supreme sanctuary -->
+    <polygon points="562,588 638,588 622,404 578,404" fill="url(#sandstoneMid)" stroke="#d4b588" stroke-width="1"/>
+    <g stroke="#292017" stroke-width="1.2" opacity="0.72">
+      <line x1="576" y1="424" x2="624" y2="424"/>
+      <line x1="574" y1="444" x2="626" y2="444"/>
+      <line x1="572" y1="464" x2="628" y2="464"/>
+      <line x1="570" y1="484" x2="630" y2="484"/>
+      <line x1="568" y1="504" x2="632" y2="504"/>
+      <line x1="566" y1="524" x2="634" y2="524"/>
+      <line x1="565" y1="544" x2="635" y2="544"/>
+      <line x1="563" y1="564" x2="637" y2="564"/>
+    </g>
+
+    <!-- THE FIVE ICONIC SYMMETRICAL CARVED LOTUS-BUD PRANG TOWERS -->
+    <!-- Outer Left & Outer Right Towers -->
+    <use href="#lotus-tower" transform="translate(376, 456) scale(0.76, 0.78)"/>
+    <use href="#lotus-tower" transform="translate(824, 456) scale(0.76, 0.78)"/>
+    <!-- Inner Flanking Left & Right Towers -->
+    <use href="#lotus-tower" transform="translate(490, 444) scale(0.92, 0.96)"/>
+    <use href="#lotus-tower" transform="translate(710, 444) scale(0.92, 0.96)"/>
+    <!-- Supreme Colossal Central Lotus-Bud Tower (Mount Meru axis) -->
+    <use href="#lotus-tower" transform="translate(600, 412) scale(1.18, 1.14)"/>
+
+    <!-- Golden-hour warm sanctuary lamp glow inside central doorway -->
+    <rect x="590" y="376" width="20" height="28" fill="#f7c96e" opacity="0.58" filter="url(#softGlow)"/>
+
+    <!-- Central Causeway & Sculpted Stone Seven-Headed Naga Serpent Balustrades -->
+    <polygon points="544,588 656,588 684,736 516,736" fill="url(#sandstoneDark)" stroke="#947a58" stroke-width="1.2"/>
+    <line x1="560" y1="616" x2="640" y2="616" stroke="#7d6649" stroke-width="1" opacity="0.6"/>
+    <line x1="550" y1="652" x2="650" y2="652" stroke="#7d6649" stroke-width="1" opacity="0.6"/>
+    <line x1="538" y1="690" x2="662" y2="690" stroke="#7d6649" stroke-width="1" opacity="0.6"/>
+
+    <!-- Left sculpted Naga hooded cobra balustrade -->
+    <g id="naga-left">
+      <path d="M 544,592 L 516,708 L 530,710 L 554,594 Z" fill="url(#sandstoneMid)"/>
+      <!-- Fanned Naga serpent hood rising at causeway entrance -->
+      <path d="M 484,724 C 468,694 476,652 504,642 C 524,636 544,656 540,686 C 538,704 528,720 518,728 Z" fill="url(#sandstoneLit)" stroke="#dfc194" stroke-width="1.3"/>
+      <!-- Carved scalloped radial cobra heads -->
+      <path d="M 488,696 C 482,672 492,654 508,650 C 522,648 532,664 528,688" fill="none" stroke="#362a1f" stroke-width="1.4"/>
+      <line x1="508" y1="644" x2="508" y2="708" stroke="#362a1f" stroke-width="1.2"/>
+      <line x1="490" y1="658" x2="508" y2="708" stroke="#362a1f" stroke-width="1.1"/>
+      <line x1="526" y1="658" x2="508" y2="708" stroke="#362a1f" stroke-width="1.1"/>
+    </g>
+
+    <!-- Right sculpted Naga hooded cobra balustrade -->
+    <g id="naga-right">
+      <path d="M 656,592 L 684,708 L 670,710 L 646,594 Z" fill="url(#sandstoneMid)"/>
+      <path d="M 716,724 C 732,694 724,652 696,642 C 676,636 656,656 660,686 C 662,704 672,720 682,728 Z" fill="url(#sandstoneLit)" stroke="#dfc194" stroke-width="1.3"/>
+      <path d="M 712,696 C 718,672 708,654 692,650 C 678,648 668,664 672,688" fill="none" stroke="#362a1f" stroke-width="1.4"/>
+      <line x1="692" y1="644" x2="692" y2="708" stroke="#362a1f" stroke-width="1.2"/>
+      <line x1="710" y1="658" x2="692" y2="708" stroke="#362a1f" stroke-width="1.1"/>
+      <line x1="674" y1="658" x2="692" y2="708" stroke="#362a1f" stroke-width="1.1"/>
+    </g>
+  </g>
+
+  <!-- 5. Tropical twilight fireflies & golden dust motes (top-left clear) -->
+  <g id="atmosphere" fill="#f5d592">
+    <circle cx="514" cy="188" r="1.8" opacity="0.64"/>
+    <circle cx="688" cy="176" r="1.9" opacity="0.68"/>
+    <circle cx="776" cy="236" r="1.6" opacity="0.54"/>
+    <circle cx="868" cy="294" r="1.7" opacity="0.58"/>
+    <circle cx="944" cy="376" r="1.5" opacity="0.48"/>
+    <circle cx="448" cy="252" r="1.6" opacity="0.56"/>
+    <circle cx="344" cy="316" r="1.5" opacity="0.5"/>
+    <circle cx="268" cy="396" r="1.4" opacity="0.45"/>
+    <circle cx="236" cy="542" r="2.2" opacity="0.72" filter="url(#softGlow)"/>
+    <circle cx="964" cy="536" r="2.2" opacity="0.72" filter="url(#softGlow)"/>
+    <circle cx="322" cy="512" r="1.8" opacity="0.6"/>
+    <circle cx="888" cy="502" r="1.8" opacity="0.6"/>
+    <circle cx="548" cy="274" r="1.7" opacity="0.58"/>
+    <circle cx="654" cy="264" r="1.8" opacity="0.62"/>
+    <circle cx="424" cy="648" r="1.6" opacity="0.52"/>
+    <circle cx="786" cy="656" r="1.6" opacity="0.52"/>
+    <circle cx="600" cy="128" r="2.1" opacity="0.7" filter="url(#softGlow)"/>
+  </g>
+</svg>

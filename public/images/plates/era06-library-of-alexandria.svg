@@ -1,0 +1,325 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Void -->
+    <radialGradient id="bg-void" cx="54%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#1c182e"/>
+      <stop offset="38%" stop-color="#11101d"/>
+      <stop offset="72%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="rim-halo" cx="54%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#8878b0" stop-opacity="0.36"/>
+      <stop offset="48%" stop-color="#695a94" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="spot-cone" x1="56%" y1="0%" x2="46%" y2="85%">
+      <stop offset="0%" stop-color="#d5ccf2" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#8878b0" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8878b0" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Pharos Lighthouse Shimmering Lantern Beam -->
+    <linearGradient id="pharos-beam" x1="100%" y1="50%" x2="0%" y2="38%">
+      <stop offset="0%" stop-color="#fff4cf" stop-opacity="0.72"/>
+      <stop offset="22%" stop-color="#e5d5b0" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#a595cf" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8878b0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="pharos-fire" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#ffe7a6"/>
+      <stop offset="70%" stop-color="#d49b4a" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8878b0" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Plinth Gradients -->
+    <linearGradient id="plinth-top" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#2c283e"/>
+      <stop offset="45%" stop-color="#1b1928"/>
+      <stop offset="100%" stop-color="#11101a"/>
+    </linearGradient>
+    <linearGradient id="plinth-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1928"/>
+      <stop offset="100%" stop-color="#0a0911"/>
+    </linearGradient>
+    <linearGradient id="plinth-r" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#272338"/>
+      <stop offset="55%" stop-color="#14131f"/>
+      <stop offset="100%" stop-color="#09080f"/>
+    </linearGradient>
+
+    <!-- Ptolemaic Limestone Vaults & Architecture -->
+    <linearGradient id="limestone-front" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#dfd6c8"/>
+      <stop offset="38%" stop-color="#b4a798"/>
+      <stop offset="76%" stop-color="#6b636b"/>
+      <stop offset="100%" stop-color="#3c3747"/>
+    </linearGradient>
+    <linearGradient id="limestone-niche" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#161422"/>
+      <stop offset="50%" stop-color="#262133"/>
+      <stop offset="100%" stop-color="#14121d"/>
+    </linearGradient>
+
+    <!-- Gleaming Brass Armillary Sphere Gradients -->
+    <linearGradient id="brass-bright" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0c4"/>
+      <stop offset="28%" stop-color="#dbb062"/>
+      <stop offset="65%" stop-color="#8c6428"/>
+      <stop offset="90%" stop-color="#4d3618"/>
+      <stop offset="100%" stop-color="#b8a8de"/>
+    </linearGradient>
+    <linearGradient id="brass-ring" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#f7e2a8"/>
+      <stop offset="45%" stop-color="#b88a3e"/>
+      <stop offset="85%" stop-color="#5a3f1a"/>
+      <stop offset="100%" stop-color="#a898cf"/>
+    </linearGradient>
+    <radialGradient id="celestial-orb" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#f0e4ff"/>
+      <stop offset="28%" stop-color="#9c8bc7"/>
+      <stop offset="68%" stop-color="#3e365c"/>
+      <stop offset="100%" stop-color="#141122"/>
+    </radialGradient>
+
+    <!-- Rolled Papyrus Scrolls -->
+    <linearGradient id="scroll-ivory" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f0e4cc"/>
+      <stop offset="55%" stop-color="#c4ad86"/>
+      <stop offset="100%" stop-color="#69583e"/>
+    </linearGradient>
+
+    <!-- Reusable Tied Scroll Cylinder -->
+    <g id="scroll-roll">
+      <rect x="-24" y="-6" width="48" height="12" rx="4" fill="url(#scroll-ivory)" stroke="#5c4b34" stroke-width="0.6"/>
+      <ellipse cx="22" cy="0" rx="3.2" ry="5.5" fill="#4f3e29" stroke="#e8dac0" stroke-width="0.6"/>
+      <rect x="-3" y="-6.2" width="6" height="12.4" fill="#a82c32"/>
+    </g>
+
+    <filter id="soft-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="shadow-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="glow-soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void Backdrop -->
+  <rect width="1200" height="900" fill="url(#bg-void)"/>
+  <polygon points="600,-20 960,-20 790,780 300,780" fill="url(#spot-cone)" filter="url(#soft-blur)"/>
+  <ellipse cx="600" cy="455" rx="440" ry="310" fill="url(#rim-halo)"/>
+
+  <!-- Sculpted Dark Marble Museum Plinth -->
+  <g id="plinth">
+    <ellipse cx="600" cy="754" rx="445" ry="70" fill="#030306" opacity="0.93" filter="url(#soft-blur)"/>
+    <polygon points="600,766 985,664 985,704 600,806" fill="url(#plinth-r)"/>
+    <polygon points="215,664 600,766 600,806 215,704" fill="url(#plinth-l)"/>
+    <polygon points="600,564 985,664 600,766 215,664" fill="url(#plinth-top)"/>
+    <polyline points="215,664 600,564 985,664" fill="none" stroke="#9d8dc4" stroke-width="1.2" opacity="0.46"/>
+    <polyline points="215,664 600,766 985,664" fill="none" stroke="#b9abde" stroke-width="1.4" opacity="0.56"/>
+  </g>
+
+  <!-- Ground Contact Shadows -->
+  <g filter="url(#shadow-blur)" opacity="0.88">
+    <ellipse cx="556" cy="610" rx="230" ry="40" fill="#040408"/>
+    <ellipse cx="566" cy="686" rx="108" ry="26" fill="#040408"/>
+    <ellipse cx="834" cy="656" rx="68" ry="20" fill="#040408"/>
+  </g>
+
+  <!-- ARTIFACT 1: ARCHED PTOLEMAIC LIMESTONE LIBRARY NICHES WITH STACKED SCROLLS -->
+  <g id="library-vaults">
+    <!-- Main Limestone Wall & Entablature Cornice -->
+    <polygon points="292,262 796,262 796,608 292,608" fill="url(#limestone-front)" stroke="#c7bce8" stroke-width="1.3" stroke-opacity="0.65"/>
+    <!-- Stepped Cornice Crown -->
+    <polygon points="278,244 810,244 798,264 290,264" fill="#d8cfc6" stroke="#e4dcf7" stroke-width="1.1" stroke-opacity="0.72"/>
+    <rect x="284" y="234" width="520" height="12" rx="2" fill="#9a90aa" stroke="#dcd4f2" stroke-width="0.9"/>
+
+    <!-- Three Vaulted Arched Niches (Armaria) -->
+    <!-- Left Niche -->
+    <path d="M 326,594 L 326,356 A 56,56 0 0,1 438,356 L 438,594 Z" fill="url(#limestone-niche)" stroke="#7a708a" stroke-width="1.5"/>
+    <!-- Center Niche (Slightly taller behind Armillary) -->
+    <path d="M 480,594 L 480,336 A 64,64 0 0,1 608,336 L 608,594 Z" fill="url(#limestone-niche)" stroke="#887ca0" stroke-width="1.5"/>
+    <!-- Right Niche -->
+    <path d="M 650,594 L 650,356 A 56,56 0 0,1 762,356 L 762,594 Z" fill="url(#limestone-niche)" stroke="#7a708a" stroke-width="1.5"/>
+
+    <!-- Wooden Shelves inside Left & Right Niches -->
+    <g fill="#4c3526" stroke="#7d5d44" stroke-width="0.8">
+      <rect x="330" y="408" width="104" height="6"/>
+      <rect x="330" y="466" width="104" height="6"/>
+      <rect x="330" y="524" width="104" height="6"/>
+      <rect x="654" y="408" width="104" height="6"/>
+      <rect x="654" y="466" width="104" height="6"/>
+      <rect x="654" y="524" width="104" height="6"/>
+      <!-- Center Niche Upper Shelf -->
+      <rect x="484" y="392" width="120" height="6"/>
+      <rect x="484" y="454" width="120" height="6"/>
+    </g>
+
+    <!-- Neatly Stacked Rolled Ivory & Ochre Papyrus Scrolls Tied with Crimson Ribbons -->
+    <g id="niche-scrolls">
+      <!-- Left Niche Top Shelf -->
+      <use href="#scroll-roll" transform="translate(362,400) scale(0.88)"/>
+      <use href="#scroll-roll" transform="translate(402,400) scale(0.88)"/>
+      <use href="#scroll-roll" transform="translate(382,388) scale(0.86)"/>
+      <!-- Left Niche Mid Shelf -->
+      <use href="#scroll-roll" transform="translate(360,458) scale(0.9)"/>
+      <use href="#scroll-roll" transform="translate(404,458) scale(0.9)"/>
+      <use href="#scroll-roll" transform="translate(370,446) scale(0.88)"/>
+      <use href="#scroll-roll" transform="translate(396,446) scale(0.88)"/>
+      <!-- Left Niche Lower Shelf -->
+      <use href="#scroll-roll" transform="translate(360,516) scale(0.92)"/>
+      <use href="#scroll-roll" transform="translate(404,516) scale(0.92)"/>
+      <use href="#scroll-roll" transform="translate(382,504) scale(0.9)"/>
+      <!-- Center Niche Top Shelf -->
+      <use href="#scroll-roll" transform="translate(520,384) scale(0.9)"/>
+      <use href="#scroll-roll" transform="translate(568,384) scale(0.9)"/>
+      <use href="#scroll-roll" transform="translate(544,372) scale(0.88)"/>
+      <!-- Right Niche Top Shelf -->
+      <use href="#scroll-roll" transform="translate(686,400) scale(0.88)"/>
+      <use href="#scroll-roll" transform="translate(728,400) scale(0.88)"/>
+      <use href="#scroll-roll" transform="translate(706,388) scale(0.86)"/>
+      <!-- Right Niche Mid Shelf -->
+      <use href="#scroll-roll" transform="translate(684,458) scale(0.9)"/>
+      <use href="#scroll-roll" transform="translate(728,458) scale(0.9)"/>
+      <use href="#scroll-roll" transform="translate(706,446) scale(0.88)"/>
+      <!-- Right Niche Lower Shelf -->
+      <use href="#scroll-roll" transform="translate(686,516) scale(0.92)"/>
+      <use href="#scroll-roll" transform="translate(728,516) scale(0.92)"/>
+    </g>
+
+    <!-- Classical Fluted Pilasters Framing the Vaults -->
+    <g fill="url(#limestone-front)" stroke="#544d63" stroke-width="0.9">
+      <rect x="296" y="270" width="24" height="334"/>
+      <rect x="444" y="270" width="28" height="334"/>
+      <rect x="616" y="270" width="28" height="334"/>
+      <rect x="768" y="270" width="24" height="334"/>
+    </g>
+    <!-- Foreground loose tied scrolls resting left on plinth -->
+    <use href="#scroll-roll" transform="translate(392,664) rotate(12) scale(1.45)"/>
+    <use href="#scroll-roll" transform="translate(418,684) rotate(-8) scale(1.5)"/>
+  </g>
+
+  <!-- ARTIFACT 2: MINIATURE PHAROS LIGHTHOUSE TOWER & SHIMMERING LANTERN BEAM (Right) -->
+  <g id="pharos-lighthouse">
+    <!-- Luminous Sweeping Lighthouse Beam Shimmering Across the Scene -->
+    <polygon points="834,326 240,185 240,342 834,344" fill="url(#pharos-beam)" filter="url(#soft-blur)"/>
+
+    <!-- Tier 1: Tapering Square Limestone Base -->
+    <polygon points="798,658 870,658 860,518 808,518" fill="url(#limestone-front)" stroke="#cfc5eb" stroke-width="1.1" stroke-opacity="0.7"/>
+    <polygon points="804,518 864,518 868,510 800,510" fill="#dcd4eb" stroke="#625878" stroke-width="0.8"/>
+    <!-- Tiny Arched Entrance & Slit Windows -->
+    <path d="M 827,658 L 827,634 A 7,7 0 0,1 841,634 L 841,658 Z" fill="#14121d"/>
+    <rect x="831" y="556" width="6" height="14" rx="2" fill="#181624"/>
+    <rect x="831" y="592" width="6" height="14" rx="2" fill="#181624"/>
+
+    <!-- Tier 2: Octagonal Middle Tower -->
+    <polygon points="812,510 856,510 850,402 818,402" fill="url(#limestone-front)" stroke="#d7cef2" stroke-width="1" stroke-opacity="0.7"/>
+    <line x1="825" y1="510" x2="827" y2="402" stroke="#6e657d" stroke-width="0.9" opacity="0.65"/>
+    <line x1="843" y1="510" x2="841" y2="402" stroke="#6e657d" stroke-width="0.9" opacity="0.65"/>
+    <rect x="813" y="396" width="42" height="7" rx="2" fill="#dfd7f2"/>
+
+    <!-- Tier 3: Circular Open Lantern Cupola & Glowing Mirror Fire -->
+    <circle cx="834" cy="346" r="56" fill="url(#pharos-fire)" filter="url(#soft-blur)"/>
+    <rect x="820" y="346" width="4" height="50" fill="#d9d0c4"/>
+    <rect x="832" y="346" width="4" height="50" fill="#e6dfd5"/>
+    <rect x="844" y="346" width="4" height="50" fill="#b8aea8"/>
+    <!-- Burning Golden Beacon Mirror Core -->
+    <circle cx="834" cy="364" r="11" fill="#fff7d6" filter="url(#glow-soft)"/>
+    <circle cx="834" cy="364" r="6" fill="#ffffff"/>
+    <!-- Conical Cupola Dome & Finial -->
+    <path d="M 814,346 C 818,326 850,326 854,346 Z" fill="url(#brass-bright)" stroke="#f5e6bf" stroke-width="0.9"/>
+    <line x1="834" y1="328" x2="834" y2="310" stroke="#f5e2ad" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- ARTIFACT 3: GLEAMING BRASS ARMILLARY SPHERE (Center Hero) -->
+  <g id="armillary-sphere" transform="translate(566,488)">
+    <!-- Subtle violet halo behind sphere -->
+    <circle cx="0" cy="0" r="142" fill="#8878b0" opacity="0.16" filter="url(#soft-blur)"/>
+
+    <!-- Classical Turned Brass Pedestal Base & Horizon Cradle -->
+    <ellipse cx="0" cy="196" rx="68" ry="18" fill="url(#brass-ring)" stroke="#f5e2b0" stroke-width="1.2"/>
+    <ellipse cx="0" cy="188" rx="52" ry="13" fill="url(#brass-bright)" stroke="#5c411b" stroke-width="1"/>
+    <path d="M -14,186 C -18,162 -10,146 -8,124 L 8,124 C 10,146 18,162 14,186 Z" fill="url(#brass-bright)" stroke="#4c3515" stroke-width="1"/>
+    <!-- Sculpted Cradle Arc Supporting Outer Meridian -->
+    <path d="M -112,26 C -106,102 -54,132 0,132 C 54,132 106,102 112,26" fill="none" stroke="url(#brass-bright)" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Back Halves of Armillary Rings -->
+    <g fill="none">
+      <!-- Outer Meridian Ring -->
+      <circle cx="0" cy="0" r="118" stroke="url(#brass-ring)" stroke-width="11"/>
+      <circle cx="0" cy="0" r="118" stroke="#fff2cc" stroke-width="1" stroke-opacity="0.65"/>
+      <!-- Solstitial Colure Ring -->
+      <ellipse cx="0" cy="0" rx="56" ry="110" transform="rotate(24)" stroke="url(#brass-ring)" stroke-width="6.5"/>
+      <!-- Equinoctial Colure Ring -->
+      <ellipse cx="0" cy="0" rx="84" ry="104" transform="rotate(-28)" stroke="url(#brass-bright)" stroke-width="5.5"/>
+      <!-- Tropic of Cancer & Capricorn Rings -->
+      <ellipse cx="0" cy="-38" rx="92" ry="24" transform="rotate(-23.5)" stroke="url(#brass-ring)" stroke-width="4"/>
+      <ellipse cx="0" cy="38" rx="92" ry="24" transform="rotate(-23.5)" stroke="url(#brass-ring)" stroke-width="4"/>
+    </g>
+
+    <!-- Tilted Polar Axis Rod -->
+    <line x1="-58" y1="-124" x2="58" y2="124" stroke="url(#brass-bright)" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="-58" cy="-124" r="6" fill="#f5e2ae" stroke="#5c4018" stroke-width="1"/>
+
+    <!-- Central Celestial / Earth Globe Orb -->
+    <circle cx="0" cy="0" r="24" fill="url(#celestial-orb)" stroke="#e4daf7" stroke-width="1.3"/>
+    <ellipse cx="0" cy="0" rx="24" ry="8" transform="rotate(-23.5)" fill="none" stroke="#d8ccf2" stroke-width="0.8" opacity="0.65"/>
+    <ellipse cx="0" cy="0" rx="10" ry="24" transform="rotate(-23.5)" fill="none" stroke="#d8ccf2" stroke-width="0.8" opacity="0.5"/>
+    <circle cx="-7" cy="-8" r="5" fill="#ffffff" opacity="0.55" filter="url(#glow-soft)"/>
+
+    <!-- Broad Engraved Ecliptic Zodiac Band (Foreground Tilt) -->
+    <path d="M -114,22 A 116,42 -23.5 0,0 114,-22" fill="none" stroke="url(#brass-bright)" stroke-width="15" stroke-linecap="round"/>
+    <path d="M -114,22 A 116,42 -23.5 0,0 114,-22" fill="none" stroke="#fff3d1" stroke-width="1.2" stroke-dasharray="10 14" opacity="0.72"/>
+    <path d="M -114,22 A 116,42 -23.5 0,1 114,-22" fill="none" stroke="url(#brass-ring)" stroke-width="9" opacity="0.55"/>
+
+    <!-- Horizontal Brass Horizon Ring with Degree Notches -->
+    <ellipse cx="0" cy="18" rx="134" ry="26" fill="none" stroke="url(#brass-bright)" stroke-width="9"/>
+    <ellipse cx="0" cy="18" rx="134" ry="26" fill="none" stroke="#fff2c8" stroke-width="1.1" stroke-dasharray="4 8" opacity="0.75"/>
+
+    <!-- Crisp Specular Glint Stars on Brass -->
+    <g fill="#fff8de" filter="url(#glow-soft)">
+      <circle cx="-86" cy="-82" r="3" opacity="0.9"/>
+      <circle cx="96" cy="-42" r="2.6" opacity="0.85"/>
+      <circle cx="-116" cy="24" r="2.2" opacity="0.8"/>
+    </g>
+  </g>
+
+  <!-- Floating Atmospheric Starlight & Dust Motes (top-left 0..420, 0..110 clear) -->
+  <g fill="#dfd7f7" filter="url(#glow-soft)">
+    <circle cx="516" cy="124" r="1.9" opacity="0.68"/>
+    <circle cx="642" cy="108" r="2.2" opacity="0.75"/>
+    <circle cx="758" cy="144" r="1.6" opacity="0.62"/>
+    <circle cx="884" cy="168" r="2.0" opacity="0.56"/>
+    <circle cx="948" cy="256" r="1.7" opacity="0.52"/>
+    <circle cx="468" cy="172" r="1.5" opacity="0.6"/>
+    <circle cx="586" cy="196" r="2.1" opacity="0.72"/>
+    <circle cx="712" cy="204" r="1.6" opacity="0.64"/>
+    <circle cx="826" cy="238" r="1.8" opacity="0.62"/>
+    <circle cx="956" cy="396" r="1.7" opacity="0.46"/>
+    <circle cx="928" cy="534" r="1.4" opacity="0.4"/>
+    <circle cx="268" cy="316" r="1.6" opacity="0.45"/>
+    <circle cx="242" cy="456" r="1.8" opacity="0.4"/>
+    <circle cx="278" cy="584" r="1.5" opacity="0.42"/>
+    <circle cx="478" cy="614" r="1.6" opacity="0.55"/>
+    <circle cx="694" cy="638" r="1.5" opacity="0.52"/>
+    <circle cx="508" cy="798" r="1.4" opacity="0.34"/>
+    <circle cx="724" cy="804" r="1.5" opacity="0.34"/>
+  </g>
+  <!-- Warm Lantern Dust Specks inside Pharos Beam -->
+  <g fill="#ffe8ab" opacity="0.68" filter="url(#glow-soft)">
+    <circle cx="764" cy="318" r="1.7"/>
+    <circle cx="688" cy="298" r="1.5"/>
+    <circle cx="612" cy="276" r="1.8"/>
+    <circle cx="534" cy="264" r="1.4"/>
+    <circle cx="446" cy="242" r="1.6"/>
+  </g>
+</svg>

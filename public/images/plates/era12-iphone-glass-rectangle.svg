@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Void -->
+    <radialGradient id="bgVoid" cx="50%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#111a2e"/>
+      <stop offset="44%" stop-color="#0a0c16"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="70%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.98"/>
+    </radialGradient>
+
+    <!-- Studio Overhead Chiaroscuro Spotlight Cone -->
+    <linearGradient id="spotCone" x1="60%" y1="0%" x2="46%" y2="88%">
+      <stop offset="0%" stop-color="#b4d8ff" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#3a70b8" stop-opacity="0.1"/>
+      <stop offset="82%" stop-color="#3a70b8" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Hero Electric Cobalt Rim Halo behind Monolith -->
+    <radialGradient id="monolithHalo" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#5da2f7" stop-opacity="0.44"/>
+      <stop offset="44%" stop-color="#3a70b8" stop-opacity="0.2"/>
+      <stop offset="78%" stop-color="#1b3563" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark Slate Museum Plinth -->
+    <linearGradient id="slateTop" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#222938"/>
+      <stop offset="50%" stop-color="#141824"/>
+      <stop offset="100%" stop-color="#0b0e16"/>
+    </linearGradient>
+
+    <!-- Brushed Aluminum Rounded Rear Side Shell -->
+    <linearGradient id="aluminumEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9cb2cc"/>
+      <stop offset="28%" stop-color="#5d6e87"/>
+      <stop offset="62%" stop-color="#2d3748"/>
+      <stop offset="88%" stop-color="#151b26"/>
+      <stop offset="100%" stop-color="#4e82cc"/>
+    </linearGradient>
+
+    <!-- Mirror-Polished Chrome Bezel Gradient -->
+    <linearGradient id="chromeBezel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="16%" stop-color="#c6ddf7"/>
+      <stop offset="32%" stop-color="#4e617d"/>
+      <stop offset="48%" stop-color="#1d2638"/>
+      <stop offset="62%" stop-color="#9cc6f5"/>
+      <stop offset="78%" stop-color="#eef6ff"/>
+      <stop offset="92%" stop-color="#4d82cc"/>
+      <stop offset="100%" stop-color="#c8e2ff"/>
+    </linearGradient>
+
+    <!-- Monolithic Obsidian-Glass Front Face -->
+    <linearGradient id="obsidianGlass" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#161d2e"/>
+      <stop offset="28%" stop-color="#0a0e18"/>
+      <stop offset="68%" stop-color="#06080e"/>
+      <stop offset="100%" stop-color="#0c1220"/>
+    </linearGradient>
+
+    <!-- Diagonal Studio Glass Specular Reflection -->
+    <linearGradient id="glassReflection" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="45%" stop-color="#9ecbff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Luminous Translucent Touch-Ripple Radial Glow -->
+    <radialGradient id="touchCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="26%" stop-color="#a8d8ff" stop-opacity="0.58"/>
+      <stop offset="58%" stop-color="#3a70b8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#3a70b8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Recessed Concave Home Indentation (pure geometry, zero icon) -->
+    <radialGradient id="homeConcave" cx="62%" cy="62%" r="60%">
+      <stop offset="0%" stop-color="#1b2333"/>
+      <stop offset="68%" stop-color="#07090f"/>
+      <stop offset="100%" stop-color="#030408"/>
+    </radialGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="crispGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="heavyBloom" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+
+    <clipPath id="screenClip">
+      <rect x="-126" y="-176" width="252" height="352" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Spotlight & Cobalt Halo -->
+  <polygon points="360,0 920,0 1070,900 130,900" fill="url(#spotCone)"/>
+  <ellipse cx="600" cy="415" rx="340" ry="290" fill="url(#monolithHalo)" filter="url(#heavyBloom)"/>
+
+  <!-- ========================================================= -->
+  <!-- DARK SLATE MUSEUM PLINTH & FLOATING CAST SHADOW           -->
+  <!-- ========================================================= -->
+  <g>
+    <ellipse cx="600" cy="806" rx="435" ry="48" fill="#020306" opacity="0.92" filter="url(#heavyBloom)"/>
+    <polygon points="165,708 600,626 1035,708 600,806" fill="url(#slateTop)" stroke="#314466" stroke-width="1.2"/>
+    <polygon points="165,708 600,806 600,830 165,732" fill="#111622"/>
+    <polygon points="600,806 1035,708 1035,732 600,830" fill="#090c13"/>
+    <polyline points="165,708 600,806 1035,708" fill="none" stroke="#5388d4" stroke-width="1.1" opacity="0.45"/>
+
+    <!-- Hovering Cast Shadow & Soft Cobalt Reflection on Dark Slate -->
+    <ellipse cx="605" cy="712" rx="185" ry="26" fill="#020306" opacity="0.9" filter="url(#softGlow)"/>
+    <ellipse cx="595" cy="706" rx="145" ry="18" fill="#3a70b8" opacity="0.2" filter="url(#heavyBloom)"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- HERO ARTIFACT: 2007 MONOLITHIC OBSIDIAN-GLASS SMARTPHONE  -->
+  <!-- Hovering at a heroic sculptural angle above dark slate    -->
+  <!-- ========================================================= -->
+  <g transform="translate(600, 412) rotate(-13) skewX(5)">
+
+    <!-- Back Electric Cobalt Rim Aura Tracing the Monolith -->
+    <rect x="-152" y="-276" width="316" height="552" rx="46" fill="none" stroke="#4d8ee0" stroke-width="5" opacity="0.58" filter="url(#softGlow)"/>
+
+    <!-- 3D Sculpted Brushed-Aluminum Pillowed Rear Shell Depth (extruded right/bottom) -->
+    <rect x="-136" y="-268" width="302" height="546" rx="46" fill="url(#aluminumEdge)" stroke="#7cb4f5" stroke-width="1.1"/>
+
+    <!-- Subtle Brushed-Aluminum Side Hardware Silhouettes (Sleep button top, Volume rocker left) -->
+    <rect x="38" y="-276" width="44" height="7" rx="3" fill="#8ea4c2" stroke="#dcebff" stroke-width="0.7"/>
+    <rect x="-154" y="-175" width="7" height="32" rx="3" fill="#6b7f9c" stroke="#c8e0ff" stroke-width="0.6"/>
+    <rect x="-154" y="-128" width="7" height="54" rx="3" fill="#6b7f9c" stroke="#c8e0ff" stroke-width="0.6"/>
+
+    <!-- Mirror-Polished Chrome Outer Bezel -->
+    <rect x="-150" y="-274" width="300" height="548" rx="44" fill="url(#chromeBezel)" stroke="#e6f4ff" stroke-width="1.5"/>
+    <!-- Inner Chrome Chamfer Highlight -->
+    <rect x="-142" y="-266" width="284" height="532" rx="38" fill="#090c14" stroke="#85bdff" stroke-width="1" stroke-opacity="0.6"/>
+
+    <!-- Pristine Monolithic Obsidian-Glass Front Face -->
+    <rect x="-138" y="-262" width="276" height="524" rx="35" fill="url(#obsidianGlass)"/>
+
+    <!-- Blank Dark Screen Glass Plane (Zero Icons, Zero Text, Zero UI) -->
+    <rect x="-126" y="-176" width="252" height="352" rx="4" fill="#05070c" stroke="#182236" stroke-width="1"/>
+
+    <!-- SOFT GLOWING TRANSLUCENT TOUCH-RIPPLE EXPANDING ACROSS BLANK SCREEN -->
+    <g clip-path="url(#screenClip)">
+      <!-- Ambient Sapphire Touch Pool -->
+      <circle cx="18" cy="12" r="145" fill="url(#touchCore)" opacity="0.68" filter="url(#heavyBloom)"/>
+
+      <!-- Concentric Translucent Glass Touch-Ripple Rings -->
+      <circle cx="18" cy="12" r="138" fill="none" stroke="#3a70b8" stroke-width="1.4" opacity="0.28"/>
+      <circle cx="18" cy="12" r="106" fill="none" stroke="#5ca2f5" stroke-width="1.8" opacity="0.44" filter="url(#crispGlow)"/>
+      <circle cx="18" cy="12" r="76" fill="none" stroke="#8ec8ff" stroke-width="2.2" opacity="0.62" filter="url(#crispGlow)"/>
+      <circle cx="18" cy="12" r="48" fill="none" stroke="#cce8ff" stroke-width="2.6" opacity="0.82" filter="url(#crispGlow)"/>
+      <circle cx="18" cy="12" r="24" fill="none" stroke="#ffffff" stroke-width="2.2" opacity="0.92" filter="url(#crispGlow)"/>
+
+      <!-- Luminous Fingertip Contact Core -->
+      <circle cx="18" cy="12" r="22" fill="url(#touchCore)" filter="url(#softGlow)"/>
+      <circle cx="18" cy="12" r="6" fill="#ffffff" filter="url(#crispGlow)"/>
+    </g>
+
+    <!-- Sleek Geometric Earpiece Slit at Top Bezel (zero text/icons) -->
+    <rect x="-26" y="-224" width="52" height="7" rx="3.5" fill="#040508" stroke="#3c4c69" stroke-width="1"/>
+    <line x1="-22" y1="-220.5" x2="22" y2="-220.5" stroke="#1d273b" stroke-width="1.5" stroke-dasharray="2 2"/>
+
+    <!-- Subtle Concave Recessed Circular Home Indentation (pure smooth obsidian circle, zero glyph) -->
+    <circle cx="0" cy="218" r="26" fill="url(#homeConcave)" stroke="#2e3e5c" stroke-width="1.2"/>
+    <path d="M -18,200 A 25,25 0 0,1 18,200" fill="none" stroke="#030408" stroke-width="1.8" opacity="0.9"/>
+    <path d="M -18,236 A 25,25 0 0,0 18,236" fill="none" stroke="#5c93de" stroke-width="1.3" opacity="0.55"/>
+
+    <!-- Crisp Diagonal Studio Glass Specular Sheen across Entire Monolith -->
+    <path d="M -138,-227 C -138,-247 -122,-262 -103,-262 L 88,-262 L -138,145 Z" fill="url(#glassReflection)"/>
+    <!-- Razor Specular Edge Glint on Chrome Corner -->
+    <path d="M -146,-228 C -146,-254 -128,-272 -102,-272 L -36,-272" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.92" filter="url(#crispGlow)"/>
+    <path d="M 102,272 C 128,272 146,254 146,228 L 146,154" fill="none" stroke="#8cc4ff" stroke-width="2.4" stroke-linecap="round" opacity="0.88" filter="url(#crispGlow)"/>
+  </g>
+
+  <!-- Crisp Studio Rim-Light Motes & Floating Specular Dust (24 motes) -->
+  <g>
+    <circle cx="485" cy="118" r="1.6" fill="#d9eeff" opacity="0.8"/>
+    <circle cx="662" cy="96" r="1.9" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="798" cy="154" r="1.5" fill="#9bcaff" opacity="0.75"/>
+    <circle cx="882" cy="242" r="1.8" fill="#d8eeff" opacity="0.72"/>
+    <circle cx="945" cy="368" r="1.4" fill="#7eb8ff" opacity="0.68"/>
+    <circle cx="848" cy="472" r="2.0" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="912" cy="576" r="1.5" fill="#8cc4ff" opacity="0.65"/>
+    <circle cx="378" cy="186" r="1.6" fill="#b4dbff" opacity="0.75"/>
+    <circle cx="305" cy="292" r="1.9" fill="#d9eeff" filter="url(#crispGlow)"/>
+    <circle cx="256" cy="418" r="1.4" fill="#7cb8ff" opacity="0.68"/>
+    <circle cx="335" cy="532" r="1.7" fill="#ffffff" opacity="0.74"/>
+    <circle cx="272" cy="618" r="1.3" fill="#85beff" opacity="0.6"/>
+    <circle cx="772" cy="336" r="1.5" fill="#d8eeff" opacity="0.82"/>
+    <circle cx="422" cy="382" r="1.6" fill="#a8d4ff" opacity="0.78"/>
+    <circle cx="798" cy="628" r="1.4" fill="#6fa8f5" opacity="0.62"/>
+    <circle cx="448" cy="645" r="1.5" fill="#9bc8ff" opacity="0.65"/>
+    <circle cx="542" cy="108" r="1.3" fill="#ffffff" opacity="0.75"/>
+    <circle cx="732" cy="198" r="1.4" fill="#8cc4ff" opacity="0.78"/>
+    <circle cx="835" cy="298" r="1.3" fill="#b4dbff" opacity="0.7"/>
+    <circle cx="362" cy="465" r="1.4" fill="#9bcaff" opacity="0.72"/>
+    <circle cx="755" cy="552" r="1.6" fill="#d9eeff" opacity="0.75"/>
+    <circle cx="512" cy="756" r="1.3" fill="#7cb8ff" opacity="0.52"/>
+    <circle cx="695" cy="762" r="1.4" fill="#9ecbff" opacity="0.55"/>
+    <circle cx="998" cy="442" r="1.2" fill="#7ab2ff" opacity="0.52"/>
+  </g>
+
+  <!-- Seamless Obsidian Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

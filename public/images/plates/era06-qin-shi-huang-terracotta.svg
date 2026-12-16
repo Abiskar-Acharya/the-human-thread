@@ -1,0 +1,343 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Void -->
+    <radialGradient id="bg-void" cx="52%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#1a1729"/>
+      <stop offset="38%" stop-color="#100f1b"/>
+      <stop offset="72%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="rim-halo" cx="50%" cy="45%" r="42%">
+      <stop offset="0%" stop-color="#8878b0" stop-opacity="0.36"/>
+      <stop offset="48%" stop-color="#695a94" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="spot-cone" x1="56%" y1="0%" x2="46%" y2="85%">
+      <stop offset="0%" stop-color="#d2c8f0" stop-opacity="0.19"/>
+      <stop offset="50%" stop-color="#8878b0" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8878b0" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Dark Rammed-Earth & Slate Plinth -->
+    <linearGradient id="earth-top" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#2e2838"/>
+      <stop offset="45%" stop-color="#1d1924"/>
+      <stop offset="100%" stop-color="#121018"/>
+    </linearGradient>
+    <linearGradient id="earth-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1a24"/>
+      <stop offset="100%" stop-color="#0a0910"/>
+    </linearGradient>
+    <linearGradient id="earth-r" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#292334"/>
+      <stop offset="55%" stop-color="#15131e"/>
+      <stop offset="100%" stop-color="#09080f"/>
+    </linearGradient>
+
+    <!-- Sculpted Qin Terracotta Clay Gradients -->
+    <linearGradient id="terra-front" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#d4b298"/>
+      <stop offset="32%" stop-color="#9c7963"/>
+      <stop offset="68%" stop-color="#574238"/>
+      <stop offset="92%" stop-color="#312628"/>
+      <stop offset="100%" stop-color="#9e8ec7"/>
+    </linearGradient>
+    <linearGradient id="terra-back" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#9c899e"/>
+      <stop offset="38%" stop-color="#5d4c48"/>
+      <stop offset="82%" stop-color="#2b2329"/>
+      <stop offset="100%" stop-color="#191520"/>
+    </linearGradient>
+    <linearGradient id="armor-plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c2a088"/>
+      <stop offset="42%" stop-color="#755a4a"/>
+      <stop offset="85%" stop-color="#332829"/>
+      <stop offset="100%" stop-color="#8878b0"/>
+    </linearGradient>
+
+    <!-- Ancient Bronze Ban Liang Coins -->
+    <radialGradient id="coin-bronze" cx="34%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#edd5a4"/>
+      <stop offset="32%" stop-color="#b58d52"/>
+      <stop offset="68%" stop-color="#614a2c"/>
+      <stop offset="90%" stop-color="#4c6b61"/>
+      <stop offset="100%" stop-color="#a293c9"/>
+    </radialGradient>
+
+    <!-- Carved Dragon-Knopped Imperial Jade Seal -->
+    <linearGradient id="imperial-jade" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#eaf7ef"/>
+      <stop offset="32%" stop-color="#a6d1b8"/>
+      <stop offset="68%" stop-color="#5a8572"/>
+      <stop offset="92%" stop-color="#2c4640"/>
+      <stop offset="100%" stop-color="#a697cc"/>
+    </linearGradient>
+    <linearGradient id="jade-side" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7ca892"/>
+      <stop offset="50%" stop-color="#3c5e54"/>
+      <stop offset="100%" stop-color="#1e312e"/>
+    </linearGradient>
+
+    <!-- Reusable Bronze Square-Holed Ban Liang Coin -->
+    <g id="ban-liang-coin">
+      <path d="M 0,-26 A 26,26 0 1,0 0,26 A 26,26 0 1,0 0,-26 Z M -8,-8 L 8,-8 L 8,8 L -8,8 Z"
+            fill="url(#coin-bronze)" fill-rule="evenodd" stroke="#f0dba8" stroke-width="1.1" stroke-opacity="0.72"/>
+      <circle cx="0" cy="0" r="21" fill="none" stroke="#47341e" stroke-width="0.9"/>
+      <rect x="-8.5" y="-8.5" width="17" height="17" fill="none" stroke="#ebd5a4" stroke-width="0.9"/>
+    </g>
+
+    <filter id="soft-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="shadow-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="glow-soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Obsidian Void Backdrop -->
+  <rect width="1200" height="900" fill="url(#bg-void)"/>
+  <polygon points="580,-20 960,-20 790,780 280,780" fill="url(#spot-cone)" filter="url(#soft-blur)"/>
+  <ellipse cx="595" cy="445" rx="450" ry="305" fill="url(#rim-halo)"/>
+
+  <!-- Dark Rammed-Earth & Slate Terraced Plinth -->
+  <g id="plinth">
+    <ellipse cx="600" cy="754" rx="445" ry="70" fill="#030306" opacity="0.93" filter="url(#soft-blur)"/>
+    <polygon points="600,766 985,664 985,704 600,806" fill="url(#earth-r)"/>
+    <polygon points="215,664 600,766 600,806 215,704" fill="url(#earth-l)"/>
+    <polygon points="600,564 985,664 600,766 215,664" fill="url(#earth-top)"/>
+    <!-- Subtle earth fissure texture lines -->
+    <path d="M 350,656 L 440,668 L 510,652 M 690,660 L 785,648 L 860,662" fill="none" stroke="#8878b0" stroke-width="0.9" opacity="0.18"/>
+    <polyline points="215,664 600,564 985,664" fill="none" stroke="#9d8dc4" stroke-width="1.2" opacity="0.46"/>
+    <polyline points="215,664 600,766 985,664" fill="none" stroke="#b9abde" stroke-width="1.4" opacity="0.56"/>
+  </g>
+
+  <!-- Ground Contact Shadows -->
+  <g filter="url(#shadow-blur)" opacity="0.88">
+    <ellipse cx="578" cy="632" rx="235" ry="44" fill="#040408"/>
+    <ellipse cx="378" cy="698" rx="108" ry="22" fill="#040408"/>
+    <ellipse cx="786" cy="686" rx="92" ry="22" fill="#040408"/>
+  </g>
+
+  <!-- ARTIFACT 1: PHALANX OF FIVE SCULPTED QIN TERRACOTTA WARRIORS -->
+  <g id="terracotta-phalanx">
+    <!-- REAR RANK WARRIOR 4 (Back-Left, Emerging from Violet Chiaroscuro) -->
+    <g transform="translate(388,430) scale(0.84)">
+      <ellipse cx="0" cy="-152" rx="11" ry="7" fill="#3a2f36" stroke="#9e8ec4" stroke-width="0.9"/>
+      <!-- Sculpted Head & High Collar -->
+      <path d="M -18,-146 C -18,-168 18,-168 18,-146 C 18,-122 12,-106 0,-106 C -12,-106 -18,-122 -18,-146 Z" fill="url(#terra-back)" stroke="#a898cf" stroke-width="1"/>
+      <path d="M -10,-136 L -4,-136 M 4,-136 L 10,-136 M -6,-122 Q 0,-120 6,-122" stroke="#1e171c" stroke-width="1.5" fill="none"/>
+      <!-- Armored Shoulders & Torso -->
+      <path d="M -46,-82 C -42,-102 -18,-106 0,-106 C 18,-106 42,-102 46,-82 L 50,36 L 34,36 L 36,158 L -36,158 L -34,36 L -50,36 Z"
+            fill="url(#terra-back)" stroke="#9e8ec4" stroke-width="1.1" stroke-opacity="0.6"/>
+      <!-- Lamellar Armor Grid -->
+      <g stroke="#221b22" stroke-width="1" opacity="0.7">
+        <line x1="-34" y1="-58" x2="34" y2="-58"/>
+        <line x1="-34" y1="-34" x2="34" y2="-34"/>
+        <line x1="-34" y1="-10" x2="34" y2="-10"/>
+        <line x1="-34" y1="14" x2="34" y2="14"/>
+      </g>
+      <!-- Boots on Clay Footplate -->
+      <rect x="-28" y="158" width="22" height="58" rx="4" fill="#2b2226"/>
+      <rect x="6" y="158" width="22" height="58" rx="4" fill="#2b2226"/>
+      <polygon points="-38,214 38,214 44,226 -44,226" fill="#241d24"/>
+    </g>
+
+    <!-- REAR RANK WARRIOR 5 (Back-Right, Emerging from Violet Chiaroscuro) -->
+    <g transform="translate(762,430) scale(0.84)">
+      <path d="M -8,-166 L 8,-166 L 12,-154 L -12,-154 Z" fill="#3a2f36" stroke="#b3a4d8" stroke-width="0.9"/>
+      <path d="M -18,-146 C -18,-168 18,-168 18,-146 C 18,-122 12,-106 0,-106 C -12,-106 -18,-122 -18,-146 Z" fill="url(#terra-back)" stroke="#b3a4d8" stroke-width="1.1"/>
+      <path d="M -10,-136 L -4,-136 M 4,-136 L 10,-136 M -7,-121 Q 0,-124 7,-121" stroke="#1e171c" stroke-width="1.5" fill="none"/>
+      <path d="M -46,-82 C -42,-102 -18,-106 0,-106 C 18,-106 42,-102 46,-82 L 50,36 L 34,36 L 36,158 L -36,158 L -34,36 L -50,36 Z"
+            fill="url(#terra-back)" stroke="#b3a4d8" stroke-width="1.1" stroke-opacity="0.65"/>
+      <g stroke="#221b22" stroke-width="1" opacity="0.7">
+        <line x1="-34" y1="-58" x2="34" y2="-58"/>
+        <line x1="-34" y1="-34" x2="34" y2="-34"/>
+        <line x1="-34" y1="-10" x2="34" y2="-10"/>
+        <line x1="-34" y1="14" x2="34" y2="14"/>
+      </g>
+      <rect x="-28" y="158" width="22" height="58" rx="4" fill="#2b2226"/>
+      <rect x="6" y="158" width="22" height="58" rx="4" fill="#2b2226"/>
+      <polygon points="-38,214 38,214 44,226 -44,226" fill="#241d24"/>
+    </g>
+
+    <!-- MID RANK WARRIOR 2 (Front-Left Armored Infantryman, Topknot Tilted Right) -->
+    <g transform="translate(466,436) scale(0.94)">
+      <!-- Distinct Offset Topknot Bun -->
+      <circle cx="11" cy="-166" r="8" fill="#6e564a" stroke="#cfc2eb" stroke-width="1"/>
+      <!-- Sculpted Square-Jawed Face with Mustache -->
+      <path d="M -19,-146 C -19,-170 19,-170 19,-146 C 19,-120 12,-104 0,-104 C -12,-104 -19,-120 -19,-146 Z"
+            fill="url(#terra-front)" stroke="#d6cbe8" stroke-width="1.1"/>
+      <path d="M -11,-137 L -4,-136 M 4,-136 L 11,-137 M 0,-136 L 0,-126 M -9,-118 Q 0,-124 9,-118" stroke="#2c1f1a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <!-- Neck Scarf & Sleeved Tunic -->
+      <path d="M -48,-80 C -44,-100 -18,-106 0,-106 C 18,-106 44,-100 48,-80 L 54,48 L 36,48 L 38,148 L -38,148 L -36,48 L -54,48 Z"
+            fill="url(#terra-front)" stroke="#bfb2e0" stroke-width="1.1" stroke-opacity="0.72"/>
+      <!-- Sculpted Lamellar Armor Cuirass & Shoulder Epaulettes -->
+      <path d="M -38,-92 L 38,-92 L 44,-54 L 34,-44 L 36,44 L -36,44 L -34,-44 L -44,-54 Z"
+            fill="url(#armor-plate)" stroke="#2e221d" stroke-width="1.2"/>
+      <!-- Riveted Armor Plate Rows -->
+      <g stroke="#291d19" stroke-width="1.1" opacity="0.8">
+        <line x1="-35" y1="-66" x2="35" y2="-66"/>
+        <line x1="-34" y1="-44" x2="34" y2="-44"/>
+        <line x1="-34" y1="-22" x2="34" y2="-22"/>
+        <line x1="-34" y1="0" x2="34" y2="0"/>
+        <line x1="-35" y1="22" x2="35" y2="22"/>
+        <line x1="-14" y1="-88" x2="-14" y2="42"/>
+        <line x1="14" y1="-88" x2="14" y2="42"/>
+      </g>
+      <!-- Waist Belt & Legs -->
+      <rect x="-38" y="42" width="76" height="10" rx="2" fill="#3c2b24" stroke="#d9b48a" stroke-width="0.8"/>
+      <rect x="-26" y="148" width="20" height="58" rx="4" fill="#3a2c29"/>
+      <rect x="6" y="148" width="20" height="58" rx="4" fill="#3a2c29"/>
+      <polygon points="-38,202 38,202 44,214 -44,214" fill="#2c242c" stroke="#8878b0" stroke-width="0.8"/>
+    </g>
+
+    <!-- MID RANK WARRIOR 3 (Front-Right Armored Infantryman, Flat Cap) -->
+    <g transform="translate(686,436) scale(0.94)">
+      <!-- Flat Cloth Military Cap -->
+      <path d="M -16,-162 L 16,-162 L 20,-152 L -20,-152 Z" fill="#5b4844" stroke="#d5c9f0" stroke-width="1"/>
+      <!-- Distinct Narrower Sculpted Face with Goatee -->
+      <path d="M -17,-146 C -17,-168 17,-168 17,-146 C 17,-120 11,-104 0,-104 C -11,-104 -17,-120 -17,-146 Z"
+            fill="url(#terra-front)" stroke="#dcd3f2" stroke-width="1.1"/>
+      <path d="M -10,-137 L -3,-137 M 3,-137 L 10,-137 M 0,-135 L 0,-125 M -5,-118 L 5,-118 M 0,-112 L 0,-108" stroke="#2c1f1a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <!-- Armored Body -->
+      <path d="M -48,-80 C -44,-100 -18,-106 0,-106 C 18,-106 44,-100 48,-80 L 54,48 L 36,48 L 38,148 L -38,148 L -36,48 L -54,48 Z"
+            fill="url(#terra-front)" stroke="#cfc2eb" stroke-width="1.1" stroke-opacity="0.72"/>
+      <path d="M -38,-92 L 38,-92 L 44,-54 L 34,-44 L 36,44 L -36,44 L -34,-44 L -44,-54 Z"
+            fill="url(#armor-plate)" stroke="#2e221d" stroke-width="1.2"/>
+      <g stroke="#291d19" stroke-width="1.1" opacity="0.8">
+        <line x1="-35" y1="-66" x2="35" y2="-66"/>
+        <line x1="-34" y1="-44" x2="34" y2="-44"/>
+        <line x1="-34" y1="-22" x2="34" y2="-22"/>
+        <line x1="-34" y1="0" x2="34" y2="0"/>
+        <line x1="-35" y1="22" x2="35" y2="22"/>
+        <line x1="-14" y1="-88" x2="-14" y2="42"/>
+        <line x1="14" y1="-88" x2="14" y2="42"/>
+      </g>
+      <rect x="-38" y="42" width="76" height="10" rx="2" fill="#3c2b24" stroke="#d9b48a" stroke-width="0.8"/>
+      <rect x="-26" y="148" width="20" height="58" rx="4" fill="#3a2c29"/>
+      <rect x="6" y="148" width="20" height="58" rx="4" fill="#3a2c29"/>
+      <polygon points="-38,202 38,202 44,214 -44,214" fill="#2c242c" stroke="#8878b0" stroke-width="0.8"/>
+    </g>
+
+    <!-- CENTER HERO WARRIOR 1: HIGH-RANKING QIN GENERAL (Front-Center) -->
+    <g transform="translate(576,440) scale(1.06)">
+      <!-- Violet Rim Halo behind General -->
+      <ellipse cx="0" cy="0" rx="64" ry="175" fill="#8878b0" opacity="0.14" filter="url(#soft-blur)"/>
+      <!-- Iconic Double-Winged Pheasant-Tail Officer Headdress (Heguan) -->
+      <path d="M -24,-178 C -12,-184 -4,-176 0,-168 C 4,-176 12,-184 24,-178 L 16,-156 L -16,-156 Z"
+            fill="#695046" stroke="#e4dcf7" stroke-width="1.1"/>
+      <!-- Dignified Sculpted General Face with Flowing Mustache & Chin Beard -->
+      <path d="M -20,-148 C -20,-172 20,-172 20,-148 C 20,-120 13,-102 0,-102 C -13,-102 -20,-120 -20,-148 Z"
+            fill="url(#terra-front)" stroke="#e4dcf7" stroke-width="1.2"/>
+      <!-- Facial Brow, Eyes, Nose, Mustache & Chinstraps -->
+      <path d="M -12,-139 Q -7,-142 -3,-139 M 3,-139 Q 7,-142 12,-139 M 0,-137 L 0,-126" stroke="#2c1e18" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <path d="M -12,-116 C -6,-122 6,-122 12,-116 M -4,-108 Q 0,-102 4,-108" stroke="#2c1e18" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <path d="M -18,-146 Q -18,-112 0,-102 Q 18,-112 18,-146" fill="none" stroke="#8c6c58" stroke-width="1.2"/>
+
+      <!-- Wide Ceremonial Robes & Draped Sleeves -->
+      <path d="M -54,-78 C -48,-102 -20,-106 0,-106 C 20,-106 48,-102 54,-78 L 60,44 L 40,46 L 44,154 L -44,154 L -40,46 L -60,44 Z"
+            fill="url(#terra-front)" stroke="#d9d0f2" stroke-width="1.2" stroke-opacity="0.78"/>
+
+      <!-- Ornate General's Fish-Scale Armored Vest with Ribbon Bows -->
+      <path d="M -40,-92 L 40,-92 L 44,-46 L 36,12 L 0,48 L -36,12 L -44,-46 Z"
+            fill="url(#armor-plate)" stroke="#2b1e19" stroke-width="1.3"/>
+      <g stroke="#291d18" stroke-width="1.1" opacity="0.82">
+        <line x1="-38" y1="-70" x2="38" y2="-70"/>
+        <line x1="-38" y1="-48" x2="38" y2="-48"/>
+        <line x1="-36" y1="-26" x2="36" y2="-26"/>
+        <line x1="-34" y1="-4" x2="34" y2="-4"/>
+        <line x1="-22" y1="18" x2="22" y2="18"/>
+        <line x1="-18" y1="-88" x2="-18" y2="28"/>
+        <line x1="0" y1="-88" x2="0" y2="44"/>
+        <line x1="18" y1="-88" x2="18" y2="28"/>
+      </g>
+      <!-- Ceremonial Officer Ribbon Bow Ties on Chest & Shoulders -->
+      <g fill="#a64844" stroke="#f0c8ba" stroke-width="0.6" opacity="0.85">
+        <circle cx="0" cy="-64" r="4"/>
+        <circle cx="-30" cy="-76" r="3.5"/>
+        <circle cx="30" cy="-76" r="3.5"/>
+      </g>
+
+      <!-- Clasped Hands Resting on Bronze Sword Hilt at Waist -->
+      <path d="M -44,-22 L -16,28 L 16,28 L 44,-22" fill="none" stroke="#362620" stroke-width="3" opacity="0.5"/>
+      <ellipse cx="0" cy="30" rx="22" ry="12" fill="url(#terra-front)" stroke="#2c1e18" stroke-width="1.2"/>
+      <!-- Sword Pommel & Vertical Scabbard Accent -->
+      <rect x="-4" y="34" width="8" height="106" rx="2" fill="#3a2f2a" stroke="#e6cc98" stroke-width="0.9"/>
+      <ellipse cx="0" cy="24" rx="8" ry="4" fill="#e8cf9a" stroke="#47331a" stroke-width="0.9"/>
+
+      <!-- Square-Toed Armored Boots & Clay Base -->
+      <rect x="-28" y="154" width="22" height="56" rx="4" fill="#3b2d29" stroke="#241a18" stroke-width="1"/>
+      <rect x="6" y="154" width="22" height="56" rx="4" fill="#3b2d29" stroke="#241a18" stroke-width="1"/>
+      <polygon points="-42,206 42,206 48,220 -48,220" fill="#2c242f" stroke="#a697cc" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- ARTIFACT 2: STRINGS OF BRONZE SQUARE-HOLED BAN LIANG COINS (Foreground-Left) -->
+  <g id="ban-liang-coins">
+    <!-- Braided Hemp Cord Threading Through the Square Holes -->
+    <path d="M 278,688 C 312,672 362,674 402,692 C 432,704 468,708 498,696" fill="none" stroke="#9e7f52" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Overlapping Coins Threaded on Cord (Perspectival Foreshortening) -->
+    <use href="#ban-liang-coin" transform="translate(312,684) scale(1.05,0.68) rotate(-14)"/>
+    <use href="#ban-liang-coin" transform="translate(352,678) scale(1.05,0.68) rotate(-6)"/>
+    <use href="#ban-liang-coin" transform="translate(394,686) scale(1.05,0.68) rotate(8)"/>
+    <use href="#ban-liang-coin" transform="translate(436,698) scale(1.05,0.68) rotate(14)"/>
+    <!-- Upright Tilted Hero Coin leaning against stack -->
+    <use href="#ban-liang-coin" transform="translate(476,684) scale(0.95,0.88) rotate(-18)"/>
+
+    <!-- Cord emerging cleanly over foreground coins -->
+    <path d="M 308,682 C 344,672 378,676 410,690" fill="none" stroke="#c9ab78" stroke-width="2.6" stroke-linecap="round" opacity="0.88"/>
+  </g>
+
+  <!-- ARTIFACT 3: CARVED DRAGON-KNOPPED IMPERIAL JADE SEAL (Foreground-Right) -->
+  <g id="imperial-jade-seal">
+    <!-- Soft Jade Translucent Halo -->
+    <ellipse cx="786" cy="642" rx="84" ry="62" fill="#9cd4b8" opacity="0.14" filter="url(#soft-blur)"/>
+
+    <!-- Square Beveled Imperial Jade Base Block (Isometric) -->
+    <polygon points="786,612 854,644 786,676 718,644" fill="url(#imperial-jade)" stroke="#e6faf0" stroke-width="1.2" stroke-opacity="0.78"/>
+    <polygon points="718,644 786,676 786,708 718,676" fill="url(#imperial-jade)" stroke="#3b5c52" stroke-width="1"/>
+    <polygon points="786,676 854,644 854,676 786,708" fill="url(#jade-side)" stroke="#b3a4d8" stroke-width="1.1" stroke-opacity="0.65"/>
+
+    <!-- Sculpted Coiled Dragon Knop (Chi-Dragon) atop Seal -->
+    <path d="M 744,640 C 742,616 756,596 778,592 C 800,588 824,600 828,622 C 830,634 820,644 808,644 C 802,630 804,616 792,610 C 780,604 766,612 764,626 C 762,636 756,642 744,640 Z"
+          fill="url(#imperial-jade)" stroke="#eafcf2" stroke-width="1.2" stroke-opacity="0.78"/>
+    <!-- Dragon Head, Snout, Horns & Spine Ridge -->
+    <path d="M 762,608 C 756,596 764,584 778,584 C 792,584 798,594 794,604" fill="url(#imperial-jade)" stroke="#d9f5e6" stroke-width="1.1"/>
+    <path d="M 776,584 L 788,574 M 784,586 L 796,578" stroke="#e4faf0" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- Silk Cord Threaded Through Dragon Arch -->
+    <path d="M 786,618 C 804,632 824,658 866,674" fill="none" stroke="#b33936" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="770" cy="594" r="1.8" fill="#1e302c"/>
+  </g>
+
+  <!-- Floating Atmospheric Dust Motes (top-left 0..420, 0..110 clear) -->
+  <g fill="#dad2f5" filter="url(#glow-soft)">
+    <circle cx="512" cy="128" r="1.9" opacity="0.68"/>
+    <circle cx="646" cy="112" r="2.2" opacity="0.74"/>
+    <circle cx="772" cy="152" r="1.6" opacity="0.6"/>
+    <circle cx="888" cy="184" r="1.9" opacity="0.5"/>
+    <circle cx="952" cy="296" r="1.6" opacity="0.45"/>
+    <circle cx="464" cy="182" r="1.5" opacity="0.58"/>
+    <circle cx="584" cy="204" r="2.1" opacity="0.72"/>
+    <circle cx="712" cy="218" r="1.5" opacity="0.58"/>
+    <circle cx="842" cy="248" r="1.8" opacity="0.54"/>
+    <circle cx="958" cy="434" r="1.7" opacity="0.42"/>
+    <circle cx="928" cy="564" r="1.4" opacity="0.38"/>
+    <circle cx="284" cy="308" r="1.6" opacity="0.44"/>
+    <circle cx="248" cy="452" r="1.8" opacity="0.38"/>
+    <circle cx="272" cy="574" r="1.5" opacity="0.42"/>
+    <circle cx="524" cy="316" r="1.6" opacity="0.6"/>
+    <circle cx="634" cy="318" r="1.5" opacity="0.56"/>
+    <circle cx="508" cy="798" r="1.4" opacity="0.34"/>
+    <circle cx="722" cy="804" r="1.5" opacity="0.34"/>
+  </g>
+</svg>

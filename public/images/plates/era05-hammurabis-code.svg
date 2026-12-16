@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian void -->
+    <radialGradient id="bg-void" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#1c1711"/>
+      <stop offset="38%" stop-color="#0e0c10"/>
+      <stop offset="76%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#050509"/>
+    </radialGradient>
+
+    <!-- Cathedral-like vertical chiaroscuro spotlight cone -->
+    <linearGradient id="spot-beam" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#f2cd6e" stop-opacity="0.28"/>
+      <stop offset="46%" stop-color="#b89030" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Intense burnished gold rim halo behind black diorite stele -->
+    <radialGradient id="stele-halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#e8c15e" stop-opacity="0.46"/>
+      <stop offset="42%" stop-color="#b89030" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Polished Black Diorite / Basalt Stele Gradients -->
+    <linearGradient id="diorite-body" x1="0%" y1="15%" x2="100%" y2="25%">
+      <stop offset="0%" stop-color="#4e463a"/>
+      <stop offset="10%" stop-color="#262429"/>
+      <stop offset="28%" stop-color="#141419"/>
+      <stop offset="52%" stop-color="#222026"/>
+      <stop offset="76%" stop-color="#0e0e13"/>
+      <stop offset="93%" stop-color="#1e1b18"/>
+      <stop offset="100%" stop-color="#6b5626"/>
+    </linearGradient>
+    <linearGradient id="diorite-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="32%" stop-color="#f0cb6d" stop-opacity="0.08"/>
+      <stop offset="75%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <!-- Low-Relief Carved Basalt Catching Raking Gold Light -->
+    <linearGradient id="relief-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae199"/>
+      <stop offset="35%" stop-color="#c49a3a"/>
+      <stop offset="75%" stop-color="#6e531e"/>
+      <stop offset="100%" stop-color="#292014"/>
+    </linearGradient>
+    <linearGradient id="relief-stone" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#9e8248"/>
+      <stop offset="38%" stop-color="#4a4239"/>
+      <stop offset="78%" stop-color="#222025"/>
+      <stop offset="100%" stop-color="#111015"/>
+    </linearGradient>
+
+    <!-- Dark Slate Museum Plinth -->
+    <linearGradient id="slate-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#242228"/>
+      <stop offset="52%" stop-color="#141318"/>
+      <stop offset="100%" stop-color="#0a0a0f"/>
+    </linearGradient>
+    <linearGradient id="slate-front" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b1a20"/>
+      <stop offset="100%" stop-color="#07070c"/>
+    </linearGradient>
+    <linearGradient id="gold-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0b5"/>
+      <stop offset="50%" stop-color="#b89030"/>
+      <stop offset="100%" stop-color="#5a410f"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="glow-gold" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="blur-shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="soft-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+    <radialGradient id="vignette" cx="50%" cy="50%" r="72%">
+      <stop offset="58%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050509" stop-opacity="0.93"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Deep obsidian void -->
+  <rect width="1200" height="900" fill="url(#bg-void)"/>
+
+  <!-- Vertical museum spotlight cone -->
+  <polygon points="480,0 720,0 960,840 240,840" fill="url(#spot-beam)"/>
+
+  <!-- Warm burnished gold back-rim aura behind stele -->
+  <ellipse cx="600" cy="415" rx="235" ry="335" fill="url(#stele-halo)"/>
+
+  <!-- Ground shadow under dark slate plinth -->
+  <ellipse cx="600" cy="816" rx="345" ry="50" fill="#020205" opacity="0.94" filter="url(#blur-shadow)"/>
+
+  <!-- Stepped Dark Slate Museum Pedestal -->
+  <g id="slate-plinth">
+    <!-- Base slab -->
+    <polygon points="295,758 905,758 885,804 315,804" fill="url(#slate-front)"/>
+    <polygon points="330,722 870,722 905,758 295,758" fill="url(#slate-top)"/>
+    <!-- Inner stepped plinth block -->
+    <polygon points="420,715 780,715 772,744 428,744" fill="#131218"/>
+    <polygon points="436,695 764,695 780,715 420,715" fill="#222027"/>
+    <!-- Subtle obsidian reflection of stele base on slate top -->
+    <ellipse cx="600" cy="756" rx="145" ry="18" fill="#040407" opacity="0.88" filter="url(#soft-blur)"/>
+    <!-- Gold hairline bevels -->
+    <line x1="295" y1="758" x2="905" y2="758" stroke="url(#gold-rim)" stroke-width="1.6" opacity="0.58"/>
+    <line x1="420" y1="715" x2="780" y2="715" stroke="url(#gold-rim)" stroke-width="1.3" opacity="0.48"/>
+  </g>
+
+  <!-- HERO SCULPTURE: POLISHED BLACK DIORITE STELE OF HAMMURABI -->
+  <g id="hammurabi-stele">
+    <!-- Tall tapering finger-shaped stele silhouette -->
+    <path d="M 464,734 C 468,575 478,370 492,232 C 500,152 542,102 600,102 C 658,102 700,152 708,232 C 722,370 732,575 736,734 C 668,750 532,750 464,734 Z" fill="url(#diorite-body)"/>
+
+    <!-- Glassy curved vertical polish highlight along cylinder-like diorite face -->
+    <path d="M 518,162 C 538,125 568,112 595,112 C 578,245 574,520 578,744 L 512,740 C 510,540 512,310 518,162 Z" fill="url(#diorite-sheen)"/>
+
+    <!-- Subtle recessed arch line framing the upper bas-relief sculpture -->
+    <path d="M 498,372 C 502,250 508,168 552,130 C 578,108 622,108 648,130 C 692,168 698,250 702,372 Z" fill="#131217" stroke="#85692b" stroke-width="1.3" opacity="0.85"/>
+
+    <!-- UPPER CROWN BAS-RELIEF: KING HAMMURABI RECEIVING THE ROD & RING OF JUSTICE FROM SEATED SOLAR DEITY SHAMASH -->
+    <g id="bas-relief-crest">
+      <!-- Base groundline ledge of the bas-relief scene -->
+      <line x1="496" y1="370" x2="704" y2="370" stroke="url(#relief-gold)" stroke-width="3.2"/>
+      <line x1="500" y1="376" x2="700" y2="376" stroke="#b89030" stroke-width="1" opacity="0.5"/>
+
+      <!-- RIGHT FIGURE: SEATED SOLAR DEITY SHAMASH ON STEPPED TEMPLE THRONE -->
+      <g id="deity-shamash">
+        <!-- Stepped mountain/temple throne pedestal -->
+        <polygon points="618,368 688,368 688,308 628,308" fill="url(#relief-stone)" stroke="#b89030" stroke-width="1.1"/>
+        <!-- Carved temple niche panels on throne side -->
+        <rect x="636" y="318" width="16" height="42" fill="#121116" stroke="#8f6e2b" stroke-width="0.9"/>
+        <rect x="660" y="318" width="18" height="42" fill="#121116" stroke="#8f6e2b" stroke-width="0.9"/>
+        <!-- Mountain scales beneath Shamash's feet -->
+        <path d="M 594,368 Q 604,354 614,368 Q 624,354 634,368" fill="#3a332b" stroke="#b89030" stroke-width="1"/>
+
+        <!-- Radiant Solar Flame Rays rising behind Shamash's shoulders -->
+        <g stroke="url(#relief-gold)" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.88" filter="url(#glow-gold)">
+          <path d="M 656,228 Q 674,218 684,202"/>
+          <path d="M 662,238 Q 682,234 692,222"/>
+          <path d="M 664,250 Q 684,252 694,244"/>
+          <path d="M 624,226 Q 612,212 606,196"/>
+        </g>
+
+        <!-- Flounced Divine Robe (seated torso & draped knees) -->
+        <path d="M 628,236 L 664,238 L 668,296 L 620,298 L 614,354 L 598,354 L 604,284 L 624,280 Z" fill="url(#relief-stone)" stroke="#d4aa4f" stroke-width="1.2"/>
+        <!-- Horizontal flounced divine garment tiers -->
+        <g stroke="#b89030" stroke-width="0.9" opacity="0.65">
+          <line x1="624" y1="256" x2="664" y2="256"/>
+          <line x1="622" y1="272" x2="666" y2="272"/>
+          <line x1="616" y1="288" x2="666" y2="288"/>
+          <line x1="603" y1="312" x2="620" y2="312"/>
+          <line x1="601" y1="330" x2="617" y2="330"/>
+        </g>
+
+        <!-- Shamash's Head, Squared Divine Beard & Multi-Tiered Horned Crown -->
+        <circle cx="642" cy="212" r="13" fill="url(#relief-stone)" stroke="#e5bd59" stroke-width="1.1"/>
+        <!-- Long squared Mesopotamian divine beard -->
+        <path d="M 632,218 L 628,248 L 644,248 L 646,220 Z" fill="#5e4c2b" stroke="#d4aa4f" stroke-width="0.9"/>
+        <!-- Four-tiered horned divine conical crown -->
+        <path d="M 624,202 C 632,188 638,166 644,158 C 650,166 656,188 662,202 Z" fill="url(#relief-gold)" stroke="#241a0d" stroke-width="1"/>
+        <path d="M 626,196 Q 643,190 660,196" fill="none" stroke="#fff0b5" stroke-width="1.2"/>
+        <path d="M 630,185 Q 643,180 656,185" fill="none" stroke="#fff0b5" stroke-width="1.1"/>
+        <path d="M 635,174 Q 643,170 651,174" fill="none" stroke="#fff0b5" stroke-width="1"/>
+
+        <!-- Outstretched Arm holding the Iconic ROD AND RING OF JUSTICE -->
+        <path d="M 628,248 L 592,256 L 594,266 L 630,260 Z" fill="url(#relief-stone)" stroke="#e5bd59" stroke-width="1.1"/>
+        <!-- Glowing Golden Rod & Ring of Justice (Focal Symbol at Center of Relief) -->
+        <g filter="url(#glow-gold)">
+          <circle cx="585" cy="252" r="11" fill="none" stroke="#fff0b5" stroke-width="3"/>
+          <line x1="582" y1="234" x2="592" y2="278" stroke="#fae095" stroke-width="3.2" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <!-- LEFT FIGURE: STANDING KING HAMMURABI IN REVERENCE -->
+      <g id="king-hammurabi">
+        <!-- Long pleated Babylonian royal robe -->
+        <path d="M 526,248 L 558,248 L 564,368 L 520,368 Z" fill="url(#relief-stone)" stroke="#d4aa4f" stroke-width="1.2"/>
+        <!-- Diagonal shawl drape & vertical royal robe pleats -->
+        <path d="M 526,262 L 560,294" fill="none" stroke="#e5bd59" stroke-width="1.4" opacity="0.8"/>
+        <g stroke="#9a7933" stroke-width="0.9" opacity="0.6">
+          <line x1="532" y1="296" x2="530" y2="366"/>
+          <line x1="542" y1="296" x2="541" y2="366"/>
+          <line x1="552" y1="296" x2="553" y2="366"/>
+        </g>
+        <!-- King's Head, Royal Beard & Brimmed Mesopotamian Cap -->
+        <circle cx="542" cy="222" r="12" fill="url(#relief-stone)" stroke="#e5bd59" stroke-width="1.1"/>
+        <path d="M 544,228 L 554,248 L 540,248 L 538,228 Z" fill="#5e4c2b" stroke="#d4aa4f" stroke-width="0.9"/>
+        <!-- Rounded brimmed royal cap -->
+        <path d="M 526,216 C 528,200 554,200 556,216 Z" fill="url(#relief-gold)" stroke="#241a0d" stroke-width="1"/>
+        <rect x="524" y="212" width="34" height="5" rx="2" fill="#e8c369"/>
+        <!-- Raised right forearm in gesture of pious listening -->
+        <path d="M 548,258 L 566,246 L 562,230 L 554,232 L 557,244 L 542,252 Z" fill="url(#relief-stone)" stroke="#f0cd74" stroke-width="1.1"/>
+      </g>
+    </g>
+
+    <!-- LOWER SHAFT: GLISTENING FINE HORIZONTAL CARVED TEXTURE BANDS (Purely geometric micro-hatched columns, ZERO readable text) -->
+    <g id="carved-law-bands">
+      <!-- Subtle vertical column divider rulings -->
+      <g stroke="#b89030" stroke-width="0.7" opacity="0.24">
+        <line x1="504" y1="398" x2="494" y2="718"/>
+        <line x1="536" y1="398" x2="530" y2="722"/>
+        <line x1="568" y1="398" x2="565" y2="724"/>
+        <line x1="600" y1="398" x2="600" y2="725"/>
+        <line x1="632" y1="398" x2="635" y2="724"/>
+        <line x1="664" y1="398" x2="670" y2="722"/>
+        <line x1="696" y1="398" x2="706" y2="718"/>
+      </g>
+
+      <!-- Fine glistening horizontal carved texture bands catching raking burnished gold light -->
+      <g stroke="#dfb552" stroke-linecap="round">
+        <line x1="498" y1="410" x2="702" y2="410" stroke-width="1.2" opacity="0.44" stroke-dasharray="14 6 22 5 10 8"/>
+        <line x1="496" y1="424" x2="704" y2="424" stroke-width="1" opacity="0.34" stroke-dasharray="18 5 12 7 24 6"/>
+        <line x1="495" y1="438" x2="705" y2="438" stroke-width="1.1" opacity="0.4" stroke-dasharray="10 6 26 5 14 7"/>
+        <line x1="494" y1="452" x2="706" y2="452" stroke-width="1" opacity="0.3" stroke-dasharray="20 6 14 6 18 5"/>
+        <line x1="493" y1="466" x2="707" y2="466" stroke-width="1.2" opacity="0.42" stroke-dasharray="12 5 20 8 16 5"/>
+        <line x1="492" y1="480" x2="708" y2="480" stroke-width="1" opacity="0.34" stroke-dasharray="22 6 10 6 20 7"/>
+        <line x1="491" y1="494" x2="709" y2="494" stroke-width="1.1" opacity="0.38" stroke-dasharray="15 5 18 6 12 6"/>
+        <line x1="490" y1="508" x2="710" y2="508" stroke-width="1" opacity="0.3" stroke-dasharray="12 7 24 5 16 6"/>
+        <line x1="489" y1="522" x2="711" y2="522" stroke-width="1.2" opacity="0.44" stroke-dasharray="18 5 14 7 22 5"/>
+        <line x1="488" y1="536" x2="712" y2="536" stroke-width="1" opacity="0.32" stroke-dasharray="10 6 22 6 14 8"/>
+        <line x1="487" y1="550" x2="713" y2="550" stroke-width="1.1" opacity="0.38" stroke-dasharray="20 5 16 6 12 6"/>
+        <line x1="486" y1="564" x2="714" y2="564" stroke-width="1" opacity="0.3" stroke-dasharray="14 6 18 7 24 5"/>
+        <line x1="485" y1="578" x2="715" y2="578" stroke-width="1.2" opacity="0.4" stroke-dasharray="16 5 12 6 20 7"/>
+        <line x1="484" y1="592" x2="716" y2="592" stroke-width="1" opacity="0.32" stroke-dasharray="22 6 14 5 16 6"/>
+        <line x1="483" y1="606" x2="717" y2="606" stroke-width="1.1" opacity="0.36" stroke-dasharray="12 5 24 6 14 7"/>
+        <line x1="482" y1="620" x2="718" y2="620" stroke-width="1" opacity="0.28" stroke-dasharray="18 7 16 5 20 6"/>
+        <line x1="481" y1="634" x2="719" y2="634" stroke-width="1.1" opacity="0.36" stroke-dasharray="14 5 20 6 12 6"/>
+        <line x1="480" y1="648" x2="720" y2="648" stroke-width="1" opacity="0.28" stroke-dasharray="20 6 12 7 18 5"/>
+        <line x1="479" y1="662" x2="721" y2="662" stroke-width="1.1" opacity="0.34" stroke-dasharray="16 5 18 6 14 7"/>
+        <line x1="478" y1="676" x2="722" y2="676" stroke-width="1" opacity="0.26" stroke-dasharray="12 6 22 5 16 6"/>
+        <line x1="477" y1="690" x2="723" y2="690" stroke-width="1" opacity="0.24" stroke-dasharray="18 6 14 6 20 6"/>
+        <line x1="476" y1="704" x2="724" y2="704" stroke-width="1" opacity="0.22" stroke-dasharray="14 7 18 5 12 7"/>
+      </g>
+    </g>
+
+    <!-- Strong Burnished Gold Rim Lighting along outer contour of polished black basalt stele -->
+    <path d="M 464,734 C 468,575 478,370 492,232 C 500,152 542,102 600,102" fill="none" stroke="#fae095" stroke-width="2.8" opacity="0.88" filter="url(#glow-gold)"/>
+    <path d="M 600,102 C 658,102 700,152 708,232 C 722,370 732,575 736,734" fill="none" stroke="url(#gold-rim)" stroke-width="2.4" opacity="0.78"/>
+  </g>
+
+  <!-- 20 Drifting Golden Museum Dust Motes (keeping top-left x:0..420, y:0..110 clear) -->
+  <g fill="#f5d57d" filter="url(#glow-gold)">
+    <circle cx="485" cy="118" r="2.1" opacity="0.65"/>
+    <circle cx="715" cy="128" r="2.2" opacity="0.66"/>
+    <circle cx="438" cy="195" r="1.8" opacity="0.54"/>
+    <circle cx="768" cy="212" r="2.0" opacity="0.6"/>
+    <circle cx="388" cy="285" r="1.7" opacity="0.48"/>
+    <circle cx="815" cy="298" r="2.1" opacity="0.56"/>
+    <circle cx="352" cy="392" r="1.6" opacity="0.45"/>
+    <circle cx="848" cy="402" r="1.8" opacity="0.52"/>
+    <circle cx="328" cy="512" r="1.8" opacity="0.46"/>
+    <circle cx="868" cy="522" r="2.0" opacity="0.5"/>
+    <circle cx="378" cy="618" r="1.6" opacity="0.44"/>
+    <circle cx="822" cy="632" r="1.9" opacity="0.48"/>
+    <circle cx="445" cy="325" r="1.5" opacity="0.55"/>
+    <circle cx="752" cy="348" r="1.7" opacity="0.58"/>
+    <circle cx="452" cy="482" r="1.4" opacity="0.5"/>
+    <circle cx="748" cy="472" r="1.6" opacity="0.54"/>
+    <circle cx="595" cy="82" r="1.8" opacity="0.56"/>
+    <circle cx="662" cy="96" r="1.5" opacity="0.52"/>
+    <circle cx="340" cy="712" r="1.6" opacity="0.42"/>
+    <circle cx="865" cy="720" r="1.7" opacity="0.45"/>
+  </g>
+
+  <!-- Seamless obsidian vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

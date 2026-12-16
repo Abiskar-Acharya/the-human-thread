@@ -1,6 +1,7 @@
-// Cross-event links. Events declare outbound `connections`; this builds the
-// reverse index once so the reading panel can also show who points here.
-import { eras } from "@/data/eras";
+// Cross-event links across the curated 10-per-era Human Thread.
+// Events declare outbound `connections`; this builds the reverse index once
+// so the reading pane can show both "Led to" and "Grew out of" links.
+import { curatedEras as eras } from "@/lib/curated-eras";
 
 export interface EventRef {
   eraId: number;

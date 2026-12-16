@@ -1,0 +1,366 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="voidBg" cx="52%" cy="48%" r="66%">
+      <stop offset="0%" stop-color="#151715"/>
+      <stop offset="38%" stop-color="#0c0d0e"/>
+      <stop offset="74%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Cold winter museum spotlight -->
+    <linearGradient id="spotBeam" x1="54%" y1="0%" x2="48%" y2="88%">
+      <stop offset="0%" stop-color="#cfd6c9" stop-opacity="0.16"/>
+      <stop offset="38%" stop-color="#687a4c" stop-opacity="0.08"/>
+      <stop offset="74%" stop-color="#5d7040" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Olive-slate rim halo -->
+    <radialGradient id="oliveSlateRim" cx="50%" cy="44%" r="38%">
+      <stop offset="0%" stop-color="#718554" stop-opacity="0.38"/>
+      <stop offset="44%" stop-color="#5d7040" stop-opacity="0.2"/>
+      <stop offset="78%" stop-color="#283020" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle crimson industrial rim glow -->
+    <radialGradient id="crimsonRim" cx="44%" cy="52%" r="28%">
+      <stop offset="0%" stop-color="#c42727" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#6e1616" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="58%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Heavy cast-iron cogwheel & locomotive wheel -->
+    <linearGradient id="castIron" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#596254"/>
+      <stop offset="28%" stop-color="#353b34"/>
+      <stop offset="64%" stop-color="#1d2020"/>
+      <stop offset="100%" stop-color="#0d0e11"/>
+    </linearGradient>
+
+    <linearGradient id="ironRimLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#98ab81"/>
+      <stop offset="40%" stop-color="#5d7040"/>
+      <stop offset="75%" stop-color="#31382e"/>
+      <stop offset="100%" stop-color="#141618"/>
+    </linearGradient>
+
+    <!-- Forged steel anvil -->
+    <linearGradient id="anvilSteel" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#7c8777"/>
+      <stop offset="28%" stop-color="#454c45"/>
+      <stop offset="68%" stop-color="#212425"/>
+      <stop offset="100%" stop-color="#0e1013"/>
+    </linearGradient>
+
+    <!-- Crimson-lacquered forged steel hammer head -->
+    <linearGradient id="crimsonLacquer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3423c"/>
+      <stop offset="35%" stop-color="#a81d1d"/>
+      <stop offset="72%" stop-color="#5e0f12"/>
+      <stop offset="100%" stop-color="#290709"/>
+    </linearGradient>
+
+    <linearGradient id="ashHandle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#362216"/>
+      <stop offset="45%" stop-color="#7a5134"/>
+      <stop offset="75%" stop-color="#513420"/>
+      <stop offset="100%" stop-color="#21140d"/>
+    </linearGradient>
+
+    <!-- Fractured gilded imperial crown -->
+    <linearGradient id="imperialGold" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#f4de9c"/>
+      <stop offset="30%" stop-color="#c49a47"/>
+      <stop offset="65%" stop-color="#785a24"/>
+      <stop offset="100%" stop-color="#2c200d"/>
+    </linearGradient>
+
+    <linearGradient id="crownVelvet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#691a20"/>
+      <stop offset="60%" stop-color="#380c10"/>
+      <stop offset="100%" stop-color="#170507"/>
+    </linearGradient>
+
+    <!-- Granite cobblestones -->
+    <linearGradient id="cobbleBase" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#2c3030"/>
+      <stop offset="48%" stop-color="#1a1c1f"/>
+      <stop offset="100%" stop-color="#0a0b0f"/>
+    </linearGradient>
+
+    <linearGradient id="frostSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef4f0" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#b4c4be" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#6c7d78" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="blurLg" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="blurMd" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. OBSIDIAN VOID & PETROGRAD LIGHTING -->
+  <rect width="1200" height="900" fill="url(#voidBg)"/>
+  <polygon points="500,-20 940,-20 1120,880 120,880" fill="url(#spotBeam)"/>
+  <ellipse cx="560" cy="410" rx="410" ry="250" fill="url(#oliveSlateRim)" filter="url(#blurLg)"/>
+  <ellipse cx="470" cy="480" rx="230" ry="150" fill="url(#crimsonRim)" filter="url(#blurLg)"/>
+
+  <!-- 2. SNOW-FLECKED DARK GRANITE COBBLESTONE DIORAMA PLINTH -->
+  <g id="petrograd-cobbles">
+    <ellipse cx="600" cy="778" rx="474" ry="62" fill="#030306" opacity="0.94" filter="url(#blurMd)"/>
+    <!-- Obsidian base side lip -->
+    <path d="M136,690 A468,88 0 0,0 1064,690 L1064,716 A468,88 0 0,1 136,716 Z" fill="#16181a" stroke="#2c3329" stroke-width="1"/>
+    <!-- Cobblestone island deck -->
+    <ellipse cx="600" cy="690" rx="464" ry="86" fill="url(#cobbleBase)" stroke="#384035" stroke-width="1.3"/>
+
+    <!-- Sculpted individual Petrograd granite cobblestones -->
+    <g fill="#26292b" stroke="#0d0e12" stroke-width="2.2">
+      <!-- Back row -->
+      <path d="M236,652 L292,646 L306,664 L246,670 Z"/>
+      <path d="M300,644 L364,640 L374,658 L312,662 Z"/>
+      <path d="M372,638 L442,635 L448,654 L382,658 Z"/>
+      <path d="M746,638 L814,642 L808,660 L740,656 Z"/>
+      <path d="M822,644 L890,650 L878,668 L814,662 Z"/>
+      <path d="M898,652 L962,662 L946,678 L886,670 Z"/>
+      <!-- Mid row -->
+      <path d="M188,676 L254,672 L268,694 L198,698 Z" fill="#212427"/>
+      <path d="M264,672 L336,668 L346,690 L276,694 Z" fill="#2c3031"/>
+      <path d="M346,668 L422,666 L430,688 L354,692 Z" fill="#25282a"/>
+      <path d="M540,668 L624,668 L628,690 L544,692 Z" fill="#292d2e"/>
+      <path d="M634,668 L718,670 L716,692 L636,690 Z" fill="#232629"/>
+      <path d="M728,670 L806,674 L800,696 L724,692 Z" fill="#2b2f30"/>
+      <path d="M816,674 L892,682 L882,702 L808,696 Z" fill="#222528"/>
+      <path d="M902,684 L978,694 L962,714 L890,704 Z" fill="#1e2124"/>
+      <!-- Foreground row -->
+      <path d="M248,704 L328,700 L338,726 L258,728 Z" fill="#272b2d"/>
+      <path d="M338,702 L424,700 L432,728 L346,728 Z" fill="#2d3233"/>
+      <path d="M434,702 L524,702 L528,732 L440,730 Z" fill="#24282b"/>
+      <path d="M534,704 L624,704 L624,734 L536,734 Z" fill="#2a2e30"/>
+      <path d="M634,704 L724,706 L720,734 L634,734 Z" fill="#24272a"/>
+      <path d="M734,706 L822,710 L812,736 L728,734 Z" fill="#2c3032"/>
+      <path d="M832,710 L912,716 L898,740 L822,736 Z" fill="#212427"/>
+      <!-- Front edge row -->
+      <path d="M372,736 L464,738 L466,760 L376,758 Z" fill="#1c1f22"/>
+      <path d="M474,740 L570,742 L570,764 L476,762 Z" fill="#232729"/>
+      <path d="M580,742 L674,742 L672,764 L580,764 Z" fill="#1f2326"/>
+      <path d="M684,742 L772,740 L766,760 L682,762 Z" fill="#1b1e21"/>
+    </g>
+
+    <!-- Wind-blown frost & snow pockets tucked into cobblestone seams -->
+    <g fill="url(#frostSheen)" opacity="0.62">
+      <ellipse cx="294" cy="700" rx="34" ry="5"/>
+      <ellipse cx="468" cy="734" rx="46" ry="6"/>
+      <ellipse cx="648" cy="702" rx="42" ry="5.5"/>
+      <ellipse cx="836" cy="712" rx="54" ry="7"/>
+      <ellipse cx="924" cy="686" rx="36" ry="5"/>
+      <ellipse cx="776" cy="744" rx="48" ry="6"/>
+      <ellipse cx="364" cy="666" rx="28" ry="4.5"/>
+    </g>
+
+    <!-- Cast ground shadows under locomotive cogwheel, anvil, and crown -->
+    <ellipse cx="566" cy="662" rx="198" ry="34" fill="#040407" opacity="0.86" filter="url(#blurMd)"/>
+    <ellipse cx="386" cy="694" rx="134" ry="26" fill="#040407" opacity="0.88" filter="url(#blurMd)"/>
+    <ellipse cx="806" cy="692" rx="116" ry="24" fill="#040407" opacity="0.85" filter="url(#blurMd)"/>
+  </g>
+
+  <!-- 3. HEAVY CAST-IRON INDUSTRIAL COGWHEEL / LOCOMOTIVE DRIVE WHEEL -->
+  <g id="cast-iron-cogwheel" transform="translate(568,426)">
+    <!-- 16 beveled cast-iron gear teeth around perimeter -->
+    <g fill="url(#castIron)" stroke="#6c7b59" stroke-width="1.2">
+      <rect x="-18" y="-228" width="36" height="32" rx="3"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(22.5)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(45)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(67.5)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(90)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(112.5)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(135)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(157.5)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(180)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(202.5)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(225)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(247.5)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(270)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(292.5)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(315)"/>
+      <rect x="-18" y="-228" width="36" height="32" rx="3" transform="rotate(337.5)"/>
+    </g>
+
+    <!-- Heavy cast-iron outer wheel ring (depth & main rim) -->
+    <circle cx="8" cy="4" r="198" fill="#101214"/>
+    <circle cx="0" cy="0" r="198" fill="none" stroke="url(#castIron)" stroke-width="34"/>
+    <circle cx="0" cy="0" r="198" fill="none" stroke="url(#ironRimLight)" stroke-width="3"/>
+    <circle cx="0" cy="0" r="181" fill="none" stroke="#121416" stroke-width="4"/>
+
+    <!-- Steam locomotive crescent counterweight inside bottom rim -->
+    <path d="M-142,102 A174,174 0 0,0 142,102 L114,72 A134,134 0 0,1 -114,72 Z" fill="#222625" stroke="#5d7040" stroke-width="1.2"/>
+
+    <!-- 10 Heavy cast-iron locomotive spokes -->
+    <g stroke="url(#castIron)" stroke-width="14" stroke-linecap="round">
+      <line x1="0" y1="-178" x2="0" y2="178"/>
+      <line x1="-178" y1="0" x2="178" y2="0"/>
+      <line x1="-126" y1="-126" x2="126" y2="126"/>
+      <line x1="126" y1="-126" x2="-126" y2="126"/>
+      <line x1="-68" y1="-164" x2="68" y2="164"/>
+      <line x1="68" y1="-164" x2="-68" y2="164"/>
+    </g>
+    <!-- Olive-steel specular edges on spokes -->
+    <g stroke="#7d9064" stroke-width="1.4" opacity="0.45">
+      <line x1="-4" y1="-174" x2="-4" y2="-46"/>
+      <line x1="-124" y1="-128" x2="-36" y2="-40"/>
+      <line x1="-174" y1="-4" x2="-46" y2="-4"/>
+      <line x1="122" y1="-128" x2="36" y2="-40"/>
+    </g>
+
+    <!-- Heavy machined central axle hub & crankpin boss -->
+    <circle cx="0" cy="0" r="56" fill="url(#castIron)" stroke="#7a8c62" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="34" fill="#181b1c" stroke="#4c5742" stroke-width="2"/>
+    <circle cx="0" cy="0" r="18" fill="#0b0c0e" stroke="#859969" stroke-width="1.5"/>
+    <!-- Bolt heads around hub -->
+    <g fill="#5b6652">
+      <circle cx="0" cy="-44" r="4"/>
+      <circle cx="38" cy="-22" r="4"/>
+      <circle cx="38" cy="22" r="4"/>
+      <circle cx="0" cy="44" r="4"/>
+      <circle cx="-38" cy="22" r="4"/>
+      <circle cx="-38" cy="-22" r="4"/>
+    </g>
+  </g>
+
+  <!-- 4. FORGED STEEL ANVIL & CRIMSON-LACQUERED HAMMER (LEFT-CENTER FOREGROUND) -->
+  <g id="hammer-and-anvil">
+    <!-- Forged steel blacksmith anvil -->
+    <g id="anvil">
+      <!-- Base feet resting on cobbles -->
+      <path d="M268,684 L504,684 L486,650 L286,650 Z" fill="#17191b" stroke="#454e41" stroke-width="1.4"/>
+      <!-- Waisted anvil body -->
+      <path d="M294,650 C318,620 326,592 316,564 L466,564 C454,592 462,620 484,650 Z" fill="url(#anvilSteel)" stroke="#242926" stroke-width="1.8"/>
+      <!-- Top working face + tapered horn (pointing left) + heel (right) -->
+      <path d="M214,536 C252,518 294,514 334,514 L496,514 L496,554 L466,568 L314,568 C274,568 238,556 214,536 Z" fill="url(#anvilSteel)" stroke="#7f8f6c" stroke-width="1.6"/>
+      <!-- Polished bevelled top deck of anvil -->
+      <polygon points="326,514 496,514 484,528 318,528" fill="#8b997a" opacity="0.55"/>
+      <!-- Square hardy hole & pritchel hole -->
+      <polygon points="452,518 468,518 464,524 448,524" fill="#0d0e11"/>
+      <ellipse cx="430" cy="521" rx="5" ry="2.2" fill="#0d0e11"/>
+      <!-- Subtle crimson reflection on steel anvil face -->
+      <path d="M342,528 L442,528 L434,548 L348,548 Z" fill="#c42727" opacity="0.22"/>
+    </g>
+
+    <!-- Gleaming crimson-lacquered forged steel hammer resting diagonally across anvil -->
+    <g id="crimson-hammer" transform="translate(410,486) rotate(-32)">
+      <!-- Turned dark-ash wooden handle -->
+      <rect x="-12" y="18" width="24" height="218" rx="9" fill="url(#ashHandle)" stroke="#1e130c" stroke-width="1.8"/>
+      <line x1="-4" y1="24" x2="-4" y2="230" stroke="#9e6d47" stroke-width="2" opacity="0.45"/>
+      <!-- Forged steel collar & eye -->
+      <rect x="-16" y="-26" width="32" height="52" rx="4" fill="#2c2f30" stroke="#7d8c6b" stroke-width="1.2"/>
+      <!-- Crimson-lacquered double-faced heavy hammer head -->
+      <path d="M-74,-34 L56,-34 L82,-16 L82,16 L56,34 L-74,34 L-82,22 L-82,-22 Z" fill="url(#crimsonLacquer)" stroke="#f27970" stroke-width="1.4"/>
+      <!-- Chamfered striking face on left end -->
+      <polygon points="-82,-22 -72,-34 -72,34 -82,22" fill="#c94b42" stroke="#ffd0ca" stroke-width="1"/>
+      <!-- Tapered cross-peen wedge on right end -->
+      <polygon points="56,-34 82,-16 82,16 56,34" fill="#8f181a" stroke="#e3564d" stroke-width="1"/>
+      <!-- Bright lacquer specular highlight along top ridge -->
+      <line x1="-68" y1="-26" x2="52" y2="-26" stroke="#ff9a92" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+      <line x1="-64" y1="-16" x2="42" y2="-16" stroke="#f56960" stroke-width="1.4" opacity="0.45"/>
+    </g>
+  </g>
+
+  <!-- 5. CRACKED, FROST-DUSTED GILDED IMPERIAL CROWN (RIGHT FOREGROUND) -->
+  <g id="fractured-imperial-crown" transform="translate(804,634) rotate(14)">
+    <!-- Velvet inner lining peeking through split halves -->
+    <ellipse cx="0" cy="24" rx="74" ry="26" fill="url(#crownVelvet)"/>
+
+    <!-- Left fractured hemisphere of imperial miter crown -->
+    <path d="M-86,28 C-98,-26 -64,-74 -16,-78 L-10,-44 L-22,-18 L-6,12 L-16,38 C-48,42 -76,38 -86,28 Z" fill="url(#imperialGold)" stroke="#3e2d10" stroke-width="2"/>
+    <!-- Right fractured hemisphere tilted outward along jagged crack -->
+    <path d="M12,-76 C64,-72 98,-22 86,30 C76,40 48,44 12,40 L20,10 L4,-18 L18,-44 Z" fill="url(#imperialGold)" stroke="#3e2d10" stroke-width="2"/>
+
+    <!-- Dark jagged fracture chasm down the middle -->
+    <path d="M-12,-78 L-4,-44 L-16,-18 L0,12 L-8,40 L12,40 L20,10 L4,-18 L18,-44 L12,-76 Z" fill="#0b0b10"/>
+
+    <!-- Ornate imperial diadem base band with relief jewels -->
+    <path d="M-84,22 C-58,36 -30,40 -10,40 L-10,54 C-38,54 -68,48 -84,36 Z" fill="url(#imperialGold)" stroke="#4f3a15" stroke-width="1.6"/>
+    <path d="M12,40 C34,40 62,36 84,22 L84,36 C68,48 40,54 12,54 Z" fill="url(#imperialGold)" stroke="#4f3a15" stroke-width="1.6"/>
+
+    <!-- Engraved pearl-bead rows along arched miter ribs -->
+    <g fill="#f5eed8" stroke="#7a6332" stroke-width="0.6">
+      <circle cx="-64" cy="-18" r="3.4"/><circle cx="-54" cy="-36" r="3.4"/><circle cx="-38" cy="-54" r="3.4"/><circle cx="-22" cy="-64" r="3.4"/>
+      <circle cx="64" cy="-16" r="3.4"/><circle cx="54" cy="-34" r="3.4"/><circle cx="38" cy="-52" r="3.4"/><circle cx="22" cy="-62" r="3.4"/>
+      <circle cx="-66" cy="34" r="2.8"/><circle cx="-46" cy="40" r="2.8"/><circle cx="-26" cy="44" r="2.8"/>
+      <circle cx="28" cy="44" r="2.8"/><circle cx="48" cy="40" r="2.8"/><circle cx="66" cy="34" r="2.8"/>
+    </g>
+
+    <!-- Dull crimson jewel cabochon on fractured band -->
+    <ellipse cx="-46" cy="14" rx="8" ry="6" fill="#9c1e24" stroke="#f0d794" stroke-width="1"/>
+    <ellipse cx="48" cy="14" rx="8" ry="6" fill="#9c1e24" stroke="#f0d794" stroke-width="1"/>
+
+    <!-- Broken imperial orb & cross finial lying fallen on cobbles beside crown -->
+    <g transform="translate(116,42) rotate(58)">
+      <circle cx="0" cy="0" r="11" fill="url(#imperialGold)" stroke="#453312" stroke-width="1.2"/>
+      <line x1="0" y1="-11" x2="0" y2="-30" stroke="#e8ce89" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="-9" y1="-22" x2="9" y2="-22" stroke="#e8ce89" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- Frost dusting & crystalline rime clinging to upper golden dome -->
+    <path d="M-74,-34 C-58,-64 -34,-76 -16,-78 C-28,-62 -46,-46 -64,-24 Z" fill="url(#frostSheen)" opacity="0.72"/>
+    <path d="M22,-74 C48,-68 70,-48 80,-22 C62,-40 44,-54 22,-60 Z" fill="url(#frostSheen)" opacity="0.68"/>
+  </g>
+
+  <!-- 6. PETROGRAD WINTER SNOWFLAKES, FROST MOTES & ATMOSPHERE -->
+  <g id="winter-atmosphere">
+    <g fill="#e5ece8" opacity="0.76">
+      <circle cx="486" cy="164" r="1.8"/>
+      <circle cx="578" cy="148" r="1.4"/>
+      <circle cx="684" cy="176" r="2"/>
+      <circle cx="792" cy="196" r="1.5"/>
+      <circle cx="884" cy="242" r="1.8"/>
+      <circle cx="432" cy="244" r="1.5"/>
+      <circle cx="642" cy="222" r="1.3"/>
+      <circle cx="748" cy="282" r="1.7"/>
+      <circle cx="942" cy="312" r="1.5"/>
+      <circle cx="354" cy="318" r="1.4"/>
+      <circle cx="868" cy="378" r="1.9"/>
+      <circle cx="984" cy="414" r="1.4"/>
+      <circle cx="268" cy="412" r="1.6"/>
+      <circle cx="312" cy="492" r="1.5"/>
+      <circle cx="932" cy="498" r="1.8"/>
+      <circle cx="1028" cy="542" r="1.5"/>
+      <circle cx="222" cy="576" r="1.4"/>
+      <circle cx="684" cy="544" r="1.6"/>
+      <circle cx="764" cy="508" r="1.3"/>
+      <circle cx="518" cy="618" r="1.5"/>
+      <circle cx="962" cy="624" r="1.7"/>
+      <circle cx="318" cy="638" r="1.3"/>
+    </g>
+    <!-- Glowing olive & crimson rim sparks/frost crystals -->
+    <g opacity="0.65" filter="url(#softGlow)">
+      <circle cx="524" cy="272" r="2.2" fill="#9eb575"/>
+      <circle cx="716" cy="334" r="2.1" fill="#9eb575"/>
+      <circle cx="446" cy="432" r="2" fill="#e6534b"/>
+      <circle cx="362" cy="488" r="1.9" fill="#e6534b"/>
+      <circle cx="836" cy="566" r="2.2" fill="#d9e6e2"/>
+    </g>
+  </g>
+
+  <!-- 7. SEAMLESS MUSEUM CARD VIGNETTE -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

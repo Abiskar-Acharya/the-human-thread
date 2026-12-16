@@ -1,0 +1,306 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Cool teal-blue night obsidian void -->
+    <radialGradient id="nightVoid" cx="52%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#192933"/>
+      <stop offset="44%" stop-color="#0c121a"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#05060b"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="52%" cy="48%" r="64%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.93"/>
+    </radialGradient>
+
+    <!-- Cool Era 11 teal-blue night atmosphere around outer edges -->
+    <radialGradient id="nightTealHalo" cx="52%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#4a8898" stop-opacity="0.28"/>
+      <stop offset="56%" stop-color="#4a8898" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#4a8898" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Triumphant Warm Golden-White Light Pouring Through the Breach -->
+    <radialGradient id="breachBurst" cx="50%" cy="46%" r="40%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="18%" stop-color="#fff3c4" stop-opacity="0.86"/>
+      <stop offset="45%" stop-color="#f2be63" stop-opacity="0.42"/>
+      <stop offset="76%" stop-color="#c97d2c" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="breachRays" x1="50%" y1="12%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#fff8de" stop-opacity="0.62"/>
+      <stop offset="48%" stop-color="#f5c96e" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f5c96e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Weathered Concrete Wall Base -->
+    <linearGradient id="concreteLeft" x1="100%" y1="30%" x2="0%" y2="85%">
+      <stop offset="0%" stop-color="#9c8a72"/>
+      <stop offset="28%" stop-color="#58626b"/>
+      <stop offset="74%" stop-color="#2c3740"/>
+      <stop offset="100%" stop-color="#172028"/>
+    </linearGradient>
+
+    <linearGradient id="concreteRight" x1="0%" y1="30%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#9e8b72"/>
+      <stop offset="28%" stop-color="#5a646e"/>
+      <stop offset="74%" stop-color="#2a353e"/>
+      <stop offset="100%" stop-color="#161f26"/>
+    </linearGradient>
+
+    <!-- Crushed raw concrete fracture cross-section -->
+    <linearGradient id="fractureGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0c4"/>
+      <stop offset="42%" stop-color="#b8986b"/>
+      <stop offset="100%" stop-color="#3a3f45"/>
+    </linearGradient>
+
+    <!-- Roll-top pipe segments -->
+    <linearGradient id="pipeTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4f2fa"/>
+      <stop offset="32%" stop-color="#6c8794"/>
+      <stop offset="74%" stop-color="#2b3640"/>
+      <stop offset="100%" stop-color="#151b21"/>
+    </linearGradient>
+
+    <!-- Ground plinth catching golden floodlight -->
+    <linearGradient id="plinthSurface" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#594a36"/>
+      <stop offset="38%" stop-color="#222a33"/>
+      <stop offset="82%" stop-color="#11171f"/>
+      <stop offset="100%" stop-color="#090c12"/>
+    </linearGradient>
+
+    <!-- Forged Iron Sledgehammer Head -->
+    <linearGradient id="ironHead" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffefc2"/>
+      <stop offset="24%" stop-color="#7c878f"/>
+      <stop offset="58%" stop-color="#2a343d"/>
+      <stop offset="88%" stop-color="#151c22"/>
+      <stop offset="100%" stop-color="#5aa4b5"/>
+    </linearGradient>
+
+    <!-- Hickory Wood Sledgehammer Handle -->
+    <linearGradient id="hickoryWood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8b87d"/>
+      <stop offset="42%" stop-color="#9e6635"/>
+      <stop offset="85%" stop-color="#523015"/>
+      <stop offset="100%" stop-color="#2b1709"/>
+    </linearGradient>
+
+    <filter id="goldBloom" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+
+    <filter id="sparkGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Clip paths for abstract painted mural artwork on both shattered wall halves -->
+    <clipPath id="leftSlabClip">
+      <polygon points="216,274 494,254 468,334 504,406 456,488 492,566 446,668 216,668"/>
+    </clipPath>
+    <clipPath id="rightSlabClip">
+      <polygon points="712,254 988,274 988,668 748,668 708,572 746,488 698,402 734,328"/>
+    </clipPath>
+  </defs>
+
+  <!-- Cool Teal-Blue Night Void -->
+  <rect width="1200" height="900" fill="url(#nightVoid)"/>
+  <ellipse cx="600" cy="435" rx="520" ry="340" fill="url(#nightTealHalo)"/>
+
+  <!-- BRILLIANT WARM GOLDEN-WHITE CELEBRATION LIGHT POURING THROUGH THE BREACH -->
+  <g id="golden-breach-light">
+    <ellipse cx="602" cy="442" rx="340" ry="300" fill="url(#breachBurst)"/>
+    <!-- Radiant golden volumetric light rays streaming forward and upward -->
+    <polygon points="510,248 696,248 850,820 355,820" fill="url(#breachRays)" filter="url(#goldBloom)"/>
+    <polygon points="555,270 652,270 742,790 462,790" fill="#fff5d4" opacity="0.22" filter="url(#goldBloom)"/>
+    <!-- Bright core of freedom opening -->
+    <ellipse cx="602" cy="438" rx="115" ry="155" fill="#fff9e3" opacity="0.65" filter="url(#goldBloom)"/>
+  </g>
+
+  <!-- SCULPTED MUSEUM PLINTH FLOODED WITH GOLDEN LIGHT -->
+  <g id="plinth">
+    <ellipse cx="600" cy="812" rx="455" ry="44" fill="#030408" opacity="0.94"/>
+    <polygon points="175,664 1025,664 1068,756 132,756" fill="url(#plinthSurface)" stroke="#4a8898" stroke-opacity="0.34" stroke-width="1.2"/>
+    <polygon points="132,756 1068,756 1068,788 132,788" fill="#0e141c"/>
+    <line x1="132" y1="756" x2="1068" y2="756" stroke="#75bed0" stroke-opacity="0.38" stroke-width="1.2"/>
+
+    <!-- Warm Golden Light Pool Spilling Forward Out of the Breach onto the Plinth -->
+    <polygon points="448,664 752,664 885,756 318,756" fill="#ffd98a" opacity="0.26" filter="url(#goldBloom)"/>
+    <ellipse cx="600" cy="702" rx="195" ry="32" fill="#ffebba" opacity="0.28"/>
+  </g>
+
+  <!-- SHATTERED ABSTRACT-PAINTED BERLIN WALL SLABS + EXPOSED TWISTED REBAR -->
+  <g id="shattered-wall">
+    <!-- EXPOSED TWISTED STEEL REBAR RODS jutting into the glowing golden breach -->
+    <g fill="none" stroke-linecap="round">
+      <!-- Left slab rebar rods -->
+      <path d="M 476,312 Q 528,302 558,324" stroke="#2c241d" stroke-width="5.5"/>
+      <path d="M 476,312 Q 528,302 558,324" stroke="#ffe5a3" stroke-width="1.6"/>
+      <path d="M 488,386 Q 536,396 574,376" stroke="#29221c" stroke-width="5"/>
+      <path d="M 488,386 Q 536,396 574,376" stroke="#ffdf94" stroke-width="1.5"/>
+      <path d="M 464,474 Q 518,468 548,496" stroke="#26201b" stroke-width="5.5"/>
+      <path d="M 464,474 Q 518,468 548,496" stroke="#ffe5a3" stroke-width="1.5"/>
+      <path d="M 478,568 Q 528,582 562,560" stroke="#26201b" stroke-width="5"/>
+      <path d="M 478,568 Q 528,582 562,560" stroke="#ffd885" stroke-width="1.4"/>
+
+      <!-- Right slab rebar rods -->
+      <path d="M 724,308 Q 674,294 644,322" stroke="#2c241d" stroke-width="5.5"/>
+      <path d="M 724,308 Q 674,294 644,322" stroke="#ffe5a3" stroke-width="1.6"/>
+      <path d="M 712,396 Q 664,412 634,386" stroke="#29221c" stroke-width="5"/>
+      <path d="M 712,396 Q 664,412 634,386" stroke="#ffdf94" stroke-width="1.5"/>
+      <path d="M 736,482 Q 682,472 652,504" stroke="#26201b" stroke-width="5.5"/>
+      <path d="M 736,482 Q 682,472 652,504" stroke="#ffe5a3" stroke-width="1.5"/>
+      <path d="M 722,576 Q 676,562 648,592" stroke="#26201b" stroke-width="5"/>
+      <path d="M 722,576 Q 676,562 648,592" stroke="#ffd885" stroke-width="1.4"/>
+    </g>
+
+    <!-- LEFT SHATTERED BERLIN WALL SLAB -->
+    <g id="left-wall-slab">
+      <!-- Outer left thickness -->
+      <polygon points="190,284 216,274 216,668 190,656" fill="#17222b" stroke="#4a8898" stroke-opacity="0.4" stroke-width="1"/>
+      <!-- Jagged inner fracture thickness illuminated in golden light -->
+      <polygon points="494,254 516,264 490,338 524,410 478,492 514,570 468,668 446,668 492,566 456,488 504,406 468,334" fill="url(#fractureGold)"/>
+      <!-- Main slab front face -->
+      <polygon points="216,274 494,254 468,334 504,406 456,488 492,566 446,668 216,668" fill="url(#concreteLeft)"/>
+
+      <!-- Vivid Abstract Street-Art Mural Painting (pure geometric shapes & sweeps — ZERO text/letters!) -->
+      <g clip-path="url(#leftSlabClip)" opacity="0.88">
+        <!-- Bold crimson geometric sweep -->
+        <path d="M 205,432 Q 335,342 512,386 L 512,482 Q 355,442 205,532 Z" fill="#cf4844"/>
+        <!-- Radiant golden ochre arc -->
+        <circle cx="348" cy="436" r="102" fill="#ebb042" opacity="0.86"/>
+        <!-- Deep Era-11 teal-cobalt overlapping wave -->
+        <path d="M 205,546 Q 345,492 496,558 L 496,678 L 205,678 Z" fill="#3a869c"/>
+        <!-- Emerald & sunlit cream abstract diagonal ribbons -->
+        <polygon points="236,270 364,262 292,424 214,386" fill="#469e7c" opacity="0.84"/>
+        <path d="M 224,344 Q 340,298 468,326" fill="none" stroke="#f7e6c4" stroke-width="16" stroke-linecap="round" opacity="0.85"/>
+        <circle cx="426" cy="544" r="46" fill="#e86e46" opacity="0.82"/>
+        <circle cx="286" cy="596" r="34" fill="#f5c962" opacity="0.78"/>
+        <!-- Concrete cracks & weathering over the mural paint -->
+        <polyline points="468,334 412,368 386,424" fill="none" stroke="#181f26" stroke-width="2.6" opacity="0.8"/>
+        <polyline points="456,488 394,518 358,568" fill="none" stroke="#181f26" stroke-width="2.4" opacity="0.78"/>
+      </g>
+
+      <!-- Cracked Top Concrete Roll-Pipe on Left Slab -->
+      <polygon points="204,244 498,224 490,260 212,280" fill="url(#pipeTop)"/>
+      <ellipse cx="208" cy="262" rx="14" ry="18" fill="#18232c" stroke="#6db3c4" stroke-width="1.2"/>
+      <line x1="208" y1="246" x2="496" y2="226" stroke="#d8f6ff" stroke-width="2" stroke-opacity="0.72"/>
+      <!-- Glowing golden rim along jagged fracture edge -->
+      <polyline points="494,254 468,334 504,406 456,488 492,566 446,668" fill="none" stroke="#fff3cc" stroke-width="2.6" filter="url(#sparkGlow)"/>
+    </g>
+
+    <!-- RIGHT SHATTERED BERLIN WALL SLAB -->
+    <g id="right-wall-slab">
+      <!-- Outer right thickness -->
+      <polygon points="988,274 1014,284 1014,656 988,668" fill="#151f28" stroke="#4a8898" stroke-opacity="0.42" stroke-width="1"/>
+      <!-- Jagged inner fracture thickness illuminated in golden light -->
+      <polygon points="712,254 690,264 714,332 678,406 726,492 688,576 728,668 748,668 708,572 746,488 698,402 734,328" fill="url(#fractureGold)"/>
+      <!-- Main slab front face -->
+      <polygon points="712,254 988,274 988,668 748,668 708,572 746,488 698,402 734,328" fill="url(#concreteRight)"/>
+
+      <!-- Vivid Abstract Street-Art Mural Painting (pure geometric forms — ZERO text!) -->
+      <g clip-path="url(#rightSlabClip)" opacity="0.88">
+        <!-- Bold cobalt-teal & golden ochre abstract geometry -->
+        <path d="M 694,352 Q 838,296 998,374 L 998,494 Q 842,438 694,486 Z" fill="#3b889e"/>
+        <circle cx="858" cy="422" r="96" fill="#d94e46" opacity="0.84"/>
+        <polygon points="734,518 994,474 994,678 726,678" fill="#e6a93e" opacity="0.82"/>
+        <path d="M 720,618 Q 844,544 992,606 L 992,678 L 720,678 Z" fill="#3f9478" opacity="0.88"/>
+        <!-- Sunlit cream geometric arcs & circle accents -->
+        <path d="M 738,318 Q 856,356 974,312" fill="none" stroke="#f7e6c4" stroke-width="16" stroke-linecap="round" opacity="0.85"/>
+        <circle cx="776" cy="548" r="42" fill="#d64a46" opacity="0.82"/>
+        <circle cx="922" cy="542" r="32" fill="#4a9ab0" opacity="0.8"/>
+        <!-- Concrete cracks -->
+        <polyline points="734,328 792,356 822,414" fill="none" stroke="#181f26" stroke-width="2.6" opacity="0.78"/>
+        <polyline points="746,488 808,512 848,568" fill="none" stroke="#181f26" stroke-width="2.4" opacity="0.75"/>
+      </g>
+
+      <!-- Cracked Top Concrete Roll-Pipe on Right Slab -->
+      <polygon points="708,224 998,244 992,280 716,260" fill="url(#pipeTop)"/>
+      <ellipse cx="995" cy="262" rx="14" ry="18" fill="#263440" stroke="#7dc2d4" stroke-width="1.2"/>
+      <line x1="710" y1="226" x2="994" y2="246" stroke="#d8f6ff" stroke-width="2" stroke-opacity="0.72"/>
+      <!-- Glowing golden rim along jagged fracture edge -->
+      <polyline points="712,254 734,328 698,402 746,488 708,572 748,668" fill="none" stroke="#fff3cc" stroke-width="2.6" filter="url(#sparkGlow)"/>
+    </g>
+  </g>
+
+  <!-- SCATTERED SHATTERED CONCRETE RUBBLE & HEAVY FORGED IRON SLEDGEHAMMER -->
+  <g id="rubble-and-sledgehammer">
+    <!-- Fractured concrete chunks piled across the threshold of the breach -->
+    <polygon points="442,672 528,652 558,694 494,716 426,698" fill="#3a454f" stroke="#ffd885" stroke-opacity="0.48" stroke-width="1"/>
+    <polygon points="442,672 528,652 504,682 426,698" fill="#63707a"/>
+    <!-- Splash of crimson paint on fallen chunk -->
+    <polygon points="462,674 504,666 492,686 452,688" fill="#cf4844" opacity="0.82"/>
+
+    <polygon points="548,684 646,668 672,708 612,728 534,712" fill="#323d47" stroke="#ffe094" stroke-opacity="0.52" stroke-width="1"/>
+    <polygon points="548,684 646,668 618,698 534,712" fill="#5e6b75"/>
+    <!-- Splash of teal & ochre paint on central rubble chunk -->
+    <polygon points="568,686 626,678 608,700 554,704" fill="#3c8a9e" opacity="0.82"/>
+
+    <polygon points="658,668 748,654 786,692 718,718 648,702" fill="#2c3640" stroke="#ffd885" stroke-opacity="0.45" stroke-width="1"/>
+    <polygon points="658,668 748,654 726,684 648,702" fill="#54606b"/>
+    <polygon points="678,668 732,660 718,684 668,686" fill="#e6a93e" opacity="0.82"/>
+
+    <!-- Smaller shattered rubble fragments scattered forward -->
+    <polygon points="376,712 418,704 428,724 384,732" fill="#2b353e"/>
+    <polygon points="502,726 544,720 554,738 512,744" fill="#3a444d"/>
+    <polygon points="784,712 832,702 846,724 794,732" fill="#28323b"/>
+    <polygon points="632,732 668,726 676,742 638,746" fill="#343f48"/>
+
+    <!-- HEAVY FORGED IRON SLEDGEHAMMER resting triumphantly atop the rubble -->
+    <g id="sledgehammer" transform="translate(625, 654) rotate(-24)">
+      <!-- Cast shadow beneath hammer -->
+      <ellipse cx="48" cy="46" rx="146" ry="16" fill="#06080d" opacity="0.72"/>
+      <!-- Stout curved hickory wood handle -->
+      <path d="M -38,-8 L 178,-5 C 188,-5 192,11 178,12 L -38,11 Z" fill="url(#hickoryWood)" stroke="#2b1708" stroke-width="1.2"/>
+      <!-- Warm specular light edge along upper handle -->
+      <line x1="-26" y1="-4" x2="176" y2="-2" stroke="#ffe7b5" stroke-width="1.8" stroke-opacity="0.68" stroke-linecap="round"/>
+
+      <!-- Heavy Forged Octagonal Iron Hammer Head -->
+      <polygon points="-58,-44 -14,-44 -6,-32 -6,34 -14,46 -58,46 -66,34 -66,-32" fill="url(#ironHead)" stroke="#141b22" stroke-width="1.6"/>
+      <!-- Top machined bevel face catching fiery golden light -->
+      <polygon points="-58,-44 -14,-44 -20,-28 -52,-28" fill="#ffeec2" opacity="0.72"/>
+      <!-- Right side facet catching warm golden light -->
+      <polygon points="-14,-44 -6,-32 -6,34 -14,46 -20,30 -20,-28" fill="#808b94" opacity="0.62"/>
+      <!-- Left striking face catching cool Era 11 teal night rim light -->
+      <polygon points="-58,-44 -66,-32 -66,34 -58,46 -52,30 -52,-28" fill="#25343f"/>
+      <line x1="-66" y1="-32" x2="-66" y2="34" stroke="#8ad4e6" stroke-width="2" stroke-opacity="0.72"/>
+      <!-- Handle eye wedge peeking through top of hammer head -->
+      <ellipse cx="-36" cy="-36" rx="10" ry="4" fill="#5e391a" stroke="#241408" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- Joyous Drifting Warm-Gold Sparks & Cool Teal Night Motes Dancing Through the Breach (clear of top-left 0..420 x 0..110) -->
+  <g filter="url(#sparkGlow)">
+    <circle cx="568" cy="212" r="2.2" fill="#fff3c4"/>
+    <circle cx="634" cy="186" r="1.8" fill="#ffe08c"/>
+    <circle cx="596" cy="142" r="1.6" fill="#fff5d4"/>
+    <circle cx="672" cy="236" r="2.1" fill="#ffd978"/>
+    <circle cx="536" cy="268" r="1.9" fill="#fff3c4"/>
+    <circle cx="608" cy="318" r="2.4" fill="#ffffff"/>
+    <circle cx="578" cy="402" r="2.0" fill="#fff3c4"/>
+    <circle cx="636" cy="466" r="2.2" fill="#ffe08c"/>
+    <circle cx="556" cy="528" r="1.8" fill="#fff3c4"/>
+    <circle cx="622" cy="596" r="1.9" fill="#ffd978"/>
+    <circle cx="496" cy="168" r="1.5" fill="#9cd8e6" opacity="0.68"/>
+    <circle cx="718" cy="154" r="1.7" fill="#9cd8e6" opacity="0.65"/>
+    <circle cx="826" cy="196" r="1.5" fill="#9cd8e6" opacity="0.55"/>
+    <circle cx="944" cy="218" r="1.6" fill="#9cd8e6" opacity="0.48"/>
+    <circle cx="1048" cy="342" r="1.4" fill="#9cd8e6" opacity="0.45"/>
+    <circle cx="1062" cy="496" r="1.7" fill="#9cd8e6" opacity="0.42"/>
+    <circle cx="154" cy="346" r="1.5" fill="#9cd8e6" opacity="0.45"/>
+    <circle cx="138" cy="512" r="1.6" fill="#9cd8e6" opacity="0.42"/>
+    <circle cx="468" cy="616" r="1.7" fill="#ffe08c" opacity="0.72"/>
+    <circle cx="754" cy="618" r="1.7" fill="#ffe08c" opacity="0.7"/>
+  </g>
+
+  <!-- Seamless Card Vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

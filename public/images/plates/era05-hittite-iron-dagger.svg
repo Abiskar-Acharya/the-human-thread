@@ -1,0 +1,310 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="bg-void" cx="50%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#1d1612"/>
+      <stop offset="40%" stop-color="#0f0c10"/>
+      <stop offset="78%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#050509"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro spotlight cone -->
+    <linearGradient id="spot-beam" x1="52%" y1="0%" x2="48%" y2="100%">
+      <stop offset="0%" stop-color="#f2cd6e" stop-opacity="0.25"/>
+      <stop offset="48%" stop-color="#b89030" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Burnished gold & forge ember auras -->
+    <radialGradient id="gold-aura" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#e5bd59" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#b89030" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ember-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffba42" stop-opacity="0.62"/>
+      <stop offset="38%" stop-color="#d96b1f" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Rugged Stone Anvil Gradients -->
+    <linearGradient id="anvil-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#403d44"/>
+      <stop offset="48%" stop-color="#27252b"/>
+      <stop offset="100%" stop-color="#141318"/>
+    </linearGradient>
+    <linearGradient id="anvil-front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b2930"/>
+      <stop offset="55%" stop-color="#19181d"/>
+      <stop offset="100%" stop-color="#0c0c10"/>
+    </linearGradient>
+    <linearGradient id="anvil-side" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1d1b22"/>
+      <stop offset="100%" stop-color="#09090d"/>
+    </linearGradient>
+
+    <!-- Forged Dark-Steel Hittite Dagger Blade -->
+    <linearGradient id="steel-upper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4cbd6"/>
+      <stop offset="22%" stop-color="#6e7682"/>
+      <stop offset="58%" stop-color="#3a404a"/>
+      <stop offset="100%" stop-color="#1e2229"/>
+    </linearGradient>
+    <linearGradient id="steel-lower" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4d535e"/>
+      <stop offset="45%" stop-color="#252830"/>
+      <stop offset="100%" stop-color="#0f1116"/>
+    </linearGradient>
+
+    <!-- Chased Royal Hittite Gold Hilt -->
+    <linearGradient id="gold-hilt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4c4"/>
+      <stop offset="28%" stop-color="#e5bc55"/>
+      <stop offset="68%" stop-color="#9e761e"/>
+      <stop offset="100%" stop-color="#4c360b"/>
+    </linearGradient>
+
+    <!-- Faceted Rock-Crystal Pommel -->
+    <radialGradient id="crystal-pommel" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#f7ecd2"/>
+      <stop offset="62%" stop-color="#b8b0a4"/>
+      <stop offset="90%" stop-color="#6e685f"/>
+      <stop offset="100%" stop-color="#3c3832"/>
+    </radialGradient>
+
+    <!-- Pitted Dark Iron Meteorite Chunk -->
+    <radialGradient id="meteorite-body" cx="32%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#5d5852"/>
+      <stop offset="35%" stop-color="#312e30"/>
+      <stop offset="72%" stop-color="#18171c"/>
+      <stop offset="100%" stop-color="#0a0a0e"/>
+    </radialGradient>
+
+    <!-- Plinth -->
+    <linearGradient id="plinth-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221f22"/>
+      <stop offset="52%" stop-color="#131216"/>
+      <stop offset="100%" stop-color="#09090e"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="glow-ember" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glow-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadow-blur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <radialGradient id="vignette" cx="50%" cy="50%" r="72%">
+      <stop offset="58%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050509" stop-opacity="0.93"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Obsidian background -->
+  <rect width="1200" height="900" fill="url(#bg-void)"/>
+
+  <!-- Museum spotlight beam -->
+  <polygon points="480,0 745,0 1070,830 150,830" fill="url(#spot-beam)"/>
+  <ellipse cx="595" cy="445" rx="395" ry="235" fill="url(#gold-aura)"/>
+
+  <!-- Ground cast shadow beneath museum plinth -->
+  <ellipse cx="600" cy="792" rx="455" ry="66" fill="#020205" opacity="0.94" filter="url(#shadow-blur)"/>
+
+  <!-- Sculpted Dark Basalt Diorama Plinth -->
+  <g id="museum-plinth">
+    <polygon points="155,720 1045,720 1018,776 182,776" fill="#0b0b11"/>
+    <polygon points="200,636 1000,636 1045,720 155,720" fill="url(#plinth-top)"/>
+    <line x1="155" y1="720" x2="1045" y2="720" stroke="url(#gold-hilt)" stroke-width="1.6" opacity="0.58"/>
+  </g>
+
+  <!-- Warm Charcoal Bloomery Ember Bed Glow -->
+  <ellipse cx="558" cy="668" rx="235" ry="52" fill="url(#ember-glow)"/>
+
+  <!-- RUGGED DARK STONE BLACKSMITH ANVIL BLOCK -->
+  <g id="stone-anvil">
+    <!-- Cast shadow onto plinth -->
+    <polygon points="242,672 728,672 762,704 218,704" fill="#040407" opacity="0.88" filter="url(#glow-soft)"/>
+    <!-- Front chiseled basalt anvil face -->
+    <polygon points="262,508 595,552 572,684 244,654" fill="url(#anvil-front)" stroke="#4c453e" stroke-width="1.2"/>
+    <!-- Right chiseled anvil facet -->
+    <polygon points="595,552 742,482 718,622 572,684" fill="url(#anvil-side)" stroke="#38343b" stroke-width="1"/>
+    <!-- Hammered flat top anvil working face -->
+    <polygon points="262,508 424,442 742,482 595,552" fill="url(#anvil-top)" stroke="#9a7d44" stroke-width="1.4"/>
+    <!-- Chiseled fracture ridges & forge-glow bounce on anvil base -->
+    <path d="M 325,522 L 348,592 L 336,658" fill="none" stroke="#111015" stroke-width="2.2"/>
+    <path d="M 465,536 L 452,612 L 478,672" fill="none" stroke="#100f14" stroke-width="2.4"/>
+    <path d="M 595,552 L 572,684" fill="none" stroke="#b89030" stroke-width="1.3" opacity="0.45"/>
+    <!-- Subtle molten orange forge reflection along lower front anvil edge -->
+    <polyline points="256,652 570,682 714,622" fill="none" stroke="#e58c30" stroke-width="2.2" opacity="0.52" filter="url(#glow-soft)"/>
+  </g>
+
+  <!-- PITTED DARK IRON METEORITE CHUNK (Right side of diorama) -->
+  <g id="iron-meteorite" transform="translate(765, 515)">
+    <!-- Shadow -->
+    <ellipse cx="95" cy="148" rx="108" ry="22" fill="#030306" opacity="0.9" filter="url(#glow-soft)"/>
+    <!-- Jagged metallic dark meteorite silhouette -->
+    <path d="M 18,92 C 12,48 48,12 102,8 C 154,6 196,42 204,90 C 210,126 176,152 122,154 C 66,156 22,132 18,92 Z" fill="url(#meteorite-body)" stroke="#9c7b38" stroke-width="1.5"/>
+    <!-- Deep regmaglypt thumbprint craters across meteorite surface -->
+    <g fill="#0f0f14" stroke="#6c5d46" stroke-width="1">
+      <ellipse cx="64" cy="64" rx="20" ry="13" transform="rotate(-18 64 64)"/>
+      <ellipse cx="122" cy="48" rx="18" ry="11" transform="rotate(14 122 48)"/>
+      <ellipse cx="158" cy="88" rx="22" ry="14" transform="rotate(26 158 88)"/>
+      <ellipse cx="102" cy="108" rx="24" ry="14" transform="rotate(-8 102 108)"/>
+      <ellipse cx="52" cy="112" rx="14" ry="9" transform="rotate(12 52 112)"/>
+    </g>
+    <!-- Crisp metallic nickel-iron specular glints & gold rim light on upper edge -->
+    <path d="M 28,62 C 52,22 108,8 158,28" fill="none" stroke="#f5d57d" stroke-width="2.2" opacity="0.82"/>
+    <path d="M 62,56 L 76,62" stroke="#dce2ed" stroke-width="1.6" opacity="0.65"/>
+    <path d="M 118,42 L 130,46" stroke="#dce2ed" stroke-width="1.5" opacity="0.58"/>
+    <path d="M 102,98 L 116,104" stroke="#f2cf72" stroke-width="1.5" opacity="0.55"/>
+  </g>
+
+  <!-- SOFTLY GLOWING CHARCOAL BLOOMERY EMBERS IN FOREGROUND -->
+  <g id="bloomery-embers">
+    <!-- Glowing molten ember core strips peeking between charcoal chunks -->
+    <g fill="#ffae38" filter="url(#glow-ember)">
+      <ellipse cx="452" cy="686" rx="34" ry="8" opacity="0.88"/>
+      <ellipse cx="545" cy="694" rx="46" ry="10" opacity="0.92"/>
+      <ellipse cx="642" cy="684" rx="36" ry="8" opacity="0.85"/>
+      <ellipse cx="722" cy="672" rx="26" ry="7" opacity="0.72"/>
+      <ellipse cx="385" cy="676" rx="24" ry="6" opacity="0.68"/>
+    </g>
+    <!-- Jagged matte-black charcoal chunks cradling the glowing ember fissures -->
+    <g fill="#121115" stroke="#52371c" stroke-width="1">
+      <polygon points="352,684 378,658 412,666 402,692 364,696"/>
+      <polygon points="418,690 444,662 486,670 478,700 432,704"/>
+      <polygon points="498,696 534,664 584,672 574,708 516,710"/>
+      <polygon points="592,690 626,658 668,668 658,698 608,702"/>
+      <polygon points="678,680 712,652 752,664 738,688 692,690"/>
+    </g>
+    <!-- Hot white-gold incandescent ember sparks along coal undersides -->
+    <g stroke="#ffe694" stroke-width="2" stroke-linecap="round" filter="url(#glow-soft)">
+      <line x1="436" y1="686" x2="466" y2="690"/>
+      <line x1="522" y1="696" x2="564" y2="698"/>
+      <line x1="618" y1="688" x2="652" y2="686"/>
+      <line x1="704" y1="674" x2="732" y2="672"/>
+    </g>
+  </g>
+
+  <!-- HERO ARTIFACT: GLEAMING FORGED DARK-STEEL HITTITE ROYAL DAGGER WITH GOLD & ROCK-CRYSTAL POMMEL -->
+  <g id="hittite-royal-dagger" transform="translate(555, 422) rotate(-25)">
+    <!-- Soft cast shadow of dagger resting across stone anvil -->
+    <polygon points="-375,32 105,18 262,24 268,46 105,42 -375,40" fill="#040407" opacity="0.72" filter="url(#glow-soft)"/>
+
+    <!-- FORGED DARK-STEEL DOUBLE-EDGED BLADE (pointing lower-left) -->
+    <!-- Upper sunlit beveled blade facet -->
+    <polygon points="-382,0 92,-38 92,0" fill="url(#steel-upper)"/>
+    <!-- Lower shadowed beveled blade facet -->
+    <polygon points="-382,0 92,0 92,38" fill="url(#steel-lower)"/>
+
+    <!-- Raised central forged midrib & delicate fuller grooves -->
+    <polygon points="-364,0 92,-8 92,0" fill="#e6ebf5" opacity="0.78"/>
+    <polygon points="-364,0 92,0 92,8" fill="#181b22" opacity="0.88"/>
+    <line x1="-295" y1="-12" x2="80" y2="-22" stroke="#181c24" stroke-width="1.8" opacity="0.65"/>
+    <line x1="-295" y1="12" x2="80" y2="22" stroke="#5c6370" stroke-width="1.3" opacity="0.45"/>
+
+    <!-- Subtle hand-forged hammered iron texture marks near ricasso -->
+    <g stroke="#b89030" stroke-width="0.9" opacity="0.32">
+      <line x1="-180" y1="-16" x2="-155" y2="-10"/>
+      <line x1="-110" y1="-20" x2="-82" y2="-14"/>
+      <line x1="-35" y1="-24" x2="-8" y2="-18"/>
+      <line x1="32" y1="-26" x2="58" y2="-20"/>
+    </g>
+
+    <!-- Razor-sharp burnished gold & cold-steel rim specular on top blade edge -->
+    <line x1="-382" y1="0" x2="92" y2="-38" stroke="#fff2c2" stroke-width="2.4" opacity="0.92"/>
+    <line x1="-382" y1="0" x2="92" y2="38" stroke="#b89030" stroke-width="1.3" opacity="0.65"/>
+
+    <!-- CHASED GOLD CRESCENT HILT GUARD (Classic Alaca Hoyuk / Hittite Royal Design) -->
+    <path d="M 86,-48 C 102,-56 122,-48 128,-24 L 128,24 C 122,48 102,56 86,48 C 98,32 100,-32 86,-48 Z" fill="url(#gold-hilt)" stroke="#2b1e07" stroke-width="1.6"/>
+    <!-- Chased crescent decorative arc on guard -->
+    <path d="M 102,-42 C 114,-24 114,24 102,42" fill="none" stroke="#fff4c4" stroke-width="1.6" opacity="0.85"/>
+    <circle cx="114" cy="0" r="5" fill="#fff0b5" stroke="#5e430e" stroke-width="1"/>
+
+    <!-- FLUTED CHASED GOLD ROYAL GRIP -->
+    <path d="M 128,-22 L 242,-19 L 242,19 L 128,22 Z" fill="url(#gold-hilt)" stroke="#2a1d06" stroke-width="1.5"/>
+    <!-- Ribbed golden wire bindings & dark iron filigree rings along grip -->
+    <g stroke="#2c1f08" stroke-width="2.6">
+      <line x1="146" y1="-21" x2="146" y2="21"/>
+      <line x1="164" y1="-20" x2="164" y2="20"/>
+      <line x1="182" y1="-20" x2="182" y2="20"/>
+      <line x1="200" y1="-20" x2="200" y2="20"/>
+      <line x1="218" y1="-19" x2="218" y2="19"/>
+    </g>
+    <g stroke="#fff3c4" stroke-width="1.2" opacity="0.85">
+      <line x1="149" y1="-20" x2="149" y2="18"/>
+      <line x1="167" y1="-19" x2="167" y2="18"/>
+      <line x1="185" y1="-19" x2="185" y2="18"/>
+      <line x1="203" y1="-19" x2="203" y2="18"/>
+      <line x1="221" y1="-18" x2="221" y2="17"/>
+    </g>
+    <!-- Horizontal gold highlight along upper grip spine -->
+    <line x1="130" y1="-12" x2="240" y2="-11" stroke="#fff8d6" stroke-width="2.2" opacity="0.72"/>
+
+    <!-- CHASED GOLD CALYX COLLAR & FACETED ROCK-CRYSTAL POMMEL -->
+    <g id="crystal-pommel-group">
+      <!-- Flared golden pommel collar -->
+      <path d="M 238,-25 C 252,-30 264,-24 268,-16 L 268,16 C 264,24 252,30 238,25 Z" fill="url(#gold-hilt)" stroke="#281c07" stroke-width="1.4"/>
+      <!-- Translucent Faceted Rock-Crystal Sphere/Oval Pommel -->
+      <ellipse cx="294" cy="0" rx="34" ry="30" fill="url(#crystal-pommel)" stroke="#fff4d6" stroke-width="1.6"/>
+      <!-- Internal crystalline facet planes catching golden museum light -->
+      <polygon points="274,-20 298,-28 320,-10 302,6 276,2" fill="#ffffff" opacity="0.34"/>
+      <polygon points="276,2 302,6 320,12 296,26 274,18" fill="#46423d" opacity="0.36"/>
+      <polygon points="298,-28 324,-10 324,10 302,6" fill="#f5d57d" opacity="0.28"/>
+      <!-- Crisp starlight specular sparkle on rock-crystal pommel -->
+      <g filter="url(#glow-soft)">
+        <circle cx="286" cy="-12" r="4.5" fill="#ffffff"/>
+        <line x1="272" y1="-12" x2="300" y2="-12" stroke="#fff7d6" stroke-width="1.6"/>
+        <line x1="286" y1="-26" x2="286" y2="2" stroke="#fff7d6" stroke-width="1.6"/>
+      </g>
+      <!-- Tiny chased gold finial cap on far end of crystal pommel -->
+      <ellipse cx="328" cy="0" rx="5" ry="9" fill="url(#gold-hilt)" stroke="#2c1f08" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- 24 Rising Glowing Forge Embers & Golden Dust Motes (keeping top-left x:0..420, y:0..110 clear) -->
+  <g filter="url(#glow-soft)">
+    <!-- Warm orange-gold forge sparks drifting up from charcoal bed -->
+    <circle cx="485" cy="595" r="2.2" fill="#ffba42" opacity="0.85"/>
+    <circle cx="535" cy="542" r="1.9" fill="#ff9d2e" opacity="0.78"/>
+    <circle cx="628" cy="568" r="2.3" fill="#ffba42" opacity="0.82"/>
+    <circle cx="678" cy="512" r="1.7" fill="#f5c95c" opacity="0.75"/>
+    <circle cx="422" cy="562" r="1.8" fill="#ff9d2e" opacity="0.72"/>
+    <circle cx="578" cy="485" r="2.0" fill="#ffba42" opacity="0.76"/>
+    <!-- Higher museum golden dust motes -->
+    <circle cx="515" cy="145" r="2.1" fill="#f5d57d" opacity="0.62"/>
+    <circle cx="685" cy="132" r="2.3" fill="#f5d57d" opacity="0.66"/>
+    <circle cx="792" cy="185" r="1.9" fill="#f5d57d" opacity="0.58"/>
+    <circle cx="885" cy="242" r="2.2" fill="#f5d57d" opacity="0.62"/>
+    <circle cx="942" cy="312" r="1.8" fill="#f5d57d" opacity="0.52"/>
+    <circle cx="448" cy="232" r="1.7" fill="#f5d57d" opacity="0.5"/>
+    <circle cx="352" cy="312" r="1.6" fill="#f5d57d" opacity="0.46"/>
+    <circle cx="725" cy="262" r="1.8" fill="#f5d57d" opacity="0.6"/>
+    <circle cx="828" cy="378" r="2.0" fill="#f5d57d" opacity="0.56"/>
+    <circle cx="242" cy="432" r="1.6" fill="#f5d57d" opacity="0.44"/>
+    <circle cx="975" cy="448" r="1.9" fill="#f5d57d" opacity="0.48"/>
+    <circle cx="605" cy="192" r="1.6" fill="#f5d57d" opacity="0.54"/>
+    <circle cx="865" cy="128" r="1.5" fill="#f5d57d" opacity="0.48"/>
+    <circle cx="315" cy="618" r="1.7" fill="#ffba42" opacity="0.55"/>
+    <circle cx="755" cy="435" r="1.5" fill="#ffba42" opacity="0.62"/>
+    <circle cx="922" cy="705" r="1.8" fill="#f5d57d" opacity="0.46"/>
+    <circle cx="615" cy="742" r="2.0" fill="#ffba42" opacity="0.6"/>
+    <circle cx="465" cy="738" r="1.7" fill="#ff9d2e" opacity="0.55"/>
+  </g>
+
+  <!-- Seamless obsidian vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

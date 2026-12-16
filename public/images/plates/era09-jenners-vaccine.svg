@@ -1,0 +1,358 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="bgVoid" cx="55%" cy="48%" r="66%">
+      <stop offset="0%" stop-color="#1f1112"/>
+      <stop offset="35%" stop-color="#120b10"/>
+      <stop offset="70%" stop-color="#09080f"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="50%" cy="50%" r="58%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro spotlight & brick-red rim glow -->
+    <linearGradient id="spotCone" x1="76%" y1="0%" x2="38%" y2="85%">
+      <stop offset="0%" stop-color="#f28b6b" stop-opacity="0.22"/>
+      <stop offset="40%" stop-color="#b04a3a" stop-opacity="0.11"/>
+      <stop offset="80%" stop-color="#b04a3a" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="crimsonHalo" cx="54%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#c95843" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#b04a3a" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#b04a3a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Golden luminous glow around cowpox serum droplet -->
+    <radialGradient id="serumHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4b8" stop-opacity="0.92"/>
+      <stop offset="30%" stop-color="#f7b948" stop-opacity="0.52"/>
+      <stop offset="68%" stop-color="#b04a3a" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#b04a3a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark polished walnut workbench surface -->
+    <linearGradient id="walnutTop" x1="12%" y1="0%" x2="88%" y2="100%">
+      <stop offset="0%" stop-color="#211412"/>
+      <stop offset="42%" stop-color="#331e19"/>
+      <stop offset="76%" stop-color="#221312"/>
+      <stop offset="100%" stop-color="#11090c"/>
+    </linearGradient>
+    <linearGradient id="walnutBevel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#11090c"/>
+      <stop offset="35%" stop-color="#522921"/>
+      <stop offset="68%" stop-color="#b04a3a" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0d080c"/>
+    </linearGradient>
+    <linearGradient id="walnutApron" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1110"/>
+      <stop offset="50%" stop-color="#120a0d"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </linearGradient>
+
+    <!-- 18th-century antique brass microscope -->
+    <linearGradient id="brassTube" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2e2011"/>
+      <stop offset="22%" stop-color="#7c5a2b"/>
+      <stop offset="46%" stop-color="#e3bc6e"/>
+      <stop offset="62%" stop-color="#fff0bc"/>
+      <stop offset="80%" stop-color="#9c6533"/>
+      <stop offset="94%" stop-color="#b8533e"/>
+      <stop offset="100%" stop-color="#f29b79"/>
+    </linearGradient>
+    <linearGradient id="brassBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#45301a"/>
+      <stop offset="38%" stop-color="#b88c44"/>
+      <stop offset="62%" stop-color="#fae19c"/>
+      <stop offset="86%" stop-color="#9e5339"/>
+      <stop offset="100%" stop-color="#401a16"/>
+    </linearGradient>
+    <radialGradient id="mirrorGlass" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#ffe5be"/>
+      <stop offset="45%" stop-color="#c97d63"/>
+      <stop offset="82%" stop-color="#45272b"/>
+      <stop offset="100%" stop-color="#181219"/>
+    </radialGradient>
+
+    <!-- Hand-blown crystal glass phial -->
+    <linearGradient id="glassBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4e4f2" stop-opacity="0.34"/>
+      <stop offset="18%" stop-color="#ffffff" stop-opacity="0.56"/>
+      <stop offset="46%" stop-color="#88a2b8" stop-opacity="0.1"/>
+      <stop offset="78%" stop-color="#e39d84" stop-opacity="0.22"/>
+      <stop offset="94%" stop-color="#ffbfa2" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#b04a3a" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="corkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#422a1d"/>
+      <stop offset="40%" stop-color="#9c6f4a"/>
+      <stop offset="72%" stop-color="#c49468"/>
+      <stop offset="100%" stop-color="#693627"/>
+    </linearGradient>
+    <radialGradient id="goldDroplet" cx="38%" cy="34%" r="62%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="30%" stop-color="#ffea94"/>
+      <stop offset="68%" stop-color="#f09c35"/>
+      <stop offset="100%" stop-color="#b04a3a"/>
+    </radialGradient>
+
+    <!-- Ivory & tortoiseshell folding lancet -->
+    <linearGradient id="ivoryScale" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7efe0"/>
+      <stop offset="48%" stop-color="#dfd0b4"/>
+      <stop offset="84%" stop-color="#a88b6e"/>
+      <stop offset="100%" stop-color="#6e4b3d"/>
+    </linearGradient>
+    <linearGradient id="tortoiseScale" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#29140d"/>
+      <stop offset="32%" stop-color="#6e3319"/>
+      <stop offset="56%" stop-color="#b5642e"/>
+      <stop offset="80%" stop-color="#3d1810"/>
+      <stop offset="100%" stop-color="#190b0b"/>
+    </linearGradient>
+    <linearGradient id="lancetSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="42%" stop-color="#c2c8d4"/>
+      <stop offset="76%" stop-color="#636875"/>
+      <stop offset="100%" stop-color="#b86b58"/>
+    </linearGradient>
+
+    <!-- Carved stone apothecary mortar -->
+    <linearGradient id="stoneMortar" x1="0%" y1="0%" x2="100%" y2="10%">
+      <stop offset="0%" stop-color="#242329"/>
+      <stop offset="35%" stop-color="#4f4c52"/>
+      <stop offset="64%" stop-color="#766d6d"/>
+      <stop offset="88%" stop-color="#8c4e43"/>
+      <stop offset="100%" stop-color="#cf7b65"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="castBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="glowSoft" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. Deep Obsidian Void & Chiaroscuro Lighting -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <ellipse cx="640" cy="460" rx="450" ry="320" fill="url(#crimsonHalo)"/>
+  <polygon points="730,-20 1160,-20 780,820 200,820" fill="url(#spotCone)"/>
+
+  <!-- 2. Dark Polished Walnut Workbench Tabletop -->
+  <g id="walnut-table">
+    <ellipse cx="600" cy="796" rx="490" ry="52" fill="#030307" opacity="0.92" filter="url(#castBlur)"/>
+    <polygon points="132,704 1068,704 1044,792 156,792" fill="url(#walnutApron)"/>
+    <polygon points="124,688 1076,688 1068,708 132,708" fill="url(#walnutBevel)"/>
+    <polygon points="218,576 982,576 1076,688 124,688" fill="url(#walnutTop)"/>
+    <path d="M 238,608 Q 560,602 964,610" stroke="#5e3226" stroke-width="1.3" opacity="0.24" fill="none"/>
+    <path d="M 186,646 Q 590,640 1018,648" stroke="#803d2e" stroke-width="1.3" opacity="0.22" fill="none"/>
+    <!-- Warm reflection pool beneath golden phial -->
+    <ellipse cx="688" cy="634" rx="115" ry="26" fill="#f2a246" opacity="0.16" filter="url(#castBlur)"/>
+    <line x1="128" y1="688" x2="1072" y2="688" stroke="#e37c62" stroke-width="1.4" opacity="0.46"/>
+  </g>
+
+  <!-- 3. Ground Shadows on Walnut -->
+  <g id="walnut-shadows" filter="url(#castBlur)" opacity="0.82">
+    <ellipse cx="426" cy="642" rx="132" ry="30" fill="#050307"/>
+    <ellipse cx="688" cy="632" rx="58" ry="18" fill="#050307"/>
+    <ellipse cx="892" cy="616" rx="92" ry="24" fill="#050307"/>
+    <ellipse cx="596" cy="668" rx="164" ry="20" fill="#050307"/>
+  </g>
+
+  <!-- 4. Small Carved Stone Apothecary Mortar & Pestle (Right-Back) -->
+  <g id="stone-mortar">
+    <!-- Angled stone pestle resting inside mortar -->
+    <path d="M 886,522 L 948,438 C 958,426 978,436 970,452 L 916,540 Z" fill="url(#stoneMortar)"/>
+    <path d="M 950,438 C 958,428 972,434 970,446 L 920,532" stroke="#f09a7e" stroke-width="1.8" fill="none" opacity="0.65"/>
+    <!-- Mortar bowl silhouette -->
+    <path d="M 816,518 C 816,506 962,506 962,518 L 946,596 C 940,614 918,620 889,620 C 860,620 838,614 832,596 Z"
+          fill="url(#stoneMortar)"/>
+    <!-- Turned stone pedestal foot -->
+    <path d="M 838,606 L 940,606 L 950,624 C 930,632 848,632 828,624 Z" fill="url(#stoneMortar)"/>
+    <!-- Flared mortar rim & dark interior bowl -->
+    <ellipse cx="889" cy="518" rx="74" ry="18" fill="url(#stoneMortar)"/>
+    <ellipse cx="889" cy="518" rx="58" ry="12" fill="#18161d"/>
+    <!-- Carved horizontal band & rim highlight -->
+    <path d="M 825,556 Q 889,570 953,556" stroke="#221e24" stroke-width="3" fill="none" opacity="0.72"/>
+    <path d="M 824,559 Q 889,573 954,559" stroke="#d4846c" stroke-width="1.4" fill="none" opacity="0.58"/>
+    <path d="M 962,518 L 946,596" stroke="#ff9f82" stroke-width="2" opacity="0.72"/>
+  </g>
+
+  <!-- 5. 18th-Century Antique Brass Monocular Microscope (Left-Center Hero) -->
+  <g id="brass-microscope">
+    <!-- Stepped turned circular brass pedestal base -->
+    <ellipse cx="424" cy="638" rx="108" ry="26" fill="#2c1d12"/>
+    <path d="M 318,624 C 318,648 530,648 530,624 L 522,608 C 522,626 326,626 326,608 Z" fill="url(#brassBase)"/>
+    <ellipse cx="424" cy="608" rx="98" ry="22" fill="url(#brassBase)"/>
+    <ellipse cx="424" cy="600" rx="64" ry="14" fill="url(#brassTube)"/>
+
+    <!-- Vertical supporting pillar & curved Georgian C-arm -->
+    <path d="M 398,598 L 398,494 C 398,462 414,440 434,424 L 456,436 C 438,452 426,472 426,498 L 426,598 Z"
+          fill="url(#brassTube)"/>
+    <!-- Pivoting trunnion screw joint -->
+    <circle cx="412" cy="494" r="16" fill="url(#brassBase)"/>
+    <circle cx="412" cy="494" r="7" fill="#59351e"/>
+    <circle cx="410" cy="491" r="2.5" fill="#fff0bd"/>
+
+    <!-- Sub-stage tilting concave mirror assembly -->
+    <path d="M 424,562 L 480,554 L 484,566 L 424,572 Z" fill="url(#brassTube)"/>
+    <g transform="translate(486,554) rotate(-22)">
+      <ellipse cx="0" cy="0" rx="34" ry="15" fill="url(#brassBase)" stroke="#3d2715" stroke-width="2"/>
+      <ellipse cx="0" cy="-2" rx="28" ry="11" fill="url(#mirrorGlass)"/>
+      <path d="M -18,-5 Q 0,-10 18,-3" stroke="#fff3d6" stroke-width="1.8" opacity="0.72" fill="none"/>
+    </g>
+
+    <!-- Circular brass specimen stage with clips & slide -->
+    <g transform="translate(474,474) rotate(-14)">
+      <ellipse cx="0" cy="6" rx="68" ry="19" fill="#2b1c12"/>
+      <ellipse cx="0" cy="0" rx="68" ry="18" fill="url(#brassBase)"/>
+      <ellipse cx="0" cy="0" rx="24" ry="7" fill="#110c12"/>
+      <!-- Tiny glass specimen slide on stage -->
+      <rect x="-36" y="-5" width="72" height="10" rx="1.5" fill="#d8e8f5" opacity="0.34" stroke="#fff0d8" stroke-width="0.9"/>
+      <!-- Brass spring stage clips -->
+      <path d="M -52,-4 L -26,-2 M 52,-4 L 26,-2" stroke="#ffe5a6" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Main Tilted Multi-Segmented Brass Optical Barrel Tube -->
+    <g transform="translate(494,322) rotate(18)">
+      <!-- Knurled brass focusing rack-and-pinion wheel -->
+      <circle cx="-42" cy="64" r="22" fill="url(#brassBase)" stroke="#3b2514" stroke-width="2"/>
+      <circle cx="-42" cy="64" r="15" fill="none" stroke="#fff0be" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <circle cx="-42" cy="64" r="6" fill="#59351f"/>
+
+      <!-- Brass mounting collar sleeve -->
+      <rect x="-32" y="28" width="64" height="54" rx="4" fill="url(#brassTube)"/>
+      <!-- Main wide cylindrical optical barrel -->
+      <rect x="-28" y="-92" width="56" height="126" rx="3" fill="url(#brassTube)"/>
+      <!-- Decorative turned rings on barrel -->
+      <rect x="-31" y="-94" width="62" height="11" rx="3" fill="url(#brassBase)"/>
+      <rect x="-31" y="24" width="62" height="10" rx="3" fill="url(#brassBase)"/>
+      <!-- Narrow upper drawtube & eyepiece cup -->
+      <rect x="-18" y="-144" width="36" height="52" rx="2" fill="url(#brassTube)"/>
+      <path d="M -26,-156 L 26,-156 L 20,-142 L -20,-142 Z" fill="url(#brassBase)"/>
+      <ellipse cx="0" cy="-156" rx="26" ry="7" fill="#2a1c12"/>
+      <ellipse cx="0" cy="-156" rx="16" ry="4" fill="#181b26"/>
+      <ellipse cx="-5" cy="-157" rx="6" ry="1.8" fill="#89a7c7" opacity="0.6"/>
+
+      <!-- Tapered objective snout & brass lens cone -->
+      <path d="M -22,82 L 22,82 L 13,124 L -13,124 Z" fill="url(#brassTube)"/>
+      <rect x="-15" y="122" width="30" height="12" rx="2" fill="url(#brassBase)"/>
+      <ellipse cx="0" cy="134" rx="11" ry="3.5" fill="#7094b8" opacity="0.72"/>
+
+      <!-- Crisp vertical specular highlight & crimson rim edge -->
+      <line x1="8" y1="-140" x2="8" y2="78" stroke="#fff8de" stroke-width="3.5" opacity="0.68"/>
+      <line x1="27" y1="-92" x2="27" y2="82" stroke="#ff9f7f" stroke-width="2.4" opacity="0.86" filter="url(#glowSoft)"/>
+    </g>
+  </g>
+
+  <!-- 6. Hand-Blown Crystal Glass Lymph Serum Phial with Glowing Golden Droplet (Center-Right Hero) -->
+  <g id="lymph-serum-phial" transform="translate(688,520)">
+    <!-- Soft golden-amber radiance aura emanating from the serum droplet -->
+    <circle cx="0" cy="24" r="108" fill="url(#serumHalo)"/>
+
+    <!-- Tapered antique cork stopper -->
+    <path d="M -17,-106 L 17,-106 L 14,-66 L -14,-66 Z" fill="url(#corkGrad)"/>
+    <ellipse cx="0" cy="-106" rx="17" ry="5" fill="#c99a6c"/>
+    <path d="M -11,-92 L 6,-90 M -8,-78 L 10,-80" stroke="#4a2e1e" stroke-width="1.2" opacity="0.55"/>
+
+    <!-- Hand-blown glass neck & flared lip -->
+    <ellipse cx="0" cy="-70" rx="23" ry="6.5" fill="url(#glassBody)" stroke="#ffd6c2" stroke-width="1.4" opacity="0.85"/>
+    <path d="M -16,-68 L -16,-32 C -16,-16 -46,0 -46,24 L -46,88 C -46,106 -24,114 0,114 C 24,114 46,106 46,88 L 46,24 C 46,0 16,-16 16,-32 L 16,-68 Z"
+          fill="url(#glassBody)" stroke="#f5c6b0" stroke-width="1.5" stroke-opacity="0.55"/>
+
+    <!-- Thick glass base refraction meniscus -->
+    <ellipse cx="0" cy="96" rx="40" ry="12" fill="#e89a66" opacity="0.25"/>
+    <path d="M -42,88 C -42,104 42,104 42,88" stroke="#ffcca8" stroke-width="2" fill="none" opacity="0.65"/>
+
+    <!-- Luminous golden cowpox serum pool at bottom of phial -->
+    <path d="M -39,58 C -39,48 39,48 39,58 L 39,86 C 39,98 -39,98 -39,86 Z"
+          fill="#f2a23a" opacity="0.72" filter="url(#glowSoft)"/>
+    <ellipse cx="0" cy="58" rx="39" ry="10" fill="#ffe794" opacity="0.9"/>
+
+    <!-- Single Suspended Radiant Golden Droplet glowing in the center of the phial -->
+    <path d="M 0,-4 C 2,12 16,24 16,36 C 16,46 9,52 0,52 C -9,52 -16,46 -16,36 C -16,24 -2,12 0,-4 Z"
+          fill="url(#goldDroplet)" filter="url(#glowSoft)"/>
+    <ellipse cx="-5" cy="30" rx="3.5" ry="7" fill="#ffffff" opacity="0.88" transform="rotate(-14,-5,30)"/>
+
+    <!-- Crisp blown-glass curved specular highlights -->
+    <path d="M -34,24 L -34,82" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity="0.72"/>
+    <path d="M -24,-24 C -24,-10 -34,4 -34,16" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.65" fill="none"/>
+    <path d="M 38,24 L 38,84" stroke="#ff9b7a" stroke-width="2.6" stroke-linecap="round" opacity="0.82" filter="url(#glowSoft)"/>
+  </g>
+
+  <!-- 7. Antique Tortoiseshell & Ivory Folding Inoculation Lancet (Foreground Center) -->
+  <g id="folding-lancet" transform="translate(596,658)">
+    <!-- Lower open tortoiseshell handle guard scale (angled back-left) -->
+    <g transform="rotate(-14)">
+      <path d="M -146,-8 C -156,-8 -162,0 -158,10 C -144,18 -46,16 0,12 C 12,10 14,-8 0,-10 C -46,-14 -132,-12 -146,-8 Z"
+            fill="url(#tortoiseScale)" stroke="#7a3f24" stroke-width="1.2"/>
+      <!-- Amber tortoiseshell mottling spots -->
+      <ellipse cx="-112" cy="1" rx="16" ry="5" fill="#d17b38" opacity="0.52"/>
+      <ellipse cx="-64" cy="-2" rx="18" ry="5" fill="#b85b28" opacity="0.48"/>
+      <ellipse cx="-28" cy="3" rx="12" ry="4" fill="#d98942" opacity="0.44"/>
+    </g>
+
+    <!-- Upper open polished ivory handle guard scale (angled forward-left) -->
+    <g transform="rotate(10)">
+      <path d="M -144,-6 C -154,-6 -160,2 -154,12 C -140,20 -44,18 0,14 C 12,12 14,-6 0,-8 C -46,-12 -130,-10 -144,-6 Z"
+            fill="url(#ivoryScale)" stroke="#fff4e0" stroke-width="1"/>
+      <path d="M -138,-3 C -92,-6 -42,-5 -6,-3" stroke="#ffffff" stroke-width="1.6" opacity="0.65" fill="none"/>
+    </g>
+
+    <!-- Gleaming Surgical Steel Leaf-Shaped Inoculation Lancet Blade (pointing right) -->
+    <g transform="rotate(-4)">
+      <path d="M 0,-7 L 78,-10 C 118,-10 146,-4 166,2 C 146,8 118,14 78,12 L 0,9 Z"
+            fill="url(#lancetSteel)"/>
+      <!-- Crisp central surgical bevel ridge -->
+      <line x1="4" y1="1" x2="164" y2="2" stroke="#ffffff" stroke-width="1.6" opacity="0.88"/>
+      <path d="M 4,1 L 164,2 L 78,12 L 0,9 Z" fill="#444854" opacity="0.34"/>
+      <!-- Tiny luminous golden lymph drop glistening near lancet tip -->
+      <circle cx="150" cy="2" r="5" fill="url(#goldDroplet)" filter="url(#glowSoft)"/>
+      <circle cx="148.5" cy="0.5" r="1.5" fill="#ffffff"/>
+    </g>
+
+    <!-- Turned brass pivot rivet pin connecting scales & blade -->
+    <circle cx="0" cy="2" r="8" fill="url(#brassBase)" stroke="#3b2314" stroke-width="1.5"/>
+    <circle cx="-1.5" cy="0.5" r="3" fill="#fff2c4" opacity="0.82"/>
+  </g>
+
+  <!-- 8. Warm Golden-Crimson Atmospheric Dust Motes (Top-left pill zone x:0..420 y:0..110 kept dark & clean) -->
+  <g id="atmosphere-motes" filter="url(#glowSoft)">
+    <circle cx="688" cy="408" r="2.6" fill="#ffe694" opacity="0.84"/>
+    <circle cx="722" cy="452" r="2.0" fill="#ffca85" opacity="0.74"/>
+    <circle cx="648" cy="442" r="2.2" fill="#f7b26b" opacity="0.72"/>
+    <circle cx="744" cy="364" r="2.1" fill="#ffe0a6" opacity="0.68"/>
+    <circle cx="614" cy="342" r="1.8" fill="#f09270" opacity="0.62"/>
+    <circle cx="792" cy="288" r="2.4" fill="#e8795b" opacity="0.66"/>
+    <circle cx="848" cy="348" r="1.9" fill="#ffd1b0" opacity="0.58"/>
+    <circle cx="916" cy="242" r="2.1" fill="#f0896b" opacity="0.6"/>
+    <circle cx="702" cy="236" r="1.8" fill="#ffe5b5" opacity="0.56"/>
+    <circle cx="634" cy="184" r="2.0" fill="#e67355" opacity="0.52"/>
+    <circle cx="548" cy="222" r="1.7" fill="#ffc9a6" opacity="0.5"/>
+    <circle cx="826" cy="164" r="1.9" fill="#f29272" opacity="0.54"/>
+    <circle cx="984" cy="336" r="2.0" fill="#e87a5e" opacity="0.56"/>
+    <circle cx="1018" cy="454" r="1.8" fill="#ffbe9c" opacity="0.5"/>
+    <circle cx="768" cy="512" r="1.7" fill="#ffe39c" opacity="0.68"/>
+    <circle cx="564" cy="416" r="1.6" fill="#f08f72" opacity="0.52"/>
+    <circle cx="316" cy="456" r="1.8" fill="#d9674e" opacity="0.44"/>
+    <circle cx="272" cy="542" r="1.6" fill="#c95b45" opacity="0.38"/>
+    <circle cx="734" cy="142" r="1.5" fill="#ffd9ba" opacity="0.46"/>
+  </g>
+
+  <!-- Seamless Obsidian Card Vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

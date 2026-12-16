@@ -1,0 +1,372 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="bgVoid" cx="54%" cy="44%" r="70%">
+      <stop offset="0%" stop-color="#141e26"/>
+      <stop offset="44%" stop-color="#0b1017"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="52%" cy="48%" r="64%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.92"/>
+    </radialGradient>
+
+    <!-- Cool Era 11 teal-silver atmospheric haze -->
+    <radialGradient id="tealHaze" cx="48%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#62a8ba" stop-opacity="0.26"/>
+      <stop offset="52%" stop-color="#4a8898" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#4a8898" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm golden-white orator's spotlight cutting from upper right -->
+    <linearGradient id="oratorBeam" x1="80%" y1="0%" x2="46%" y2="86%">
+      <stop offset="0%" stop-color="#fff8de" stop-opacity="0.34"/>
+      <stop offset="38%" stop-color="#f2cf88" stop-opacity="0.16"/>
+      <stop offset="76%" stop-color="#c9a05d" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#c9a05d" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="warmHalo" cx="53%" cy="34%" r="32%">
+      <stop offset="0%" stop-color="#ffefc4" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#e3b668" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#e3b668" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Pale fluted neoclassical Lincoln Memorial marble -->
+    <linearGradient id="marbleTop" x1="75%" y1="0%" x2="20%" y2="100%">
+      <stop offset="0%" stop-color="#f0e8d8"/>
+      <stop offset="45%" stop-color="#b9b5ad"/>
+      <stop offset="85%" stop-color="#5d6870"/>
+      <stop offset="100%" stop-color="#2c3840"/>
+    </linearGradient>
+
+    <linearGradient id="marbleRiser" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#192229"/>
+      <stop offset="42%" stop-color="#464d52"/>
+      <stop offset="74%" stop-color="#8b857a"/>
+      <stop offset="100%" stop-color="#232c33"/>
+    </linearGradient>
+
+    <linearGradient id="marbleColumn" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#162129"/>
+      <stop offset="32%" stop-color="#3a4c57"/>
+      <stop offset="68%" stop-color="#5a656a"/>
+      <stop offset="100%" stop-color="#18222a"/>
+    </linearGradient>
+
+    <!-- Dark walnut wooden lectern -->
+    <linearGradient id="walnutFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#26170e"/>
+      <stop offset="35%" stop-color="#4d2f1c"/>
+      <stop offset="70%" stop-color="#6b4227"/>
+      <stop offset="100%" stop-color="#2b190f"/>
+    </linearGradient>
+
+    <linearGradient id="walnutTop" x1="80%" y1="0%" x2="15%" y2="100%">
+      <stop offset="0%" stop-color="#9e6b43"/>
+      <stop offset="45%" stop-color="#5b3720"/>
+      <stop offset="100%" stop-color="#26150c"/>
+    </linearGradient>
+
+    <linearGradient id="walnutSide" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1c110a"/>
+      <stop offset="65%" stop-color="#352013"/>
+      <stop offset="100%" stop-color="#190e08"/>
+    </linearGradient>
+
+    <!-- Brushed 1963 broadcast chrome microphones -->
+    <linearGradient id="chromeBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2f434e"/>
+      <stop offset="22%" stop-color="#8ca9b5"/>
+      <stop offset="48%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#d8cca8"/>
+      <stop offset="90%" stop-color="#52626b"/>
+      <stop offset="100%" stop-color="#223038"/>
+    </linearGradient>
+
+    <linearGradient id="chromeStem" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#25353e"/>
+      <stop offset="45%" stop-color="#eaf7fb"/>
+      <stop offset="100%" stop-color="#384952"/>
+    </linearGradient>
+
+    <radialGradient id="chromeBall" cx="62%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#e3dcc8"/>
+      <stop offset="62%" stop-color="#6b7f8a"/>
+      <stop offset="88%" stop-color="#273640"/>
+      <stop offset="100%" stop-color="#6cb3c4"/>
+    </radialGradient>
+
+    <filter id="beamSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+
+    <filter id="glintGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background Void & Cool Teal-Silver Haze -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <ellipse cx="600" cy="430" rx="490" ry="340" fill="url(#tealHaze)"/>
+
+  <!-- Distant Fluted Neoclassical Marble Columns in Cool Mist -->
+  <g opacity="0.28">
+    <!-- Left column -->
+    <rect x="202" y="130" width="96" height="540" fill="url(#marbleColumn)"/>
+    <g stroke="#0b1117" stroke-width="3" opacity="0.65">
+      <line x1="218" y1="130" x2="218" y2="670"/>
+      <line x1="236" y1="130" x2="236" y2="670"/>
+      <line x1="254" y1="130" x2="254" y2="670"/>
+      <line x1="272" y1="130" x2="272" y2="670"/>
+      <line x1="286" y1="130" x2="286" y2="670"/>
+    </g>
+    <!-- Right column -->
+    <rect x="902" y="110" width="98" height="560" fill="url(#marbleColumn)"/>
+    <g stroke="#0b1117" stroke-width="3" opacity="0.65">
+      <line x1="918" y1="110" x2="918" y2="670"/>
+      <line x1="936" y1="110" x2="936" y2="670"/>
+      <line x1="954" y1="110" x2="954" y2="670"/>
+      <line x1="972" y1="110" x2="972" y2="670"/>
+      <line x1="988" y1="110" x2="988" y2="670"/>
+    </g>
+    <line x1="902" y1="110" x2="902" y2="670" stroke="#9cd6e4" stroke-width="1.6" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- Warm Golden-White Orator's Chiaroscuro Spotlight Beam -->
+  <polygon points="730,0 1070,0 815,820 355,820" fill="url(#oratorBeam)" filter="url(#beamSoft)"/>
+  <ellipse cx="615" cy="315" rx="260" ry="210" fill="url(#warmHalo)"/>
+
+  <!-- SCULPTED PALE NEOCLASSICAL MARBLE STEPS -->
+  <g id="marble-steps">
+    <!-- Deep ground cast shadow -->
+    <ellipse cx="600" cy="828" rx="465" ry="42" fill="#030408" opacity="0.94"/>
+
+    <!-- Step 1 (Lowest broad slab) -->
+    <polygon points="180,756 1020,756 1060,792 140,792" fill="url(#marbleTop)"/>
+    <polygon points="140,792 1060,792 1060,822 140,822" fill="url(#marbleRiser)"/>
+    <line x1="140" y1="792" x2="1060" y2="792" stroke="#f5ebd6" stroke-opacity="0.48" stroke-width="1.2"/>
+
+    <!-- Step 2 -->
+    <polygon points="228,712 972,712 1006,742 194,742" fill="url(#marbleTop)"/>
+    <polygon points="194,742 1006,742 1006,770 194,770" fill="url(#marbleRiser)"/>
+    <line x1="194" y1="742" x2="1006" y2="742" stroke="#fff3d9" stroke-opacity="0.55" stroke-width="1.3"/>
+
+    <!-- Step 3 -->
+    <polygon points="274,668 926,668 956,696 244,696" fill="url(#marbleTop)"/>
+    <polygon points="244,696 956,696 956,722 244,722" fill="url(#marbleRiser)"/>
+    <line x1="244" y1="696" x2="956" y2="696" stroke="#fff5de" stroke-opacity="0.62" stroke-width="1.4"/>
+
+    <!-- Step 4 (Top landing platform supporting the lectern) -->
+    <polygon points="324,624 876,624 904,654 296,654" fill="url(#marbleTop)"/>
+    <polygon points="296,654 904,654 904,678 296,678" fill="url(#marbleRiser)"/>
+    <line x1="296" y1="654" x2="904" y2="654" stroke="#fff6e3" stroke-opacity="0.7" stroke-width="1.5"/>
+
+    <!-- Subtle marble veining & slab joints -->
+    <g stroke="#29353d" stroke-width="1" stroke-opacity="0.35">
+      <line x1="460" y1="624" x2="452" y2="654"/>
+      <line x1="740" y1="624" x2="748" y2="654"/>
+      <line x1="418" y1="668" x2="406" y2="696"/>
+      <line x1="782" y1="668" x2="794" y2="696"/>
+      <line x1="598" y1="712" x2="598" y2="742"/>
+    </g>
+
+    <!-- Lectern Cast Shadow across Marble Landing -->
+    <polygon points="486,638 692,638 614,668 418,654" fill="#080c12" opacity="0.68"/>
+  </g>
+
+  <!-- DARK WALNUT LECTERN -->
+  <g id="walnut-lectern">
+    <!-- Stepped walnut base plinth -->
+    <polygon points="486,626 714,626 728,644 472,644" fill="url(#walnutTop)" stroke="#24140a" stroke-width="1"/>
+    <rect x="472" y="644" width="256" height="14" fill="#21130b"/>
+    <line x1="472" y1="644" x2="728" y2="644" stroke="#bd8c5a" stroke-opacity="0.4" stroke-width="1"/>
+
+    <!-- Main tapered dark walnut pedestal column -->
+    <polygon points="518,412 682,412 698,628 502,628" fill="url(#walnutFront)" stroke="#1a0f08" stroke-width="1.4"/>
+    <!-- Left shadowed bevel side catching cool teal rim light -->
+    <polygon points="496,422 518,412 502,628 486,628" fill="url(#walnutSide)"/>
+    <line x1="496" y1="422" x2="486" y2="628" stroke="#6db3c4" stroke-opacity="0.42" stroke-width="1.5"/>
+
+    <!-- Recessed architectural front molding panel -->
+    <polygon points="536,434 664,434 676,606 524,606" fill="#2c1a10" stroke="#7d5131" stroke-opacity="0.45" stroke-width="1.4"/>
+    <polygon points="546,444 654,444 664,596 536,596" fill="url(#walnutFront)" stroke="#190e08" stroke-width="1.2"/>
+    <!-- Subtle dark walnut woodgrain striations -->
+    <g stroke="#1b0f08" stroke-width="1" stroke-opacity="0.35">
+      <line x1="564" y1="448" x2="558" y2="592"/>
+      <line x1="588" y1="448" x2="584" y2="592"/>
+      <line x1="616" y1="448" x2="620" y2="592"/>
+      <line x1="640" y1="448" x2="646" y2="592"/>
+    </g>
+
+    <!-- Angled Wide Reading Desk Top -->
+    <polygon points="438,370 762,370 742,418 458,418" fill="url(#walnutTop)" stroke="#24140a" stroke-width="1.2"/>
+    <!-- Reading desk front lip / book stop -->
+    <polygon points="458,418 742,418 742,432 458,432" fill="#3b2315" stroke="#180d07" stroke-width="1"/>
+    <!-- Warm golden top rim edge highlight -->
+    <line x1="438" y1="370" x2="762" y2="370" stroke="#ffebbd" stroke-opacity="0.68" stroke-width="2"/>
+    <line x1="458" y1="418" x2="742" y2="418" stroke="#d49e6a" stroke-opacity="0.48" stroke-width="1.2"/>
+  </g>
+
+  <!-- ICONIC 1963 CLUSTER OF VINTAGE CHROME BROADCAST MICROPHONES -->
+  <g id="microphone-cluster">
+    <!-- Slender black shielded microphone cables looping behind lectern rim -->
+    <g fill="none" stroke="#12181f" stroke-width="3.2" stroke-linecap="round">
+      <path d="M 526,374 C 520,398 548,408 552,374"/>
+      <path d="M 588,374 C 584,404 624,404 620,374"/>
+      <path d="M 654,374 C 660,398 688,396 678,374"/>
+    </g>
+
+    <!-- Clamped Chrome Mounting Bar across lectern top -->
+    <rect x="498" y="362" width="204" height="10" rx="4" fill="url(#chromeBody)" stroke="#1b262e" stroke-width="1"/>
+    <rect x="524" y="356" width="16" height="16" rx="2" fill="#2a3842"/>
+    <rect x="660" y="356" width="16" height="16" rx="2" fill="#2a3842"/>
+
+    <!-- Gooseneck Chrome Stems fanning gracefully upward -->
+    <g fill="none" stroke="url(#chromeStem)" stroke-width="5.5" stroke-linecap="round">
+      <path d="M 532,364 C 516,324 504,296 492,268"/>
+      <path d="M 556,364 C 546,318 542,280 538,242"/>
+      <path d="M 582,364 C 578,314 576,272 574,232"/>
+      <path d="M 602,364 L 602,216"/>
+      <path d="M 622,364 C 626,314 630,276 636,238"/>
+      <path d="M 646,364 C 656,320 666,288 674,254"/>
+      <path d="M 668,364 C 686,328 700,304 712,276"/>
+    </g>
+
+    <!-- MIC 1 (Far Left): Slender Chrome Broadcast Stick (EV-635 style) -->
+    <g transform="translate(490, 264) rotate(-24)">
+      <rect x="-10" y="-42" width="20" height="44" rx="8" fill="url(#chromeBody)" stroke="#1b2830" stroke-width="1"/>
+      <ellipse cx="0" cy="-36" rx="10" ry="6" fill="#24333c"/>
+      <line x1="-8" y1="-26" x2="8" y2="-26" stroke="#18232b" stroke-width="1.6"/>
+      <line x1="-8" y1="-20" x2="8" y2="-20" stroke="#18232b" stroke-width="1.6"/>
+    </g>
+
+    <!-- MIC 2 (Mid-Left): Vintage Shure 55 Ribbed Chrome Bullet Mic -->
+    <g transform="translate(537, 236) rotate(-12)">
+      <rect x="-17" y="-54" width="34" height="52" rx="16" fill="url(#chromeBody)" stroke="#1b2830" stroke-width="1.2"/>
+      <g stroke="#1b262e" stroke-width="2">
+        <line x1="-15" y1="-40" x2="15" y2="-40"/>
+        <line x1="-16" y1="-32" x2="16" y2="-32"/>
+        <line x1="-16" y1="-24" x2="16" y2="-24"/>
+        <line x1="-15" y1="-16" x2="15" y2="-16"/>
+      </g>
+      <rect x="-3" y="-53" width="6" height="48" rx="3" fill="#ffffff" opacity="0.65"/>
+      <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#26353e"/>
+    </g>
+
+    <!-- MIC 3 (Inner-Left): Spherical Chrome-Mesh Broadcast Mic -->
+    <g transform="translate(574, 224) rotate(-5)">
+      <rect x="-7" y="-12" width="14" height="22" rx="3" fill="url(#chromeBody)"/>
+      <circle cx="0" cy="-26" r="18" fill="url(#chromeBall)" stroke="#1a262e" stroke-width="1.1"/>
+      <path d="M -17,-26 Q 0,-21 17,-26" fill="none" stroke="#1d2b34" stroke-width="2.2"/>
+      <path d="M -14,-36 Q 0,-32 14,-36" fill="none" stroke="#1d2b34" stroke-width="1.2" opacity="0.65"/>
+      <path d="M -14,-16 Q 0,-12 14,-16" fill="none" stroke="#1d2b34" stroke-width="1.2" opacity="0.65"/>
+    </g>
+
+    <!-- MIC 5 (Inner-Right): Vintage Chrome Ribbon Mic (77-DX pill) -->
+    <g transform="translate(636, 232) rotate(8)">
+      <rect x="-16" y="-56" width="32" height="54" rx="15" fill="url(#chromeBody)" stroke="#1b2830" stroke-width="1.2"/>
+      <g stroke="#1a252d" stroke-width="1.8">
+        <line x1="-14" y1="-44" x2="14" y2="-44"/>
+        <line x1="-15" y1="-36" x2="15" y2="-36"/>
+        <line x1="-15" y1="-28" x2="15" y2="-28"/>
+        <line x1="-15" y1="-20" x2="15" y2="-20"/>
+        <line x1="-14" y1="-12" x2="14" y2="-12"/>
+      </g>
+      <rect x="-2.5" y="-55" width="5" height="50" rx="2.5" fill="#fff7e2" opacity="0.72"/>
+      <rect x="-8" y="-3" width="16" height="9" rx="2" fill="#25343d"/>
+    </g>
+
+    <!-- MIC 6 (Mid-Right): Spherical Chrome Ball Mic -->
+    <g transform="translate(676, 248) rotate(16)">
+      <rect x="-7" y="-10" width="14" height="20" rx="3" fill="url(#chromeBody)"/>
+      <circle cx="0" cy="-24" r="16" fill="url(#chromeBall)" stroke="#1b2730" stroke-width="1.1"/>
+      <path d="M -15,-24 Q 0,-20 15,-24" fill="none" stroke="#1b2830" stroke-width="2"/>
+    </g>
+
+    <!-- MIC 7 (Far Right): Slender Chrome Stick Mic -->
+    <g transform="translate(714, 272) rotate(26)">
+      <rect x="-9" y="-42" width="18" height="44" rx="7" fill="url(#chromeBody)" stroke="#1a262e" stroke-width="1"/>
+      <line x1="-7" y1="-28" x2="7" y2="-28" stroke="#18232b" stroke-width="1.6"/>
+      <line x1="-7" y1="-22" x2="7" y2="-22" stroke="#18232b" stroke-width="1.6"/>
+    </g>
+
+    <!-- MIC 4 (CENTER HERO): Iconic Large RCA 44-BX Brushed-Chrome Ribbon Microphone -->
+    <g transform="translate(602, 212)">
+      <!-- U-shaped chrome cradle yoke -->
+      <path d="M -28,-22 L -28,-4 Q -28,12 0,12 Q 28,12 28,-4 L 28,-22" fill="none" stroke="url(#chromeStem)" stroke-width="5" stroke-linecap="round"/>
+      <!-- Pill-shaped acoustic body -->
+      <rect x="-22" y="-76" width="44" height="78" rx="22" fill="url(#chromeBody)" stroke="#1a252d" stroke-width="1.5"/>
+      <!-- Recessed dark acoustic ribbon mesh & horizontal louver ribs -->
+      <rect x="-17" y="-66" width="34" height="58" rx="14" fill="#182228" opacity="0.58"/>
+      <g stroke="#e8f5f9" stroke-width="2.1" stroke-opacity="0.86">
+        <line x1="-18" y1="-58" x2="18" y2="-58"/>
+        <line x1="-20" y1="-50" x2="20" y2="-50"/>
+        <line x1="-21" y1="-42" x2="21" y2="-42"/>
+        <line x1="-21" y1="-34" x2="21" y2="-34"/>
+        <line x1="-21" y1="-26" x2="21" y2="-26"/>
+        <line x1="-20" y1="-18" x2="20" y2="-18"/>
+        <line x1="-18" y1="-10" x2="18" y2="-10"/>
+      </g>
+      <!-- Center vertical chrome spine bar catching warm golden light -->
+      <rect x="-3.5" y="-75" width="7" height="76" rx="3.5" fill="url(#chromeBody)"/>
+      <line x1="1" y1="-73" x2="1" y2="0" stroke="#fffdf5" stroke-width="2" stroke-opacity="0.9"/>
+      <!-- Side thumbscrews on yoke -->
+      <circle cx="-28" cy="-26" r="4.5" fill="url(#chromeBall)"/>
+      <circle cx="28" cy="-26" r="4.5" fill="url(#chromeBall)"/>
+    </g>
+
+    <!-- Warm Golden-White Specular Star Glints on the Chrome Cluster -->
+    <g filter="url(#glintGlow)" opacity="0.92">
+      <g transform="translate(604, 150)">
+        <line x1="-18" y1="0" x2="18" y2="0" stroke="#fff7df" stroke-width="1.3"/>
+        <line x1="0" y1="-18" x2="0" y2="18" stroke="#fff7df" stroke-width="1.3"/>
+        <circle cx="0" cy="0" r="3.4" fill="#ffffff"/>
+      </g>
+      <g transform="translate(642, 186)">
+        <line x1="-12" y1="0" x2="12" y2="0" stroke="#fff5d6" stroke-width="1.1"/>
+        <line x1="0" y1="-12" x2="0" y2="12" stroke="#fff5d6" stroke-width="1.1"/>
+        <circle cx="0" cy="0" r="2.4" fill="#ffffff"/>
+      </g>
+      <g transform="translate(534, 194)">
+        <line x1="-10" y1="0" x2="10" y2="0" stroke="#d8f4fc" stroke-width="1"/>
+        <line x1="0" y1="-10" x2="0" y2="10" stroke="#d8f4fc" stroke-width="1"/>
+        <circle cx="0" cy="0" r="2.1" fill="#ffffff"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Radiant Warm-Gold & Cool-Teal Dust Motes suspended in the Orator's Beam (clear of top-left 0..420 x 0..110) -->
+  <g>
+    <circle cx="678" cy="96" r="1.9" fill="#fff0c4" opacity="0.68"/>
+    <circle cx="754" cy="134" r="1.5" fill="#fff0c4" opacity="0.6"/>
+    <circle cx="818" cy="186" r="2.2" fill="#ffe7ad" opacity="0.55"/>
+    <circle cx="868" cy="248" r="1.4" fill="#fff0c4" opacity="0.5"/>
+    <circle cx="786" cy="296" r="1.8" fill="#ffe7ad" opacity="0.65"/>
+    <circle cx="834" cy="374" r="1.5" fill="#fff0c4" opacity="0.48"/>
+    <circle cx="792" cy="468" r="2.0" fill="#ffe7ad" opacity="0.52"/>
+    <circle cx="852" cy="542" r="1.4" fill="#9cd8e6" opacity="0.48"/>
+    <circle cx="512" cy="138" r="1.6" fill="#9cd8e6" opacity="0.56"/>
+    <circle cx="468" cy="204" r="1.4" fill="#9cd8e6" opacity="0.48"/>
+    <circle cx="424" cy="292" r="1.9" fill="#9cd8e6" opacity="0.45"/>
+    <circle cx="382" cy="388" r="1.3" fill="#9cd8e6" opacity="0.42"/>
+    <circle cx="436" cy="472" r="1.6" fill="#fff0c4" opacity="0.48"/>
+    <circle cx="364" cy="554" r="1.5" fill="#9cd8e6" opacity="0.4"/>
+    <circle cx="566" cy="118" r="1.5" fill="#fff0c4" opacity="0.62"/>
+    <circle cx="642" cy="144" r="1.3" fill="#fff0c4" opacity="0.66"/>
+    <circle cx="716" cy="208" r="1.6" fill="#fff0c4" opacity="0.6"/>
+    <circle cx="478" cy="342" r="1.4" fill="#9cd8e6" opacity="0.46"/>
+    <circle cx="942" cy="322" r="1.3" fill="#9cd8e6" opacity="0.36"/>
+    <circle cx="298" cy="462" r="1.2" fill="#9cd8e6" opacity="0.34"/>
+  </g>
+
+  <!-- Seamless Card Vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

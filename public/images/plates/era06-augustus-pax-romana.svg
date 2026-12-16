@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Void -->
+    <radialGradient id="bg-void" cx="54%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#1b182c"/>
+      <stop offset="38%" stop-color="#100f1c"/>
+      <stop offset="72%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="rim-halo" cx="52%" cy="42%" r="42%">
+      <stop offset="0%" stop-color="#8878b0" stop-opacity="0.36"/>
+      <stop offset="48%" stop-color="#695a94" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="spot-cone" x1="56%" y1="0%" x2="48%" y2="85%">
+      <stop offset="0%" stop-color="#d5ccf2" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#8878b0" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8878b0" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Plinth Gradients -->
+    <linearGradient id="plinth-top" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#2c283e"/>
+      <stop offset="45%" stop-color="#1b1928"/>
+      <stop offset="100%" stop-color="#11101a"/>
+    </linearGradient>
+    <linearGradient id="plinth-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1928"/>
+      <stop offset="100%" stop-color="#0a0911"/>
+    </linearGradient>
+    <linearGradient id="plinth-r" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#272338"/>
+      <stop offset="55%" stop-color="#14131f"/>
+      <stop offset="100%" stop-color="#09080f"/>
+    </linearGradient>
+
+    <!-- Roman Travertine & White Marble -->
+    <linearGradient id="marble-front" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#efeae2"/>
+      <stop offset="38%" stop-color="#cfc7be"/>
+      <stop offset="76%" stop-color="#857d88"/>
+      <stop offset="100%" stop-color="#4c475a"/>
+    </linearGradient>
+    <linearGradient id="marble-shadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c748c"/>
+      <stop offset="55%" stop-color="#3c384a"/>
+      <stop offset="100%" stop-color="#1e1c29"/>
+    </linearGradient>
+    <linearGradient id="marble-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f4ef"/>
+      <stop offset="60%" stop-color="#d8d0e4"/>
+      <stop offset="100%" stop-color="#9b90b8"/>
+    </linearGradient>
+
+    <!-- Shimmering Silver Water Channel -->
+    <linearGradient id="water-silver" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8878b0" stop-opacity="0.3"/>
+      <stop offset="22%" stop-color="#d5e2f7"/>
+      <stop offset="52%" stop-color="#ffffff"/>
+      <stop offset="80%" stop-color="#c9c2eb"/>
+      <stop offset="100%" stop-color="#8878b0" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <!-- Hammered Gold Laurel Wreath -->
+    <linearGradient id="gold-leaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4c4"/>
+      <stop offset="32%" stop-color="#e5bc63"/>
+      <stop offset="72%" stop-color="#9e7226"/>
+      <stop offset="100%" stop-color="#4c3512"/>
+    </linearGradient>
+    <linearGradient id="gold-stem" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9c7028"/>
+      <stop offset="50%" stop-color="#f7dc92"/>
+      <stop offset="100%" stop-color="#78541c"/>
+    </linearGradient>
+
+    <!-- Basalt Cobblestone Road -->
+    <linearGradient id="basalt-stone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#585469"/>
+      <stop offset="55%" stop-color="#312f3d"/>
+      <stop offset="100%" stop-color="#191822"/>
+    </linearGradient>
+
+    <!-- Reusable Hammered Gold Laurel Leaf -->
+    <g id="laurel-leaf">
+      <path d="M 0,0 C 5,-10 5,-22 0,-30 C -5,-22 -5,-10 0,0 Z" fill="url(#gold-leaf)" stroke="#5c4014" stroke-width="0.6"/>
+      <line x1="0" y1="-2" x2="0" y2="-26" stroke="#fff7d6" stroke-width="0.55" opacity="0.65"/>
+    </g>
+
+    <filter id="soft-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="shadow-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="glow-soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Obsidian Void Backdrop -->
+  <rect width="1200" height="900" fill="url(#bg-void)"/>
+  <polygon points="580,-20 960,-20 790,780 280,780" fill="url(#spot-cone)" filter="url(#soft-blur)"/>
+  <ellipse cx="600" cy="435" rx="450" ry="305" fill="url(#rim-halo)"/>
+
+  <!-- Sculpted Dark Obsidian Museum Platform -->
+  <g id="plinth">
+    <ellipse cx="600" cy="754" rx="445" ry="70" fill="#030306" opacity="0.93" filter="url(#soft-blur)"/>
+    <polygon points="600,766 985,664 985,704 600,806" fill="url(#plinth-r)"/>
+    <polygon points="215,664 600,766 600,806 215,704" fill="url(#plinth-l)"/>
+    <polygon points="600,564 985,664 600,766 215,664" fill="url(#plinth-top)"/>
+    <polyline points="215,664 600,564 985,664" fill="none" stroke="#9d8dc4" stroke-width="1.2" opacity="0.46"/>
+    <polyline points="215,664 600,766 985,664" fill="none" stroke="#b9abde" stroke-width="1.4" opacity="0.56"/>
+  </g>
+
+  <!-- CURVING BASALT-COBBLED ROMAN IMPERIAL ROAD (Via Appia sweeping under central arch) -->
+  <g id="roman-road">
+    <!-- Roadbed Curbing -->
+    <path d="M 556,574 C 588,598 632,624 686,652 C 742,680 784,698 832,704 L 686,742 C 638,718 594,692 544,654 C 510,628 492,604 486,584 Z"
+          fill="#1b1a24" stroke="#8f80b8" stroke-width="1" stroke-opacity="0.42"/>
+    <!-- Polygonal Fitted Basalt Paving Stones -->
+    <g fill="url(#basalt-stone)" stroke="#121118" stroke-width="1.4">
+      <polygon points="502,592 536,586 558,602 524,610"/>
+      <polygon points="538,586 572,594 592,612 560,606"/>
+      <polygon points="524,612 562,608 584,628 544,634"/>
+      <polygon points="564,610 604,616 628,638 588,632"/>
+      <polygon points="548,636 592,634 620,656 574,660"/>
+      <polygon points="596,636 642,642 672,666 624,660"/>
+      <polygon points="578,662 630,662 664,688 610,688"/>
+      <polygon points="634,664 688,672 726,698 668,690"/>
+      <polygon points="614,690 676,692 714,720 652,718"/>
+      <polygon points="680,694 742,702 780,722 718,722"/>
+      <polygon points="746,704 806,704 824,714 776,722"/>
+    </g>
+    <!-- Raised Marble Curbstones flanking the Road -->
+    <path d="M 488,586 C 512,626 574,678 686,742" fill="none" stroke="#b6a9c9" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+    <path d="M 556,574 C 606,618 710,676 830,704" fill="none" stroke="#9e92b5" stroke-width="3.5" stroke-linecap="round" opacity="0.45"/>
+  </g>
+
+  <!-- Ground Contact Shadows beneath Aqueduct Piers & Foreground Plinth -->
+  <g filter="url(#shadow-blur)" opacity="0.86">
+    <ellipse cx="332" cy="624" rx="48" ry="16" fill="#040408"/>
+    <ellipse cx="476" cy="602" rx="48" ry="16" fill="#040408"/>
+    <ellipse cx="672" cy="596" rx="48" ry="16" fill="#040408"/>
+    <ellipse cx="838" cy="616" rx="48" ry="16" fill="#040408"/>
+    <ellipse cx="448" cy="698" rx="126" ry="26" fill="#040408"/>
+  </g>
+
+  <!-- ARTIFACT 1: MULTI-TIERED WHITE-MARBLE ROMAN AQUEDUCT ARCHWAY -->
+  <g id="roman-aqueduct">
+    <!-- Back-Depth Shadow Extrusion (3D Thickness of Piers & Vaults) -->
+    <path d="M 308,284 L 892,284 L 892,608 L 832,608 L 832,468 A 56,56 0 0,0 720,468 L 720,594 L 664,594 L 664,458 A 70,70 0 0,0 524,458 L 524,598 L 466,598 L 466,468 A 54,54 0 0,0 358,468 L 358,616 L 308,616 Z"
+          fill="url(#marble-shadow)" stroke="#7c7098" stroke-width="0.9"/>
+
+    <!-- Main Sculpted Front Marble Facade (Lower Grand Arcade of 3 Arches + Upper Arcade of 6 Arches) -->
+    <path d="M 288,292 L 872,292 L 872,616 L 812,616 L 812,474 A 56,56 0 0,0 700,474 L 700,602 L 642,602 L 642,464 A 70,70 0 0,0 502,464 L 502,606 L 446,606 L 446,474 A 54,54 0 0,0 338,474 L 338,622 L 288,622 Z"
+          fill="url(#marble-front)" stroke="#d9d0f2" stroke-width="1.3" stroke-opacity="0.72"/>
+
+    <!-- Upper Arcade Pierced Vault Arches (6 Crisp Semicircular Arches cut cleanly through upper tier) -->
+    <g fill="#0c0b15" stroke="#857c9c" stroke-width="1.2">
+      <path d="M 326,386 L 326,342 A 22,22 0 0,1 370,342 L 370,386 Z"/>
+      <path d="M 412,386 L 412,342 A 22,22 0 0,1 456,342 L 456,386 Z"/>
+      <path d="M 498,386 L 498,342 A 22,22 0 0,1 542,342 L 542,386 Z"/>
+      <path d="M 584,386 L 584,342 A 22,22 0 0,1 628,342 L 628,386 Z"/>
+      <path d="M 670,386 L 670,342 A 22,22 0 0,1 714,342 L 714,386 Z"/>
+      <path d="M 756,386 L 756,342 A 22,22 0 0,1 800,342 L 800,386 Z"/>
+    </g>
+    <!-- Inner Shadow Depth inside Upper Arches -->
+    <g fill="#2b273a" opacity="0.85">
+      <path d="M 358,386 L 358,342 A 22,22 0 0,0 342,322 A 22,22 0 0,1 370,342 L 370,386 Z"/>
+      <path d="M 444,386 L 444,342 A 22,22 0 0,0 428,322 A 22,22 0 0,1 456,342 L 456,386 Z"/>
+      <path d="M 530,386 L 530,342 A 22,22 0 0,0 514,322 A 22,22 0 0,1 542,342 L 542,386 Z"/>
+      <path d="M 616,386 L 616,342 A 22,22 0 0,0 600,322 A 22,22 0 0,1 628,342 L 628,386 Z"/>
+      <path d="M 702,386 L 702,342 A 22,22 0 0,0 686,322 A 22,22 0 0,1 714,342 L 714,386 Z"/>
+      <path d="M 788,386 L 788,342 A 22,22 0 0,0 772,322 A 22,22 0 0,1 800,342 L 800,386 Z"/>
+    </g>
+
+    <!-- Classical Horizontal Stringcourse Cornices & Pier Capitals -->
+    <rect x="282" y="386" width="596" height="12" rx="1" fill="url(#marble-top)" stroke="#5b546c" stroke-width="0.9"/>
+    <rect x="282" y="286" width="596" height="12" rx="1" fill="url(#marble-top)" stroke="#625a75" stroke-width="0.9"/>
+    <!-- Lower Pier Impost Capitals -->
+    <g fill="#e3dcd2" stroke="#625a75" stroke-width="0.9">
+      <rect x="284" y="472" width="58" height="8"/>
+      <rect x="442" y="472" width="64" height="8"/>
+      <rect x="638" y="472" width="66" height="8"/>
+      <rect x="808" y="472" width="68" height="8"/>
+    </g>
+
+    <!-- Subtle Carved Ashlar Stone Block & Voussoir Lines -->
+    <g stroke="#544d63" stroke-width="0.8" opacity="0.48" fill="none">
+      <path d="M 334,474 A 58,58 0 0,1 450,474"/>
+      <path d="M 498,464 A 74,74 0 0,1 646,464"/>
+      <path d="M 696,474 A 60,60 0 0,1 816,474"/>
+      <line x1="292" y1="536" x2="338" y2="536"/>
+      <line x1="446" y1="536" x2="502" y2="536"/>
+      <line x1="642" y1="536" x2="700" y2="536"/>
+      <line x1="812" y1="536" x2="872" y2="536"/>
+    </g>
+
+    <!-- Top Water Channel (Specus) carrying a Shimmering Silver Thread of Water -->
+    <polygon points="282,286 306,274 892,274 878,286" fill="url(#marble-top)" stroke="#e4dcf7" stroke-width="1"/>
+    <!-- Shimmering Silver-Lavender Flowing Water Ribbon -->
+    <path d="M 294,280 L 882,280" stroke="url(#water-silver)" stroke-width="5.5" stroke-linecap="round" filter="url(#glow-soft)"/>
+    <path d="M 326,280 L 844,280" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="28 18 14 22" opacity="0.88"/>
+  </g>
+
+  <!-- ARTIFACT 2: CARVED MARBLE FOREGROUND PLINTH WITH HAMMERED GOLD LAUREL WREATH -->
+  <g id="laurel-plinth-hero">
+    <!-- Small Sculpted White-Marble Altar Plinth (Foreground-Left-Center) -->
+    <polygon points="446,612 562,644 446,678 330,644" fill="url(#marble-top)" stroke="#e8e1f7" stroke-width="1.2" stroke-opacity="0.78"/>
+    <polygon points="330,644 446,678 446,718 330,684" fill="url(#marble-front)" stroke="#625a75" stroke-width="1"/>
+    <polygon points="446,678 562,644 562,684 446,718" fill="url(#marble-shadow)" stroke="#a898cf" stroke-width="1.1" stroke-opacity="0.65"/>
+    <!-- Moulded Base Trim -->
+    <polyline points="324,686 446,722 568,686" fill="none" stroke="#cfc5eb" stroke-width="1.4" opacity="0.65"/>
+
+    <!-- Gleaming Hammered Gold Laurel Wreath (Corona Triumphalis) Resting on Plinth -->
+    <g transform="translate(446,634)">
+      <!-- Subtle golden ambient reflection on marble top -->
+      <ellipse cx="0" cy="14" rx="74" ry="26" fill="#e5bc63" opacity="0.22" filter="url(#soft-blur)"/>
+      <!-- Contact shadow beneath wreath -->
+      <ellipse cx="0" cy="12" rx="68" ry="22" fill="#181422" opacity="0.72" filter="url(#shadow-blur)"/>
+
+      <!-- Golden Wreath Circular Stems (Perspectival Foreshortened Ellipse) -->
+      <path d="M -68,2 C -68,-28 -36,-44 0,-42 C 36,-44 68,-28 68,2 C 68,28 38,44 0,44 C -38,44 -68,28 -68,2"
+            fill="none" stroke="url(#gold-stem)" stroke-width="4.2"/>
+
+      <!-- Left Branch Layered Hammered Gold Laurel Leaves -->
+      <g>
+        <use href="#laurel-leaf" transform="translate(-8,42) rotate(-78) scale(0.95)"/>
+        <use href="#laurel-leaf" transform="translate(-26,38) rotate(-62) scale(1.0)"/>
+        <use href="#laurel-leaf" transform="translate(-44,30) rotate(-42) scale(1.02)"/>
+        <use href="#laurel-leaf" transform="translate(-58,16) rotate(-22) scale(1.04)"/>
+        <use href="#laurel-leaf" transform="translate(-66,0) rotate(-4) scale(1.02)"/>
+        <use href="#laurel-leaf" transform="translate(-62,-16) rotate(18) scale(0.98)"/>
+        <use href="#laurel-leaf" transform="translate(-48,-30) rotate(42) scale(0.95)"/>
+        <use href="#laurel-leaf" transform="translate(-28,-38) rotate(62) scale(0.9)"/>
+        <!-- Inner opposing leaves left -->
+        <use href="#laurel-leaf" transform="translate(-34,26) rotate(-18) scale(0.82)"/>
+        <use href="#laurel-leaf" transform="translate(-50,12) rotate(12) scale(0.84)"/>
+        <use href="#laurel-leaf" transform="translate(-52,-8) rotate(36) scale(0.82)"/>
+        <use href="#laurel-leaf" transform="translate(-36,-24) rotate(68) scale(0.78)"/>
+      </g>
+
+      <!-- Right Branch Layered Hammered Gold Laurel Leaves -->
+      <g>
+        <use href="#laurel-leaf" transform="translate(8,42) rotate(78) scale(0.95)"/>
+        <use href="#laurel-leaf" transform="translate(26,38) rotate(62) scale(1.0)"/>
+        <use href="#laurel-leaf" transform="translate(44,30) rotate(42) scale(1.02)"/>
+        <use href="#laurel-leaf" transform="translate(58,16) rotate(22) scale(1.04)"/>
+        <use href="#laurel-leaf" transform="translate(66,0) rotate(4) scale(1.02)"/>
+        <use href="#laurel-leaf" transform="translate(62,-16) rotate(-18) scale(0.98)"/>
+        <use href="#laurel-leaf" transform="translate(48,-30) rotate(-42) scale(0.95)"/>
+        <use href="#laurel-leaf" transform="translate(28,-38) rotate(-62) scale(0.9)"/>
+        <!-- Inner opposing leaves right -->
+        <use href="#laurel-leaf" transform="translate(34,26) rotate(18) scale(0.82)"/>
+        <use href="#laurel-leaf" transform="translate(50,12) rotate(-12) scale(0.84)"/>
+        <use href="#laurel-leaf" transform="translate(52,-8) rotate(-36) scale(0.82)"/>
+        <use href="#laurel-leaf" transform="translate(36,-24) rotate(-68) scale(0.78)"/>
+      </g>
+
+      <!-- Small Hammered Gold Berries & Front Ribbon Knot -->
+      <g fill="#fff2be" stroke="#7d591c" stroke-width="0.7">
+        <circle cx="-46" cy="22" r="3"/>
+        <circle cx="46" cy="22" r="3"/>
+        <circle cx="-54" cy="-12" r="2.8"/>
+        <circle cx="54" cy="-12" r="2.8"/>
+      </g>
+      <path d="M -8,42 C -2,36 2,36 8,42 C 2,48 -2,48 -8,42 Z" fill="url(#gold-leaf)" stroke="#5c4014" stroke-width="0.8"/>
+      <path d="M -4,44 C -16,52 -24,56 -34,58 M 4,44 C 18,52 26,56 38,57" fill="none" stroke="url(#gold-stem)" stroke-width="3.2" stroke-linecap="round"/>
+
+      <!-- Crisp Specular Gold Glint -->
+      <circle cx="-54" cy="-2" r="2.8" fill="#ffffff" opacity="0.9" filter="url(#glow-soft)"/>
+      <circle cx="44" cy="28" r="2.4" fill="#fff7d6" opacity="0.85" filter="url(#glow-soft)"/>
+    </g>
+  </g>
+
+  <!-- Floating Atmospheric Dust & Starlight Motes (top-left 0..420, 0..110 clear) -->
+  <g fill="#dfd7f7" filter="url(#glow-soft)">
+    <circle cx="516" cy="126" r="1.9" opacity="0.68"/>
+    <circle cx="644" cy="108" r="2.2" opacity="0.74"/>
+    <circle cx="766" cy="148" r="1.6" opacity="0.6"/>
+    <circle cx="888" cy="182" r="1.9" opacity="0.52"/>
+    <circle cx="952" cy="288" r="1.6" opacity="0.46"/>
+    <circle cx="462" cy="176" r="1.5" opacity="0.58"/>
+    <circle cx="586" cy="198" r="2.1" opacity="0.72"/>
+    <circle cx="716" cy="212" r="1.6" opacity="0.62"/>
+    <circle cx="842" cy="236" r="1.8" opacity="0.56"/>
+    <circle cx="956" cy="422" r="1.7" opacity="0.44"/>
+    <circle cx="928" cy="548" r="1.4" opacity="0.38"/>
+    <circle cx="272" cy="312" r="1.6" opacity="0.44"/>
+    <circle cx="242" cy="452" r="1.8" opacity="0.4"/>
+    <circle cx="268" cy="574" r="1.5" opacity="0.42"/>
+    <circle cx="574" cy="442" r="1.7" opacity="0.6"/>
+    <circle cx="762" cy="466" r="1.5" opacity="0.54"/>
+    <circle cx="512" cy="798" r="1.4" opacity="0.34"/>
+    <circle cx="722" cy="804" r="1.5" opacity="0.34"/>
+  </g>
+  <!-- Shimmering Water Mist Specks Above Aqueduct Channel -->
+  <g fill="#eef4ff" opacity="0.72" filter="url(#glow-soft)">
+    <circle cx="422" cy="262" r="1.6"/>
+    <circle cx="556" cy="256" r="1.8"/>
+    <circle cx="688" cy="260" r="1.5"/>
+    <circle cx="792" cy="258" r="1.4"/>
+  </g>
+</svg>

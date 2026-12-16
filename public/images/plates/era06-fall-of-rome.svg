@@ -1,0 +1,314 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Fading Twilight Obsidian Void -->
+    <radialGradient id="bg-void" cx="52%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#191629"/>
+      <stop offset="38%" stop-color="#0f0e1a"/>
+      <stop offset="72%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="moon-rim-halo" cx="54%" cy="46%" r="40%">
+      <stop offset="0%" stop-color="#8878b0" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#5e5185" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="moon-cone" x1="60%" y1="0%" x2="46%" y2="85%">
+      <stop offset="0%" stop-color="#cfc5ed" stop-opacity="0.17"/>
+      <stop offset="50%" stop-color="#8878b0" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#8878b0" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Moss-Edged Cobble Stone Plinth -->
+    <linearGradient id="plinth-top" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#2a273b"/>
+      <stop offset="45%" stop-color="#1a1826"/>
+      <stop offset="100%" stop-color="#11101a"/>
+    </linearGradient>
+    <linearGradient id="plinth-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1928"/>
+      <stop offset="100%" stop-color="#0a0911"/>
+    </linearGradient>
+    <linearGradient id="plinth-r" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#272338"/>
+      <stop offset="55%" stop-color="#14131f"/>
+      <stop offset="100%" stop-color="#09080f"/>
+    </linearGradient>
+
+    <!-- Weathered Cracked White-Marble Column Drum -->
+    <linearGradient id="marble-cylinder" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#ece8e4"/>
+      <stop offset="28%" stop-color="#c9c2be"/>
+      <stop offset="65%" stop-color="#767080"/>
+      <stop offset="92%" stop-color="#373345"/>
+      <stop offset="100%" stop-color="#9e8ec7"/>
+    </linearGradient>
+    <radialGradient id="marble-end" cx="42%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#dfd9d2"/>
+      <stop offset="45%" stop-color="#9e96a0"/>
+      <stop offset="85%" stop-color="#565063"/>
+      <stop offset="100%" stop-color="#a898cf"/>
+    </radialGradient>
+
+    <!-- Tarnished Bronze Roman Legionary Eagle Standard (Aquila) -->
+    <linearGradient id="bronze-tarnish" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3ca94"/>
+      <stop offset="26%" stop-color="#9c7944"/>
+      <stop offset="58%" stop-color="#4e4432"/>
+      <stop offset="84%" stop-color="#47665c"/>
+      <stop offset="100%" stop-color="#9e8ec7"/>
+    </linearGradient>
+    <linearGradient id="bronze-staff" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4ba88"/>
+      <stop offset="50%" stop-color="#695130"/>
+      <stop offset="100%" stop-color="#2c241b"/>
+    </linearGradient>
+
+    <!-- Tilted Gilded Laurel Crown -->
+    <linearGradient id="gilded-crown" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e2a4"/>
+      <stop offset="42%" stop-color="#b88c42"/>
+      <stop offset="82%" stop-color="#5c431b"/>
+      <stop offset="100%" stop-color="#9e8ec7"/>
+    </linearGradient>
+
+    <!-- Dark-Green Moonlit Ivy Vine -->
+    <linearGradient id="ivy-leaf-grad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#88a898"/>
+      <stop offset="32%" stop-color="#3c624e"/>
+      <stop offset="76%" stop-color="#1c342b"/>
+      <stop offset="100%" stop-color="#101e1c"/>
+    </linearGradient>
+
+    <!-- Reusable Three-Lobed Ivy Leaf -->
+    <g id="ivy-leaf">
+      <path d="M 0,0 C -8,-4 -15,-12 -12,-18 C -7,-16 -4,-20 0,-26 C 4,-20 7,-16 12,-18 C 15,-12 8,-4 0,0 Z"
+            fill="url(#ivy-leaf-grad)" stroke="#b3c9c2" stroke-width="0.7" stroke-opacity="0.62"/>
+      <path d="M 0,-2 L 0,-22 M 0,-10 L -7,-15 M 0,-10 L 7,-15" stroke="#9ebaa8" stroke-width="0.55" opacity="0.48"/>
+    </g>
+
+    <filter id="soft-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="shadow-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="glow-soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Fading Twilight Obsidian Void Backdrop -->
+  <rect width="1200" height="900" fill="url(#bg-void)"/>
+  <polygon points="620,-20 970,-20 790,780 310,780" fill="url(#moon-cone)" filter="url(#soft-blur)"/>
+  <ellipse cx="610" cy="465" rx="430" ry="300" fill="url(#moon-rim-halo)"/>
+
+  <!-- Subtle Fading Crescent Moon Halo in Upper-Right Sky -->
+  <g opacity="0.22">
+    <circle cx="848" cy="186" r="46" fill="#d5ccf2" filter="url(#soft-blur)"/>
+    <path d="M 852,152 A 34,34 0 1,0 874,212 A 28,28 0 1,1 852,152 Z" fill="#e5dff7"/>
+  </g>
+
+  <!-- Sculpted Moss-Edged Cobble Platform Plinth -->
+  <g id="plinth">
+    <ellipse cx="600" cy="754" rx="445" ry="70" fill="#030306" opacity="0.93" filter="url(#soft-blur)"/>
+    <polygon points="600,766 985,664 985,704 600,806" fill="url(#plinth-r)"/>
+    <polygon points="215,664 600,766 600,806 215,704" fill="url(#plinth-l)"/>
+    <polygon points="600,564 985,664 600,766 215,664" fill="url(#plinth-top)"/>
+
+    <!-- Weathered Cobblestone Surface & Soft Moss Seams -->
+    <g fill="#262434" stroke="#13121c" stroke-width="1.4">
+      <polygon points="334,648 398,632 436,650 374,668"/>
+      <polygon points="402,630 472,616 512,636 440,650"/>
+      <polygon points="444,652 518,638 564,660 488,676"/>
+      <polygon points="524,636 602,620 648,644 570,660"/>
+      <polygon points="606,620 684,606 734,628 654,644"/>
+      <polygon points="658,646 740,630 792,654 712,672"/>
+      <polygon points="494,678 576,662 630,688 548,706"/>
+      <polygon points="582,662 664,648 716,674 636,690"/>
+      <polygon points="642,692 722,676 774,698 696,718"/>
+      <polygon points="380,670 452,654 490,676 420,694"/>
+    </g>
+    <!-- Soft Moss Cushions Creeping Along Cobble Joints -->
+    <g fill="#284236" opacity="0.62" filter="url(#shadow-blur)">
+      <ellipse cx="428" cy="662" rx="34" ry="10"/>
+      <ellipse cx="596" cy="686" rx="44" ry="12"/>
+      <ellipse cx="724" cy="664" rx="38" ry="10"/>
+      <ellipse cx="352" cy="642" rx="26" ry="8"/>
+    </g>
+
+    <polyline points="215,664 600,564 985,664" fill="none" stroke="#9d8dc4" stroke-width="1.2" opacity="0.46"/>
+    <polyline points="215,664 600,766 985,664" fill="none" stroke="#b9abde" stroke-width="1.4" opacity="0.56"/>
+  </g>
+
+  <!-- Ground Contact Shadows -->
+  <g filter="url(#shadow-blur)" opacity="0.9">
+    <ellipse cx="478" cy="616" rx="188" ry="42" fill="#040408"/>
+    <ellipse cx="752" cy="628" rx="146" ry="32" fill="#040408"/>
+    <ellipse cx="516" cy="698" rx="84" ry="18" fill="#040408"/>
+  </g>
+
+  <!-- ARTIFACT 1: CRACKED FLUTED WHITE-MARBLE CORINTHIAN COLUMN DRUM & CAPITAL FRAGMENT -->
+  <g id="fallen-corinthian-column">
+    <!-- Broken Acanthus-Leaf Corinthian Capital Fragment resting behind drum -->
+    <g transform="translate(358,472) rotate(-18)">
+      <path d="M -54,68 L -74,-28 L 74,-28 L 54,68 Z" fill="url(#marble-cylinder)" stroke="#cfc5eb" stroke-width="1.1"/>
+      <!-- Carved Corinthian Acanthus Leaves & Corner Volute Scroll -->
+      <path d="M -52,62 C -58,28 -44,6 -32,0 C -20,16 -22,42 -26,62 Z" fill="#dcd6d0" stroke="#4f495c" stroke-width="1"/>
+      <path d="M -22,64 C -24,24 -10,-2 0,-8 C 10,-2 24,24 22,64 Z" fill="#e6e0da" stroke="#4f495c" stroke-width="1"/>
+      <path d="M 26,62 C 22,42 20,16 32,0 C 44,6 58,28 52,62 Z" fill="#c7c0be" stroke="#4f495c" stroke-width="1"/>
+      <!-- Corner Spiraled Volutes -->
+      <circle cx="-64" cy="-16" r="14" fill="#d8d2ce" stroke="#4f495c" stroke-width="1.2"/>
+      <circle cx="-64" cy="-16" r="6" fill="none" stroke="#5c556b" stroke-width="1.1"/>
+      <circle cx="64" cy="-16" r="14" fill="#b8b0be" stroke="#4f495c" stroke-width="1.2"/>
+      <circle cx="64" cy="-16" r="6" fill="none" stroke="#5c556b" stroke-width="1.1"/>
+      <rect x="-82" y="-36" width="164" height="12" rx="2" fill="#ece8e4" stroke="#7a728a" stroke-width="1"/>
+    </g>
+
+    <!-- Main Fallen Fluted Marble Column Drum Lying Gently on Cobbles -->
+    <g transform="translate(496,554) rotate(12)">
+      <!-- Cylindrical Fluted Drum Body -->
+      <path d="M -154,-78 L 128,-78 C 154,-78 166,-42 166,0 C 166,42 154,78 128,78 L -154,78 C -174,78 -184,42 -184,0 C -184,-42 -174,-78 -154,-78 Z"
+            fill="url(#marble-cylinder)" stroke="#dcd3f2" stroke-width="1.4" stroke-opacity="0.72"/>
+
+      <!-- Deep Horizontal Classical Column Flutes with Sharp Chiaroscuro Ridges -->
+      <g stroke="#454054" stroke-width="1.3" opacity="0.72">
+        <line x1="-166" y1="-54" x2="112" y2="-54"/>
+        <line x1="-174" y1="-30" x2="104" y2="-30"/>
+        <line x1="-178" y1="-4" x2="100" y2="-4"/>
+        <line x1="-176" y1="22" x2="102" y2="22"/>
+        <line x1="-168" y1="48" x2="110" y2="48"/>
+      </g>
+      <!-- Highlighted Arris Flute Crests -->
+      <g stroke="#f7f4f0" stroke-width="1.1" opacity="0.58">
+        <line x1="-164" y1="-56" x2="110" y2="-56"/>
+        <line x1="-172" y1="-32" x2="102" y2="-32"/>
+        <line x1="-176" y1="-6" x2="98" y2="-6"/>
+        <line x1="-174" y1="20" x2="100" y2="20"/>
+      </g>
+
+      <!-- Exposed Broken Drum Cross-Section Face (Right End with Center Dowel Socket) -->
+      <ellipse cx="126" cy="0" rx="38" ry="78" fill="url(#marble-end)" stroke="#dfd7f5" stroke-width="1.3"/>
+      <rect x="116" y="-12" width="20" height="24" rx="2" fill="#2c2838" stroke="#857c9c" stroke-width="1"/>
+
+      <!-- Dramatic Weathered Structural Cracks & Chipped Marble Fracture -->
+      <g fill="none" stroke="#221e2e" stroke-linecap="round">
+        <path d="M -52,-78 L -34,-42 L -46,-14 L -18,16 L -28,44 L -14,76" stroke-width="2.2" opacity="0.88"/>
+        <path d="M -34,-42 L -8,-32 L 14,-44" stroke-width="1.2" opacity="0.72"/>
+        <path d="M 48,-76 L 38,-48 L 54,-28" stroke-width="1.6" opacity="0.78"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ARTIFACT 2: TARNISHED BRONZE ROMAN LEGIONARY EAGLE STANDARD (AQUILA) -->
+  <g id="legionary-eagle-standard">
+    <!-- Battered Bronze Standard Shaft & Phalera Medallions Resting Diagonally -->
+    <line x1="628" y1="676" x2="834" y2="412" stroke="url(#bronze-staff)" stroke-width="8" stroke-linecap="round"/>
+    <line x1="628" y1="676" x2="834" y2="412" stroke="#e6d6b0" stroke-width="1" opacity="0.5"/>
+
+    <!-- Crossbar & Legionary Disc Phalerae -->
+    <line x1="766" y1="454" x2="834" y2="508" stroke="url(#bronze-staff)" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="752" cy="516" rx="18" ry="18" fill="url(#bronze-tarnish)" stroke="#d9c496" stroke-width="1.1"/>
+    <circle cx="752" cy="516" r="9" fill="#3a3326" stroke="#b8985c" stroke-width="0.8"/>
+    <ellipse cx="716" cy="562" rx="16" ry="16" fill="url(#bronze-tarnish)" stroke="#cfc2eb" stroke-width="1"/>
+    <circle cx="716" cy="562" r="8" fill="#3a3326" stroke="#a68a52" stroke-width="0.8"/>
+
+    <!-- Sculpted Tarnished Bronze Imperial Eagle (Aquila) Perched at Apex -->
+    <g transform="translate(822,424) rotate(24)">
+      <!-- Pedestal Thunderbolt Clutched in Talons -->
+      <path d="M -38,24 L 38,24 L 32,32 L -32,32 Z" fill="url(#bronze-tarnish)" stroke="#ebd8ab" stroke-width="0.9"/>
+      <!-- Sweeping Outstretched Left Wing (Sculpted Layered Feathers) -->
+      <path d="M -8,10 C -36,-18 -64,-54 -78,-98 C -56,-84 -32,-68 -14,-44 C -24,-66 -30,-84 -32,-104 C -16,-84 -4,-58 0,-28 Z"
+            fill="url(#bronze-tarnish)" stroke="#e4daf7" stroke-width="1.1" stroke-opacity="0.72"/>
+      <!-- Sweeping Outstretched Right Wing -->
+      <path d="M 8,10 C 36,-16 64,-52 78,-96 C 56,-82 32,-66 14,-42 C 24,-64 30,-82 32,-102 C 16,-82 4,-56 0,-26 Z"
+            fill="url(#bronze-tarnish)" stroke="#e4daf7" stroke-width="1.1" stroke-opacity="0.72"/>
+      <!-- Feather Engraving Lines -->
+      <g stroke="#2c241b" stroke-width="1" opacity="0.72">
+        <line x1="-18" y1="-16" x2="-62" y2="-76"/>
+        <line x1="-12" y1="-26" x2="-44" y2="-84"/>
+        <line x1="18" y1="-16" x2="62" y2="-74"/>
+        <line x1="12" y1="-26" x2="44" y2="-82"/>
+      </g>
+      <!-- Sculpted Breast, Hooked Beak Head & Talons -->
+      <path d="M -14,14 C -18,-8 -14,-30 0,-36 C 14,-30 18,-8 14,14 L 8,24 L -8,24 Z"
+            fill="url(#bronze-tarnish)" stroke="#f0dba8" stroke-width="1"/>
+      <!-- Eagle Head Turning Sideways -->
+      <path d="M -8,-32 C -12,-46 -2,-56 10,-52 C 18,-50 22,-42 18,-36 C 14,-38 10,-36 8,-30 Z"
+            fill="url(#bronze-tarnish)" stroke="#f0dba8" stroke-width="1"/>
+      <!-- Subtle Verdigris Patina Accents -->
+      <path d="M -38,-48 C -24,-38 -18,-26 -14,-14 C -26,-20 -36,-32 -38,-48 Z" fill="#5e8a7d" opacity="0.38"/>
+      <path d="M 28,-42 C 18,-30 14,-18 12,-6 C 22,-14 30,-28 28,-42 Z" fill="#5e8a7d" opacity="0.34"/>
+    </g>
+  </g>
+
+  <!-- ARTIFACT 3: TILTED GILDED LAUREL CROWN (Resting Against Fallen Column) -->
+  <g id="tilted-laurel-crown" transform="translate(524,678) rotate(-14)">
+    <path d="M -54,6 C -54,-18 -28,-32 0,-30 C 28,-32 54,-18 54,6 C 54,26 30,36 0,36 C -30,36 -54,26 -54,6"
+          fill="none" stroke="url(#gilded-crown)" stroke-width="4.5"/>
+    <!-- Gilded Crown Leaves (Slightly Weathered & Tilted) -->
+    <g fill="url(#gilded-crown)" stroke="#4c3514" stroke-width="0.7">
+      <path d="M -46,12 C -58,4 -60,-10 -50,-16 C -42,-8 -40,4 -46,12 Z"/>
+      <path d="M -32,26 C -48,22 -52,10 -44,2 C -34,8 -30,18 -32,26 Z"/>
+      <path d="M -14,34 C -30,36 -36,24 -28,16 C -18,20 -12,28 -14,34 Z"/>
+      <path d="M 14,34 C 30,36 36,24 28,16 C 18,20 12,28 14,34 Z"/>
+      <path d="M 32,26 C 48,22 52,10 44,2 C 34,8 30,18 32,26 Z"/>
+      <path d="M 46,12 C 58,4 60,-10 50,-16 C 42,-8 40,4 46,12 Z"/>
+      <path d="M -42,-16 C -50,-28 -42,-38 -30,-34 C -28,-24 -34,-16 -42,-16 Z"/>
+      <path d="M 42,-16 C 50,-28 42,-38 30,-34 C 28,-24 34,-16 42,-16 Z"/>
+    </g>
+    <circle cx="-46" cy="-4" r="2.2" fill="#fff5cc" opacity="0.82" filter="url(#glow-soft)"/>
+  </g>
+
+  <!-- ARTIFACT 4: SINGLE DELICATE DARK-GREEN IVY VINE CREEPING OVER THE FALLEN MARBLE -->
+  <g id="creeping-ivy-vine">
+    <!-- Winding Dark-Green Stem Climbing from Cobbles Over the Cracked Column -->
+    <path d="M 332,648 C 362,624 398,608 426,576 C 452,546 462,508 494,492 C 526,476 566,494 596,522 C 622,546 638,572 652,588"
+          fill="none" stroke="#284a3b" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M 332,648 C 362,624 398,608 426,576 C 452,546 462,508 494,492"
+          fill="none" stroke="#85a898" stroke-width="0.9" opacity="0.52"/>
+    <!-- Secondary Delicate Tendril Branch -->
+    <path d="M 466,524 C 446,506 432,484 416,466" fill="none" stroke="#284a3b" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Sculpted Three-Lobed Moonlit Ivy Leaves Along the Vine -->
+    <use href="#ivy-leaf" transform="translate(362,626) rotate(-42) scale(0.92)"/>
+    <use href="#ivy-leaf" transform="translate(396,604) rotate(28) scale(0.96)"/>
+    <use href="#ivy-leaf" transform="translate(426,576) rotate(-36) scale(1.04)"/>
+    <use href="#ivy-leaf" transform="translate(454,540) rotate(32) scale(1.02)"/>
+    <use href="#ivy-leaf" transform="translate(486,496) rotate(-18) scale(1.08)"/>
+    <use href="#ivy-leaf" transform="translate(524,486) rotate(26) scale(1.04)"/>
+    <use href="#ivy-leaf" transform="translate(562,498) rotate(54) scale(0.98)"/>
+    <use href="#ivy-leaf" transform="translate(596,524) rotate(12) scale(0.95)"/>
+    <use href="#ivy-leaf" transform="translate(626,556) rotate(72) scale(0.88)"/>
+    <use href="#ivy-leaf" transform="translate(648,584) rotate(42) scale(0.78)"/>
+    <use href="#ivy-leaf" transform="translate(438,494) rotate(-52) scale(0.86)"/>
+    <use href="#ivy-leaf" transform="translate(418,468) rotate(-24) scale(0.76)"/>
+  </g>
+
+  <!-- Floating Atmospheric Moonlight Dust Motes (top-left 0..420, 0..110 clear) -->
+  <g fill="#dad2f5" filter="url(#glow-soft)">
+    <circle cx="518" cy="132" r="1.8" opacity="0.62"/>
+    <circle cx="642" cy="116" r="2.1" opacity="0.7"/>
+    <circle cx="754" cy="158" r="1.6" opacity="0.58"/>
+    <circle cx="912" cy="176" r="1.9" opacity="0.54"/>
+    <circle cx="956" cy="284" r="1.6" opacity="0.46"/>
+    <circle cx="468" cy="186" r="1.4" opacity="0.55"/>
+    <circle cx="592" cy="218" r="2.0" opacity="0.66"/>
+    <circle cx="718" cy="236" r="1.5" opacity="0.56"/>
+    <circle cx="888" cy="296" r="1.7" opacity="0.5"/>
+    <circle cx="964" cy="434" r="1.7" opacity="0.42"/>
+    <circle cx="932" cy="566" r="1.4" opacity="0.38"/>
+    <circle cx="272" cy="316" r="1.6" opacity="0.42"/>
+    <circle cx="242" cy="458" r="1.8" opacity="0.38"/>
+    <circle cx="268" cy="576" r="1.5" opacity="0.42"/>
+    <circle cx="628" cy="368" r="1.6" opacity="0.58"/>
+    <circle cx="526" cy="412" r="1.5" opacity="0.54"/>
+    <circle cx="508" cy="798" r="1.4" opacity="0.34"/>
+    <circle cx="722" cy="804" r="1.5" opacity="0.34"/>
+  </g>
+</svg>

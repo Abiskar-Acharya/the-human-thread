@@ -1,0 +1,385 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="voidBg" cx="52%" cy="48%" r="66%">
+      <stop offset="0%" stop-color="#141812"/>
+      <stop offset="38%" stop-color="#0c0e0c"/>
+      <stop offset="74%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Somber overhead museum spotlight -->
+    <linearGradient id="spotCone" x1="54%" y1="0%" x2="48%" y2="88%">
+      <stop offset="0%" stop-color="#ccd4bc" stop-opacity="0.15"/>
+      <stop offset="38%" stop-color="#6c804c" stop-opacity="0.09"/>
+      <stop offset="75%" stop-color="#5d7040" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Olive-drab rim glow -->
+    <radialGradient id="oliveRim" cx="50%" cy="46%" r="38%">
+      <stop offset="0%" stop-color="#768f50" stop-opacity="0.38"/>
+      <stop offset="44%" stop-color="#5d7040" stop-opacity="0.2"/>
+      <stop offset="78%" stop-color="#2c351e" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle crimson glow behind scarlet poppy -->
+    <radialGradient id="poppyAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d92b2b" stop-opacity="0.46"/>
+      <stop offset="48%" stop-color="#8c1919" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="58%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Dark wet trench clay gradients -->
+    <linearGradient id="clayMound" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#3a382c"/>
+      <stop offset="32%" stop-color="#25241e"/>
+      <stop offset="68%" stop-color="#151514"/>
+      <stop offset="100%" stop-color="#09090d"/>
+    </linearGradient>
+
+    <linearGradient id="clayWetSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#191b16"/>
+      <stop offset="35%" stop-color="#5d7040"/>
+      <stop offset="65%" stop-color="#788563"/>
+      <stop offset="100%" stop-color="#151615"/>
+    </linearGradient>
+
+    <!-- Weathered steel Brodie helmet gradients -->
+    <radialGradient id="helmetDome" cx="38%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#90a36f"/>
+      <stop offset="26%" stop-color="#657549"/>
+      <stop offset="58%" stop-color="#3f4a2e"/>
+      <stop offset="84%" stop-color="#24291c"/>
+      <stop offset="100%" stop-color="#131611"/>
+    </radialGradient>
+
+    <linearGradient id="helmetBrim" x1="12%" y1="0%" x2="88%" y2="100%">
+      <stop offset="0%" stop-color="#7b8d5b"/>
+      <stop offset="34%" stop-color="#4e5c37"/>
+      <stop offset="72%" stop-color="#282f1e"/>
+      <stop offset="100%" stop-color="#121510"/>
+    </linearGradient>
+
+    <linearGradient id="helmetDent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171a13"/>
+      <stop offset="55%" stop-color="#2b3320"/>
+      <stop offset="100%" stop-color="#879966"/>
+    </linearGradient>
+
+    <!-- Tarnished brass trench whistle -->
+    <linearGradient id="tarnishedBrass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e3ca84"/>
+      <stop offset="30%" stop-color="#a88844"/>
+      <stop offset="68%" stop-color="#5d481e"/>
+      <stop offset="100%" stop-color="#251d0d"/>
+    </linearGradient>
+
+    <!-- Rusted iron barbed wire -->
+    <linearGradient id="rustWire" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8f4d2d"/>
+      <stop offset="45%" stop-color="#4e2e1e"/>
+      <stop offset="100%" stop-color="#1d1410"/>
+    </linearGradient>
+
+    <!-- Vivid scarlet Flanders poppy petals -->
+    <radialGradient id="poppyPetalA" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ff5247"/>
+      <stop offset="38%" stop-color="#d42020"/>
+      <stop offset="78%" stop-color="#820e12"/>
+      <stop offset="100%" stop-color="#2e0608"/>
+    </radialGradient>
+
+    <radialGradient id="poppyPetalB" cx="55%" cy="36%" r="68%">
+      <stop offset="0%" stop-color="#ef3830"/>
+      <stop offset="45%" stop-color="#b31618"/>
+      <stop offset="85%" stop-color="#610a0d"/>
+      <stop offset="100%" stop-color="#220406"/>
+    </radialGradient>
+
+    <linearGradient id="mistRibbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5d7040" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#8c9d72" stop-opacity="0.18"/>
+      <stop offset="68%" stop-color="#b4bea0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#5d7040" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="blurLg" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+
+    <filter id="blurMd" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="microGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. DEEP OBSIDIAN VOID & CHIAROSCURO LIGHTING -->
+  <rect width="1200" height="900" fill="url(#voidBg)"/>
+  <polygon points="510,-20 930,-20 1120,880 120,880" fill="url(#spotCone)"/>
+  <ellipse cx="565" cy="445" rx="410" ry="240" fill="url(#oliveRim)" filter="url(#blurLg)"/>
+
+  <!-- 2. SCULPTED WET TRENCH CLAY TERRAIN DIORAMA -->
+  <g id="trench-clay-base">
+    <!-- Deep shadow underneath island -->
+    <ellipse cx="600" cy="774" rx="468" ry="62" fill="#030306" opacity="0.94" filter="url(#blurMd)"/>
+
+    <!-- Dark obsidian plinth rim under mud -->
+    <path d="M138,682 Q370,762 605,768 Q845,762 1068,678 L1052,708 Q840,792 605,796 Q368,792 158,712 Z" fill="#171915" stroke="#2d3424" stroke-width="1"/>
+
+    <!-- Sculpted uneven mud-clay diorama surface -->
+    <path d="M138,682 C215,612 318,576 446,568 C565,560 668,582 794,574 C906,566 995,606 1068,678 C932,742 768,768 605,768 C432,768 268,742 138,682 Z" fill="url(#clayMound)"/>
+
+    <!-- Mud ridges and sunken crater ruts -->
+    <path d="M225,654 C338,622 456,634 584,656 C714,678 836,644 962,658 C884,688 746,704 600,698 C452,692 316,684 225,654 Z" fill="#1d1d19" opacity="0.88"/>
+    <path d="M286,702 C412,684 554,704 696,712 C812,718 898,696 958,698 C864,734 734,752 600,750 C464,748 352,732 286,702 Z" fill="#141413" opacity="0.85"/>
+
+    <!-- Glossy wet rainwater puddle in trench hollow reflecting olive light -->
+    <ellipse cx="776" cy="706" rx="112" ry="19" fill="url(#clayWetSheen)" opacity="0.34"/>
+    <ellipse cx="772" cy="705" rx="76" ry="10" fill="#90a36f" opacity="0.2"/>
+    <ellipse cx="308" cy="686" rx="68" ry="12" fill="url(#clayWetSheen)" opacity="0.24"/>
+
+    <!-- Sculpted mud clods & pebbles -->
+    <g fill="#2b2a22" stroke="#4d553d" stroke-width="0.8" opacity="0.72">
+      <ellipse cx="268" cy="656" rx="18" ry="8"/>
+      <ellipse cx="322" cy="712" rx="14" ry="6"/>
+      <ellipse cx="592" cy="716" rx="22" ry="9"/>
+      <ellipse cx="640" cy="730" rx="13" ry="5"/>
+      <ellipse cx="904" cy="662" rx="19" ry="8"/>
+      <ellipse cx="868" cy="642" rx="12" ry="5"/>
+    </g>
+
+    <!-- Cast ground shadows under helmet and whistle -->
+    <ellipse cx="472" cy="638" rx="196" ry="48" fill="#040407" opacity="0.86" filter="url(#blurMd)"/>
+    <ellipse cx="834" cy="682" rx="92" ry="22" fill="#040407" opacity="0.78" filter="url(#blurMd)"/>
+  </g>
+
+  <!-- 3. TANGLED COILS OF RUSTED BARBED WIRE (BEHIND & SWEEPING RIGHT) -->
+  <g id="barbed-wire">
+    <!-- Rear dark iron wire coils -->
+    <g fill="none" stroke="#2c1d15" stroke-width="5" stroke-linecap="round">
+      <path d="M210,624 C236,522 332,462 418,488 C496,512 480,602 412,626"/>
+      <path d="M620,564 C664,458 784,418 864,468 C942,516 916,626 818,644 C730,660 662,608 714,524"/>
+      <path d="M742,586 C806,484 934,466 992,534 C1042,592 982,664 892,664"/>
+    </g>
+    <!-- Mid twisted rusted strands catching warm rust-olive rim -->
+    <g fill="none" stroke="url(#rustWire)" stroke-width="3.6" stroke-linecap="round">
+      <path d="M222,626 C248,530 340,474 422,496"/>
+      <path d="M628,570 C674,468 788,430 864,478 C936,522 908,622 818,638"/>
+      <path d="M754,590 C814,494 934,476 986,540 C1032,594 976,658 892,658"/>
+      <path d="M562,592 C636,542 714,526 798,554 C878,582 952,554 1018,588"/>
+    </g>
+    <!-- Specular rust-amber wire glints -->
+    <g fill="none" stroke="#a6623d" stroke-width="1.2" opacity="0.65">
+      <path d="M674,478 C734,436 814,442 864,478"/>
+      <path d="M792,518 C854,484 934,490 976,530"/>
+      <path d="M248,546 C284,496 346,478 402,490"/>
+    </g>
+
+    <!-- Sharp 4-point iron barbs spaced along the coils -->
+    <g stroke="#7a4227" stroke-width="2.2" stroke-linecap="round">
+      <!-- Left coil barbs -->
+      <path d="M254,536 L242,520 M254,536 L266,552 M244,544 L264,528"/>
+      <path d="M326,488 L320,470 M326,488 L334,506 M314,494 L338,482"/>
+      <!-- Right-center coil barbs -->
+      <path d="M684,478 L672,462 M684,478 L694,496 M670,486 L696,470"/>
+      <path d="M768,446 L764,428 M768,446 L772,464 M754,450 L782,442"/>
+      <path d="M856,474 L868,458 M856,474 L844,490 M844,464 L868,484"/>
+      <path d="M908,556 L924,548 M908,556 L892,566 M902,542 L916,572"/>
+      <path d="M846,632 L854,616 M846,632 L838,648 M834,626 L860,640"/>
+      <!-- Far right coil barbs -->
+      <path d="M948,504 L956,488 M948,504 L940,520 M934,498 L962,512"/>
+      <path d="M1002,584 L1018,576 M1002,584 L986,594 M996,570 L1010,598"/>
+      <!-- Low sweeping strand barbs -->
+      <path d="M636,552 L630,536 M636,552 L642,568 M624,558 L648,546"/>
+      <path d="M746,544 L742,528 M746,544 L750,560 M734,548 L758,540"/>
+    </g>
+  </g>
+
+  <!-- 4. HERO ARTIFACT: WEATHERED STEEL BRODIE HELMET (MUDDY OLIVE-DRAB) -->
+  <g id="brodie-helmet" transform="translate(476,518) rotate(-8)">
+    <!-- Dark interior underside visible under tilted front brim -->
+    <ellipse cx="0" cy="68" rx="198" ry="62" fill="#0d0f0c"/>
+    <ellipse cx="0" cy="70" rx="164" ry="44" fill="#181b14"/>
+
+    <!-- Wide sloped Brodie steel brim -->
+    <path d="M-208,62 C-204,18 -118,-10 0,-10 C118,-10 204,18 208,62 C198,104 114,126 0,126 C-114,126 -198,104 -208,62 Z" fill="url(#helmetBrim)" stroke="#1b2015" stroke-width="2.5"/>
+
+    <!-- Rolled steel outer edge rim with subtle olive-steel glint -->
+    <path d="M-208,62 C-198,104 -114,126 0,126 C114,126 198,104 208,62" fill="none" stroke="#859965" stroke-width="3.2" opacity="0.72"/>
+    <path d="M-206,60 C-202,16 -116,-10 0,-10 C116,-10 202,16 206,60" fill="none" stroke="#a6ba82" stroke-width="1.6" opacity="0.48"/>
+
+    <!-- Shallow domed steel crown -->
+    <path d="M-136,42 C-134,-54 -76,-116 0,-116 C76,-116 134,-54 136,42 C100,66 52,74 0,74 C-52,74 -100,66 -136,42 Z" fill="url(#helmetDome)" stroke="#1f2518" stroke-width="2"/>
+
+    <!-- Subtle dome specular highlight & olive rim sheen -->
+    <path d="M-98,-46 C-62,-96 -12,-108 38,-96" fill="none" stroke="#b9cca0" stroke-width="3.5" stroke-linecap="round" opacity="0.58"/>
+    <ellipse cx="-42" cy="-54" rx="46" ry="22" transform="rotate(-24 -42 -54)" fill="#a5b884" opacity="0.22" filter="url(#softGlow)"/>
+
+    <!-- Authentic battle dent / shrapnel crease on right upper crown -->
+    <path d="M46,-68 C68,-58 84,-38 78,-20 C68,-14 48,-24 38,-44 C32,-56 36,-66 46,-68 Z" fill="url(#helmetDent)" opacity="0.86"/>
+    <path d="M44,-66 C66,-56 80,-38 76,-22" fill="none" stroke="#9eb27c" stroke-width="1.6" opacity="0.62"/>
+    <!-- Fine metallic battle scratches -->
+    <g stroke="#b6c69c" stroke-width="1.1" opacity="0.45" stroke-linecap="round">
+      <line x1="-88" y1="-8" x2="-46" y2="-22"/>
+      <line x1="-80" y1="4" x2="-52" y2="-6"/>
+      <line x1="22" y1="18" x2="64" y2="8"/>
+      <line x1="112" y1="68" x2="152" y2="56"/>
+    </g>
+
+    <!-- Dried mud smears along lower brim -->
+    <g fill="#2d281d" opacity="0.72">
+      <path d="M-174,84 C-146,74 -104,88 -74,98 C-98,112 -148,108 -174,84 Z"/>
+      <path d="M72,96 C108,82 152,84 176,72 C164,96 118,116 72,96 Z"/>
+      <circle cx="-116" cy="54" r="5"/>
+      <circle cx="-98" cy="62" r="3.5"/>
+      <circle cx="114" cy="48" r="4.5"/>
+    </g>
+
+    <!-- Worn brown leather chinstrap spilling onto the wet clay -->
+    <path d="M-112,96 C-134,136 -86,162 -18,154 C44,146 96,174 148,156" fill="none" stroke="#362417" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-112,96 C-134,136 -86,162 -18,154 C44,146 96,174 148,156" fill="none" stroke="#694a30" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+    <!-- Small tarnished brass chinstrap buckle -->
+    <rect x="-42" y="144" width="16" height="14" rx="2" fill="none" stroke="url(#tarnishedBrass)" stroke-width="2.6"/>
+  </g>
+
+  <!-- 5. TARNISHED BRASS TRENCH WHISTLE & CORD (RIGHT FOREGROUND) -->
+  <g id="trench-whistle" transform="translate(838,668) rotate(14)">
+    <!-- Coiled khaki lanyard cord -->
+    <path d="M-76,6 C-118,-12 -136,28 -96,42 C-58,56 -24,26 12,38" fill="none" stroke="#4f563d" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M-76,6 C-118,-12 -136,28 -96,42 C-58,56 -24,26 12,38" fill="none" stroke="#859168" stroke-width="1.1" stroke-dasharray="4 3" opacity="0.65"/>
+
+    <!-- Brass lanyard ring -->
+    <circle cx="-68" cy="4" r="11" fill="none" stroke="url(#tarnishedBrass)" stroke-width="3"/>
+    <!-- End cap lug -->
+    <rect x="-60" y="-6" width="10" height="20" rx="3" fill="url(#tarnishedBrass)" stroke="#2c220e" stroke-width="1"/>
+    <!-- Main cylindrical brass whistle body -->
+    <rect x="-52" y="-14" width="84" height="36" rx="5" fill="url(#tarnishedBrass)" stroke="#2c220e" stroke-width="1.4"/>
+    <!-- Engraved decorative rings on barrel -->
+    <line x1="-38" y1="-13" x2="-38" y2="21" stroke="#3c2e13" stroke-width="1.6"/>
+    <line x1="-34" y1="-13" x2="-34" y2="21" stroke="#f0d998" stroke-width="0.9" opacity="0.7"/>
+    <!-- Air fipple sound slot cut-out -->
+    <rect x="-8" y="-13" width="22" height="9" rx="2" fill="#18130a" stroke="#c8ab62" stroke-width="0.9"/>
+    <!-- Tapered brass mouthpiece -->
+    <polygon points="32,-12 72,-6 72,14 32,20" fill="url(#tarnishedBrass)" stroke="#2c220e" stroke-width="1.4"/>
+    <!-- Specular top reflection along brass cylinder -->
+    <line x1="-46" y1="-8" x2="64" y2="-3" stroke="#faecc0" stroke-width="2" opacity="0.72" stroke-linecap="round"/>
+  </g>
+
+  <!-- 6. HERO SYMBOL: SINGLE VIVID SCARLET FLANDERS POPPY RISING DEFIANTLY -->
+  <g id="scarlet-poppy">
+    <!-- Subtle crimson luminescence behind blossom -->
+    <circle cx="716" cy="368" r="128" fill="url(#poppyAura)" filter="url(#blurLg)"/>
+
+    <!-- Slender curved olive-green poppy stem rising from dark clay near helmet brim -->
+    <path d="M642,654 C644,584 662,516 692,456 C706,426 712,398 716,374" fill="none" stroke="#3c4d26" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M642,654 C644,584 662,516 692,456 C706,426 712,398 716,374" fill="none" stroke="#7f9a54" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+
+    <!-- Fine feathery basal poppy leaves -->
+    <path d="M648,608 C614,586 588,574 568,554 C598,562 628,578 652,598 Z" fill="#46592d" stroke="#7c9653" stroke-width="0.9"/>
+    <path d="M654,592 C686,574 718,568 742,554 C714,578 682,592 652,604 Z" fill="#3a4a25" stroke="#718a4a" stroke-width="0.9"/>
+
+    <!-- Secondary small nodding unopened bud -->
+    <path d="M668,524 C652,494 646,470 654,452" fill="none" stroke="#4d6131" stroke-width="2.8" stroke-linecap="round"/>
+    <ellipse cx="656" cy="444" rx="8" ry="12" transform="rotate(-18 656 444)" fill="#4c6130" stroke="#85a159" stroke-width="1"/>
+    <path d="M652,436 Q658,432 662,438" fill="none" stroke="#c92424" stroke-width="1.6"/>
+
+    <!-- Ruffled four-petal vivid scarlet wild poppy blossom -->
+    <g transform="translate(716,364)">
+      <!-- Rear upper petal -->
+      <path d="M-8,6 C-56,-14 -72,-66 -26,-88 C8,-104 48,-84 44,-38 C42,-14 18,4 -8,6 Z" fill="url(#poppyPetalB)" stroke="#5e090c" stroke-width="1.4"/>
+      <!-- Left cupped petal -->
+      <path d="M0,12 C-58,28 -102,-6 -88,-54 C-74,-94 -24,-84 2,-36 C12,-18 10,4 0,12 Z" fill="url(#poppyPetalA)" stroke="#ff7366" stroke-width="1.2"/>
+      <!-- Right sweeping petal -->
+      <path d="M6,10 C62,24 106,-14 88,-58 C72,-96 22,-80 -2,-34 C-10,-16 -6,4 6,10 Z" fill="url(#poppyPetalA)" stroke="#ff6c60" stroke-width="1.2"/>
+      <!-- Foreground lower overlapping petal -->
+      <path d="M-4,10 C-48,46 -18,86 24,74 C66,62 72,18 28,-2 C12,-10 -2,0 -4,10 Z" fill="url(#poppyPetalB)" stroke="#ff5e52" stroke-width="1.1"/>
+
+      <!-- Delicate translucent petal fold veins -->
+      <g stroke="#ff8a7d" stroke-width="0.9" opacity="0.38" fill="none">
+        <path d="M-12,-4 Q-48,-24 -72,-48"/>
+        <path d="M-8,-8 Q-36,-46 -44,-72"/>
+        <path d="M12,-4 Q46,-26 70,-48"/>
+        <path d="M8,12 Q26,42 22,66"/>
+      </g>
+
+      <!-- Velvety black-obsidian poppy center blotches & stamen crown -->
+      <ellipse cx="0" cy="-2" rx="22" ry="16" fill="#140709" opacity="0.94"/>
+      <circle cx="0" cy="-4" r="10" fill="#2f3b1e" stroke="#6f874a" stroke-width="1"/>
+      <!-- Tiny dark filaments with golden-olive pollen tips -->
+      <g stroke="#1b1414" stroke-width="1.2">
+        <line x1="0" y1="-4" x2="-18" y2="-16"/><circle cx="-18" cy="-16" r="1.6" fill="#d9c078"/>
+        <line x1="0" y1="-4" x2="-10" y2="-22"/><circle cx="-10" cy="-22" r="1.6" fill="#d9c078"/>
+        <line x1="0" y1="-4" x2="2" y2="-24"/><circle cx="2" cy="-24" r="1.6" fill="#d9c078"/>
+        <line x1="0" y1="-4" x2="14" y2="-20"/><circle cx="14" cy="-20" r="1.6" fill="#d9c078"/>
+        <line x1="0" y1="-4" x2="22" y2="-10"/><circle cx="22" cy="-10" r="1.6" fill="#d9c078"/>
+        <line x1="0" y1="-4" x2="-22" y2="-4"/><circle cx="-22" cy="-4" r="1.5" fill="#d9c078"/>
+        <line x1="0" y1="-4" x2="16" y2="8"/><circle cx="16" cy="8" r="1.5" fill="#d9c078"/>
+        <line x1="0" y1="-4" x2="-14" y2="10"/><circle cx="-14" cy="10" r="1.5" fill="#d9c078"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 7. DRIFTING TRENCH MIST & ASH MOTES -->
+  <g id="atmosphere">
+    <ellipse cx="440" cy="604" rx="270" ry="26" fill="url(#mistRibbon)" filter="url(#blurMd)"/>
+    <ellipse cx="780" cy="574" rx="250" ry="24" fill="url(#mistRibbon)" filter="url(#blurMd)"/>
+    <ellipse cx="620" cy="496" rx="220" ry="18" fill="url(#mistRibbon)" opacity="0.7" filter="url(#blurMd)"/>
+
+    <g fill="#c9d4b4" opacity="0.58">
+      <circle cx="516" cy="196" r="1.5"/>
+      <circle cx="624" cy="178" r="1.8"/>
+      <circle cx="742" cy="216" r="1.4"/>
+      <circle cx="834" cy="248" r="1.5"/>
+      <circle cx="468" cy="268" r="1.3"/>
+      <circle cx="574" cy="252" r="1.6"/>
+      <circle cx="696" cy="264" r="1.4"/>
+      <circle cx="888" cy="316" r="1.5"/>
+      <circle cx="384" cy="348" r="1.3"/>
+      <circle cx="546" cy="336" r="1.5"/>
+      <circle cx="842" cy="388" r="1.4"/>
+      <circle cx="956" cy="422" r="1.6"/>
+      <circle cx="294" cy="462" r="1.2"/>
+      <circle cx="998" cy="512" r="1.4"/>
+      <circle cx="242" cy="564" r="1.3"/>
+      <circle cx="604" cy="528" r="1.4"/>
+      <circle cx="914" cy="618" r="1.3"/>
+      <circle cx="408" cy="708" r="1.2"/>
+    </g>
+    <!-- Soft olive & scarlet drifting embers/motes near poppy -->
+    <g opacity="0.72" filter="url(#microGlow)">
+      <circle cx="672" cy="316" r="2.1" fill="#ff6659"/>
+      <circle cx="776" cy="328" r="1.9" fill="#ff6659"/>
+      <circle cx="734" cy="284" r="2" fill="#9bb56c"/>
+      <circle cx="582" cy="382" r="2.2" fill="#8ca65f"/>
+      <circle cx="868" cy="434" r="1.8" fill="#8ca65f"/>
+    </g>
+  </g>
+
+  <!-- 8. SEAMLESS MUSEUM CARD VIGNETTE -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

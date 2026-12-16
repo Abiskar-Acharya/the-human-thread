@@ -1,0 +1,370 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian night launch sky -->
+    <radialGradient id="bgVoid" cx="54%" cy="54%" r="68%">
+      <stop offset="0%" stop-color="#1e1536"/>
+      <stop offset="38%" stop-color="#100d1f"/>
+      <stop offset="76%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro museum spotlight -->
+    <linearGradient id="spotCone" x1="52%" y1="0%" x2="50%" y2="88%">
+      <stop offset="0%" stop-color="#9e6ae0" stop-opacity="0.22"/>
+      <stop offset="44%" stop-color="#7a4ab0" stop-opacity="0.09"/>
+      <stop offset="82%" stop-color="#3c2261" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Royal violet rim aura -->
+    <radialGradient id="violetAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b484f2" stop-opacity="0.46"/>
+      <stop offset="40%" stop-color="#7a4ab0" stop-opacity="0.22"/>
+      <stop offset="74%" stop-color="#3a1e63" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Brilliant Methalox Exhaust Plume Core (White -> Amber -> Violet) -->
+    <linearGradient id="methaloxPlume" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="18%" stop-color="#fff0b8"/>
+      <stop offset="46%" stop-color="#f79f48" stop-opacity="0.92"/>
+      <stop offset="74%" stop-color="#a864e8" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#5d2d9c" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Exhaust Ambient Bloom -->
+    <radialGradient id="exhaustBloom" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#ffd585" stop-opacity="0.62"/>
+      <stop offset="38%" stop-color="#d97236" stop-opacity="0.32"/>
+      <stop offset="72%" stop-color="#8b4fd4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Mirror-Finished Stainless Steel Booster Cylinder -->
+    <linearGradient id="stainlessBooster" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2e2a3d"/>
+      <stop offset="14%" stop-color="#a8a2c2"/>
+      <stop offset="28%" stop-color="#f5f2ff"/>
+      <stop offset="44%" stop-color="#9690b0"/>
+      <stop offset="66%" stop-color="#38344a"/>
+      <stop offset="84%" stop-color="#8c7ab8"/>
+      <stop offset="94%" stop-color="#d4c4ff"/>
+      <stop offset="100%" stop-color="#282436"/>
+    </linearGradient>
+
+    <!-- Reentry Scorched Thermal Patina Overlay -->
+    <linearGradient id="reentryScorch" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1626" stop-opacity="0.48"/>
+      <stop offset="25%" stop-color="#1a1626" stop-opacity="0.1"/>
+      <stop offset="62%" stop-color="#2b1e1a" stop-opacity="0.22"/>
+      <stop offset="88%" stop-color="#141016" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#0c0910" stop-opacity="0.82"/>
+    </linearGradient>
+
+    <!-- Tower Steel Lattice Gradient -->
+    <linearGradient id="towerSteel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d1a2c"/>
+      <stop offset="45%" stop-color="#3b3652"/>
+      <stop offset="100%" stop-color="#141220"/>
+    </linearGradient>
+
+    <!-- Catch Arm Metallic Bevel -->
+    <linearGradient id="catchArmSteel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9c94bd"/>
+      <stop offset="35%" stop-color="#4e4869"/>
+      <stop offset="78%" stop-color="#262236"/>
+      <stop offset="100%" stop-color="#685299"/>
+    </linearGradient>
+
+    <!-- Dark Coastal Concrete Diorama Base -->
+    <linearGradient id="concreteTop" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#272438"/>
+      <stop offset="50%" stop-color="#191726"/>
+      <stop offset="100%" stop-color="#0f0e18"/>
+    </linearGradient>
+
+    <!-- Steam/Vapor Plume Cloud -->
+    <radialGradient id="vaporCloud" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f2d6ff" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#a876e8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Edge vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="strongBloom" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="crispGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Obsidian Night Sky Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Museum Spotlight Cone -->
+  <polygon points="410,0 820,0 1070,860 150,860" fill="url(#spotCone)"/>
+
+  <!-- Atmospheric Royal-Violet Rim Light & Exhaust Radiant Glow -->
+  <ellipse cx="628" cy="390" rx="280" ry="260" fill="url(#violetAura)" filter="url(#strongBloom)"/>
+  <ellipse cx="626" cy="645" rx="280" ry="180" fill="url(#exhaustBloom)" filter="url(#strongBloom)"/>
+
+  <!-- ==================== DARK COASTAL CONCRETE PAD DIORAMA BASE ==================== -->
+  <g id="coastal-pad-plinth">
+    <ellipse cx="600" cy="806" rx="455" ry="64" fill="#030307" opacity="0.92" filter="url(#strongBloom)"/>
+    <!-- Isometric Concrete Pad -->
+    <polygon points="168,722 1032,722 1094,778 106,778" fill="url(#concreteTop)" stroke="#7a4ab0" stroke-opacity="0.34" stroke-width="1.2"/>
+    <rect x="106" y="778" width="988" height="24" fill="#0c0a14"/>
+    <!-- Warm amber-violet reflection of rocket exhaust on wet coastal pad -->
+    <ellipse cx="626" cy="752" rx="188" ry="20" fill="#f7a852" opacity="0.28" filter="url(#glow)"/>
+    <ellipse cx="626" cy="750" rx="84" ry="9" fill="#fff0c4" opacity="0.4" filter="url(#glow)"/>
+    <!-- Orbital Launch Mount (OLM) Circular Table Ring on Concrete Pad -->
+    <g id="launch-mount">
+      <ellipse cx="626" cy="738" rx="92" ry="18" fill="#1b182a" stroke="#8b7ab8" stroke-opacity="0.45" stroke-width="2"/>
+      <rect x="546" y="704" width="16" height="36" fill="#2c2840" stroke="#7a6da3" stroke-opacity="0.35" stroke-width="1"/>
+      <rect x="690" y="704" width="16" height="36" fill="#221e33" stroke="#6c5e94" stroke-opacity="0.35" stroke-width="1"/>
+      <rect x="618" y="712" width="16" height="32" fill="#262238"/>
+    </g>
+  </g>
+
+  <!-- ==================== MECHAZILLA LATTICE CATCH TOWER (RIGHT-CENTER) ==================== -->
+  <g id="mechazilla-tower">
+    <!-- Tower Main Vertical Columns -->
+    <rect x="762" y="138" width="14" height="608" fill="url(#towerSteel)" stroke="#8b75c4" stroke-opacity="0.48" stroke-width="1.1"/>
+    <rect x="854" y="138" width="14" height="608" fill="url(#towerSteel)" stroke="#685696" stroke-opacity="0.38" stroke-width="1"/>
+    <rect x="898" y="156" width="11" height="590" fill="#181526" stroke="#534578" stroke-opacity="0.3" stroke-width="0.9"/>
+
+    <!-- Horizontal Truss Bays & Iconic Diagonal X-Bracing (10 stacked bays) -->
+    <g stroke="#5e5482" stroke-width="2.4" fill="none">
+      <!-- Bay 1 -->
+      <line x1="776" y1="158" x2="854" y2="158"/>
+      <line x1="776" y1="158" x2="854" y2="216"/>
+      <line x1="854" y1="158" x2="776" y2="216"/>
+      <!-- Bay 2 -->
+      <line x1="776" y1="216" x2="854" y2="216"/>
+      <line x1="776" y1="216" x2="854" y2="274"/>
+      <line x1="854" y1="216" x2="776" y2="274"/>
+      <!-- Bay 3 -->
+      <line x1="776" y1="274" x2="854" y2="274"/>
+      <line x1="776" y1="274" x2="854" y2="332"/>
+      <line x1="854" y1="274" x2="776" y2="332"/>
+      <!-- Bay 4 -->
+      <line x1="776" y1="332" x2="854" y2="332"/>
+      <line x1="776" y1="332" x2="854" y2="390"/>
+      <line x1="854" y1="332" x2="776" y2="390"/>
+      <!-- Bay 5 -->
+      <line x1="776" y1="390" x2="854" y2="390"/>
+      <line x1="776" y1="390" x2="854" y2="448"/>
+      <line x1="854" y1="390" x2="776" y2="448"/>
+      <!-- Bay 6 -->
+      <line x1="776" y1="448" x2="854" y2="448"/>
+      <line x1="776" y1="448" x2="854" y2="506"/>
+      <line x1="854" y1="448" x2="776" y2="506"/>
+      <!-- Bay 7 -->
+      <line x1="776" y1="506" x2="854" y2="506"/>
+      <line x1="776" y1="506" x2="854" y2="564"/>
+      <line x1="854" y1="506" x2="776" y2="564"/>
+      <!-- Bay 8 -->
+      <line x1="776" y1="564" x2="854" y2="564"/>
+      <line x1="776" y1="564" x2="854" y2="622"/>
+      <line x1="854" y1="564" x2="776" y2="622"/>
+      <!-- Bay 9 -->
+      <line x1="776" y1="622" x2="854" y2="622"/>
+      <line x1="776" y1="622" x2="854" y2="680"/>
+      <line x1="854" y1="622" x2="776" y2="680"/>
+      <!-- Bay 10 -->
+      <line x1="776" y1="680" x2="854" y2="680"/>
+      <line x1="776" y1="680" x2="854" y2="738"/>
+      <line x1="854" y1="680" x2="776" y2="738"/>
+    </g>
+    <!-- Depth Side-Face Diagonal Bracing (Right side of tower) -->
+    <g stroke="#393252" stroke-width="1.8" fill="none">
+      <line x1="868" y1="168" x2="898" y2="226"/>
+      <line x1="868" y1="226" x2="898" y2="284"/>
+      <line x1="868" y1="284" x2="898" y2="342"/>
+      <line x1="868" y1="342" x2="898" y2="400"/>
+      <line x1="868" y1="400" x2="898" y2="458"/>
+      <line x1="868" y1="458" x2="898" y2="516"/>
+      <line x1="868" y1="516" x2="898" y2="574"/>
+      <line x1="868" y1="574" x2="898" y2="632"/>
+      <line x1="868" y1="632" x2="898" y2="690"/>
+    </g>
+    <!-- Lightning Mast Spire atop Tower -->
+    <line x1="814" y1="138" x2="814" y2="88" stroke="#a894d9" stroke-width="2.6"/>
+    <circle cx="814" cy="86" r="3" fill="#ff7a8a" filter="url(#crispGlow)"/>
+
+    <!-- Heavy Carriage Box Mounted on Tower Rails -->
+    <rect x="742" y="250" width="128" height="72" rx="4" fill="#322d47" stroke="#b096e8" stroke-opacity="0.58" stroke-width="1.4"/>
+    <line x1="742" y1="286" x2="870" y2="286" stroke="#7a68a8" stroke-width="2"/>
+
+    <!-- BACK MECHANICAL CHOPSTICK CATCH ARM (Reaching behind booster!) -->
+    <g id="back-chopstick-arm">
+      <polygon points="750,264 514,242 508,262 750,294" fill="#2c2740" stroke="#7f6bb3" stroke-opacity="0.52" stroke-width="1.2"/>
+      <line x1="514" y1="242" x2="750" y2="264" stroke="#b89ef0" stroke-opacity="0.5" stroke-width="1.6"/>
+    </g>
+  </g>
+
+  <!-- ==================== METHALOX EXHAUST PLUME & SHOCK DIAMONDS ==================== -->
+  <g id="rocket-exhaust-plume">
+    <!-- Billowing illuminated vapor clouds at pad base -->
+    <ellipse cx="486" cy="726" rx="142" ry="38" fill="url(#vaporCloud)" filter="url(#glow)"/>
+    <ellipse cx="754" cy="722" rx="136" ry="36" fill="url(#vaporCloud)" filter="url(#glow)"/>
+    <ellipse cx="626" cy="712" rx="118" ry="34" fill="#ffb86c" opacity="0.22" filter="url(#strongBloom)"/>
+
+    <!-- Outer violet-amber exhaust envelope -->
+    <path d="M 594,556 C 584,616 566,684 548,744 L 704,744 C 686,684 668,616 658,556 Z"
+          fill="url(#methaloxPlume)" opacity="0.72" filter="url(#glow)"/>
+    <!-- Inner intense supersonic core plume -->
+    <path d="M 606,554 C 600,606 594,658 588,712 L 664,712 C 658,658 652,606 646,554 Z"
+          fill="url(#methaloxPlume)" filter="url(#crispGlow)"/>
+
+    <!-- Mach Shock Diamonds inside supersonic methalox jet -->
+    <g fill="#ffffff" filter="url(#crispGlow)">
+      <polygon points="626,568 640,590 626,612 612,590" opacity="0.92"/>
+      <polygon points="626,616 638,638 626,660 614,638" opacity="0.76"/>
+      <polygon points="626,664 635,684 626,702 617,684" opacity="0.52"/>
+    </g>
+  </g>
+
+  <!-- ==================== HERO ARTIFACT: SUPER HEAVY STAINLESS-STEEL BOOSTER ==================== -->
+  <g id="super-heavy-booster" transform="translate(626, 354)">
+    <!-- Soft royal violet rim aura around booster -->
+    <rect x="-46" y="-212" width="92" height="414" rx="12" fill="#9e6ae0" opacity="0.16" filter="url(#strongBloom)"/>
+
+    <!-- Hot-Staging Interstage Vented Ring at Top of Booster -->
+    <rect x="-36" y="-212" width="72" height="24" rx="2" fill="#2c273b" stroke="#b8a8e0" stroke-opacity="0.58" stroke-width="1.2"/>
+    <!-- Interstage exhaust vent slots -->
+    <g fill="#0c0a14" stroke="#7a68a6" stroke-opacity="0.45" stroke-width="0.7">
+      <rect x="-29" y="-207" width="8" height="14" rx="1"/>
+      <rect x="-15" y="-207" width="8" height="14" rx="1"/>
+      <rect x="-1" y="-207" width="8" height="14" rx="1"/>
+      <rect x="13" y="-207" width="8" height="14" rx="1"/>
+      <rect x="25" y="-207" width="5" height="14" rx="1"/>
+    </g>
+
+    <!-- Main Towering Mirror-Finished Stainless-Steel Cylinder -->
+    <rect x="-38" y="-188" width="76" height="378" fill="url(#stainlessBooster)" stroke="#d9ccff" stroke-opacity="0.58" stroke-width="1.3"/>
+    <!-- Reentry scorch patina gradient -->
+    <rect x="-38" y="-188" width="76" height="378" fill="url(#reentryScorch)"/>
+
+    <!-- Precision Circumferential Steel Barrel Weld Seams -->
+    <g stroke="#241f33" stroke-opacity="0.42" stroke-width="1">
+      <line x1="-38" y1="-152" x2="38" y2="-152"/>
+      <line x1="-38" y1="-112" x2="38" y2="-112"/>
+      <line x1="-38" y1="-72" x2="38" y2="-72"/>
+      <line x1="-38" y1="-32" x2="38" y2="-32"/>
+      <line x1="-38" y1="8" x2="38" y2="8"/>
+      <line x1="-38" y1="48" x2="38" y2="48"/>
+      <line x1="-38" y1="88" x2="38" y2="88"/>
+      <line x1="-38" y1="128" x2="38" y2="128"/>
+      <line x1="-38" y1="164" x2="38" y2="164"/>
+    </g>
+
+    <!-- Specular Mirror Highlight Strip along Sunlit Steel Edge -->
+    <rect x="-24" y="-186" width="9" height="374" fill="#ffffff" opacity="0.34"/>
+    <rect x="30" y="-186" width="5" height="374" fill="#c392ff" opacity="0.42"/>
+
+    <!-- Aerodynamic Dark Chines (Left & Right Lower Body) -->
+    <path d="M -38,68 L -45,92 L -45,186 L -38,190 Z" fill="#1e1a2b" stroke="#8b7ab8" stroke-opacity="0.42" stroke-width="0.9"/>
+    <path d="M 38,68 L 45,92 L 45,186 L 38,190 Z" fill="#151220" stroke="#7a68a6" stroke-opacity="0.36" stroke-width="0.9"/>
+
+    <!-- Scorched Waffle Titanium Grid Fins (4 deployed near top) -->
+    <!-- Left Grid Fin -->
+    <g transform="translate(-58, -162)">
+      <polygon points="20,-6 -24,-10 -26,18 20,14" fill="#231e30" stroke="#a898d4" stroke-opacity="0.68" stroke-width="1.4"/>
+      <g stroke="#7a6da3" stroke-opacity="0.65" stroke-width="0.9">
+        <line x1="-12" y1="-9" x2="-14" y2="17"/>
+        <line x1="0" y1="-8" x2="-1" y2="16"/>
+        <line x1="10" y1="-7" x2="10" y2="15"/>
+        <line x1="-25" y1="4" x2="20" y2="4"/>
+      </g>
+    </g>
+    <!-- Right Grid Fin -->
+    <g transform="translate(58, -162)">
+      <polygon points="-20,-6 24,-10 26,18 -20,14" fill="#1d1829" stroke="#9e8cc9" stroke-opacity="0.62" stroke-width="1.4"/>
+      <g stroke="#706299" stroke-opacity="0.6" stroke-width="0.9">
+        <line x1="12" y1="-9" x2="14" y2="17"/>
+        <line x1="0" y1="-8" x2="1" y2="16"/>
+        <line x1="-10" y1="-7" x2="-10" y2="15"/>
+        <line x1="-20" y1="4" x2="25" y2="4"/>
+      </g>
+    </g>
+    <!-- Center-Front Grid Fin (Foreshortened Silhouette) -->
+    <rect x="-12" y="-168" width="24" height="22" rx="2" fill="#2a243b" stroke="#c3b4eb" stroke-opacity="0.7" stroke-width="1.3"/>
+    <line x1="-4" y1="-168" x2="-4" y2="-146" stroke="#8b7ab8" stroke-width="1"/>
+    <line x1="4" y1="-168" x2="4" y2="-146" stroke="#8b7ab8" stroke-width="1"/>
+    <line x1="-12" y1="-157" x2="12" y2="-157" stroke="#8b7ab8" stroke-width="1"/>
+
+    <!-- Catch Pins (Load-bearing titanium pins right beneath grid fins!) -->
+    <rect x="-46" y="-114" width="10" height="8" rx="2" fill="#e6dcff"/>
+    <rect x="36" y="-114" width="10" height="8" rx="2" fill="#c3b4eb"/>
+
+    <!-- Raptor Engine Skirt & Glowing Engine Bells -->
+    <path d="M -38,190 L 38,190 L 32,206 L -32,206 Z" fill="#181424" stroke="#f7a852" stroke-opacity="0.65" stroke-width="1.2"/>
+    <ellipse cx="0" cy="204" rx="28" ry="6" fill="#fff4d6" filter="url(#crispGlow)"/>
+  </g>
+
+  <!-- ==================== FRONT MECHANICAL CHOPSTICK CATCH ARM (CLOSING AROUND BOOSTER!) ==================== -->
+  <g id="front-chopstick-arm">
+    <!-- Massive truss-reinforced foreground steel catch arm reaching cleanly across the front -->
+    <polygon points="752,262 500,282 504,306 754,316" fill="url(#catchArmSteel)" stroke="#d4c2ff" stroke-opacity="0.68" stroke-width="1.5"/>
+    <!-- Internal hydraulic rail & shock-absorber pad where booster catch-pin locks in -->
+    <line x1="510" y1="286" x2="746" y2="270" stroke="#efe6ff" stroke-opacity="0.72" stroke-width="2.2"/>
+    <line x1="512" y1="300" x2="746" y2="306" stroke="#7a5bb0" stroke-opacity="0.58" stroke-width="1.6"/>
+    <!-- Catch Rail Cushion Pads -->
+    <rect x="576" y="274" width="104" height="10" rx="2" fill="#1e192e" stroke="#f7c87a" stroke-opacity="0.75" stroke-width="1.1"/>
+    <!-- Glowing amber-violet alignment laser beacon at tip of chopstick arm -->
+    <circle cx="504" cy="292" r="3.4" fill="#ffe19e" filter="url(#crispGlow)"/>
+    <circle cx="512" cy="252" r="3.0" fill="#c392ff" filter="url(#crispGlow)"/>
+  </g>
+
+  <!-- Fiery Reentry Embers, Exhaust Sparks & Atmospheric Motes (24 particles) -->
+  <g id="launch-embers">
+    <circle cx="486" cy="568" r="2.2" fill="#ffd282" opacity="0.82" filter="url(#crispGlow)"/>
+    <circle cx="524" cy="628" r="2.4" fill="#ff9e5e" opacity="0.86" filter="url(#crispGlow)"/>
+    <circle cx="446" cy="664" r="1.8" fill="#ffe5a0" opacity="0.68"/>
+    <circle cx="718" cy="618" r="2.3" fill="#ffd282" opacity="0.82" filter="url(#crispGlow)"/>
+    <circle cx="764" cy="672" r="2.0" fill="#ff9e5e" opacity="0.76"/>
+    <circle cx="556" cy="686" r="1.9" fill="#ffffff" opacity="0.88" filter="url(#crispGlow)"/>
+    <circle cx="696" cy="694" r="1.8" fill="#ffe5a0" opacity="0.82"/>
+    <circle cx="412" cy="524" r="1.5" fill="#d5b8ff" opacity="0.56"/>
+    <circle cx="468" cy="442" r="1.7" fill="#c392ff" opacity="0.58"/>
+    <circle cx="494" cy="348" r="1.5" fill="#e8d8ff" opacity="0.54"/>
+    <circle cx="516" cy="196" r="1.6" fill="#d5b8ff" opacity="0.58"/>
+    <circle cx="694" cy="172" r="1.8" fill="#c392ff" opacity="0.6"/>
+    <circle cx="946" cy="242" r="1.5" fill="#d5b8ff" opacity="0.48"/>
+    <circle cx="984" cy="368" r="1.7" fill="#c392ff" opacity="0.5"/>
+    <circle cx="932" cy="512" r="1.6" fill="#ffe5a0" opacity="0.54"/>
+    <circle cx="888" cy="648" r="1.9" fill="#ff9e5e" opacity="0.62"/>
+    <circle cx="356" cy="616" r="1.5" fill="#ffd282" opacity="0.52"/>
+    <circle cx="308" cy="482" r="1.4" fill="#b48cf0" opacity="0.42"/>
+    <circle cx="264" cy="586" r="1.6" fill="#c392ff" opacity="0.4"/>
+    <circle cx="548" cy="492" r="1.8" fill="#ffe5a0" opacity="0.72" filter="url(#crispGlow)"/>
+    <circle cx="712" cy="476" r="1.7" fill="#d5b8ff" opacity="0.66"/>
+    <circle cx="662" cy="128" r="1.5" fill="#e8d8ff" opacity="0.52"/>
+    <circle cx="992" cy="612" r="1.4" fill="#d5b8ff" opacity="0.42"/>
+    <circle cx="394" cy="708" r="1.6" fill="#ffe5a0" opacity="0.58"/>
+  </g>
+
+  <!-- Seamless Dark Obsidian Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

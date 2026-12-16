@@ -1,0 +1,342 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum backdrop -->
+    <radialGradient id="bgVoid" cx="52%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#19130f"/>
+      <stop offset="46%" stop-color="#0d0b0d"/>
+      <stop offset="82%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro museum spotlight -->
+    <linearGradient id="spotCone" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#d8b98c" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#6b5d4b" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Warm umber-bronze #6b5d4b rim-light halo -->
+    <radialGradient id="rimHalo" cx="52%" cy="52%" r="38%">
+      <stop offset="0%" stop-color="#c99a59" stop-opacity="0.28"/>
+      <stop offset="44%" stop-color="#6b5d4b" stop-opacity="0.22"/>
+      <stop offset="78%" stop-color="#30261d" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Coke-furnace spark amber glow on right -->
+    <radialGradient id="sparkAura" cx="76%" cy="38%" r="28%">
+      <stop offset="0%" stop-color="#ffbb4d" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#d96521" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Burnished Song bronze geomancer plate -->
+    <linearGradient id="bronzePlateTop" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#9e8056"/>
+      <stop offset="35%" stop-color="#6b5438"/>
+      <stop offset="72%" stop-color="#3c2e1f"/>
+      <stop offset="100%" stop-color="#211912"/>
+    </linearGradient>
+    <linearGradient id="bronzeBasin" x1="20%" y1="10%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#e3c083"/>
+      <stop offset="32%" stop-color="#9d7b49"/>
+      <stop offset="72%" stop-color="#4e3b22"/>
+      <stop offset="100%" stop-color="#22190e"/>
+    </linearGradient>
+
+    <!-- Polished metallic black lodestone spoon -->
+    <linearGradient id="lodestone" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#8b94a0"/>
+      <stop offset="28%" stop-color="#454a54"/>
+      <stop offset="65%" stop-color="#1c1f26"/>
+      <stop offset="100%" stop-color="#0a0c10"/>
+    </linearGradient>
+
+    <!-- Baked-clay movable type blocks -->
+    <linearGradient id="clayTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9c7a5c"/>
+      <stop offset="55%" stop-color="#6b513c"/>
+      <stop offset="100%" stop-color="#423124"/>
+    </linearGradient>
+    <linearGradient id="claySide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#523e2e"/>
+      <stop offset="100%" stop-color="#261c15"/>
+    </linearGradient>
+
+    <!-- Lacquered bamboo gunpowder tube -->
+    <linearGradient id="bambooLacquer" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9e3e2c"/>
+      <stop offset="35%" stop-color="#6b2319"/>
+      <stop offset="75%" stop-color="#3a120d"/>
+      <stop offset="100%" stop-color="#1a0806"/>
+    </linearGradient>
+
+    <!-- Dark rosewood scholar plinth -->
+    <linearGradient id="tableTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c221d"/>
+      <stop offset="52%" stop-color="#1a1514"/>
+      <stop offset="100%" stop-color="#0f0d10"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadowBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- 1. Obsidian museum void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <polygon points="420,0 780,0 1070,900 130,900" fill="url(#spotCone)"/>
+  <ellipse cx="600" cy="480" rx="430" ry="290" fill="url(#rimHalo)"/>
+  <ellipse cx="890" cy="360" rx="280" ry="220" fill="url(#sparkAura)"/>
+
+  <!-- 2. Dark Carved Rosewood Workshop Plinth -->
+  <ellipse cx="600" cy="774" rx="450" ry="52" fill="#030306" opacity="0.9" filter="url(#shadowBlur)"/>
+  <g id="workshop-plinth">
+    <polygon points="182,664 1018,664 1054,734 146,734" fill="url(#tableTop)" stroke="#5c4b3a" stroke-width="1.2"/>
+    <polygon points="146,734 1054,734 1036,778 164,778" fill="#141012"/>
+    <line x1="184" y1="664" x2="1016" y2="664" stroke="#8d7559" stroke-width="1.1" opacity="0.5"/>
+    <line x1="150" y1="734" x2="1050" y2="734" stroke="#6b5d4b" stroke-width="1" opacity="0.35"/>
+  </g>
+
+  <!-- 3. RIGHT COMPANION: Lacquered Bamboo Gunpowder Tube & Coke-Furnace Sparks -->
+  <g id="gunpowder-tube">
+    <!-- Cast ground shadow -->
+    <ellipse cx="854" cy="672" rx="116" ry="18" fill="#060405" opacity="0.82" filter="url(#shadowBlur)"/>
+
+    <!-- Notched dark timber cradle stand -->
+    <polygon points="784,668 812,668 806,584 790,584" fill="#2d2219" stroke="#66503b" stroke-width="1"/>
+    <polygon points="894,668 922,668 916,544 900,544" fill="#2d2219" stroke="#66503b" stroke-width="1"/>
+
+    <!-- Angled lacquered bamboo gunpowder fire-lance tube -->
+    <g transform="translate(852, 536) rotate(-26)">
+      <!-- Main lacquered cylinder -->
+      <rect x="-148" y="-26" width="296" height="52" rx="8" fill="url(#bambooLacquer)" stroke="#c76e54" stroke-width="1.2"/>
+      <!-- Glossy specular highlight along top of lacquer -->
+      <line x1="-138" y1="-15" x2="136" y2="-15" stroke="#f0a88b" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+      <!-- Bamboo segment nodes & hammered dark-iron binding collars -->
+      <rect x="-92" y="-29" width="16" height="58" rx="3" fill="#2d2b2e" stroke="#8d877e" stroke-width="1"/>
+      <rect x="-8" y="-29" width="16" height="58" rx="3" fill="#2d2b2e" stroke="#8d877e" stroke-width="1"/>
+      <rect x="76" y="-29" width="16" height="58" rx="3" fill="#2d2b2e" stroke="#8d877e" stroke-width="1"/>
+      <!-- Braided hemp reinforcement wrappings -->
+      <g stroke="#b8986b" stroke-width="2.2" opacity="0.8">
+        <line x1="-58" y1="-26" x2="-52" y2="26"/>
+        <line x1="-50" y1="-26" x2="-44" y2="26"/>
+        <line x1="-42" y1="-26" x2="-36" y2="26"/>
+        <line x1="34" y1="-26" x2="40" y2="26"/>
+        <line x1="42" y1="-26" x2="48" y2="26"/>
+        <line x1="50" y1="-26" x2="56" y2="26"/>
+      </g>
+      <!-- Open iron-rimmed muzzle at right end -->
+      <ellipse cx="148" cy="0" rx="11" ry="26" fill="#181211" stroke="#c89e68" stroke-width="2"/>
+      <ellipse cx="146" cy="0" rx="7" ry="18" fill="#0b0808"/>
+      <!-- Glowing braided slow-match fuse emerging from muzzle -->
+      <path d="M 148,0 C 172,-12 184,-24 198,-18" fill="none" stroke="#a6875c" stroke-width="3.2"/>
+      <!-- Molten glowing ember tip -->
+      <circle cx="198" cy="-18" r="10" fill="#ff9e2c" opacity="0.55" filter="url(#softGlow)"/>
+      <circle cx="198" cy="-18" r="5" fill="#fff4bd" filter="url(#softGlow)"/>
+    </g>
+
+    <!-- Glowing coke-furnace iron sparks & ember arc erupting into chiaroscuro air -->
+    <g id="furnace-sparks" filter="url(#softGlow)">
+      <path d="M 1018,438 Q 1046,386 1024,334" fill="none" stroke="#ffbe52" stroke-width="1.6" opacity="0.72"/>
+      <path d="M 1018,438 Q 988,372 954,326" fill="none" stroke="#ff9f38" stroke-width="1.4" opacity="0.65"/>
+      <path d="M 1018,438 Q 1068,408 1094,378" fill="none" stroke="#ff8224" stroke-width="1.2" opacity="0.55"/>
+      <circle cx="1024" cy="334" r="3" fill="#fff2b8"/>
+      <circle cx="954" cy="326" r="2.6" fill="#ffcf6e"/>
+      <circle cx="988" cy="300" r="2.2" fill="#ffe194"/>
+      <circle cx="932" cy="276" r="2.4" fill="#ffb84d"/>
+      <circle cx="1054" cy="306" r="2.5" fill="#ffd97a"/>
+      <circle cx="1084" cy="356" r="2" fill="#ff9e38"/>
+      <circle cx="904" cy="352" r="1.9" fill="#ffca66"/>
+      <circle cx="972" cy="382" r="2.2" fill="#fff0b3"/>
+      <circle cx="1038" cy="388" r="1.8" fill="#ffa940"/>
+      <circle cx="880" cy="296" r="1.8" fill="#ffbf59"/>
+    </g>
+  </g>
+
+  <!-- 4. LEFT COMPANION: Neat Trays of Baked-Clay Movable-Type Blocks (Bi Sheng — abstract carved reliefs, zero text) -->
+  <g id="movable-type-tray">
+    <!-- Cast ground shadow -->
+    <ellipse cx="298" cy="674" rx="124" ry="22" fill="#060405" opacity="0.82" filter="url(#shadowBlur)"/>
+
+    <!-- Wooden compositor's frame tray in isometric perspective -->
+    <polygon points="178,608 326,554 434,606 286,668" fill="#2c2017" stroke="#7c6348" stroke-width="1.4"/>
+    <polygon points="178,608 286,668 286,690 178,630" fill="#1e150f" stroke="#574330" stroke-width="1"/>
+    <polygon points="286,668 434,606 434,628 286,690" fill="#291e16" stroke="#66503a" stroke-width="1"/>
+
+    <!-- Grid of 3D isometric baked-clay movable type blocks inside tray -->
+    <g id="clay-blocks">
+      <!-- Row 1 -->
+      <g transform="translate(226, 594)">
+        <polygon points="0,0 24,-9 42,0 18,9" fill="url(#clayTop)" stroke="#b89474" stroke-width="0.7"/>
+        <polygon points="0,0 18,9 18,22 0,13" fill="url(#claySide)"/>
+        <polygon points="18,9 42,0 42,13 18,22" fill="#3a2b20"/>
+        <!-- Abstract carved relief geometry (no letters) -->
+        <path d="M 12,0 L 28,0 M 20,-4 L 20,4" stroke="#e2c29f" stroke-width="1.2"/>
+      </g>
+      <g transform="translate(260, 581)">
+        <polygon points="0,0 24,-9 42,0 18,9" fill="url(#clayTop)" stroke="#b89474" stroke-width="0.7"/>
+        <polygon points="0,0 18,9 18,22 0,13" fill="url(#claySide)"/>
+        <polygon points="18,9 42,0 42,13 18,22" fill="#3a2b20"/>
+        <rect x="16" y="-3" width="10" height="5" fill="none" stroke="#e2c29f" stroke-width="1"/>
+      </g>
+      <g transform="translate(294, 568)">
+        <polygon points="0,0 24,-9 42,0 18,9" fill="url(#clayTop)" stroke="#b89474" stroke-width="0.7"/>
+        <polygon points="0,0 18,9 18,22 0,13" fill="url(#claySide)"/>
+        <polygon points="18,9 42,0 42,13 18,22" fill="#3a2b20"/>
+        <path d="M 14,-2 L 26,2 M 16,3 L 28,-1" stroke="#e2c29f" stroke-width="1.1"/>
+      </g>
+      <!-- Row 2 -->
+      <g transform="translate(254, 608)">
+        <polygon points="0,0 24,-9 42,0 18,9" fill="url(#clayTop)" stroke="#b89474" stroke-width="0.7"/>
+        <polygon points="0,0 18,9 18,22 0,13" fill="url(#claySide)"/>
+        <polygon points="18,9 42,0 42,13 18,22" fill="#3a2b20"/>
+        <circle cx="21" cy="0" r="3" fill="none" stroke="#e2c29f" stroke-width="1"/>
+      </g>
+      <g transform="translate(288, 595)">
+        <polygon points="0,0 24,-9 42,0 18,9" fill="url(#clayTop)" stroke="#b89474" stroke-width="0.7"/>
+        <polygon points="0,0 18,9 18,22 0,13" fill="url(#claySide)"/>
+        <polygon points="18,9 42,0 42,13 18,22" fill="#3a2b20"/>
+        <path d="M 13,0 L 29,0 M 16,-3 L 26,-3" stroke="#e2c29f" stroke-width="1.1"/>
+      </g>
+      <g transform="translate(322, 582)">
+        <polygon points="0,0 24,-9 42,0 18,9" fill="url(#clayTop)" stroke="#b89474" stroke-width="0.7"/>
+        <polygon points="0,0 18,9 18,22 0,13" fill="url(#claySide)"/>
+        <polygon points="18,9 42,0 42,13 18,22" fill="#3a2b20"/>
+        <polygon points="21,-4 28,2 14,2" fill="none" stroke="#e2c29f" stroke-width="1"/>
+      </g>
+      <!-- Row 3 -->
+      <g transform="translate(282, 622)">
+        <polygon points="0,0 24,-9 42,0 18,9" fill="url(#clayTop)" stroke="#b89474" stroke-width="0.7"/>
+        <polygon points="0,0 18,9 18,22 0,13" fill="url(#claySide)"/>
+        <polygon points="18,9 42,0 42,13 18,22" fill="#3a2b20"/>
+        <path d="M 15,-2 L 27,-2 M 15,2 L 27,2" stroke="#e2c29f" stroke-width="1.1"/>
+      </g>
+      <g transform="translate(316, 609)">
+        <polygon points="0,0 24,-9 42,0 18,9" fill="url(#clayTop)" stroke="#b89474" stroke-width="0.7"/>
+        <polygon points="0,0 18,9 18,22 0,13" fill="url(#claySide)"/>
+        <polygon points="18,9 42,0 42,13 18,22" fill="#3a2b20"/>
+        <path d="M 21,-4 L 21,4 M 15,0 L 27,0" stroke="#e2c29f" stroke-width="1.1"/>
+      </g>
+      <g transform="translate(350, 596)">
+        <polygon points="0,0 24,-9 42,0 18,9" fill="url(#clayTop)" stroke="#b89474" stroke-width="0.7"/>
+        <polygon points="0,0 18,9 18,22 0,13" fill="url(#claySide)"/>
+        <polygon points="18,9 42,0 42,13 18,22" fill="#3a2b20"/>
+        <path d="M 14,-1 L 21,-4 L 28,-1" fill="none" stroke="#e2c29f" stroke-width="1.1"/>
+      </g>
+    </g>
+
+    <!-- Two loose baked-clay type blocks resting outside tray in foreground -->
+    <g transform="translate(356, 668)">
+      <polygon points="0,0 22,-8 38,0 16,8" fill="url(#clayTop)" stroke="#c6a280" stroke-width="0.8"/>
+      <polygon points="0,0 16,8 16,24 0,16" fill="url(#claySide)"/>
+      <polygon points="16,8 38,0 38,16 16,24" fill="#3a2b20"/>
+    </g>
+    <g transform="translate(394, 678)">
+      <polygon points="0,0 20,-7 36,0 16,7" fill="url(#clayTop)" stroke="#c6a280" stroke-width="0.8"/>
+      <polygon points="0,0 16,7 16,22 0,15" fill="url(#claySide)"/>
+      <polygon points="16,7 36,0 36,15 16,22" fill="#3a2b20"/>
+    </g>
+  </g>
+
+  <!-- 5. HERO CENTERPIECE: Polished Lodestone Spoon Compass (Si Nan) on Burnished Bronze Geomancer Plate -->
+  <g id="sinan-compass">
+    <!-- Deep cast ground shadow beneath square bronze earth-plate -->
+    <ellipse cx="600" cy="674" rx="224" ry="38" fill="#050405" opacity="0.88" filter="url(#shadowBlur)"/>
+
+    <!-- Square Earth-Plate (Di Pan) in dramatic 3D isometric perspective -->
+    <!-- Extruded side walls of bronze slab -->
+    <polygon points="396,554 600,664 600,694 396,584" fill="#36291c" stroke="#7d6446" stroke-width="1"/>
+    <polygon points="600,664 804,554 804,584 600,694" fill="#211912" stroke="#5d4a34" stroke-width="1"/>
+    <!-- Top polished bronze surface -->
+    <polygon points="600,444 804,554 600,664 396,554" fill="url(#bronzePlateTop)" stroke="#c8a773" stroke-width="1.6"/>
+    <!-- Recessed inner border groove -->
+    <polygon points="600,460 776,554 600,648 424,554" fill="none" stroke="#d9b87e" stroke-width="1.1" opacity="0.65"/>
+
+    <!-- Purely Geometric Compass Calibration Rings & Abstract Cardinal Notches (ZERO TEXT/CHARACTERS) -->
+    <g transform="translate(600, 554)">
+      <!-- Outer bronze azimuth ring -->
+      <ellipse cx="0" cy="0" rx="146" ry="79" fill="none" stroke="#d4b072" stroke-width="1.5" opacity="0.82"/>
+      <ellipse cx="0" cy="0" rx="124" ry="67" fill="none" stroke="#9e7f4e" stroke-width="1.1" opacity="0.72"/>
+      <!-- Radial geometric tick divisions (24 directions — purely lines & dots, zero text) -->
+      <g stroke="#e0bd7d" stroke-width="1.2" opacity="0.72">
+        <line x1="0" y1="-79" x2="0" y2="-67"/>
+        <line x1="0" y1="67" x2="0" y2="79"/>
+        <line x1="-146" y1="0" x2="-124" y2="0"/>
+        <line x1="124" y1="0" x2="146" y2="0"/>
+        <line x1="-103" y1="-56" x2="-88" y2="-47"/>
+        <line x1="103" y1="-56" x2="88" y2="-47"/>
+        <line x1="-103" y1="56" x2="-88" y2="47"/>
+        <line x1="103" y1="56" x2="88" y2="47"/>
+        <line x1="-56" y1="-73" x2="-47" y2="-62"/>
+        <line x1="56" y1="-73" x2="47" y2="-62"/>
+        <line x1="-56" y1="73" x2="-47" y2="62"/>
+        <line x1="56" y1="73" x2="47" y2="62"/>
+        <line x1="-135" y1="-30" x2="-115" y2="-26"/>
+        <line x1="135" y1="-30" x2="115" y2="-26"/>
+        <line x1="-135" y1="30" x2="-115" y2="26"/>
+        <line x1="135" y1="30" x2="115" y2="26"/>
+      </g>
+      <!-- Corner decorative constellation dots (Big Dipper / North Star abstract pattern) -->
+      <g fill="#f2d28f" opacity="0.75">
+        <circle cx="0" cy="-94" r="2.8"/>
+        <circle cx="0" cy="94" r="2.8"/>
+        <circle cx="-170" cy="0" r="2.8"/>
+        <circle cx="170" cy="0" r="2.8"/>
+        <circle cx="-94" cy="-64" r="2"/>
+        <circle cx="94" cy="-64" r="2"/>
+        <circle cx="-94" cy="64" r="2"/>
+        <circle cx="94" cy="64" r="2"/>
+      </g>
+
+      <!-- Polished Circular Central Heaven-Basin (Tian Chi) -->
+      <ellipse cx="0" cy="2" rx="108" ry="58" fill="#1b140d"/>
+      <ellipse cx="0" cy="0" rx="106" ry="56" fill="url(#bronzeBasin)" stroke="#f0cf88" stroke-width="1.8"/>
+      <ellipse cx="0" cy="0" rx="92" ry="48" fill="none" stroke="#fff0be" stroke-width="0.8" opacity="0.45"/>
+
+      <!-- Cast shadow of the floating lodestone spoon on the gleaming bronze mirror basin -->
+      <path d="M -52,6 C -52,-14 -12,-24 22,-10 L 82,16 C 88,20 82,28 72,26 L 14,16 C -18,28 -52,22 -52,6 Z" fill="#171008" opacity="0.72" filter="url(#softGlow)"/>
+
+      <!-- HERO SCULPTED MAGNETIC LODESTONE SPOON (balanced smoothly on its rounded base) -->
+      <!-- Spoon tapered pointing handle (pointing toward lower-right / south) -->
+      <path d="M 10,-16 L 86,2 C 94,4 94,12 84,13 L 14,8 Z" fill="url(#lodestone)" stroke="#a6b0bd" stroke-width="1"/>
+      <line x1="20" y1="-9" x2="82" y2="5" stroke="#e4ebf5" stroke-width="1.8" stroke-linecap="round" opacity="0.72"/>
+
+      <!-- Rounded sculpted lodestone spoon bowl -->
+      <path d="M -62,-6 C -62,-32 -28,-46 6,-36 C 28,-29 36,-10 26,6 C 14,22 -24,26 -46,16 C -58,10 -62,4 -62,-6 Z" fill="url(#lodestone)" stroke="#9da7b5" stroke-width="1.3"/>
+      <!-- Concave inner bowl depression of the spoon -->
+      <ellipse cx="-16" cy="-18" rx="34" ry="16" transform="rotate(-8 -16 -18)" fill="#15181e" stroke="#7d8694" stroke-width="1"/>
+      <ellipse cx="-18" cy="-19" rx="22" ry="9" transform="rotate(-8 -18 -19)" fill="#2a2f38" opacity="0.65"/>
+      <!-- Razor-crisp metallic-mineral specular reflection along spoon rim & outer curve -->
+      <path d="M -54,-14 C -46,-32 -18,-40 8,-32" fill="none" stroke="#eef4fc" stroke-width="2.6" stroke-linecap="round" opacity="0.8"/>
+      <path d="M -44,10 C -22,18 6,16 20,6" fill="none" stroke="#d4af70" stroke-width="1.6" stroke-linecap="round" opacity="0.62"/>
+    </g>
+  </g>
+
+  <!-- 6. Atmospheric workshop embers & warm bronze dust motes (top-left clear) -->
+  <g id="dust-motes" fill="#f0d195">
+    <circle cx="512" cy="196" r="1.7" opacity="0.58"/>
+    <circle cx="586" cy="244" r="2.0" opacity="0.65"/>
+    <circle cx="664" cy="212" r="1.5" opacity="0.52"/>
+    <circle cx="742" cy="264" r="1.8" opacity="0.6"/>
+    <circle cx="812" cy="218" r="1.6" opacity="0.55"/>
+    <circle cx="464" cy="316" r="1.5" opacity="0.5"/>
+    <circle cx="620" cy="356" r="2.2" opacity="0.72" filter="url(#softGlow)"/>
+    <circle cx="722" cy="382" r="1.7" opacity="0.58"/>
+    <circle cx="384" cy="392" r="1.4" opacity="0.46"/>
+    <circle cx="312" cy="462" r="1.6" opacity="0.5"/>
+    <circle cx="242" cy="512" r="1.3" opacity="0.42"/>
+    <circle cx="534" cy="402" r="1.5" opacity="0.52"/>
+    <circle cx="688" cy="434" r="1.8" opacity="0.6"/>
+    <circle cx="486" cy="462" r="1.4" opacity="0.48"/>
+    <circle cx="842" cy="436" r="1.7" opacity="0.56"/>
+    <circle cx="932" cy="468" r="1.5" opacity="0.48"/>
+  </g>
+</svg>

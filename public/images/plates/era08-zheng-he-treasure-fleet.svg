@@ -1,0 +1,415 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Void & chiaroscuro background -->
+    <radialGradient id="zh-bg" cx="55%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#19111b"/>
+      <stop offset="42%" stop-color="#0e0b13"/>
+      <stop offset="78%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Overhead museum spotlight cone -->
+    <linearGradient id="zh-spot" x1="56%" y1="0%" x2="48%" y2="85%">
+      <stop offset="0%" stop-color="#d8a8be" stop-opacity="0.22"/>
+      <stop offset="35%" stop-color="#8a5068" stop-opacity="0.14"/>
+      <stop offset="75%" stop-color="#8a5068" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Mauve-rose rim backlight behind sails -->
+    <radialGradient id="zh-rim-halo" cx="53%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#b46b89" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#8a5068" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#8a5068" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Antique gold highlight glow -->
+    <radialGradient id="zh-gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f2cf88" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#c8944a" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#c8944a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark sculpted ocean plinth -->
+    <linearGradient id="zh-plinth-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b1826"/>
+      <stop offset="45%" stop-color="#11101a"/>
+      <stop offset="100%" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="zh-plinth-side" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0a0910"/>
+      <stop offset="35%" stop-color="#1b1522"/>
+      <stop offset="65%" stop-color="#281b28"/>
+      <stop offset="100%" stop-color="#09090f"/>
+    </linearGradient>
+
+    <!-- Obsidian ocean swells -->
+    <linearGradient id="zh-wave-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c2438"/>
+      <stop offset="40%" stop-color="#161422"/>
+      <stop offset="100%" stop-color="#0b0b13"/>
+    </linearGradient>
+    <linearGradient id="zh-wave-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8a5068" stop-opacity="0.1"/>
+      <stop offset="35%" stop-color="#c78da5" stop-opacity="0.72"/>
+      <stop offset="68%" stop-color="#e3be84" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8a5068" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <!-- Dark teak hull -->
+    <linearGradient id="zh-hull-main" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#4e3028"/>
+      <stop offset="32%" stop-color="#2d1b18"/>
+      <stop offset="72%" stop-color="#1a1010"/>
+      <stop offset="100%" stop-color="#0e090c"/>
+    </linearGradient>
+    <linearGradient id="zh-hull-upper" x1="0%" y1="0%" x2="100%" y2="30%">
+      <stop offset="0%" stop-color="#7c473f"/>
+      <stop offset="30%" stop-color="#4a2826"/>
+      <stop offset="75%" stop-color="#2c1718"/>
+      <stop offset="100%" stop-color="#5c353a"/>
+    </linearGradient>
+    <linearGradient id="zh-deck" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5b3a2e"/>
+      <stop offset="55%" stop-color="#352019"/>
+      <stop offset="100%" stop-color="#201312"/>
+    </linearGradient>
+
+    <!-- Antique gold trim -->
+    <linearGradient id="zh-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7df9d"/>
+      <stop offset="38%" stop-color="#cfa056"/>
+      <stop offset="72%" stop-color="#8b6028"/>
+      <stop offset="100%" stop-color="#e3bc74"/>
+    </linearGradient>
+
+    <!-- Crimson battened silk sails (front, mid, back) -->
+    <linearGradient id="zh-sail-bright" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#c95066"/>
+      <stop offset="28%" stop-color="#9e2f44"/>
+      <stop offset="68%" stop-color="#5e1928"/>
+      <stop offset="100%" stop-color="#320c16"/>
+    </linearGradient>
+    <linearGradient id="zh-sail-mid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#aa3c53"/>
+      <stop offset="38%" stop-color="#7a2336"/>
+      <stop offset="80%" stop-color="#43121e"/>
+      <stop offset="100%" stop-color="#250912"/>
+    </linearGradient>
+    <linearGradient id="zh-sail-deep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c2b3e"/>
+      <stop offset="50%" stop-color="#4d1826"/>
+      <stop offset="100%" stop-color="#240b13"/>
+    </linearGradient>
+
+    <!-- Ming porcelain blue & white -->
+    <radialGradient id="zh-porcelain" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#dce6f5"/>
+      <stop offset="82%" stop-color="#8e9eb8"/>
+      <stop offset="100%" stop-color="#47536b"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="zh-blur-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="zh-blur-med" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="zh-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep obsidian void background -->
+  <rect width="1200" height="900" fill="url(#zh-bg)"/>
+
+  <!-- Atmospheric spotlight cone -->
+  <polygon points="480,0 820,0 1080,820 140,820" fill="url(#zh-spot)"/>
+
+  <!-- Rim-light mauve-rose celestial aura behind the ship -->
+  <ellipse cx="620" cy="430" rx="390" ry="260" fill="url(#zh-rim-halo)" filter="url(#zh-blur-soft)"/>
+  <ellipse cx="760" cy="470" rx="220" ry="120" fill="url(#zh-gold-glow)" filter="url(#zh-blur-soft)"/>
+
+  <!-- Subtle distant moonlight mist band -->
+  <ellipse cx="610" cy="605" rx="460" ry="42" fill="#8a5068" opacity="0.11" filter="url(#zh-blur-soft)"/>
+
+  <!-- Ground cast shadow beneath diorama plinth -->
+  <ellipse cx="600" cy="768" rx="445" ry="62" fill="#030306" opacity="0.9" filter="url(#zh-blur-med)"/>
+
+  <!-- Sculpted dark obsidian museum diorama plinth -->
+  <g id="diorama-plinth">
+    <!-- Plinth bevel side wall -->
+    <path d="M 185,685 C 185,735 370,775 600,775 C 830,775 1015,735 1015,685 L 1015,712 C 1015,762 830,802 600,802 C 370,802 185,762 185,712 Z" fill="url(#zh-plinth-side)"/>
+    <!-- Plinth top surface -->
+    <ellipse cx="600" cy="685" rx="415" ry="90" fill="url(#zh-plinth-top)" stroke="#3e2a38" stroke-width="1.2"/>
+    <!-- Subtle rose-gold rim edge on plinth -->
+    <path d="M 210,708 C 310,758 465,775 600,775 C 745,775 895,755 990,708" fill="none" stroke="url(#zh-wave-rim)" stroke-width="1.6" opacity="0.6"/>
+  </g>
+
+  <!-- Back ocean swells -->
+  <g id="back-waves">
+    <path d="M 210,676 Q 290,636 375,660 T 550,645 T 730,656 T 915,638 Q 975,648 995,678 C 910,715 740,735 600,735 C 430,735 280,712 210,676 Z" fill="url(#zh-wave-dark)"/>
+    <path d="M 240,664 Q 320,638 405,658 T 585,643 T 765,654 T 940,642" fill="none" stroke="url(#zh-wave-rim)" stroke-width="1.5" opacity="0.5"/>
+  </g>
+
+  <!-- Ship reflection & hull shadow on dark ocean -->
+  <ellipse cx="605" cy="672" rx="315" ry="38" fill="#040308" opacity="0.88" filter="url(#zh-blur-med)"/>
+
+  <!-- FAR SIDE MASTS & SAILS (4 back-row staggered sails of the 9-masted baochuan) -->
+  <g id="far-sails">
+    <!-- Mast 9 (far stern mizzen) -->
+    <line x1="312" y1="538" x2="296" y2="338" stroke="#2c1c1a" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 294,352 C 338,358 355,402 346,472 L 266,466 C 276,412 276,374 294,352 Z" fill="url(#zh-sail-deep)" stroke="#8a5068" stroke-width="0.9" stroke-opacity="0.5"/>
+    <g stroke="#2a0b14" stroke-width="1.2" opacity="0.8">
+      <path d="M 284,380 Q 318,386 346,384" fill="none"/>
+      <path d="M 278,408 Q 315,414 348,412" fill="none"/>
+      <path d="M 272,436 Q 312,442 347,440" fill="none"/>
+    </g>
+
+    <!-- Mast 8 (back mid-aft) -->
+    <line x1="438" y1="548" x2="432" y2="256" stroke="#301e1c" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M 430,270 C 488,280 510,348 498,465 L 388,458 C 402,380 404,312 430,270 Z" fill="url(#zh-sail-deep)" stroke="#a86480" stroke-width="1" stroke-opacity="0.55"/>
+    <g stroke="#280912" stroke-width="1.3" opacity="0.85">
+      <path d="M 416,304 Q 460,314 498,310" fill="none"/>
+      <path d="M 408,342 Q 456,352 501,348" fill="none"/>
+      <path d="M 400,380 Q 452,390 502,386" fill="none"/>
+      <path d="M 393,418 Q 448,428 500,424" fill="none"/>
+    </g>
+
+    <!-- Mast 7 (back main-forward) -->
+    <line x1="652" y1="545" x2="660" y2="228" stroke="#34201c" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 658,244 C 722,256 748,332 732,462 L 610,456 C 626,374 630,295 658,244 Z" fill="url(#zh-sail-deep)" stroke="#c57f99" stroke-width="1.1" stroke-opacity="0.6"/>
+    <g stroke="#280912" stroke-width="1.4" opacity="0.85">
+      <path d="M 642,284 Q 690,294 734,290" fill="none"/>
+      <path d="M 632,326 Q 686,336 738,332" fill="none"/>
+      <path d="M 624,368 Q 682,378 738,374" fill="none"/>
+      <path d="M 616,410 Q 678,420 735,416" fill="none"/>
+    </g>
+
+    <!-- Mast 6 (far forward bow mast) -->
+    <line x1="812" y1="552" x2="836" y2="332" stroke="#36221e" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 834,346 C 884,358 902,412 888,488 L 792,482 C 806,426 812,378 834,346 Z" fill="url(#zh-sail-deep)" stroke="#d396ae" stroke-width="1" stroke-opacity="0.58"/>
+    <g stroke="#290a13" stroke-width="1.2" opacity="0.8">
+      <path d="M 822,378 Q 858,386 890,382" fill="none"/>
+      <path d="M 812,412 Q 854,420 892,416" fill="none"/>
+      <path d="M 802,446 Q 850,454 890,450" fill="none"/>
+    </g>
+  </g>
+
+  <!-- COLOSSAL MING TREASURE SHIP HULL -->
+  <g id="ship-hull">
+    <!-- Massive stern rudder -->
+    <path d="M 272,620 L 238,656 L 266,674 L 306,642 Z" fill="#180e10" stroke="#533238" stroke-width="1.2"/>
+
+    <!-- Main lower dark teak hull body -->
+    <path d="M 262,535
+             C 305,546 390,564 565,570
+             C 710,575 835,556 922,522
+             L 946,536
+             C 902,606 838,652 745,668
+             C 620,688 465,686 356,658
+             C 298,642 266,608 256,568 Z"
+          fill="url(#zh-hull-main)" stroke="#6c3e45" stroke-width="1.2"/>
+
+    <!-- Sculpted hull timber strakes / planking ribs -->
+    <g fill="none" stroke="#11090b" stroke-width="1.4" opacity="0.75">
+      <path d="M 266,574 C 380,602 580,614 755,598 C 835,590 895,572 936,544"/>
+      <path d="M 276,602 C 392,630 584,640 754,625 C 824,618 878,598 914,572"/>
+      <path d="M 300,630 C 415,656 590,664 745,648 C 805,642 852,626 882,604"/>
+    </g>
+
+    <!-- Antique gold hull waterline & bulwark trim bands -->
+    <path d="M 264,554 C 382,582 582,592 758,576 C 840,568 902,550 938,526" fill="none" stroke="url(#zh-gold)" stroke-width="2.6"/>
+    <path d="M 272,588 C 388,616 584,626 755,610 C 830,603 886,584 924,558" fill="none" stroke="url(#zh-gold)" stroke-width="1.4" opacity="0.65"/>
+
+    <!-- High Ming stern castle (multi-tiered pagoda poop deck) -->
+    <path d="M 250,482 L 382,508 L 388,568 L 260,545 Z" fill="url(#zh-hull-upper)" stroke="#8a5068" stroke-width="1.1"/>
+    <path d="M 238,448 L 364,474 L 368,510 L 248,486 Z" fill="url(#zh-hull-upper)" stroke="url(#zh-gold)" stroke-width="1.3"/>
+    <!-- Curved eaves on stern gallery -->
+    <path d="M 228,444 Q 295,462 376,472 L 368,480 Q 294,470 234,454 Z" fill="url(#zh-gold)"/>
+    <!-- Glowing warm amber lantern windows in stern castle -->
+    <g fill="#f4c77b" filter="url(#zh-glow)" opacity="0.92">
+      <rect x="266" y="468" width="11" height="16" rx="2"/>
+      <rect x="288" y="473" width="11" height="16" rx="2"/>
+      <rect x="310" y="478" width="11" height="16" rx="2"/>
+      <rect x="332" y="483" width="11" height="16" rx="2"/>
+      <rect x="280" y="512" width="10" height="14" rx="2" opacity="0.7"/>
+      <rect x="304" y="517" width="10" height="14" rx="2" opacity="0.7"/>
+      <rect x="328" y="522" width="10" height="14" rx="2" opacity="0.7"/>
+    </g>
+
+    <!-- Main deck interior -->
+    <path d="M 382,542 C 520,554 710,552 885,516 L 920,523 C 770,564 560,574 384,556 Z" fill="url(#zh-deck)"/>
+
+    <!-- Mid-deck railing balustrade -->
+    <path d="M 385,536 C 535,552 715,548 898,512" fill="none" stroke="url(#zh-gold)" stroke-width="2" opacity="0.85"/>
+
+    <!-- Ornate upturned prow & golden carved dragon-head bowsprit ornament -->
+    <path d="M 880,516 C 920,502 956,482 978,452 C 974,478 960,508 938,530 L 892,532 Z" fill="url(#zh-hull-upper)" stroke="url(#zh-gold)" stroke-width="1.5"/>
+    <path d="M 946,486 C 966,472 982,456 994,442 C 986,464 976,478 962,488 Z" fill="url(#zh-gold)"/>
+    <!-- Painted golden eye & scrollwork near bow -->
+    <circle cx="912" cy="530" r="6" fill="#180d10" stroke="url(#zh-gold)" stroke-width="1.8"/>
+    <circle cx="913" cy="529" r="2.2" fill="#f7df9d"/>
+    <!-- Hanging bow lantern -->
+    <line x1="974" y1="458" x2="974" y2="480" stroke="#cfa056" stroke-width="1.2"/>
+    <ellipse cx="974" cy="488" rx="6" ry="8" fill="#f6c774" filter="url(#zh-glow)"/>
+
+    <!-- Tiny Ming blue-and-white porcelain jars on mid-deck -->
+    <g id="ming-porcelain-jars">
+      <!-- Jar 1 -->
+      <ellipse cx="522" cy="544" rx="10" ry="12" fill="url(#zh-porcelain)"/>
+      <path d="M 513,540 Q 522,544 531,540 M 512,546 Q 522,550 532,546" fill="none" stroke="#1e4a96" stroke-width="2.1"/>
+      <ellipse cx="522" cy="532" rx="5.5" ry="2.2" fill="#eef4ff" stroke="#1e4a96" stroke-width="1"/>
+      <!-- Jar 2 -->
+      <ellipse cx="545" cy="546" rx="11.5" ry="13.5" fill="url(#zh-porcelain)"/>
+      <path d="M 534,542 Q 545,546 556,542 M 534,548 Q 545,553 556,548" fill="none" stroke="#1e4a96" stroke-width="2.3"/>
+      <ellipse cx="545" cy="533" rx="6" ry="2.5" fill="#eef4ff" stroke="#1e4a96" stroke-width="1.1"/>
+      <!-- Jar 3 -->
+      <ellipse cx="569" cy="547" rx="9.5" ry="11.5" fill="url(#zh-porcelain)"/>
+      <path d="M 560,544 Q 569,547 578,544 M 560,549 Q 569,553 578,549" fill="none" stroke="#1e4a96" stroke-width="1.9"/>
+      <ellipse cx="569" cy="536" rx="5" ry="2" fill="#eef4ff" stroke="#1e4a96" stroke-width="0.9"/>
+      <!-- Jar 4 (further forward) -->
+      <ellipse cx="722" cy="539" rx="9" ry="11" fill="url(#zh-porcelain)"/>
+      <path d="M 714,536 Q 722,539 730,536 M 714,542 Q 722,545 730,542" fill="none" stroke="#1e4a96" stroke-width="1.8"/>
+      <ellipse cx="722" cy="528" rx="4.5" ry="2" fill="#eef4ff" stroke="#1e4a96" stroke-width="0.9"/>
+      <!-- Jar 5 -->
+      <ellipse cx="742" cy="536" rx="10.5" ry="12.5" fill="url(#zh-porcelain)"/>
+      <path d="M 732,532 Q 742,536 752,532 M 732,539 Q 742,543 752,539" fill="none" stroke="#1e4a96" stroke-width="2"/>
+      <ellipse cx="742" cy="524" rx="5.2" ry="2.2" fill="#eef4ff" stroke="#1e4a96" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- FOREGROUND PRIMARY 5 MASTS & BILLOWING CRIMSON BATTENED SILK SAILS (Total 9 masts!) -->
+  <g id="near-sails">
+    <!-- Mast 1 (sternmost near mast) -->
+    <line x1="358" y1="538" x2="348" y2="270" stroke="#472c24" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M 346,284 C 414,296 440,368 424,486 L 306,478 C 322,400 326,334 346,284 Z" fill="url(#zh-sail-mid)" stroke="#d994ad" stroke-width="1.2" stroke-opacity="0.72"/>
+    <g stroke="#2c0b15" stroke-width="1.6" opacity="0.9">
+      <path d="M 334,316 Q 382,328 426,322" fill="none"/>
+      <path d="M 326,350 Q 378,362 430,356" fill="none"/>
+      <path d="M 320,384 Q 374,396 432,390" fill="none"/>
+      <path d="M 314,418 Q 370,430 430,424" fill="none"/>
+      <path d="M 309,450 Q 366,462 426,456" fill="none"/>
+    </g>
+    <!-- Crimson pennant -->
+    <path d="M 348,270 Q 384,262 414,274 Q 382,282 348,278 Z" fill="#c95066"/>
+
+    <!-- Mast 2 (aft-center tall mast) -->
+    <line x1="484" y1="552" x2="482" y2="178" stroke="#533329" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 480,196 C 568,214 602,310 582,482 L 424,474 C 446,368 450,262 480,196 Z" fill="url(#zh-sail-bright)" stroke="#ebb5c7" stroke-width="1.4" stroke-opacity="0.78"/>
+    <g stroke="#340c18" stroke-width="1.9" opacity="0.9">
+      <path d="M 465,234 Q 528,248 584,242" fill="none"/>
+      <path d="M 455,274 Q 524,290 590,282" fill="none"/>
+      <path d="M 446,314 Q 520,330 592,322" fill="none"/>
+      <path d="M 439,354 Q 516,370 592,362" fill="none"/>
+      <path d="M 433,394 Q 512,410 590,402" fill="none"/>
+      <path d="M 428,434 Q 508,450 586,442" fill="none"/>
+    </g>
+    <!-- Rim specular highlight along sail belly -->
+    <path d="M 556,226 C 588,284 596,368 580,472" fill="none" stroke="#f0c8a4" stroke-width="2.2" opacity="0.48"/>
+    <path d="M 482,178 Q 530,168 572,184 Q 528,194 482,188 Z" fill="url(#zh-gold)"/>
+
+    <!-- Mast 3 (COLOSSAL CENTER MAINMAST) -->
+    <line x1="602" y1="558" x2="606" y2="128" stroke="#5e3a2d" stroke-width="8.5" stroke-linecap="round"/>
+    <path d="M 604,148 C 708,168 748,282 722,486 L 538,476 C 562,352 570,226 604,148 Z" fill="url(#zh-sail-bright)" stroke="#f5cad7" stroke-width="1.6" stroke-opacity="0.86"/>
+    <!-- Silk fold subtle inner shading -->
+    <path d="M 604,148 C 655,220 662,340 644,481 L 538,476 C 562,352 570,226 604,148 Z" fill="#230710" opacity="0.22"/>
+    <!-- Bamboo batten ribs -->
+    <g stroke="#320b17" stroke-width="2.2" opacity="0.92">
+      <path d="M 588,192 Q 662,210 726,202" fill="none"/>
+      <path d="M 576,236 Q 658,256 734,248" fill="none"/>
+      <path d="M 566,282 Q 654,302 738,294" fill="none"/>
+      <path d="M 558,328 Q 650,348 738,340" fill="none"/>
+      <path d="M 550,374 Q 644,394 735,386" fill="none"/>
+      <path d="M 544,420 Q 640,440 730,432" fill="none"/>
+      <path d="M 540,456 Q 636,474 724,468" fill="none"/>
+    </g>
+    <!-- Golden-rose sunlit leading edge -->
+    <path d="M 692,184 C 734,256 742,358 720,478" fill="none" stroke="#f7d8aa" stroke-width="2.8" opacity="0.62"/>
+    <!-- Imperial masthead streamer -->
+    <path d="M 606,128 Q 665,114 720,136 Q 664,148 606,140 Z" fill="url(#zh-gold)"/>
+
+    <!-- Mast 4 (forward main mast) -->
+    <line x1="735" y1="546" x2="752" y2="196" stroke="#533329" stroke-width="6.8" stroke-linecap="round"/>
+    <path d="M 750,214 C 830,232 862,324 842,482 L 696,474 C 718,374 724,276 750,214 Z" fill="url(#zh-sail-mid)" stroke="#eab7c8" stroke-width="1.4" stroke-opacity="0.78"/>
+    <g stroke="#2d0a15" stroke-width="1.8" opacity="0.9">
+      <path d="M 736,250 Q 794,264 844,258" fill="none"/>
+      <path d="M 726,290 Q 790,306 848,298" fill="none"/>
+      <path d="M 718,330 Q 786,346 850,338" fill="none"/>
+      <path d="M 710,370 Q 782,386 848,378" fill="none"/>
+      <path d="M 704,410 Q 778,426 846,418" fill="none"/>
+      <path d="M 698,448 Q 774,462 842,456" fill="none"/>
+    </g>
+    <path d="M 818,242 C 848,298 854,378 840,474" fill="none" stroke="#f2ca98" stroke-width="2" opacity="0.52"/>
+    <path d="M 752,196 Q 798,186 836,202 Q 794,212 752,206 Z" fill="#c95066"/>
+
+    <!-- Mast 5 (forward raked bowsprit mast) -->
+    <line x1="858" y1="528" x2="898" y2="296" stroke="#4c2e25" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 896,312 C 956,328 978,396 958,494 L 852,486 C 870,418 878,354 896,312 Z" fill="url(#zh-sail-bright)" stroke="#f0c1d1" stroke-width="1.3" stroke-opacity="0.8"/>
+    <g stroke="#300a16" stroke-width="1.5" opacity="0.88">
+      <path d="M 885,346 Q 928,358 960,352" fill="none"/>
+      <path d="M 876,382 Q 924,394 964,388" fill="none"/>
+      <path d="M 868,418 Q 920,430 964,424" fill="none"/>
+      <path d="M 860,454 Q 916,464 960,458" fill="none"/>
+    </g>
+    <path d="M 942,336 C 966,380 968,434 956,488" fill="none" stroke="#f7df9d" stroke-width="1.8" opacity="0.6"/>
+  </g>
+
+  <!-- Crisp architectural rigging stays -->
+  <g stroke="#c79578" stroke-width="0.9" opacity="0.45">
+    <line x1="606" y1="145" x2="482" y2="195"/>
+    <line x1="606" y1="145" x2="752" y2="212"/>
+    <line x1="752" y1="212" x2="898" y2="310"/>
+    <line x1="898" y1="310" x2="978" y2="452"/>
+    <line x1="482" y1="195" x2="348" y2="282"/>
+    <line x1="348" y1="282" x2="242" y2="446"/>
+    <line x1="604" y1="476" x2="508" y2="555"/>
+    <line x1="722" y1="486" x2="778" y2="545"/>
+    <line x1="842" y1="482" x2="886" y2="522"/>
+  </g>
+
+  <!-- Sculpted foreground obsidian ocean swells overlapping waterline -->
+  <g id="front-waves">
+    <!-- Left swell -->
+    <path d="M 206,686 C 260,646 335,644 415,674 C 485,700 560,664 635,672 C 718,680 795,642 878,656 C 936,666 978,682 998,694 C 930,746 775,772 600,772 C 425,772 272,744 206,686 Z" fill="url(#zh-wave-dark)"/>
+    <!-- Sculpted bow wake crest -->
+    <path d="M 792,664 C 842,638 905,634 958,656 C 920,668 866,682 812,678 Z" fill="#291f34" opacity="0.88"/>
+    <path d="M 248,696 C 325,666 392,678 468,704 C 555,732 642,688 738,698 C 818,706 882,684 948,696" fill="none" stroke="url(#zh-wave-rim)" stroke-width="2.2" opacity="0.78"/>
+    <path d="M 332,724 C 430,702 528,728 638,718 C 728,710 806,722 882,712" fill="none" stroke="url(#zh-wave-rim)" stroke-width="1.5" opacity="0.55"/>
+    <!-- Highlighted spray crest near bow -->
+    <path d="M 852,646 Q 906,636 946,652" fill="none" stroke="#f0d0a2" stroke-width="2" opacity="0.72" filter="url(#zh-glow)"/>
+    <path d="M 310,664 Q 368,652 418,672" fill="none" stroke="#d89eb4" stroke-width="1.6" opacity="0.65"/>
+  </g>
+
+  <!-- Floating atmosphere: 22 sea-mist & antique-gold dust motes -->
+  <g id="dust-motes">
+    <circle cx="512" cy="148" r="1.8" fill="#f3d6a4" opacity="0.65" filter="url(#zh-glow)"/>
+    <circle cx="668" cy="108" r="2.2" fill="#e2a8bf" opacity="0.55" filter="url(#zh-glow)"/>
+    <circle cx="786" cy="156" r="1.6" fill="#f7df9d" opacity="0.7"/>
+    <circle cx="844" cy="222" r="2" fill="#d996b0" opacity="0.55"/>
+    <circle cx="942" cy="264" r="1.7" fill="#f3d6a4" opacity="0.6"/>
+    <circle cx="1018" cy="346" r="2.2" fill="#c7829e" opacity="0.45" filter="url(#zh-glow)"/>
+    <circle cx="988" cy="526" r="1.9" fill="#f7df9d" opacity="0.68"/>
+    <circle cx="928" cy="586" r="1.5" fill="#e5b0c4" opacity="0.6"/>
+    <circle cx="434" cy="210" r="1.5" fill="#d996b0" opacity="0.5"/>
+    <circle cx="322" cy="242" r="1.8" fill="#f3d6a4" opacity="0.45"/>
+    <circle cx="238" cy="348" r="2.1" fill="#b8738f" opacity="0.42"/>
+    <circle cx="212" cy="488" r="1.6" fill="#e5b0c4" opacity="0.45"/>
+    <circle cx="288" cy="596" r="1.7" fill="#f7df9d" opacity="0.55"/>
+    <circle cx="468" cy="608" r="1.4" fill="#d996b0" opacity="0.5"/>
+    <circle cx="645" cy="598" r="1.9" fill="#f7df9d" opacity="0.62"/>
+    <circle cx="792" cy="592" r="1.5" fill="#e5b0c4" opacity="0.55"/>
+    <circle cx="1048" cy="456" r="1.4" fill="#c7829e" opacity="0.38"/>
+    <circle cx="182" cy="592" r="1.5" fill="#b8738f" opacity="0.35"/>
+    <circle cx="554" cy="92" r="1.5" fill="#e5b0c4" opacity="0.4"/>
+    <circle cx="728" cy="126" r="1.8" fill="#f7df9d" opacity="0.5"/>
+    <circle cx="964" cy="408" r="1.5" fill="#f7df9d" opacity="0.65"/>
+    <circle cx="882" cy="628" r="2" fill="#e5b0c4" opacity="0.55"/>
+  </g>
+</svg>

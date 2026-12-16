@@ -1,0 +1,417 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Obsidian Void Background -->
+    <radialGradient id="bgVoid" cx="52%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#11192c"/>
+      <stop offset="44%" stop-color="#0a0c16"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="70%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.98"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro Spotlight & Cobalt Rim Halo -->
+    <linearGradient id="spotCone" x1="56%" y1="0%" x2="48%" y2="88%">
+      <stop offset="0%" stop-color="#a8ceff" stop-opacity="0.22"/>
+      <stop offset="44%" stop-color="#3a70b8" stop-opacity="0.1"/>
+      <stop offset="82%" stop-color="#3a70b8" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="constellationHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5da2f7" stop-opacity="0.38"/>
+      <stop offset="48%" stop-color="#3a70b8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark Slate Museum Plinth -->
+    <linearGradient id="slateTop" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#222836"/>
+      <stop offset="50%" stop-color="#141822"/>
+      <stop offset="100%" stop-color="#0d1018"/>
+    </linearGradient>
+
+    <!-- Tactile Matte Primary Plastic Brick Gradients (Left Lit / Right Shaded / Top) -->
+    <!-- Crimson Red -->
+    <linearGradient id="redFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cf3e38"/>
+      <stop offset="100%" stop-color="#871f1d"/>
+    </linearGradient>
+    <linearGradient id="redSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7a1c1b"/>
+      <stop offset="100%" stop-color="#3d0d0d"/>
+    </linearGradient>
+    <linearGradient id="redTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3564f"/>
+      <stop offset="100%" stop-color="#a82c28"/>
+    </linearGradient>
+
+    <!-- Cobalt Blue -->
+    <linearGradient id="blueFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4884d4"/>
+      <stop offset="100%" stop-color="#244b85"/>
+    </linearGradient>
+    <linearGradient id="blueSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#254c87"/>
+      <stop offset="100%" stop-color="#112445"/>
+    </linearGradient>
+    <linearGradient id="blueTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#629ef0"/>
+      <stop offset="100%" stop-color="#3263a8"/>
+    </linearGradient>
+
+    <!-- Ochre Yellow -->
+    <linearGradient id="yellowFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0ae38"/>
+      <stop offset="100%" stop-color="#966c16"/>
+    </linearGradient>
+    <linearGradient id="yellowSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8c6414"/>
+      <stop offset="100%" stop-color="#453009"/>
+    </linearGradient>
+    <linearGradient id="yellowTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2c652"/>
+      <stop offset="100%" stop-color="#ba8922"/>
+    </linearGradient>
+
+    <!-- Emerald Green -->
+    <linearGradient id="greenFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#359960"/>
+      <stop offset="100%" stop-color="#1b5936"/>
+    </linearGradient>
+    <linearGradient id="greenSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b5936"/>
+      <stop offset="100%" stop-color="#0c2b1a"/>
+    </linearGradient>
+    <linearGradient id="greenTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4cb579"/>
+      <stop offset="100%" stop-color="#277548"/>
+    </linearGradient>
+
+    <!-- Gleaming Dark Hard-Drive Array Metal -->
+    <linearGradient id="hddFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a4559"/>
+      <stop offset="35%" stop-color="#1e2430"/>
+      <stop offset="72%" stop-color="#11151e"/>
+      <stop offset="100%" stop-color="#223047"/>
+    </linearGradient>
+
+    <!-- Translucent Cobalt Glass Hyperlink Node -->
+    <radialGradient id="hubNode" cx="34%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#a8d8ff"/>
+      <stop offset="66%" stop-color="#3a70b8"/>
+      <stop offset="100%" stop-color="#13294d"/>
+    </radialGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="crispGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="heavyBloom" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Spotlight & Cobalt Halo -->
+  <polygon points="350,0 910,0 1070,900 130,900" fill="url(#spotCone)"/>
+  <ellipse cx="605" cy="285" rx="340" ry="200" fill="url(#constellationHalo)" filter="url(#heavyBloom)"/>
+
+  <!-- ========================================================= -->
+  <!-- FLOATING LUMINOUS CONSTELLATION OF HYPERLINK NODES        -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Glowing Interconnecting PageRank Hyperlink Edges -->
+    <g fill="none" stroke-linecap="round">
+      <!-- Vertical light tethers rising from Lego server top -->
+      <path d="M 555,392 C 535,335 512,295 495,252" stroke="#68a8f7" stroke-width="1.8" opacity="0.72"/>
+      <path d="M 605,382 C 605,320 605,275 605,222" stroke="#b8ddff" stroke-width="2.4" opacity="0.88" filter="url(#crispGlow)"/>
+      <path d="M 658,392 C 685,336 708,294 725,248" stroke="#68a8f7" stroke-width="1.8" opacity="0.72"/>
+
+      <!-- Constellation Network Graph Edges -->
+      <g stroke="#4f8ee0" stroke-width="1.4" opacity="0.65">
+        <line x1="605" y1="222" x2="495" y2="252"/>
+        <line x1="605" y1="222" x2="725" y2="248"/>
+        <line x1="605" y1="222" x2="548" y2="142"/>
+        <line x1="605" y1="222" x2="682" y2="132"/>
+        <line x1="495" y1="252" x2="365" y2="225"/>
+        <line x1="495" y1="252" x2="412" y2="322"/>
+        <line x1="495" y1="252" x2="548" y2="142"/>
+        <line x1="725" y1="248" x2="848" y2="218"/>
+        <line x1="725" y1="248" x2="808" y2="322"/>
+        <line x1="725" y1="248" x2="682" y2="132"/>
+        <line x1="548" y1="142" x2="682" y2="132"/>
+        <line x1="548" y1="142" x2="452" y2="148"/>
+        <line x1="682" y1="132" x2="788" y2="136"/>
+        <line x1="848" y1="218" x2="788" y2="136"/>
+        <line x1="848" y1="218" x2="938" y2="274"/>
+        <line x1="365" y1="225" x2="288" y2="286"/>
+        <line x1="365" y1="225" x2="452" y2="148"/>
+        <line x1="605" y1="222" x2="608" y2="96"/>
+        <line x1="608" y1="96" x2="548" y2="142"/>
+        <line x1="608" y1="96" x2="682" y2="132"/>
+      </g>
+      <!-- Highlighted Primary Hub-to-Hub Beams -->
+      <g stroke="#bfe0ff" stroke-width="1.8" opacity="0.8" filter="url(#crispGlow)">
+        <line x1="605" y1="222" x2="495" y2="252"/>
+        <line x1="605" y1="222" x2="725" y2="248"/>
+        <line x1="605" y1="222" x2="682" y2="132"/>
+      </g>
+    </g>
+
+    <!-- Translucent Cobalt Glass Hyperlink Nodes (varied PageRank authority radii) -->
+    <!-- Central Primary Authority Hub -->
+    <circle cx="605" cy="222" r="24" fill="#3a70b8" opacity="0.34" filter="url(#softGlow)"/>
+    <circle cx="605" cy="222" r="14" fill="url(#hubNode)" stroke="#d9eeff" stroke-width="1.2" filter="url(#crispGlow)"/>
+    <circle cx="600" cy="217" r="4" fill="#ffffff"/>
+
+    <!-- Major Secondary Hubs -->
+    <circle cx="495" cy="252" r="10.5" fill="url(#hubNode)" stroke="#b8ddff" stroke-width="1" filter="url(#crispGlow)"/>
+    <circle cx="725" cy="248" r="11" fill="url(#hubNode)" stroke="#b8ddff" stroke-width="1" filter="url(#crispGlow)"/>
+    <circle cx="682" cy="132" r="9.5" fill="url(#hubNode)" stroke="#b8ddff" stroke-width="1" filter="url(#crispGlow)"/>
+    <circle cx="548" cy="142" r="8.8" fill="url(#hubNode)" stroke="#b8ddff" stroke-width="0.9" filter="url(#crispGlow)"/>
+
+    <!-- Satellite Leaf Nodes -->
+    <g filter="url(#crispGlow)">
+      <circle cx="608" cy="96" r="6.2" fill="url(#hubNode)"/>
+      <circle cx="452" cy="148" r="5.8" fill="url(#hubNode)"/>
+      <circle cx="365" cy="225" r="7.2" fill="url(#hubNode)"/>
+      <circle cx="288" cy="286" r="5" fill="url(#hubNode)"/>
+      <circle cx="412" cy="322" r="6" fill="url(#hubNode)"/>
+      <circle cx="788" cy="136" r="6.5" fill="url(#hubNode)"/>
+      <circle cx="848" cy="218" r="7.5" fill="url(#hubNode)"/>
+      <circle cx="938" cy="274" r="5.2" fill="url(#hubNode)"/>
+      <circle cx="808" cy="322" r="6.2" fill="url(#hubNode)"/>
+    </g>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- SCULPTED DARK SLATE MUSEUM PLINTH                         -->
+  <!-- ========================================================= -->
+  <g>
+    <ellipse cx="600" cy="775" rx="420" ry="50" fill="#030408" opacity="0.9" filter="url(#heavyBloom)"/>
+    <polygon points="175,675 600,588 1025,675 600,782" fill="url(#slateTop)" stroke="#2e3d57" stroke-width="1.2"/>
+    <polygon points="175,675 600,782 600,808 175,700" fill="#131824"/>
+    <polygon points="600,782 1025,675 1025,700 600,808" fill="#0a0d14"/>
+    <!-- Soft Cast Shadow beneath Server Rack -->
+    <polygon points="365,656 615,606 838,668 588,735" fill="#030408" opacity="0.88" filter="url(#softGlow)"/>
+    <!-- Subtle Cobalt Rim Glow on Slate -->
+    <ellipse cx="600" cy="684" rx="220" ry="38" fill="#3a70b8" opacity="0.16" filter="url(#heavyBloom)"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- HERO ARTIFACT: 1998 STANFORD LEGO-BRICK SERVER RACK       -->
+  <!-- Isometric 3/4 view: Front-Left Face (HDD Array), Right    -->
+  <!-- Flank (Solid Interlocking Bricks), Top Deck with Studs    -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- ====== BASE COURSE (Bottom Foundation Bricks - Blue & Red) ====== -->
+    <!-- Front-Left Base Course -->
+    <polygon points="402,626 626,686 626,718 402,658" fill="url(#blueFront)" stroke="#122340" stroke-width="1"/>
+    <!-- Brick Seam Splits on Base Front -->
+    <line x1="476" y1="646" x2="476" y2="678" stroke="#11223d" stroke-width="1.2"/>
+    <line x1="552" y1="666" x2="552" y2="698" stroke="#11223d" stroke-width="1.2"/>
+    <!-- Right Flank Base Course -->
+    <polygon points="626,686 782,640 782,672 626,718" fill="url(#redSide)" stroke="#2b0a0a" stroke-width="1"/>
+    <line x1="704" y1="663" x2="704" y2="695" stroke="#2b0a0a" stroke-width="1.2"/>
+
+    <!-- ====== RIGHT FLANK: SOLID INTERLOCKING LEGO BRICK COURSES ====== -->
+    <!-- Course 2 (Yellow) -->
+    <polygon points="626,650 782,604 782,640 626,686" fill="url(#yellowSide)" stroke="#2e2006" stroke-width="1"/>
+    <line x1="678" y1="635" x2="678" y2="671" stroke="#2e2006" stroke-width="1.1"/>
+    <line x1="734" y1="618" x2="734" y2="654" stroke="#2e2006" stroke-width="1.1"/>
+    <!-- Course 3 (Green) -->
+    <polygon points="626,614 782,568 782,604 626,650" fill="url(#greenSide)" stroke="#092114" stroke-width="1"/>
+    <line x1="704" y1="591" x2="704" y2="627" stroke="#092114" stroke-width="1.1"/>
+    <!-- Course 4 (Blue) -->
+    <polygon points="626,578 782,532 782,568 626,614" fill="url(#blueSide)" stroke="#0e1e3a" stroke-width="1"/>
+    <line x1="676" y1="563" x2="676" y2="599" stroke="#0e1e3a" stroke-width="1.1"/>
+    <line x1="734" y1="546" x2="734" y2="582" stroke="#0e1e3a" stroke-width="1.1"/>
+    <!-- Course 5 (Red) -->
+    <polygon points="626,542 782,496 782,532 626,578" fill="url(#redSide)" stroke="#2b0a0a" stroke-width="1"/>
+    <line x1="704" y1="519" x2="704" y2="555" stroke="#2b0a0a" stroke-width="1.1"/>
+    <!-- Course 6 (Yellow) -->
+    <polygon points="626,506 782,460 782,496 626,542" fill="url(#yellowSide)" stroke="#2e2006" stroke-width="1"/>
+    <line x1="678" y1="491" x2="678" y2="527" stroke="#2e2006" stroke-width="1.1"/>
+    <!-- Course 7 (Green) -->
+    <polygon points="626,470 782,424 782,460 626,506" fill="url(#greenSide)" stroke="#092114" stroke-width="1"/>
+    <line x1="704" y1="447" x2="704" y2="483" stroke="#092114" stroke-width="1.1"/>
+    <!-- Course 8 Top Cap Flank (Blue) -->
+    <polygon points="626,434 782,388 782,424 626,470" fill="url(#blueSide)" stroke="#0e1e3a" stroke-width="1"/>
+    <line x1="680" y1="418" x2="680" y2="454" stroke="#0e1e3a" stroke-width="1.1"/>
+
+    <!-- Subtle Dark Cooling Fan Grille Recessed in Right Flank -->
+    <polygon points="668,546 742,524 742,598 668,620" fill="#0c1018" stroke="#3a70b8" stroke-width="1" opacity="0.82"/>
+    <ellipse cx="705" cy="572" rx="22" ry="26" fill="none" stroke="#2c3a52" stroke-width="1.6"/>
+    <ellipse cx="705" cy="572" rx="12" ry="15" fill="none" stroke="#2c3a52" stroke-width="1.2"/>
+
+    <!-- ====== FRONT-LEFT SERVER BAY HOUSING (Recessed Dark Interior) ====== -->
+    <polygon points="416,408 612,460 612,672 416,620" fill="#07090f"/>
+
+    <!-- Left Pillar of Lego Bricks framing the Drive Bay -->
+    <polygon points="402,590 426,596 426,632 402,626" fill="url(#redFront)" stroke="#3d0d0d" stroke-width="0.9"/>
+    <polygon points="402,554 426,560 426,596 402,590" fill="url(#yellowFront)" stroke="#4a3309" stroke-width="0.9"/>
+    <polygon points="402,518 426,524 426,560 402,554" fill="url(#greenFront)" stroke="#0d2e1b" stroke-width="0.9"/>
+    <polygon points="402,482 426,488 426,524 402,518" fill="url(#blueFront)" stroke="#112445" stroke-width="0.9"/>
+    <polygon points="402,446 426,452 426,488 402,482" fill="url(#redFront)" stroke="#3d0d0d" stroke-width="0.9"/>
+    <polygon points="402,410 426,416 426,452 402,446" fill="url(#yellowFront)" stroke="#4a3309" stroke-width="0.9"/>
+
+    <!-- Right Pillar of Lego Bricks framing the Drive Bay -->
+    <polygon points="602,644 626,650 626,686 602,680" fill="url(#yellowFront)" stroke="#4a3309" stroke-width="0.9"/>
+    <polygon points="602,608 626,614 626,650 602,644" fill="url(#greenFront)" stroke="#0d2e1b" stroke-width="0.9"/>
+    <polygon points="602,572 626,578 626,614 602,608" fill="url(#blueFront)" stroke="#112445" stroke-width="0.9"/>
+    <polygon points="602,536 626,542 626,578 602,572" fill="url(#redFront)" stroke="#3d0d0d" stroke-width="0.9"/>
+    <polygon points="602,500 626,506 626,542 602,536" fill="url(#yellowFront)" stroke="#4a3309" stroke-width="0.9"/>
+    <polygon points="602,464 626,470 626,506 602,500" fill="url(#greenFront)" stroke="#0d2e1b" stroke-width="0.9"/>
+
+    <!-- Top Front Lintel Course of Lego Bricks (Red + Blue) -->
+    <polygon points="402,374 514,404 514,440 402,410" fill="url(#redFront)" stroke="#3d0d0d" stroke-width="1"/>
+    <polygon points="514,404 626,434 626,470 514,440" fill="url(#blueFront)" stroke="#112445" stroke-width="1"/>
+
+    <!-- ====== TWO STACKED COLUMNS OF 5 GLEAMING HARD-DRIVE ARRAYS ====== -->
+    <g>
+      <!-- Center Divider Rail -->
+      <polygon points="509,439 519,442 519,656 509,653" fill="#171e2b"/>
+
+      <!-- Left Column: 5 Stacked Hard Drives -->
+      <g>
+        <!-- Drive L1 -->
+        <polygon points="432,426 504,445 504,475 432,456" fill="url(#hddFace)" stroke="#4e78b5" stroke-width="0.8"/>
+        <line x1="438" y1="441" x2="486" y2="454" stroke="#07090e" stroke-width="2.2"/>
+        <circle cx="494" cy="457" r="2.2" fill="#63b3ff" filter="url(#crispGlow)"/>
+        <!-- Drive L2 -->
+        <polygon points="432,464 504,483 504,513 432,494" fill="url(#hddFace)" stroke="#4e78b5" stroke-width="0.8"/>
+        <line x1="438" y1="479" x2="486" y2="492" stroke="#07090e" stroke-width="2.2"/>
+        <circle cx="494" cy="495" r="2.2" fill="#4ce08a" filter="url(#crispGlow)"/>
+        <!-- Drive L3 -->
+        <polygon points="432,502 504,521 504,551 432,532" fill="url(#hddFace)" stroke="#4e78b5" stroke-width="0.8"/>
+        <line x1="438" y1="517" x2="486" y2="530" stroke="#07090e" stroke-width="2.2"/>
+        <circle cx="494" cy="533" r="2.2" fill="#63b3ff" filter="url(#crispGlow)"/>
+        <!-- Drive L4 -->
+        <polygon points="432,540 504,559 504,589 432,570" fill="url(#hddFace)" stroke="#4e78b5" stroke-width="0.8"/>
+        <line x1="438" y1="555" x2="486" y2="568" stroke="#07090e" stroke-width="2.2"/>
+        <circle cx="494" cy="571" r="2.2" fill="#63b3ff" filter="url(#crispGlow)"/>
+        <!-- Drive L5 -->
+        <polygon points="432,578 504,597 504,627 432,608" fill="url(#hddFace)" stroke="#4e78b5" stroke-width="0.8"/>
+        <line x1="438" y1="593" x2="486" y2="606" stroke="#07090e" stroke-width="2.2"/>
+        <circle cx="494" cy="609" r="2.2" fill="#4ce08a" filter="url(#crispGlow)"/>
+      </g>
+
+      <!-- Right Column: 5 Stacked Hard Drives -->
+      <g>
+        <!-- Drive R1 -->
+        <polygon points="524,451 596,470 596,500 524,481" fill="url(#hddFace)" stroke="#4e78b5" stroke-width="0.8"/>
+        <line x1="530" y1="466" x2="578" y2="479" stroke="#07090e" stroke-width="2.2"/>
+        <circle cx="586" cy="482" r="2.2" fill="#4ce08a" filter="url(#crispGlow)"/>
+        <!-- Drive R2 -->
+        <polygon points="524,489 596,508 596,538 524,519" fill="url(#hddFace)" stroke="#4e78b5" stroke-width="0.8"/>
+        <line x1="530" y1="504" x2="578" y2="517" stroke="#07090e" stroke-width="2.2"/>
+        <circle cx="586" cy="520" r="2.2" fill="#63b3ff" filter="url(#crispGlow)"/>
+        <!-- Drive R3 -->
+        <polygon points="524,527 596,546 596,576 524,557" fill="url(#hddFace)" stroke="#4e78b5" stroke-width="0.8"/>
+        <line x1="530" y1="542" x2="578" y2="555" stroke="#07090e" stroke-width="2.2"/>
+        <circle cx="586" cy="558" r="2.2" fill="#63b3ff" filter="url(#crispGlow)"/>
+        <!-- Drive R4 -->
+        <polygon points="524,565 596,584 596,614 524,595" fill="url(#hddFace)" stroke="#4e78b5" stroke-width="0.8"/>
+        <line x1="530" y1="580" x2="578" y2="593" stroke="#07090e" stroke-width="2.2"/>
+        <circle cx="586" cy="596" r="2.2" fill="#4ce08a" filter="url(#crispGlow)"/>
+        <!-- Drive R5 -->
+        <polygon points="524,603 596,622 596,652 524,633" fill="url(#hddFace)" stroke="#4e78b5" stroke-width="0.8"/>
+        <line x1="530" y1="618" x2="578" y2="631" stroke="#07090e" stroke-width="2.2"/>
+        <circle cx="586" cy="634" r="2.2" fill="#63b3ff" filter="url(#crispGlow)"/>
+      </g>
+    </g>
+
+    <!-- ====== TOP LEGO DECK WITH 3D CYLINDRICAL RAISED STUDS ====== -->
+    <!-- Top Deck Multi-Color Brick Plates -->
+    <polygon points="402,374 558,328 670,358 514,404" fill="url(#redTop)" stroke="#6e1a18" stroke-width="0.9"/>
+    <polygon points="514,404 670,358 782,388 626,434" fill="url(#blueTop)" stroke="#1b3c70" stroke-width="0.9"/>
+
+    <!-- Sculpted 3D Cylindrical Lego Studs across Top Deck -->
+    <g>
+      <!-- Row 1 (Red zone) -->
+      <ellipse cx="458" cy="368" rx="13" ry="6.5" fill="#9e2622"/>
+      <ellipse cx="458" cy="362" rx="13" ry="6.5" fill="#ec655d" stroke="#ffb3ad" stroke-width="0.7"/>
+      <ellipse cx="508" cy="353" rx="13" ry="6.5" fill="#9e2622"/>
+      <ellipse cx="508" cy="347" rx="13" ry="6.5" fill="#ec655d" stroke="#ffb3ad" stroke-width="0.7"/>
+      <ellipse cx="558" cy="338" rx="13" ry="6.5" fill="#9e2622"/>
+      <ellipse cx="558" cy="332" rx="13" ry="6.5" fill="#ec655d" stroke="#ffb3ad" stroke-width="0.7"/>
+
+      <!-- Row 2 (Red zone) -->
+      <ellipse cx="514" cy="383" rx="13" ry="6.5" fill="#9e2622"/>
+      <ellipse cx="514" cy="377" rx="13" ry="6.5" fill="#ec655d" stroke="#ffb3ad" stroke-width="0.7"/>
+      <ellipse cx="564" cy="368" rx="13" ry="6.5" fill="#9e2622"/>
+      <ellipse cx="564" cy="362" rx="13" ry="6.5" fill="#ec655d" stroke="#ffb3ad" stroke-width="0.7"/>
+      <ellipse cx="614" cy="353" rx="13" ry="6.5" fill="#9e2622"/>
+      <ellipse cx="614" cy="347" rx="13" ry="6.5" fill="#ec655d" stroke="#ffb3ad" stroke-width="0.7"/>
+
+      <!-- Row 3 (Blue zone) -->
+      <ellipse cx="570" cy="398" rx="13" ry="6.5" fill="#234b85"/>
+      <ellipse cx="570" cy="392" rx="13" ry="6.5" fill="#6faaf7" stroke="#c8e3ff" stroke-width="0.8"/>
+      <ellipse cx="620" cy="383" rx="13" ry="6.5" fill="#234b85"/>
+      <ellipse cx="620" cy="377" rx="13" ry="6.5" fill="#6faaf7" stroke="#c8e3ff" stroke-width="0.8"/>
+      <ellipse cx="670" cy="368" rx="13" ry="6.5" fill="#234b85"/>
+      <ellipse cx="670" cy="362" rx="13" ry="6.5" fill="#6faaf7" stroke="#c8e3ff" stroke-width="0.8"/>
+
+      <!-- Row 4 (Blue zone front-right) -->
+      <ellipse cx="626" cy="413" rx="13" ry="6.5" fill="#234b85"/>
+      <ellipse cx="626" cy="407" rx="13" ry="6.5" fill="#6faaf7" stroke="#c8e3ff" stroke-width="0.8"/>
+      <ellipse cx="676" cy="398" rx="13" ry="6.5" fill="#234b85"/>
+      <ellipse cx="676" cy="392" rx="13" ry="6.5" fill="#6faaf7" stroke="#c8e3ff" stroke-width="0.8"/>
+      <ellipse cx="726" cy="383" rx="13" ry="6.5" fill="#234b85"/>
+      <ellipse cx="726" cy="377" rx="13" ry="6.5" fill="#6faaf7" stroke="#c8e3ff" stroke-width="0.8"/>
+    </g>
+
+    <!-- Crisp Cobalt Rim Highlights on Lego Enclosure Edges -->
+    <polyline points="402,374 558,328 782,388" fill="none" stroke="#a6d2ff" stroke-width="1.8" opacity="0.85" filter="url(#crispGlow)"/>
+    <line x1="782" y1="388" x2="782" y2="672" stroke="#5b96e3" stroke-width="1.6" opacity="0.72" filter="url(#crispGlow)"/>
+    <line x1="626" y1="434" x2="626" y2="718" stroke="#7cb6ff" stroke-width="1.2" opacity="0.52"/>
+  </g>
+
+  <!-- Drifting Luminous Network & Dust Motes (24 motes) -->
+  <g>
+    <circle cx="498" cy="108" r="1.7" fill="#d9eeff" opacity="0.82"/>
+    <circle cx="645" cy="78" r="1.4" fill="#9bcaff" opacity="0.75"/>
+    <circle cx="748" cy="106" r="2.0" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="885" cy="158" r="1.5" fill="#9bc8ff" opacity="0.76"/>
+    <circle cx="962" cy="212" r="1.8" fill="#d8eeff" opacity="0.72"/>
+    <circle cx="912" cy="356" r="1.6" fill="#7cb8ff" opacity="0.7"/>
+    <circle cx="848" cy="442" r="1.4" fill="#a8d2ff" opacity="0.68"/>
+    <circle cx="945" cy="528" r="1.5" fill="#6fa8f5" opacity="0.6"/>
+    <circle cx="322" cy="178" r="1.7" fill="#c8e4ff" opacity="0.75"/>
+    <circle cx="242" cy="242" r="1.4" fill="#8cc4ff" opacity="0.68"/>
+    <circle cx="268" cy="382" r="1.9" fill="#d9eeff" filter="url(#crispGlow)"/>
+    <circle cx="348" cy="448" r="1.5" fill="#7eb8ff" opacity="0.7"/>
+    <circle cx="235" cy="542" r="1.4" fill="#8cc2ff" opacity="0.62"/>
+    <circle cx="525" cy="195" r="1.8" fill="#ffffff" opacity="0.85"/>
+    <circle cx="655" cy="186" r="1.5" fill="#b4dbff" opacity="0.82"/>
+    <circle cx="565" cy="282" r="1.7" fill="#d8eeff" opacity="0.82"/>
+    <circle cx="672" cy="296" r="1.5" fill="#9bcaff" opacity="0.8"/>
+    <circle cx="772" cy="276" r="1.6" fill="#ffffff" opacity="0.75"/>
+    <circle cx="442" cy="285" r="1.4" fill="#a8d2ff" opacity="0.75"/>
+    <circle cx="835" cy="602" r="1.3" fill="#6fa8f5" opacity="0.58"/>
+    <circle cx="328" cy="618" r="1.4" fill="#82bdff" opacity="0.6"/>
+    <circle cx="482" cy="756" r="1.3" fill="#9bc8ff" opacity="0.52"/>
+    <circle cx="718" cy="748" r="1.5" fill="#7cb4ff" opacity="0.58"/>
+    <circle cx="605" cy="158" r="1.4" fill="#ffffff" opacity="0.8"/>
+  </g>
+
+  <!-- Seamless Obsidian Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

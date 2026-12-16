@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian target-chamber interior -->
+    <radialGradient id="bgChamber" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#20183c"/>
+      <stop offset="34%" stop-color="#110e22"/>
+      <stop offset="72%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Target chamber spherical curved wall shading -->
+    <radialGradient id="steelChamber" cx="50%" cy="48%" r="54%">
+      <stop offset="0%" stop-color="#19162b" stop-opacity="0"/>
+      <stop offset="68%" stop-color="#131121" stop-opacity="0.28"/>
+      <stop offset="88%" stop-color="#26203e" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.92"/>
+    </radialGradient>
+
+    <!-- Blinding Miniature White-Gold Star Core -->
+    <radialGradient id="fusionStar" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="18%" stop-color="#fff8d6"/>
+      <stop offset="40%" stop-color="#ffd26e" stop-opacity="0.88"/>
+      <stop offset="68%" stop-color="#b478ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7a4ab0" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Wide Violet-Gold Ignition Bloom -->
+    <radialGradient id="ignitionAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe7a8" stop-opacity="0.48"/>
+      <stop offset="32%" stop-color="#a876e8" stop-opacity="0.34"/>
+      <stop offset="68%" stop-color="#5d32a3" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Precision-Machined Gleaming Gold Hohlraum Cylinder -->
+    <linearGradient id="goldCylinder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#523710"/>
+      <stop offset="16%" stop-color="#c49438"/>
+      <stop offset="32%" stop-color="#ffe699"/>
+      <stop offset="48%" stop-color="#e3ad44"/>
+      <stop offset="68%" stop-color="#875c18"/>
+      <stop offset="84%" stop-color="#d9a645"/>
+      <stop offset="100%" stop-color="#4a310d"/>
+    </linearGradient>
+
+    <!-- Gold flange highlight -->
+    <linearGradient id="goldFlange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#785319"/>
+      <stop offset="28%" stop-color="#fff0ba"/>
+      <stop offset="56%" stop-color="#d9a13b"/>
+      <stop offset="82%" stop-color="#6e4a12"/>
+      <stop offset="100%" stop-color="#ba882c"/>
+    </linearGradient>
+
+    <!-- Laser Beam Violet-Blue Energy Gradient -->
+    <linearGradient id="laserTop" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#7a4ab0" stop-opacity="0.15"/>
+      <stop offset="45%" stop-color="#8f8cff" stop-opacity="0.78"/>
+      <stop offset="85%" stop-color="#d6f0ff" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="laserBottom" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#7a4ab0" stop-opacity="0.15"/>
+      <stop offset="45%" stop-color="#8f8cff" stop-opacity="0.78"/>
+      <stop offset="85%" stop-color="#d6f0ff" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Steel diagnostic arm metallic gradient -->
+    <linearGradient id="steelArm" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5d5878"/>
+      <stop offset="45%" stop-color="#2a263b"/>
+      <stop offset="100%" stop-color="#14121f"/>
+    </linearGradient>
+
+    <!-- Edge vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.97"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="laserGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="starBloom" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="16" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="heavyBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Chamber Background -->
+  <rect width="1200" height="900" fill="url(#bgChamber)"/>
+
+  <!-- ==================== SPHERICAL STEEL NIF TARGET CHAMBER ARCHITECTURE ==================== -->
+  <g id="target-chamber-architecture">
+    <!-- Curved geodesic chamber ribs & latitude rings -->
+    <circle cx="600" cy="450" r="465" fill="url(#steelChamber)" stroke="#5b438c" stroke-opacity="0.28" stroke-width="2"/>
+    <circle cx="600" cy="450" r="385" fill="none" stroke="#4d3b75" stroke-opacity="0.22" stroke-width="1.4"/>
+    <ellipse cx="600" cy="450" rx="465" ry="138" fill="none" stroke="#624999" stroke-opacity="0.24" stroke-width="1.5"/>
+    <ellipse cx="600" cy="450" rx="185" ry="465" fill="none" stroke="#574287" stroke-opacity="0.2" stroke-width="1.3"/>
+    <ellipse cx="600" cy="450" rx="345" ry="465" fill="none" stroke="#4a3873" stroke-opacity="0.18" stroke-width="1.2"/>
+
+    <!-- Recessed Circular Beamline & Diagnostic Ports on Chamber Wall (avoiding top-left pill zone) -->
+    <g stroke="#7a5bb0" stroke-opacity="0.34" stroke-width="1.6" fill="#0d0b18">
+      <!-- Top-right beam port cluster -->
+      <ellipse cx="834" cy="146" rx="38" ry="18" transform="rotate(26 834 146)"/>
+      <ellipse cx="964" cy="284" rx="22" ry="40" transform="rotate(-22 964 284)"/>
+      <!-- Mid-right equatorial diagnostic ports -->
+      <ellipse cx="1012" cy="450" rx="18" ry="46"/>
+      <ellipse cx="964" cy="616" rx="22" ry="40" transform="rotate(22 964 616)"/>
+      <!-- Bottom ports -->
+      <ellipse cx="834" cy="754" rx="38" ry="18" transform="rotate(-26 834 754)"/>
+      <ellipse cx="366" cy="754" rx="38" ry="18" transform="rotate(26 366 754)"/>
+      <!-- Mid-left equatorial diagnostic ports -->
+      <ellipse cx="188" cy="450" rx="18" ry="46"/>
+      <ellipse cx="236" cy="616" rx="22" ry="40" transform="rotate(-22 236 616)"/>
+      <ellipse cx="236" cy="284" rx="22" ry="40" transform="rotate(22 236 284)"/>
+    </g>
+
+    <!-- Cryogenic Target Positioner Arm entering cleanly from right -->
+    <g id="target-positioner">
+      <polygon points="1020,428 730,444 730,456 1020,472" fill="url(#steelArm)" stroke="#8b6ec4" stroke-opacity="0.35" stroke-width="1"/>
+      <line x1="730" y1="450" x2="664" y2="450" stroke="#c3b4e6" stroke-width="3"/>
+      <rect x="720" y="440" width="18" height="20" rx="3" fill="#4f486b" stroke="#a88ae0" stroke-opacity="0.45" stroke-width="1"/>
+      <!-- Precision opposing alignment sensor stalk from left -->
+      <polygon points="180,434 456,446 456,454 180,466" fill="url(#steelArm)" stroke="#7a5eb0" stroke-opacity="0.28" stroke-width="1"/>
+      <line x1="456" y1="450" x2="536" y2="450" stroke="#9e8ec4" stroke-opacity="0.65" stroke-width="1.8" stroke-dasharray="6 4"/>
+    </g>
+  </g>
+
+  <!-- Massive Royal-Violet & White-Gold Ignition Aura -->
+  <ellipse cx="600" cy="450" rx="310" ry="280" fill="url(#ignitionAura)" filter="url(#heavyBlur)"/>
+
+  <!-- ==================== CONVERGING VIOLET-BLUE LASER BEAM CONES (TOP & BOTTOM) ==================== -->
+  <g id="laser-beams">
+    <!-- Soft outer laser cone haze -->
+    <polygon points="400,0 800,0 638,342 562,342" fill="#8b68ff" opacity="0.1" filter="url(#heavyBlur)"/>
+    <polygon points="562,558 638,558 800,900 400,900" fill="#8b68ff" opacity="0.1" filter="url(#heavyBlur)"/>
+
+    <!-- Upper 14 Symmetric Razor-Thin Converging Laser Beams (entering top Laser Entrance Hole) -->
+    <g stroke="url(#laserTop)" stroke-linecap="round" filter="url(#laserGlow)">
+      <line x1="442" y1="0" x2="578" y2="342" stroke-width="2.0" opacity="0.72"/>
+      <line x1="472" y1="0" x2="583" y2="342" stroke-width="2.6" opacity="0.86"/>
+      <line x1="504" y1="0" x2="588" y2="342" stroke-width="2.2" opacity="0.82"/>
+      <line x1="534" y1="0" x2="592" y2="342" stroke-width="3.0" opacity="0.92"/>
+      <line x1="564" y1="0" x2="596" y2="342" stroke-width="2.4" opacity="0.88"/>
+      <line x1="588" y1="0" x2="599" y2="342" stroke-width="3.2" opacity="0.96"/>
+      <line x1="612" y1="0" x2="601" y2="342" stroke-width="3.2" opacity="0.96"/>
+      <line x1="636" y1="0" x2="604" y2="342" stroke-width="2.4" opacity="0.88"/>
+      <line x1="666" y1="0" x2="608" y2="342" stroke-width="3.0" opacity="0.92"/>
+      <line x1="696" y1="0" x2="612" y2="342" stroke-width="2.2" opacity="0.82"/>
+      <line x1="728" y1="0" x2="617" y2="342" stroke-width="2.6" opacity="0.86"/>
+      <line x1="758" y1="0" x2="622" y2="342" stroke-width="2.0" opacity="0.72"/>
+      <!-- Steeper outer quad beams -->
+      <line x1="364" y1="0" x2="574" y2="342" stroke-width="1.5" opacity="0.52"/>
+      <line x1="836" y1="0" x2="626" y2="342" stroke-width="1.5" opacity="0.52"/>
+    </g>
+
+    <!-- Lower 14 Symmetric Razor-Thin Converging Laser Beams (entering bottom Laser Entrance Hole) -->
+    <g stroke="url(#laserBottom)" stroke-linecap="round" filter="url(#laserGlow)">
+      <line x1="442" y1="900" x2="578" y2="558" stroke-width="2.0" opacity="0.72"/>
+      <line x1="472" y1="900" x2="583" y2="558" stroke-width="2.6" opacity="0.86"/>
+      <line x1="504" y1="900" x2="588" y2="558" stroke-width="2.2" opacity="0.82"/>
+      <line x1="534" y1="900" x2="592" y2="558" stroke-width="3.0" opacity="0.92"/>
+      <line x1="564" y1="900" x2="596" y2="558" stroke-width="2.4" opacity="0.88"/>
+      <line x1="588" y1="900" x2="599" y2="558" stroke-width="3.2" opacity="0.96"/>
+      <line x1="612" y1="900" x2="601" y2="558" stroke-width="3.2" opacity="0.96"/>
+      <line x1="636" y1="900" x2="604" y2="558" stroke-width="2.4" opacity="0.88"/>
+      <line x1="666" y1="900" x2="608" y2="558" stroke-width="3.0" opacity="0.92"/>
+      <line x1="696" y1="900" x2="612" y2="558" stroke-width="2.2" opacity="0.82"/>
+      <line x1="728" y1="900" x2="617" y2="558" stroke-width="2.6" opacity="0.86"/>
+      <line x1="758" y1="900" x2="622" y2="558" stroke-width="2.0" opacity="0.72"/>
+      <line x1="364" y1="900" x2="574" y2="558" stroke-width="1.5" opacity="0.52"/>
+      <line x1="836" y1="900" x2="626" y2="558" stroke-width="1.5" opacity="0.52"/>
+    </g>
+
+    <!-- Bright white inner laser filaments for crisp precision -->
+    <g stroke="#ffffff" stroke-opacity="0.78" stroke-width="1">
+      <line x1="534" y1="0" x2="592" y2="342"/>
+      <line x1="588" y1="0" x2="599" y2="342"/>
+      <line x1="612" y1="0" x2="601" y2="342"/>
+      <line x1="666" y1="0" x2="608" y2="342"/>
+      <line x1="534" y1="900" x2="592" y2="558"/>
+      <line x1="588" y1="900" x2="599" y2="558"/>
+      <line x1="612" y1="900" x2="601" y2="558"/>
+      <line x1="666" y1="900" x2="608" y2="558"/>
+    </g>
+  </g>
+
+  <!-- ==================== HERO ARTIFACT: GLEAMING GOLD HOHLRAUM & IGNITED STAR ==================== -->
+  <g id="gold-hohlraum" transform="translate(600, 450)">
+    <!-- Outer plasma shockwave rings -->
+    <circle cx="0" cy="0" r="146" fill="none" stroke="#c392ff" stroke-opacity="0.28" stroke-width="2"/>
+    <circle cx="0" cy="0" r="112" fill="none" stroke="#ffe19e" stroke-opacity="0.34" stroke-width="1.5" stroke-dasharray="12 8"/>
+
+    <!-- Top & Bottom Cooling Silicon-Gold Collar Rings -->
+    <path d="M -68,-112 L 68,-112 L 68,-96 C 68,-88 38,-82 0,-82 C -38,-82 -68,-88 -68,-96 Z" fill="url(#goldFlange)" stroke="#fff0ba" stroke-opacity="0.45" stroke-width="1"/>
+    <path d="M -68,96 L 68,96 L 68,112 C 68,120 38,126 0,126 C -38,126 -68,120 -68,112 Z" fill="url(#goldFlange)" stroke="#fff0ba" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- Main Precision-Machined Gold Hohlraum Cylinder Body (with cutaway viewport window!) -->
+    <path d="M -62,-104 L 62,-104 L 62,104 C 62,114 34,120 0,120 C -34,120 -62,114 -62,104 Z"
+          fill="url(#goldCylinder)" stroke="#ffeaab" stroke-opacity="0.55" stroke-width="1.4"/>
+
+    <!-- Equatorial Precision Cryo-Cooling Band -->
+    <path d="M -66,-14 L 66,-14 L 66,14 C 66,18 36,22 0,22 C -36,22 -66,18 -66,14 Z"
+          fill="url(#goldFlange)" opacity="0.65"/>
+
+    <!-- Top Laser Entrance Rim & Blinding Plasma Vent -->
+    <ellipse cx="0" cy="-104" rx="62" ry="15" fill="url(#goldFlange)" stroke="#fff4cc" stroke-opacity="0.7" stroke-width="1.2"/>
+    <ellipse cx="0" cy="-104" rx="34" ry="8" fill="#ffffff" filter="url(#laserGlow)"/>
+    <ellipse cx="0" cy="-104" rx="44" ry="10.5" fill="#d4b3ff" opacity="0.55" filter="url(#laserGlow)"/>
+
+    <!-- Bottom Laser Entrance Plasma Vent Glow -->
+    <ellipse cx="0" cy="112" rx="34" ry="8" fill="#ffffff" opacity="0.88" filter="url(#laserGlow)"/>
+
+    <!-- Sculpted Front Cutaway Cavity Revealing the Ignited Miniature Star -->
+    <path d="M -38,-68 C -16,-62 16,-62 38,-68 L 38,68 C 16,74 -16,74 -38,68 Z"
+          fill="#120921" stroke="#ffe599" stroke-opacity="0.75" stroke-width="2"/>
+    <!-- Inner gold wall reflections inside cutaway -->
+    <path d="M -36,-66 L -22,-60 L -22,60 L -36,66 Z" fill="#b87e24" opacity="0.65"/>
+    <path d="M 36,-66 L 22,-60 L 22,60 L 36,66 Z" fill="#8a5a14" opacity="0.65"/>
+
+    <!-- ==================== THE MINIATURE STAR AT IGNITION ==================== -->
+    <g id="miniature-star">
+      <!-- Vertical plasma convergence column inside hohlraum -->
+      <rect x="-12" y="-102" width="24" height="204" fill="#d9c2ff" opacity="0.48" filter="url(#laserGlow)"/>
+      <rect x="-5" y="-102" width="10" height="204" fill="#ffffff" opacity="0.86" filter="url(#laserGlow)"/>
+
+      <!-- Star core volumetric radiance -->
+      <circle cx="0" cy="0" r="84" fill="url(#fusionStar)" filter="url(#starBloom)"/>
+      <circle cx="0" cy="0" r="34" fill="#fff7d6" filter="url(#laserGlow)"/>
+      <circle cx="0" cy="0" r="18" fill="#ffffff"/>
+
+      <!-- Crisp 8-point diffraction starburst spikes from fusion ignition -->
+      <g stroke-linecap="round" filter="url(#laserGlow)">
+        <line x1="-118" y1="0" x2="118" y2="0" stroke="#fff4cc" stroke-width="2.4" opacity="0.9"/>
+        <line x1="0" y1="-124" x2="0" y2="124" stroke="#e6d6ff" stroke-width="2.4" opacity="0.9"/>
+        <line x1="-68" y1="-68" x2="68" y2="68" stroke="#ffd98a" stroke-width="1.6" opacity="0.72"/>
+        <line x1="68" y1="-68" x2="-68" y2="68" stroke="#ffd98a" stroke-width="1.6" opacity="0.72"/>
+      </g>
+    </g>
+
+    <!-- Specular metallic sheen along left & right edges of gold cylinder -->
+    <line x1="-46" y1="-92" x2="-46" y2="96" stroke="#fff7d6" stroke-opacity="0.72" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="50" y1="-92" x2="50" y2="96" stroke="#c79eff" stroke-opacity="0.52" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Radiant Plasma Sparks & Neutron Scatter Motes (24 particles) -->
+  <g id="fusion-sparks">
+    <circle cx="486" cy="342" r="2.2" fill="#ffe5a0" opacity="0.82" filter="url(#laserGlow)"/>
+    <circle cx="718" cy="356" r="2.0" fill="#d9c2ff" opacity="0.78" filter="url(#laserGlow)"/>
+    <circle cx="468" cy="536" r="1.9" fill="#d9c2ff" opacity="0.72"/>
+    <circle cx="734" cy="548" r="2.2" fill="#ffe5a0" opacity="0.8" filter="url(#laserGlow)"/>
+    <circle cx="412" cy="402" r="1.6" fill="#c392ff" opacity="0.62"/>
+    <circle cx="792" cy="414" r="1.7" fill="#ffe5a0" opacity="0.66"/>
+    <circle cx="348" cy="346" r="1.4" fill="#a876e8" opacity="0.52"/>
+    <circle cx="854" cy="332" r="1.8" fill="#d9c2ff" opacity="0.58"/>
+    <circle cx="892" cy="492" r="1.5" fill="#ffe5a0" opacity="0.54"/>
+    <circle cx="312" cy="518" r="1.6" fill="#c392ff" opacity="0.5"/>
+    <circle cx="446" cy="242" r="1.8" fill="#b8d4ff" opacity="0.68"/>
+    <circle cx="758" cy="238" r="1.9" fill="#b8d4ff" opacity="0.68"/>
+    <circle cx="452" cy="656" r="1.8" fill="#b8d4ff" opacity="0.66"/>
+    <circle cx="752" cy="662" r="1.7" fill="#b8d4ff" opacity="0.64"/>
+    <circle cx="524" cy="212" r="1.5" fill="#ffffff" opacity="0.72"/>
+    <circle cx="678" cy="206" r="1.5" fill="#ffffff" opacity="0.72"/>
+    <circle cx="526" cy="696" r="1.5" fill="#ffffff" opacity="0.68"/>
+    <circle cx="676" cy="692" r="1.5" fill="#ffffff" opacity="0.68"/>
+    <circle cx="928" cy="222" r="1.4" fill="#c392ff" opacity="0.46"/>
+    <circle cx="944" cy="686" r="1.6" fill="#ffe5a0" opacity="0.48"/>
+    <circle cx="276" cy="672" r="1.5" fill="#d9c2ff" opacity="0.45"/>
+    <circle cx="518" cy="472" r="2.0" fill="#ffffff" opacity="0.86" filter="url(#laserGlow)"/>
+    <circle cx="684" cy="428" r="2.0" fill="#ffe5a0" opacity="0.84" filter="url(#laserGlow)"/>
+    <circle cx="842" cy="596" r="1.4" fill="#c392ff" opacity="0.48"/>
+  </g>
+
+  <!-- Seamless Dark Obsidian Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

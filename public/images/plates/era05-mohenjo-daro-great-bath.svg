@@ -1,0 +1,392 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Obsidian museum void -->
+    <radialGradient id="bg-void" cx="52%" cy="46%" r="65%" fx="52%" fy="40%">
+      <stop offset="0%" stop-color="#191512"/>
+      <stop offset="38%" stop-color="#0e0c0f"/>
+      <stop offset="76%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#050509"/>
+    </radialGradient>
+
+    <!-- Overhead museum spotlight cone -->
+    <linearGradient id="spot-cone" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#e5be5c" stop-opacity="0.24"/>
+      <stop offset="45%" stop-color="#b89030" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Burnished gold rim aura behind diorama -->
+    <radialGradient id="gold-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e5bd59" stop-opacity="0.34"/>
+      <stop offset="42%" stop-color="#b89030" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark slate plinth gradients -->
+    <linearGradient id="plinth-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221e21"/>
+      <stop offset="50%" stop-color="#141216"/>
+      <stop offset="100%" stop-color="#0c0b10"/>
+    </linearGradient>
+    <linearGradient id="plinth-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d1919"/>
+      <stop offset="100%" stop-color="#0b0a0e"/>
+    </linearGradient>
+    <linearGradient id="plinth-right" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#110f14"/>
+      <stop offset="100%" stop-color="#07070c"/>
+    </linearGradient>
+
+    <!-- Terracotta baked brick surfaces -->
+    <linearGradient id="brick-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d89056"/>
+      <stop offset="35%" stop-color="#b86b3f"/>
+      <stop offset="75%" stop-color="#8b4828"/>
+      <stop offset="100%" stop-color="#602e19"/>
+    </linearGradient>
+    <linearGradient id="brick-lit" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c47444"/>
+      <stop offset="40%" stop-color="#964e2b"/>
+      <stop offset="100%" stop-color="#5a2a16"/>
+    </linearGradient>
+    <linearGradient id="brick-shadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6d351d"/>
+      <stop offset="55%" stop-color="#451f11"/>
+      <stop offset="100%" stop-color="#26100a"/>
+    </linearGradient>
+    <linearGradient id="brick-deep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4e2313"/>
+      <stop offset="100%" stop-color="#1d0c08"/>
+    </linearGradient>
+
+    <!-- Bitumen-sealed mirror water -->
+    <linearGradient id="bath-water" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#17272c"/>
+      <stop offset="35%" stop-color="#0d191e"/>
+      <stop offset="70%" stop-color="#081014"/>
+      <stop offset="100%" stop-color="#04080b"/>
+    </linearGradient>
+    <linearGradient id="water-glint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b89030" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f2cf72" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Steatite Indus seal gradients -->
+    <linearGradient id="steatite-face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0e7d5"/>
+      <stop offset="45%" stop-color="#d4c7ac"/>
+      <stop offset="85%" stop-color="#a8987b"/>
+      <stop offset="100%" stop-color="#7c6e55"/>
+    </linearGradient>
+    <linearGradient id="steatite-side" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9e8e71"/>
+      <stop offset="100%" stop-color="#4f4534"/>
+    </linearGradient>
+    <linearGradient id="steatite-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff7e2"/>
+      <stop offset="100%" stop-color="#c9b896"/>
+    </linearGradient>
+    <linearGradient id="gold-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae199"/>
+      <stop offset="50%" stop-color="#b89030"/>
+      <stop offset="100%" stop-color="#6b4f12"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="subtle-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="shadow-blur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="72%">
+      <stop offset="58%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050509" stop-opacity="0.92"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Deep obsidian background -->
+  <rect width="1200" height="900" fill="url(#bg-void)"/>
+
+  <!-- Chiaroscuro museum spotlight beam (kept clear of top-left pill zone) -->
+  <polygon points="520,0 760,0 1080,820 140,820" fill="url(#spot-cone)"/>
+  <ellipse cx="600" cy="495" rx="440" ry="240" fill="url(#gold-aura)"/>
+
+  <!-- Ground cast shadow beneath diorama plinth -->
+  <ellipse cx="600" cy="742" rx="455" ry="96" fill="#020204" opacity="0.92" filter="url(#shadow-blur)"/>
+
+  <!-- Sculpted isometric dark slate museum plinth -->
+  <g id="museum-plinth">
+    <!-- Left front plinth edge -->
+    <polygon points="150,555 600,775 600,808 150,588" fill="url(#plinth-left)"/>
+    <!-- Right front plinth edge -->
+    <polygon points="600,775 1050,555 1050,588 600,808" fill="url(#plinth-right)"/>
+    <!-- Plinth top deck -->
+    <polygon points="150,555 600,335 1050,555 600,775" fill="url(#plinth-top)"/>
+    <!-- Burnished gold rim highlight on plinth bevel -->
+    <polyline points="150,555 600,775 1050,555" fill="none" stroke="url(#gold-rim)" stroke-width="1.6" opacity="0.5"/>
+    <polyline points="150,555 600,335 1050,555" fill="none" stroke="#b89030" stroke-width="1" opacity="0.22"/>
+  </g>
+
+  <!-- Main Architectural Diorama: Great Bath of Mohenjo-daro -->
+  <g id="great-bath-diorama">
+    <!-- Outer baked-brick platform shadow on plinth -->
+    <polygon points="196,542 600,348 1012,542 600,746" fill="#050406" opacity="0.65" filter="url(#subtle-blur)"/>
+
+    <!-- Outer Baked-Brick Terrace Skirt (Front-Left face) -->
+    <polygon points="205,496 600,694 600,738 205,540" fill="url(#brick-lit)"/>
+    <!-- Outer Baked-Brick Terrace Skirt (Front-Right face) -->
+    <polygon points="600,694 995,496 995,540 600,738" fill="url(#brick-shadow)"/>
+
+    <!-- Brick course horizontal lines on front-left skirt -->
+    <g stroke="#3b190d" stroke-width="1.2" opacity="0.72">
+      <line x1="205" y1="510" x2="600" y2="708"/>
+      <line x1="205" y1="524" x2="600" y2="722"/>
+      <line x1="600" y1="708" x2="995" y2="510"/>
+      <line x1="600" y1="722" x2="995" y2="524"/>
+    </g>
+
+    <!-- Recessed covered drainage culvert arch on left outer brick skirt -->
+    <g id="indus-drain-arch">
+      <path d="M 332,604 L 332,576 C 332,562 362,576 362,590 L 362,618 Z" fill="#090505"/>
+      <path d="M 332,576 C 332,562 362,576 362,590" fill="none" stroke="#d89254" stroke-width="2" opacity="0.8"/>
+      <polygon points="342,584 358,592 358,616 342,608" fill="#170b08"/>
+    </g>
+
+    <!-- Top Terracotta Walkway Deck (outer perimeter) -->
+    <polygon points="205,496 600,298 995,496 600,694" fill="url(#brick-top)"/>
+
+    <!-- Fine brick paving grid lines on walkway -->
+    <g stroke="#5b2814" stroke-width="0.9" opacity="0.45">
+      <line x1="255" y1="471" x2="650" y2="669"/>
+      <line x1="305" y1="446" x2="700" y2="644"/>
+      <line x1="355" y1="421" x2="750" y2="619"/>
+      <line x1="550" y1="323" x2="945" y2="521"/>
+      <line x1="500" y1="348" x2="895" y2="546"/>
+      <line x1="260" y1="524" x2="655" y2="326"/>
+      <line x1="315" y1="552" x2="710" y2="354"/>
+      <line x1="540" y1="664" x2="935" y2="466"/>
+      <line x1="485" y1="636" x2="880" y2="438"/>
+    </g>
+
+    <!-- Raised Back Colonnade Brick Piers (Northwest & Northeast galleries) -->
+    <g id="back-colonnade">
+      <!-- Far-back perimeter low wall -->
+      <polygon points="240,468 600,288 600,256 240,436" fill="url(#brick-shadow)"/>
+      <polygon points="240,436 600,256 616,264 256,444" fill="#d9975a"/>
+      <polygon points="600,288 960,468 960,436 600,256" fill="url(#brick-deep)"/>
+      <polygon points="600,256 960,436 944,444 584,264" fill="#b36c3d"/>
+
+      <!-- 4 Brick Pier Columns along NW gallery -->
+      <g>
+        <!-- Pier 1 -->
+        <polygon points="315,436 335,446 335,380 315,370" fill="url(#brick-lit)"/>
+        <polygon points="335,446 355,436 355,370 335,380" fill="url(#brick-shadow)"/>
+        <polygon points="315,370 335,360 355,370 335,380" fill="#e5ab67"/>
+        <!-- Pier 2 -->
+        <polygon points="405,391 425,401 425,335 405,325" fill="url(#brick-lit)"/>
+        <polygon points="425,401 445,391 445,325 425,335" fill="url(#brick-shadow)"/>
+        <polygon points="405,325 425,315 445,325 425,335" fill="#e8b26e"/>
+        <!-- Pier 3 -->
+        <polygon points="495,346 515,356 515,290 495,280" fill="url(#brick-lit)"/>
+        <polygon points="515,356 535,346 535,280 515,290" fill="url(#brick-shadow)"/>
+        <polygon points="495,280 515,270 535,280 515,290" fill="#ecc07a"/>
+        <!-- Pier 4 (apex corner) -->
+        <polygon points="580,304 600,314 600,244 580,234" fill="url(#brick-lit)"/>
+        <polygon points="600,314 620,304 620,234 600,244" fill="url(#brick-shadow)"/>
+        <polygon points="580,234 600,224 620,234 600,244" fill="#f3ce84"/>
+      </g>
+
+      <!-- 3 Brick Pier Columns along NE gallery -->
+      <g>
+        <polygon points="665,346 685,356 685,290 665,280" fill="url(#brick-lit)"/>
+        <polygon points="685,356 705,346 705,280 685,290" fill="url(#brick-shadow)"/>
+        <polygon points="665,280 685,270 705,280 685,290" fill="#dfb06a"/>
+
+        <polygon points="755,391 775,401 775,335 755,325" fill="url(#brick-lit)"/>
+        <polygon points="775,401 795,391 795,325 775,335" fill="url(#brick-shadow)"/>
+        <polygon points="755,325 775,315 795,325 775,335" fill="#d39e59"/>
+
+        <polygon points="845,436 865,446 865,380 845,370" fill="url(#brick-lit)"/>
+        <polygon points="865,446 885,436 885,370 865,380" fill="url(#brick-shadow)"/>
+        <polygon points="845,370 865,360 885,370 865,380" fill="#c48a4a"/>
+      </g>
+    </g>
+
+    <!-- Sunken Great Bath Basin (Recessed inside terrace) -->
+    <g id="sunken-basin">
+      <!-- Outer basin rim gold-lit coping stones -->
+      <polygon points="315,496 600,354 885,496 600,638" fill="#462011" stroke="#e4b566" stroke-width="1.8" stroke-opacity="0.72"/>
+
+      <!-- Inner back-left basin wall (visible descending into water) -->
+      <polygon points="325,496 600,359 600,432 325,569" fill="url(#brick-shadow)"/>
+      <!-- Inner back-right basin wall (catching warm golden reflection) -->
+      <polygon points="600,359 875,496 875,569 600,432" fill="url(#brick-lit)"/>
+
+      <!-- Brick masonry courses inside basin walls -->
+      <g stroke="#2a1109" stroke-width="1" opacity="0.65">
+        <line x1="325" y1="511" x2="600" y2="374"/>
+        <line x1="325" y1="526" x2="600" y2="389"/>
+        <line x1="325" y1="541" x2="600" y2="404"/>
+        <line x1="600" y1="374" x2="875" y2="511"/>
+        <line x1="600" y1="389" x2="875" y2="526"/>
+        <line x1="600" y1="404" x2="875" y2="541"/>
+      </g>
+
+      <!-- Dark Mirror-Still Bitumen-Sealed Water Plane -->
+      <polygon points="354,510 600,388 846,510 600,632" fill="url(#bath-water)"/>
+
+      <!-- Symmetrical Descending Brick Staircase 1 (Upper-Left / NW end descending SE into water) -->
+      <g id="staircase-nw">
+        <!-- Step 1 (top) -->
+        <polygon points="384,466 436,440 452,448 400,474" fill="#d99457"/>
+        <polygon points="400,474 452,448 452,458 400,484" fill="#6d351d"/>
+        <!-- Step 2 -->
+        <polygon points="400,484 452,458 468,466 416,492" fill="#cf864b"/>
+        <polygon points="416,492 468,466 468,476 416,502" fill="#5e2c17"/>
+        <!-- Step 3 -->
+        <polygon points="416,502 468,476 484,484 432,510" fill="#be753e"/>
+        <polygon points="432,510 484,484 484,494 432,520" fill="#4f2412"/>
+        <!-- Step 4 -->
+        <polygon points="432,520 484,494 500,502 448,528" fill="#a86333"/>
+        <polygon points="448,528 500,502 500,512 448,538" fill="#3f1b0e"/>
+        <!-- Step 5 (entering water) -->
+        <polygon points="448,538 500,512 516,520 464,546" fill="#7c4826" opacity="0.92"/>
+        <!-- Submerged step ghost under bitumen water -->
+        <polygon points="464,546 516,520 532,528 480,554" fill="#3d2b1d" opacity="0.45"/>
+        <!-- Staircase parapet cheek walls -->
+        <polygon points="384,466 464,546 464,556 384,476" fill="#3c1b0e"/>
+        <polygon points="436,440 516,520 516,526 436,446" fill="#e5b468" opacity="0.55"/>
+      </g>
+
+      <!-- Symmetrical Descending Brick Staircase 2 (Lower-Right / SE end descending NW into water) -->
+      <g id="staircase-se">
+        <!-- Submerged lower step -->
+        <polygon points="684,466 736,492 720,500 668,474" fill="#463322" opacity="0.48"/>
+        <!-- Step 5 (waterline) -->
+        <polygon points="700,474 752,500 736,508 684,482" fill="#824c28" opacity="0.9"/>
+        <!-- Step 4 -->
+        <polygon points="716,482 768,508 752,516 700,490" fill="#a96434"/>
+        <polygon points="700,490 752,516 752,524 700,498" fill="#4c2211"/>
+        <!-- Step 3 -->
+        <polygon points="732,490 784,516 768,524 716,498" fill="#bf7640"/>
+        <polygon points="716,498 768,524 768,532 716,506" fill="#592915"/>
+        <!-- Step 2 -->
+        <polygon points="748,498 800,524 784,532 732,506" fill="#d1884d"/>
+        <polygon points="732,506 784,532 784,540 732,514" fill="#6b341c"/>
+        <!-- Step 1 (top parapet) -->
+        <polygon points="764,506 816,532 800,540 748,514" fill="#e09d5e"/>
+        <polygon points="748,514 800,540 800,548 748,522" fill="#7c3e22"/>
+      </g>
+
+      <!-- Mirror-still water specular reflections & warm burnished gold shimmers -->
+      <g opacity="0.8">
+        <ellipse cx="600" cy="510" rx="140" ry="42" fill="#b89030" opacity="0.09" filter="url(#subtle-blur)"/>
+        <line x1="510" y1="494" x2="675" y2="494" stroke="url(#water-glint)" stroke-width="2.2"/>
+        <line x1="530" y1="510" x2="695" y2="510" stroke="url(#water-glint)" stroke-width="1.6" opacity="0.8"/>
+        <line x1="548" y1="527" x2="665" y2="527" stroke="url(#water-glint)" stroke-width="1.3" opacity="0.65"/>
+        <line x1="565" y1="544" x2="645" y2="544" stroke="url(#water-glint)" stroke-width="1" opacity="0.5"/>
+        <!-- Reflected gold pillar shimmer on water -->
+        <polygon points="584,418 616,418 608,488 592,488" fill="#e0b850" opacity="0.14" filter="url(#subtle-blur)"/>
+      </g>
+
+      <!-- Front inner lip framing the basin so water looks cleanly sunken -->
+      <polyline points="315,496 600,638 885,496" fill="none" stroke="#c88148" stroke-width="6"/>
+      <polyline points="315,496 600,638 885,496" fill="none" stroke="#f0c874" stroke-width="1.4" opacity="0.7"/>
+    </g>
+
+    <!-- Crisp golden highlight tracing the top outer terrace edge -->
+    <polyline points="205,496 600,694 995,496" fill="none" stroke="url(#gold-rim)" stroke-width="1.6" opacity="0.7"/>
+  </g>
+
+  <!-- Hero Foreground Artifact: Carved Pale Steatite Indus Unicorn-Bull Stamp Seal resting on Front-Right Brick Parapet -->
+  <g id="indus-steatite-seal" transform="translate(742, 535)">
+    <!-- Soft cast shadow onto brick parapet -->
+    <polygon points="8,118 118,144 176,104 68,78" fill="#090404" opacity="0.75" filter="url(#subtle-blur)"/>
+
+    <!-- Back beveled thickness (right side) -->
+    <polygon points="122,12 154,28 142,130 110,114" fill="url(#steatite-side)"/>
+    <!-- Top beveled thickness -->
+    <polygon points="18,0 122,12 154,28 50,16" fill="url(#steatite-top)"/>
+    <!-- Front square carved steatite face -->
+    <polygon points="18,0 122,12 110,114 6,102" fill="url(#steatite-face)" stroke="#f6e9cc" stroke-width="1.2"/>
+
+    <!-- Subtle inner intaglio frame bevel -->
+    <polygon points="24,9 114,19 104,106 14,96" fill="none" stroke="#75664c" stroke-width="1.4" opacity="0.65"/>
+
+    <!-- Abstract geometric Indus seal register notches along top (pure geometric strokes, ZERO letters/text) -->
+    <g stroke="#5b4d37" stroke-width="2" stroke-linecap="round" opacity="0.8">
+      <line x1="34" y1="21" x2="33" y2="31"/>
+      <line x1="42" y1="22" x2="41" y2="32"/>
+      <path d="M 52,22 L 58,28 L 51,33" fill="none"/>
+      <circle cx="70" cy="28" r="4" fill="none"/>
+      <line x1="82" y1="25" x2="81" y2="35"/>
+      <line x1="88" y1="26" x2="96" y2="36"/>
+      <line x1="96" y1="27" x2="87" y2="35"/>
+    </g>
+
+    <!-- Carved Intaglio Indus Unicorn-Bull Profile -->
+    <g id="unicorn-bull-carving" fill="#63543d" stroke="#efe3c8" stroke-width="0.7">
+      <!-- Ritual brazier / manger stand in front of bull -->
+      <path d="M 30,84 L 40,85 L 36,68 L 43,65 L 44,57 L 28,55 L 29,63 L 34,68 Z" fill="#5e4f39"/>
+      <!-- Bull torso, arched neck, humped shoulder, sleek rump -->
+      <path d="M 48,54 C 52,48 60,46 67,50 C 77,55 89,54 96,57 C 102,60 101,71 95,74 L 93,93 L 88,92 L 89,75 C 80,75 72,74 64,74 L 62,90 L 57,89 L 58,72 C 53,68 48,63 45,58 Z"/>
+      <!-- Head & snout facing left toward brazier -->
+      <path d="M 52,51 L 41,53 L 43,58 L 53,58 Z"/>
+      <!-- Iconic sweeping single curved horn -->
+      <path d="M 49,50 C 44,41 47,33 57,33 C 51,36 50,42 53,49 Z" fill="#4f422e"/>
+      <!-- Carved collar/blanket decorative grooves on shoulder -->
+      <path d="M 60,52 C 63,59 62,67 59,72" fill="none" stroke="#e5d7b8" stroke-width="1.2"/>
+      <path d="M 65,53 C 68,60 67,67 64,72" fill="none" stroke="#e5d7b8" stroke-width="1.2"/>
+      <!-- Hanging tufted tail -->
+      <path d="M 99,61 C 102,68 101,78 98,84" fill="none" stroke="#5a4b36" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- Crisp burnished gold specular rim catchlight on top-left corner of seal -->
+    <polyline points="6,102 18,0 122,12" fill="none" stroke="#f7dc92" stroke-width="1.8" opacity="0.85"/>
+  </g>
+
+  <!-- Subtle rising warm mist wisps from the Great Bath -->
+  <g fill="none" stroke="#e3bc5b" stroke-linecap="round" opacity="0.16" filter="url(#subtle-blur)">
+    <path d="M 520,505 C 505,465 545,435 530,390" stroke-width="6"/>
+    <path d="M 615,492 C 635,448 595,412 620,362" stroke-width="7"/>
+    <path d="M 680,515 C 665,478 700,445 685,408" stroke-width="5"/>
+  </g>
+
+  <!-- 22 Floating Golden Dust Motes & Museum Atmosphere Particles (avoiding top-left x:0..420, y:0..110) -->
+  <g fill="#f2cf72" filter="url(#soft-glow)">
+    <circle cx="510" cy="185" r="2.2" opacity="0.65"/>
+    <circle cx="645" cy="142" r="1.8" opacity="0.55"/>
+    <circle cx="725" cy="210" r="2.5" opacity="0.7"/>
+    <circle cx="585" cy="245" r="1.6" opacity="0.5"/>
+    <circle cx="810" cy="285" r="2.1" opacity="0.6"/>
+    <circle cx="465" cy="260" r="1.5" opacity="0.45"/>
+    <circle cx="690" cy="312" r="2.0" opacity="0.65"/>
+    <circle cx="875" cy="340" r="1.7" opacity="0.5"/>
+    <circle cx="380" cy="335" r="1.9" opacity="0.5"/>
+    <circle cx="940" cy="410" r="2.2" opacity="0.55"/>
+    <circle cx="290" cy="415" r="1.6" opacity="0.42"/>
+    <circle cx="785" cy="450" r="1.8" opacity="0.6"/>
+    <circle cx="540" cy="418" r="1.5" opacity="0.55"/>
+    <circle cx="980" cy="545" r="1.9" opacity="0.48"/>
+    <circle cx="235" cy="610" r="1.6" opacity="0.4"/>
+    <circle cx="445" cy="680" r="2.0" opacity="0.52"/>
+    <circle cx="895" cy="675" r="2.3" opacity="0.6"/>
+    <circle cx="715" cy="735" r="1.7" opacity="0.45"/>
+    <circle cx="575" cy="118" r="1.4" opacity="0.4"/>
+    <circle cx="842" cy="178" r="1.6" opacity="0.45"/>
+    <circle cx="632" cy="370" r="1.4" opacity="0.6"/>
+    <circle cx="915" cy="595" r="1.8" opacity="0.55"/>
+  </g>
+
+  <!-- Seamless obsidian card vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

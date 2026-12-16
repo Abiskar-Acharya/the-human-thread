@@ -1,0 +1,335 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Cold War obsidian void -->
+    <radialGradient id="bgVoid" cx="55%" cy="46%" r="70%">
+      <stop offset="0%" stop-color="#111d24"/>
+      <stop offset="44%" stop-color="#0a1016"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#05060b"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="52%" cy="48%" r="63%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.93"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro overhead spotlight -->
+    <linearGradient id="spotBeam" x1="65%" y1="0%" x2="48%" y2="85%">
+      <stop offset="0%" stop-color="#87d2e0" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#4a8898" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#4a8898" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ocean cross-section translucent deep teal glass -->
+    <linearGradient id="oceanTop" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#4ba0b3" stop-opacity="0.58"/>
+      <stop offset="45%" stop-color="#225b6c" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#10323e" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <linearGradient id="oceanFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a7284" stop-opacity="0.55"/>
+      <stop offset="35%" stop-color="#143d4a" stop-opacity="0.78"/>
+      <stop offset="78%" stop-color="#081c24" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#040d13" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <linearGradient id="oceanSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b4d5c" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#06131a" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <!-- Dark slate naval chart deck -->
+    <linearGradient id="slateDeck" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#26333d"/>
+      <stop offset="48%" stop-color="#151d24"/>
+      <stop offset="100%" stop-color="#0c1116"/>
+    </linearGradient>
+
+    <!-- Soviet Foxtrot submarine dark wet steel hull -->
+    <linearGradient id="subHull" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6faec0"/>
+      <stop offset="16%" stop-color="#2c414d"/>
+      <stop offset="52%" stop-color="#121b22"/>
+      <stop offset="86%" stop-color="#080c10"/>
+      <stop offset="100%" stop-color="#1d3844"/>
+    </linearGradient>
+
+    <!-- Phosphor green-teal analog sonar oscilloscope screen -->
+    <radialGradient id="sonarCRT" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#1c5c52"/>
+      <stop offset="45%" stop-color="#0d3834"/>
+      <stop offset="82%" stop-color="#061d1d"/>
+      <stop offset="100%" stop-color="#031012"/>
+    </radialGradient>
+
+    <!-- Rotating radar phosphor sweep beam -->
+    <linearGradient id="sweepWedge" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6cf7cf" stop-opacity="0.68"/>
+      <stop offset="45%" stop-color="#3cd4a8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1d7a66" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Sonar housing steel bezel -->
+    <linearGradient id="radarHousing" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#637b87"/>
+      <stop offset="30%" stop-color="#34444e"/>
+      <stop offset="70%" stop-color="#172027"/>
+      <stop offset="100%" stop-color="#0c1116"/>
+    </linearGradient>
+
+    <linearGradient id="chromeRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3f7fc"/>
+      <stop offset="30%" stop-color="#7ca4b2"/>
+      <stop offset="65%" stop-color="#263740"/>
+      <stop offset="100%" stop-color="#8ecad9"/>
+    </linearGradient>
+
+    <!-- Precision brass naval divider -->
+    <linearGradient id="navalBrass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0bc"/>
+      <stop offset="30%" stop-color="#d8ac56"/>
+      <stop offset="68%" stop-color="#8b6220"/>
+      <stop offset="100%" stop-color="#452f0c"/>
+    </linearGradient>
+
+    <!-- Underwater refracted caustic light -->
+    <linearGradient id="causticRay" x1="50%" y1="0%" x2="40%" y2="100%">
+      <stop offset="0%" stop-color="#7be0f0" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#4a8898" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#4a8898" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="phosphorGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <clipPath id="crtClip">
+      <circle cx="755" cy="316" r="126"/>
+    </clipPath>
+  </defs>
+
+  <!-- Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <polygon points="560,0 960,0 840,780 280,780" fill="url(#spotBeam)" filter="url(#softBlur)"/>
+
+  <!-- Ambient Green-Teal Phosphor Rim Aura -->
+  <ellipse cx="755" cy="320" rx="235" ry="215" fill="#32b898" opacity="0.14" filter="url(#softBlur)"/>
+  <ellipse cx="520" cy="645" rx="380" ry="150" fill="#4a8898" opacity="0.16" filter="url(#softBlur)"/>
+
+  <!-- UPPER DARK SLATE NAVAL COMMAND SHELF -->
+  <g id="naval-slate-deck">
+    <polygon points="240,478 960,425 1030,520 310,564" fill="url(#slateDeck)" stroke="#4a8898" stroke-opacity="0.36" stroke-width="1.2"/>
+    <!-- Subtle etched nautical chart arcs & rhumb lines (pure geometric, zero text) -->
+    <g fill="none" stroke="#4a8898" stroke-opacity="0.22" stroke-width="1">
+      <ellipse cx="472" cy="494" rx="140" ry="34"/>
+      <ellipse cx="472" cy="494" rx="92" ry="22" stroke-dasharray="5 6"/>
+      <ellipse cx="472" cy="494" rx="46" ry="11"/>
+      <line x1="312" y1="514" x2="646" y2="472"/>
+      <line x1="408" y1="454" x2="544" y2="538"/>
+      <path d="M 332,482 Q 430,468 518,488 T 658,478" stroke-dasharray="3 5"/>
+    </g>
+    <!-- Cast shadow of oscilloscope onto slate -->
+    <ellipse cx="742" cy="480" rx="145" ry="30" fill="#030508" opacity="0.82"/>
+  </g>
+
+  <!-- VINTAGE 1962 CIRCULAR ANALOG SONAR OSCILLOSCOPE -->
+  <g id="sonar-oscilloscope">
+    <!-- Heavy bolted steel pedestal stand -->
+    <polygon points="668,468 842,460 854,486 656,494" fill="#18222a" stroke="#4a8898" stroke-opacity="0.35" stroke-width="1"/>
+    <rect x="708" y="424" width="94" height="44" rx="4" fill="url(#radarHousing)"/>
+    <!-- Cylindrical body depth (angled slightly left/up) -->
+    <ellipse cx="788" cy="316" rx="146" ry="146" fill="#0d1319" stroke="#2c414d" stroke-width="1.5"/>
+    <rect x="752" y="170" width="38" height="292" fill="url(#radarHousing)"/>
+
+    <!-- Side knurled brass calibration dials -->
+    <g>
+      <rect x="898" y="276" width="22" height="32" rx="4" fill="url(#navalBrass)" stroke="#3d2a0c" stroke-width="1"/>
+      <line x1="904" y1="278" x2="904" y2="306" stroke="#fff0bc" stroke-width="1" stroke-opacity="0.55"/>
+      <line x1="910" y1="278" x2="910" y2="306" stroke="#3d2a0c" stroke-width="1.2"/>
+      <rect x="892" y="340" width="20" height="26" rx="4" fill="url(#navalBrass)" stroke="#3d2a0c" stroke-width="1"/>
+      <line x1="898" y1="342" x2="898" y2="364" stroke="#fff0bc" stroke-width="1" stroke-opacity="0.5"/>
+    </g>
+
+    <!-- Front Beveled Steel & Chrome Bezel -->
+    <circle cx="755" cy="316" r="148" fill="url(#radarHousing)" stroke="#629cad" stroke-width="1.6" stroke-opacity="0.52"/>
+    <circle cx="755" cy="316" r="136" fill="url(#chromeRing)" stroke="#11181f" stroke-width="2"/>
+    <circle cx="755" cy="316" r="127" fill="url(#sonarCRT)" stroke="#050d0e" stroke-width="2.5"/>
+
+    <!-- Bezel hex bolts (8 radial) -->
+    <g fill="#8ab5c4" stroke="#141e25" stroke-width="0.9">
+      <circle cx="755" cy="175" r="3.4"/>
+      <circle cx="855" cy="216" r="3.4"/>
+      <circle cx="896" cy="316" r="3.4"/>
+      <circle cx="855" cy="416" r="3.4"/>
+      <circle cx="755" cy="457" r="3.4"/>
+      <circle cx="655" cy="416" r="3.4"/>
+      <circle cx="614" cy="316" r="3.4"/>
+      <circle cx="655" cy="216" r="3.4"/>
+    </g>
+
+    <!-- Glowing Green-Teal Oscilloscope Display Contents -->
+    <g clip-path="url(#crtClip)">
+      <!-- Range rings -->
+      <circle cx="755" cy="316" r="102" fill="none" stroke="#42d6b0" stroke-width="1.1" stroke-opacity="0.42"/>
+      <circle cx="755" cy="316" r="70" fill="none" stroke="#42d6b0" stroke-width="1.0" stroke-opacity="0.36"/>
+      <circle cx="755" cy="316" r="38" fill="none" stroke="#42d6b0" stroke-width="1.0" stroke-opacity="0.34"/>
+
+      <!-- Crosshair axes & azimuth tick marks (no numbers) -->
+      <line x1="628" y1="316" x2="882" y2="316" stroke="#42d6b0" stroke-width="0.9" stroke-opacity="0.32"/>
+      <line x1="755" y1="189" x2="755" y2="443" stroke="#42d6b0" stroke-width="0.9" stroke-opacity="0.32"/>
+      <line x1="665" y1="226" x2="845" y2="406" stroke="#42d6b0" stroke-width="0.7" stroke-opacity="0.2"/>
+      <line x1="845" y1="226" x2="665" y2="406" stroke="#42d6b0" stroke-width="0.7" stroke-opacity="0.2"/>
+
+      <!-- Sweeping phosphor radar sector wedge -->
+      <path d="M 755,316 L 755,190 A 126,126 0 0,1 858,244 Z" fill="url(#sweepWedge)"/>
+      <!-- Leading bright sweep trace line -->
+      <line x1="755" y1="316" x2="858" y2="244" stroke="#b6ffe9" stroke-width="2.6" filter="url(#phosphorGlow)"/>
+
+      <!-- Glowing Submarine / Destroyer Sonar Contacts (Blips) -->
+      <g filter="url(#phosphorGlow)">
+        <circle cx="812" cy="264" r="5.5" fill="#9effdf"/>
+        <circle cx="812" cy="264" r="11" fill="none" stroke="#62f2c7" stroke-width="1.3" stroke-opacity="0.65"/>
+        <circle cx="786" cy="236" r="3.8" fill="#82fad4" opacity="0.85"/>
+        <circle cx="696" cy="364" r="4.2" fill="#46c9a5" opacity="0.58"/>
+        <circle cx="755" cy="316" r="3.6" fill="#c7ffed"/>
+      </g>
+
+      <!-- Subtle convex CRT glass specular reflection -->
+      <path d="M 662,248 Q 730,202 824,226 Q 748,236 686,282 Z" fill="#ffffff" opacity="0.16"/>
+    </g>
+  </g>
+
+  <!-- PRECISION BRASS NAVAL CHART DIVIDER resting on slate -->
+  <g id="brass-divider">
+    <!-- Cast shadow of divider on slate -->
+    <path d="M 412,462 L 566,518 M 412,462 L 478,540" stroke="#030508" stroke-width="11" stroke-linecap="round" opacity="0.72"/>
+    <!-- Left divider leg -->
+    <polygon points="402,446 414,452 480,528 474,531" fill="url(#navalBrass)" stroke="#3e2a0b" stroke-width="0.9"/>
+    <line x1="408" y1="450" x2="476" y2="528" stroke="#fff3c8" stroke-width="1.2" stroke-opacity="0.75"/>
+    <!-- Right divider leg -->
+    <polygon points="410,442 418,454 568,506 565,512" fill="url(#navalBrass)" stroke="#3e2a0b" stroke-width="0.9"/>
+    <line x1="414" y1="446" x2="564" y2="508" stroke="#fff3c8" stroke-width="1.3" stroke-opacity="0.8"/>
+    <!-- Steel needle tips -->
+    <line x1="477" y1="529" x2="489" y2="542" stroke="#dceef4" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="566" y1="509" x2="584" y2="516" stroke="#dceef4" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- Circular machined hinge head & top grip ring -->
+    <circle cx="408" cy="448" r="15" fill="url(#navalBrass)" stroke="#442f0d" stroke-width="1.2"/>
+    <circle cx="408" cy="448" r="6" fill="#634515" stroke="#fff1be" stroke-width="1"/>
+    <ellipse cx="390" cy="436" rx="10" ry="7" transform="rotate(-32 390 436)" fill="none" stroke="url(#navalBrass)" stroke-width="4.5"/>
+  </g>
+
+  <!-- SCULPTED TRANSLUCENT DEEP-TEAL GLASS OCEAN CROSS-SECTION & SOVIET SUBMARINE -->
+  <g id="ocean-glass-block">
+    <!-- Ground plinth shadow -->
+    <ellipse cx="590" cy="816" rx="455" ry="44" fill="#020408" opacity="0.94"/>
+
+    <!-- Translucent Glass Block Front & Side Volumes -->
+    <!-- Side depth glass facet -->
+    <polygon points="210,545 310,564 310,792 210,746" fill="url(#oceanSide)" stroke="#4a8898" stroke-opacity="0.34" stroke-width="1"/>
+    <!-- Main wide front glass cutaway face -->
+    <polygon points="310,564 1030,520 1030,756 310,792" fill="url(#oceanFront)" stroke="#62b4c7" stroke-opacity="0.42" stroke-width="1.3"/>
+
+    <!-- Sculpted Translucent Ocean Surface Layer on Top of Cutaway -->
+    <path d="M 210,545 Q 345,526 485,542 T 760,524 T 1030,520 L 960,486 Q 795,498 635,484 T 310,504 Z" fill="url(#oceanTop)"/>
+    <!-- Crisp undulating specular water surface line -->
+    <path d="M 210,545 Q 345,526 485,542 T 760,524 T 1030,520" fill="none" stroke="#a6ecfa" stroke-width="2.4" stroke-opacity="0.72"/>
+    <path d="M 265,536 Q 410,522 555,534 T 870,516" fill="none" stroke="#d9f8ff" stroke-width="1.2" stroke-opacity="0.48"/>
+
+    <!-- Refracted Underwater Caustic Light Shafts -->
+    <polygon points="430,542 525,536 475,778 355,786" fill="url(#causticRay)"/>
+    <polygon points="625,532 745,526 695,768 565,775" fill="url(#causticRay)"/>
+    <polygon points="825,524 910,520 875,760 790,765" fill="url(#causticRay)" opacity="0.65"/>
+
+    <!-- SLEEK DARK-STEEL SOVIET FOXTROT SUBMARINE GLIDING SILENTLY BENEATH -->
+    <g id="soviet-submarine" transform="translate(0, 6)">
+      <!-- Subtle soft seabed shadow below submarine -->
+      <ellipse cx="595" cy="744" rx="235" ry="18" fill="#02080d" opacity="0.72"/>
+
+      <!-- Periscope, Radar Mast & Snorkel extending upward toward surface -->
+      <line x1="652" y1="612" x2="652" y2="554" stroke="#85cadb" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="652" y1="554" x2="660" y2="554" stroke="#b5eefc" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="638" y1="614" x2="638" y2="570" stroke="#538d9e" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="624" y1="616" x2="624" y2="582" stroke="#3c6b7a" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Conning Tower (Sail / Fin) -->
+      <path d="M 594,650 L 604,612 L 668,608 L 682,648 Z" fill="url(#subHull)" stroke="#7ac4d6" stroke-width="1.1" stroke-opacity="0.58"/>
+      <line x1="605" y1="613" x2="667" y2="609" stroke="#bdf2ff" stroke-width="1.6" stroke-opacity="0.75"/>
+      <!-- Sail dive plane -->
+      <polygon points="658,626 686,628 684,634 656,633" fill="#2b4552" stroke="#7ac4d6" stroke-width="0.8"/>
+
+      <!-- Main Tapered Steel Submarine Hull (pointing right) -->
+      <path d="M 332,684 C 378,662 478,650 618,645 C 745,641 845,648 886,668 C 896,673 896,682 884,688 C 838,708 725,716 592,712 C 472,709 378,698 332,684 Z" fill="url(#subHull)" stroke="#5b9eae" stroke-width="1.1" stroke-opacity="0.5"/>
+
+      <!-- Upper deck casing specular spine highlight -->
+      <path d="M 398,666 C 510,653 692,646 854,659" fill="none" stroke="#b0ecfa" stroke-width="2.2" stroke-opacity="0.72" stroke-linecap="round"/>
+
+      <!-- Stern vertical rudder, stabilizer fin & glinting brass propeller -->
+      <polygon points="342,676 322,644 358,656 364,678" fill="#17242c" stroke="#62a2b3" stroke-width="0.9" stroke-opacity="0.55"/>
+      <polygon points="344,686 326,712 362,702 366,688" fill="#0d161c" stroke="#3c6b7a" stroke-width="0.8"/>
+      <ellipse cx="322" cy="683" rx="6" ry="15" fill="url(#navalBrass)" opacity="0.85"/>
+
+      <!-- Subtle flood-vent slots along hull flank (zero text) -->
+      <g fill="#060c11" opacity="0.75">
+        <rect x="468" y="668" width="14" height="3.5" rx="1"/>
+        <rect x="492" y="667" width="14" height="3.5" rx="1"/>
+        <rect x="516" y="666" width="14" height="3.5" rx="1"/>
+        <rect x="540" y="665" width="14" height="3.5" rx="1"/>
+        <rect x="708" y="663" width="16" height="3.5" rx="1"/>
+        <rect x="734" y="664" width="16" height="3.5" rx="1"/>
+        <rect x="760" y="665" width="16" height="3.5" rx="1"/>
+      </g>
+
+      <!-- Subtle acoustic bow sonar dome bevel -->
+      <path d="M 852,658 C 874,663 886,672 882,684" fill="none" stroke="#96e0f0" stroke-width="1.4" stroke-opacity="0.62"/>
+    </g>
+
+    <!-- Front Beveled Glass Rim Reflections & Crisp Corner Edge -->
+    <line x1="310" y1="564" x2="310" y2="792" stroke="#9be4f5" stroke-width="1.6" stroke-opacity="0.46"/>
+    <line x1="310" y1="792" x2="1030" y2="756" stroke="#4a8898" stroke-width="1.5" stroke-opacity="0.45"/>
+    <line x1="1030" y1="520" x2="1030" y2="756" stroke="#76c5d6" stroke-width="1.2" stroke-opacity="0.35"/>
+
+    <!-- Fine Underwater Micro-Bubbles trailing the stern -->
+    <g fill="#a6ecfa" opacity="0.52">
+      <circle cx="308" cy="676" r="2.2"/>
+      <circle cx="294" cy="664" r="1.6"/>
+      <circle cx="282" cy="680" r="1.4"/>
+      <circle cx="268" cy="656" r="1.8"/>
+      <circle cx="256" cy="640" r="1.2"/>
+      <circle cx="318" cy="648" r="1.5"/>
+      <circle cx="648" cy="574" r="1.7"/>
+      <circle cx="660" cy="560" r="1.3"/>
+      <circle cx="520" cy="620" r="1.2" opacity="0.35"/>
+      <circle cx="780" cy="614" r="1.4" opacity="0.35"/>
+    </g>
+  </g>
+
+  <!-- Floating Dust Motes in Cold Spotlight Air (clear of top-left 0..420 x 0..110) -->
+  <g fill="#8ed8e6" opacity="0.55">
+    <circle cx="496" cy="128" r="1.5"/>
+    <circle cx="578" cy="96" r="1.8"/>
+    <circle cx="664" cy="118" r="1.4"/>
+    <circle cx="888" cy="134" r="1.6"/>
+    <circle cx="964" cy="196" r="2.0" opacity="0.48"/>
+    <circle cx="1028" cy="288" r="1.4"/>
+    <circle cx="982" cy="378" r="1.5"/>
+    <circle cx="512" cy="236" r="1.7"/>
+    <circle cx="446" cy="312" r="1.3"/>
+    <circle cx="354" cy="372" r="1.6"/>
+    <circle cx="286" cy="422" r="1.2" opacity="0.4"/>
+    <circle cx="586" cy="216" r="1.4" fill="#9effdf" opacity="0.65"/>
+    <circle cx="628" cy="378" r="1.5" fill="#9effdf" opacity="0.58"/>
+    <circle cx="928" cy="252" r="1.4" fill="#9effdf" opacity="0.52"/>
+  </g>
+
+  <!-- Seamless Vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

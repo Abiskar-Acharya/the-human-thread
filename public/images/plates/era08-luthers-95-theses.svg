@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian void -->
+    <radialGradient id="l95-bg" cx="54%" cy="48%" r="66%">
+      <stop offset="0%" stop-color="#1e131b"/>
+      <stop offset="44%" stop-color="#100b13"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro museum spotlight -->
+    <linearGradient id="l95-spot" x1="56%" y1="0%" x2="48%" y2="86%">
+      <stop offset="0%" stop-color="#e8b8c8" stop-opacity="0.22"/>
+      <stop offset="38%" stop-color="#8a5068" stop-opacity="0.14"/>
+      <stop offset="76%" stop-color="#8a5068" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Mauve-rose twilight rim halo -->
+    <radialGradient id="l95-rim-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bb708e" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#8a5068" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8a5068" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm glowing lantern amber aura -->
+    <radialGradient id="l95-lantern-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe5a3" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#f2a852" stop-opacity="0.52"/>
+      <stop offset="65%" stop-color="#b5594c" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#8a5068" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Cobblestone slate plinth -->
+    <linearGradient id="l95-plinth-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#261f29"/>
+      <stop offset="54%" stop-color="#15121a"/>
+      <stop offset="100%" stop-color="#0b0a11"/>
+    </linearGradient>
+    <linearGradient id="l95-plinth-side" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0a0910"/>
+      <stop offset="32%" stop-color="#221926"/>
+      <stop offset="68%" stop-color="#2f1e2b"/>
+      <stop offset="100%" stop-color="#0a0910"/>
+    </linearGradient>
+
+    <!-- Heavy Gothic dark oak planks -->
+    <linearGradient id="l95-oak-plank" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#231412"/>
+      <stop offset="28%" stop-color="#3d241c"/>
+      <stop offset="68%" stop-color="#2c1915"/>
+      <stop offset="100%" stop-color="#160d0e"/>
+    </linearGradient>
+    <linearGradient id="l95-oak-lit" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2c1a16"/>
+      <stop offset="34%" stop-color="#523125"/>
+      <stop offset="76%" stop-color="#38201a"/>
+      <stop offset="100%" stop-color="#1c1110"/>
+    </linearGradient>
+
+    <!-- Carved Gothic sandstone jamb -->
+    <linearGradient id="l95-stone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5e4c56"/>
+      <stop offset="50%" stop-color="#352a34"/>
+      <stop offset="100%" stop-color="#18131d"/>
+    </linearGradient>
+
+    <!-- Blackened wrought iron -->
+    <linearGradient id="l95-iron" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5a5462"/>
+      <stop offset="35%" stop-color="#2c2833"/>
+      <stop offset="75%" stop-color="#17141d"/>
+      <stop offset="100%" stop-color="#3d3545"/>
+    </linearGradient>
+
+    <!-- Crisp rag-paper broadsheet (warm candlelit folds) -->
+    <linearGradient id="l95-paper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7ecdb"/>
+      <stop offset="38%" stop-color="#e5d0b8"/>
+      <stop offset="72%" stop-color="#c4a694"/>
+      <stop offset="100%" stop-color="#8c6c6c"/>
+    </linearGradient>
+    <linearGradient id="l95-paper-curl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b89888"/>
+      <stop offset="55%" stop-color="#7c5d61"/>
+      <stop offset="100%" stop-color="#48323c"/>
+    </linearGradient>
+
+    <!-- Wooden mallet -->
+    <linearGradient id="l95-mallet-head" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a8744a"/>
+      <stop offset="45%" stop-color="#6b442b"/>
+      <stop offset="100%" stop-color="#2c1913"/>
+    </linearGradient>
+
+    <filter id="l95-blur-lg" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="l95-blur-sm" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="l95-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep obsidian void -->
+  <rect width="1200" height="900" fill="url(#l95-bg)"/>
+  <polygon points="480,0 860,0 1080,840 160,840" fill="url(#l95-spot)"/>
+
+  <!-- Mauve-rose backlight halo behind cathedral door -->
+  <ellipse cx="585" cy="425" rx="360" ry="265" fill="url(#l95-rim-halo)" filter="url(#l95-blur-lg)"/>
+
+  <!-- Cast ground shadow under threshold plinth -->
+  <ellipse cx="600" cy="776" rx="436" ry="58" fill="#030306" opacity="0.92" filter="url(#l95-blur-sm)"/>
+
+  <!-- Sculpted stone church threshold plinth -->
+  <g id="threshold-plinth">
+    <path d="M 186,690 C 186,740 370,778 600,778 C 830,778 1014,740 1014,690 L 1014,718 C 1014,768 830,806 600,806 C 370,806 186,768 186,718 Z" fill="url(#l95-plinth-side)"/>
+    <ellipse cx="600" cy="690" rx="414" ry="88" fill="url(#l95-plinth-top)" stroke="#4f3646" stroke-width="1.3"/>
+    <!-- Carved threshold stone slab -->
+    <polygon points="304,672 798,642 864,676 364,716" fill="#231c27" stroke="#5b4252" stroke-width="1.1"/>
+    <polygon points="304,672 364,716 364,734 304,688" fill="#141019"/>
+    <polygon points="364,716 864,676 864,694 364,734" fill="#1b1520"/>
+  </g>
+
+  <!-- HEAVY GOTHIC DARK OAK CATHEDRAL DOOR SECTION (3/4 museum perspective) -->
+  <g id="cathedral-door">
+    <!-- Carved Gothic sandstone side arch frame (left & top arch shoulder) -->
+    <path d="M 326,672 L 326,220 C 326,158 430,118 564,116 C 696,114 786,152 802,216 L 802,644 L 772,646 L 772,226 C 758,176 680,146 564,148 C 448,150 362,184 362,232 L 362,670 Z" fill="url(#l95-stone)" stroke="#886475" stroke-width="1.3"/>
+    <!-- Inner stepped chamfered stone arch molding -->
+    <path d="M 358,668 L 358,236 C 358,192 444,158 564,156 C 680,154 756,184 770,232 L 770,646" fill="none" stroke="#c594a8" stroke-width="1.5" opacity="0.5"/>
+    <!-- 3D side bevel thickness of stone diorama slab -->
+    <polygon points="802,216 832,228 832,654 802,644" fill="#1b1520" stroke="#533c4b" stroke-width="1"/>
+
+    <!-- Vertical dark oak planks making up the monumental cathedral door -->
+    <g id="oak-planks">
+      <path d="M 366,668 L 366,232 C 378,214 406,196 446,184 L 446,664 Z" fill="url(#l95-oak-plank)" stroke="#120a0a" stroke-width="1.8"/>
+      <path d="M 446,664 L 446,184 C 472,175 498,170 526,166 L 526,658 Z" fill="url(#l95-oak-lit)" stroke="#120a0a" stroke-width="1.8"/>
+      <path d="M 526,658 L 526,166 C 554,163 580,162 608,164 L 608,654 Z" fill="url(#l95-oak-lit)" stroke="#120a0a" stroke-width="1.8"/>
+      <path d="M 608,654 L 608,164 C 636,166 664,172 690,180 L 690,648 Z" fill="url(#l95-oak-lit)" stroke="#120a0a" stroke-width="1.8"/>
+      <path d="M 690,648 L 690,180 C 724,192 752,210 768,234 L 768,644 Z" fill="url(#l95-oak-plank)" stroke="#120a0a" stroke-width="1.8"/>
+    </g>
+
+    <!-- Subtle wood grain cracks & oak texture lines -->
+    <g stroke="#190e0c" stroke-width="1" opacity="0.55" fill="none">
+      <line x1="406" y1="220" x2="406" y2="650"/>
+      <line x1="484" y1="188" x2="484" y2="640"/>
+      <line x1="566" y1="176" x2="566" y2="638"/>
+      <line x1="648" y1="184" x2="648" y2="634"/>
+      <line x1="726" y1="216" x2="726" y2="628"/>
+    </g>
+
+    <!-- Ornate blackened wrought-iron Gothic strap hinges -->
+    <g id="wrought-iron-hinges" fill="url(#l95-iron)" stroke="#7a6d82" stroke-width="0.9">
+      <!-- Upper hinge strap -->
+      <path d="M 366,268 L 624,258 L 642,246 L 636,264 L 656,268 L 636,274 L 642,290 L 624,278 L 366,288 Z"/>
+      <!-- Scrollwork curls on upper strap -->
+      <path d="M 456,264 C 468,238 498,236 502,256 C 492,252 478,256 472,264 Z"/>
+      <path d="M 456,284 C 468,310 498,312 502,292 C 492,296 478,292 472,284 Z"/>
+      <!-- Lower hinge strap -->
+      <path d="M 366,568 L 648,554 L 666,542 L 660,560 L 680,564 L 660,570 L 666,586 L 648,574 L 366,588 Z"/>
+      <path d="M 456,564 C 468,538 498,536 502,556 C 492,552 478,556 472,564 Z"/>
+      <path d="M 456,584 C 468,610 498,612 502,592 C 492,596 478,592 472,584 Z"/>
+    </g>
+
+    <!-- Forged iron dome door studs in rows -->
+    <g fill="#383240" stroke="#8a7c92" stroke-width="0.9">
+      <circle cx="406" cy="222" r="5.5"/><circle cx="486" cy="216" r="5.5"/><circle cx="566" cy="212" r="5.5"/><circle cx="648" cy="214" r="5.5"/><circle cx="728" cy="220" r="5.5"/>
+      <circle cx="406" cy="390" r="5.5"/><circle cx="728" cy="382" r="5.5"/>
+      <circle cx="406" cy="492" r="5.5"/><circle cx="728" cy="486" r="5.5"/>
+      <circle cx="406" cy="624" r="5.5"/><circle cx="486" cy="620" r="5.5"/><circle cx="566" cy="616" r="5.5"/><circle cx="648" cy="612" r="5.5"/><circle cx="728" cy="608" r="5.5"/>
+    </g>
+
+    <!-- Heavy wrought-iron door ring pull (right side) -->
+    <circle cx="722" cy="436" r="14" fill="url(#l95-iron)" stroke="#8e7f96" stroke-width="1"/>
+    <circle cx="722" cy="456" r="24" fill="none" stroke="url(#l95-iron)" stroke-width="7"/>
+    <circle cx="722" cy="456" r="24" fill="none" stroke="#9b8ca3" stroke-width="1" opacity="0.6"/>
+  </g>
+
+  <!-- WARM GLOWING IRON LANTERN & AMBER RADIANCE (Right side beside door) -->
+  <g id="iron-lantern">
+    <!-- Warm amber glow spill onto door and broadsheet -->
+    <ellipse cx="838" cy="456" rx="235" ry="225" fill="url(#l95-lantern-glow)" filter="url(#l95-blur-lg)"/>
+
+    <!-- Wrought-iron wall bracket extending from stone arch -->
+    <path d="M 800,322 L 882,322 L 882,354" fill="none" stroke="url(#l95-iron)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 800,378 C 824,352 848,332 872,322" fill="none" stroke="url(#l95-iron)" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Hanging Gothic wrought-iron lantern -->
+    <g transform="translate(882, 434)">
+      <!-- Top finial & suspension ring -->
+      <circle cx="0" cy="-78" r="7" fill="none" stroke="#7c7084" stroke-width="2.5"/>
+      <path d="M -34,-46 L 0,-74 L 34,-46 Z" fill="url(#l95-iron)" stroke="#8e7c94" stroke-width="1"/>
+      <!-- Glowing warm amber glass panes -->
+      <polygon points="-28,-46 28,-46 22,38 -22,38" fill="#ffb85c" opacity="0.92" filter="url(#l95-glow)"/>
+      <polygon points="-22,-40 22,-40 16,32 -16,32" fill="#fff2cc" opacity="0.9"/>
+      <!-- Inner candle & bright flame -->
+      <rect x="-5" y="4" width="10" height="28" rx="1.5" fill="#f7e2b8"/>
+      <path d="M 0,-22 C 8,-10 7,2 0,6 C -7,2 -8,-10 0,-22 Z" fill="#ffffff" filter="url(#l95-glow)"/>
+      <!-- Iron corner mullions & decorative lattice -->
+      <g stroke="#221c26" stroke-width="4" fill="none">
+        <polygon points="-28,-46 28,-46 22,38 -22,38"/>
+        <line x1="-10" y1="-46" x2="-7" y2="38"/>
+        <line x1="10" y1="-46" x2="7" y2="38"/>
+        <line x1="-26" y1="-4" x2="26" y2="-4"/>
+      </g>
+      <!-- Bottom iron base cap -->
+      <polygon points="-26,38 26,38 14,54 -14,54" fill="url(#l95-iron)" stroke="#88778f" stroke-width="1"/>
+      <circle cx="0" cy="59" r="5" fill="url(#l95-iron)"/>
+    </g>
+  </g>
+
+  <!-- CRISP FLUTTERING BLANK RAG-PAPER BROADSHEET PINNED BY FORGED IRON NAIL (Hero centerpiece) -->
+  <g id="broadsheet">
+    <!-- Cast shadow of fluttering paper onto dark oak planks -->
+    <path d="M 462,318 L 672,306 C 680,396 694,484 676,554 L 468,566 C 454,486 456,398 462,318 Z" fill="#090508" opacity="0.72" filter="url(#l95-blur-sm)"/>
+
+    <!-- Main rag-paper sheet with gentle wind flutter & folded crease -->
+    <path d="M 454,310
+             C 516,304 592,298 662,296
+             C 666,368 680,446 664,514
+             C 642,534 612,542 586,544
+             C 532,548 486,546 456,554
+             C 444,480 448,392 454,310 Z"
+          fill="url(#l95-paper)" stroke="#fff4e0" stroke-width="1.2"/>
+
+    <!-- Subtle paper fold crease shadow down center -->
+    <path d="M 556,302 C 554,382 558,466 556,545" fill="none" stroke="#a6867a" stroke-width="1.6" opacity="0.45"/>
+    <path d="M 452,424 C 520,418 598,414 668,410" fill="none" stroke="#9e7f74" stroke-width="1.2" opacity="0.35"/>
+
+    <!-- Curled lower-right fluttering corner -->
+    <path d="M 608,540 C 632,534 654,522 666,506 C 652,506 632,510 616,522 Z" fill="url(#l95-paper-curl)" stroke="#e6d0be" stroke-width="0.9"/>
+
+    <!-- PURELY ABSTRACT HORIZONTAL INK RULINGS (Zero letters, zero digits, zero readable text — clean abstract horizontal rule lines only!) -->
+    <g stroke="#5c4246" stroke-linecap="round" opacity="0.34">
+      <!-- Top ornamental header rule bar -->
+      <line x1="484" y1="348" x2="634" y2="342" stroke-width="3.2"/>
+      <line x1="508" y1="360" x2="610" y2="356" stroke-width="1.4"/>
+      <!-- Left column faint horizontal rule lines -->
+      <line x1="474" y1="382" x2="544" y2="379" stroke-width="1.3"/>
+      <line x1="474" y1="396" x2="542" y2="393" stroke-width="1.3"/>
+      <line x1="474" y1="410" x2="544" y2="407" stroke-width="1.3"/>
+      <line x1="474" y1="434" x2="544" y2="431" stroke-width="1.3"/>
+      <line x1="474" y1="448" x2="540" y2="445" stroke-width="1.3"/>
+      <line x1="474" y1="462" x2="544" y2="459" stroke-width="1.3"/>
+      <line x1="474" y1="476" x2="542" y2="473" stroke-width="1.3"/>
+      <line x1="474" y1="498" x2="542" y2="495" stroke-width="1.3"/>
+      <line x1="474" y1="512" x2="538" y2="509" stroke-width="1.3"/>
+      <!-- Right column faint horizontal rule lines -->
+      <line x1="572" y1="378" x2="644" y2="374" stroke-width="1.3"/>
+      <line x1="572" y1="392" x2="642" y2="388" stroke-width="1.3"/>
+      <line x1="572" y1="406" x2="644" y2="402" stroke-width="1.3"/>
+      <line x1="572" y1="430" x2="644" y2="426" stroke-width="1.3"/>
+      <line x1="572" y1="444" x2="640" y2="440" stroke-width="1.3"/>
+      <line x1="572" y1="458" x2="642" y2="454" stroke-width="1.3"/>
+      <line x1="572" y1="472" x2="638" y2="468" stroke-width="1.3"/>
+      <line x1="572" y1="494" x2="632" y2="491" stroke-width="1.3"/>
+    </g>
+
+    <!-- FORGED IRON NAIL pinning the broadsheet (with sharp diagonal shadow) -->
+    <polygon points="558,318 530,336 538,342 566,322" fill="#3a2426" opacity="0.65"/>
+    <ellipse cx="558" cy="316" rx="9" ry="7.5" fill="url(#l95-iron)" stroke="#c7b8ca" stroke-width="1.2"/>
+    <polygon points="552,312 562,311 565,317 556,320" fill="#8c8094" opacity="0.65"/>
+  </g>
+
+  <!-- SMALL WOODEN CARPENTER'S MALLET resting on stone threshold (Foreground left-center) -->
+  <g id="wooden-mallet">
+    <ellipse cx="478" cy="726" rx="88" ry="15" fill="#040308" opacity="0.88" filter="url(#l95-blur-sm)"/>
+    <g transform="translate(474, 706) rotate(-11)">
+      <!-- Turned ash wooden handle -->
+      <path d="M -92,-3 L 26,-6 L 26,6 L -92,8 C -98,8 -98,-3 -92,-3 Z" fill="url(#l95-mallet-head)" stroke="#4c2e20" stroke-width="1"/>
+      <!-- Heavy chamfered oak mallet head -->
+      <path d="M 16,-24 L 66,-28 L 74,-18 L 74,18 L 66,28 L 16,24 L 10,16 L 10,-16 Z" fill="url(#l95-mallet-head)" stroke="#c7946e" stroke-width="1.1"/>
+      <!-- Beveled end face of mallet head -->
+      <polygon points="66,-28 74,-18 74,18 66,28 60,18 60,-18" fill="#3e241b"/>
+      <!-- Handle tenon peeking through top of mallet head -->
+      <rect x="34" y="-26" width="12" height="5" rx="1" fill="#2c1913"/>
+    </g>
+  </g>
+
+  <!-- 22 Floating twilight dust motes & warm lantern sparks -->
+  <g id="dust-motes">
+    <circle cx="842" cy="368" r="2" fill="#ffe4a4" opacity="0.85" filter="url(#l95-glow)"/>
+    <circle cx="928" cy="402" r="1.8" fill="#ffd18a" opacity="0.75" filter="url(#l95-glow)"/>
+    <circle cx="812" cy="482" r="2.2" fill="#ffe5a3" opacity="0.8" filter="url(#l95-glow)"/>
+    <circle cx="946" cy="496" r="1.7" fill="#f7b682" opacity="0.68"/>
+    <circle cx="764" cy="336" r="1.8" fill="#ffd996" opacity="0.7"/>
+    <circle cx="718" cy="516" r="1.6" fill="#f5c694" opacity="0.68"/>
+    <circle cx="672" cy="248" r="1.9" fill="#e5b0c4" opacity="0.58"/>
+    <circle cx="522" cy="186" r="1.6" fill="#d994af" opacity="0.52"/>
+    <circle cx="436" cy="248" r="1.7" fill="#e5b0c4" opacity="0.5"/>
+    <circle cx="312" cy="322" r="1.8" fill="#c7829e" opacity="0.46"/>
+    <circle cx="258" cy="438" r="1.5" fill="#b8738f" opacity="0.42"/>
+    <circle cx="276" cy="564" r="1.7" fill="#d994af" opacity="0.48"/>
+    <circle cx="352" cy="618" r="1.5" fill="#e5b0c4" opacity="0.5"/>
+    <circle cx="614" cy="642" r="1.6" fill="#f7d89c" opacity="0.58"/>
+    <circle cx="888" cy="564" r="1.9" fill="#ffd592" opacity="0.65"/>
+    <circle cx="984" cy="348" r="1.6" fill="#d994af" opacity="0.48"/>
+    <circle cx="1018" cy="458" r="1.5" fill="#c7829e" opacity="0.4"/>
+    <circle cx="792" cy="232" r="1.7" fill="#f7df9d" opacity="0.55"/>
+    <circle cx="602" cy="112" r="1.5" fill="#d994af" opacity="0.45"/>
+    <circle cx="848" cy="634" r="1.6" fill="#f7d89c" opacity="0.56"/>
+    <circle cx="418" cy="524" r="1.4" fill="#f3d6a4" opacity="0.52"/>
+    <circle cx="918" cy="296" r="1.7" fill="#ffd996" opacity="0.62"/>
+  </g>
+</svg>

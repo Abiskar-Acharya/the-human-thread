@@ -1,0 +1,361 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="bgVoid" cx="54%" cy="46%" r="66%">
+      <stop offset="0%" stop-color="#19161b"/>
+      <stop offset="36%" stop-color="#100d13"/>
+      <stop offset="70%" stop-color="#09080f"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="50%" cy="50%" r="58%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Brick-red chiaroscuro rim aura & spotlight -->
+    <linearGradient id="crimsonRimSpot" x1="88%" y1="0%" x2="45%" y2="85%">
+      <stop offset="0%" stop-color="#e8745a" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#b04a3a" stop-opacity="0.11"/>
+      <stop offset="82%" stop-color="#b04a3a" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Eerie pale cyan-amber Crookes tube fluorescence aura -->
+    <radialGradient id="crookesAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c8fff0" stop-opacity="0.88"/>
+      <stop offset="30%" stop-color="#69dec9" stop-opacity="0.46"/>
+      <stop offset="62%" stop-color="#b89c5c" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Volumetric ghostly X-ray beam projecting from Crookes tube onto photographic plate -->
+    <linearGradient id="xrayBeam" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#9cf7e4" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#76d4c4" stop-opacity="0.16"/>
+      <stop offset="88%" stop-color="#e3c68a" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Dark laboratory bench plinth -->
+    <linearGradient id="benchTop" x1="12%" y1="0%" x2="88%" y2="100%">
+      <stop offset="0%" stop-color="#171217"/>
+      <stop offset="48%" stop-color="#26191a"/>
+      <stop offset="100%" stop-color="#0e0a10"/>
+    </linearGradient>
+
+    <!-- Turned mahogany laboratory stand & plate holder -->
+    <linearGradient id="mahogStand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#180b0d"/>
+      <stop offset="32%" stop-color="#451c18"/>
+      <stop offset="68%" stop-color="#6e2e24"/>
+      <stop offset="92%" stop-color="#a84a3a"/>
+      <stop offset="100%" stop-color="#220d0f"/>
+    </linearGradient>
+
+    <!-- Antique brass clamps & cathode fittings -->
+    <linearGradient id="brassFit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#452e16"/>
+      <stop offset="35%" stop-color="#c49446"/>
+      <stop offset="60%" stop-color="#ffe7a6"/>
+      <stop offset="88%" stop-color="#b0523c"/>
+      <stop offset="100%" stop-color="#4a1d16"/>
+    </linearGradient>
+
+    <!-- Hand-blown glass Crookes tube wall -->
+    <linearGradient id="crookesGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e6fff8" stop-opacity="0.58"/>
+      <stop offset="28%" stop-color="#84e8d6" stop-opacity="0.22"/>
+      <stop offset="68%" stop-color="#489e94" stop-opacity="0.18"/>
+      <stop offset="92%" stop-color="#ffba94" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#b04a3a" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <!-- Dark photographic glass radiographic plate surface -->
+    <linearGradient id="photoPlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#152124"/>
+      <stop offset="45%" stop-color="#10181d"/>
+      <stop offset="82%" stop-color="#1a1216"/>
+      <stop offset="100%" stop-color="#0b0b10"/>
+    </linearGradient>
+
+    <!-- Luminous translucent skeletal bone glow -->
+    <linearGradient id="boneGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8fff8"/>
+      <stop offset="48%" stop-color="#9beee0"/>
+      <stop offset="88%" stop-color="#e3c992"/>
+      <stop offset="100%" stop-color="#b87858"/>
+    </linearGradient>
+
+    <!-- Gleaming solid-gold wedding band on skeletal ring finger -->
+    <linearGradient id="solidGoldRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#694214"/>
+      <stop offset="28%" stop-color="#e3b146"/>
+      <stop offset="54%" stop-color="#fff4bf"/>
+      <stop offset="80%" stop-color="#c97a2e"/>
+      <stop offset="100%" stop-color="#5e2a14"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="castBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="xrayGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="goldGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. Deep Obsidian Void & Dual Chiaroscuro Light (Cyan-Amber Fluorescence + Brick-Red Rim) -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <polygon points="780,-20 1190,-20 840,830 340,830" fill="url(#crimsonRimSpot)"/>
+  <circle cx="436" cy="404" r="240" fill="url(#crookesAura)" opacity="0.46"/>
+
+  <!-- 2. Dark Laboratory Tabletop Plinth -->
+  <g id="laboratory-bench">
+    <ellipse cx="600" cy="798" rx="486" ry="50" fill="#030307" opacity="0.92" filter="url(#castBlur)"/>
+    <polygon points="136,704 1064,704 1038,792 162,792" fill="#120b0f"/>
+    <polygon points="222,586 978,586 1064,704 136,704" fill="url(#benchTop)"/>
+    <!-- Eerie pale cyan reflection on bench under Crookes tube -->
+    <ellipse cx="446" cy="642" rx="185" ry="30" fill="#6ee0cc" opacity="0.14" filter="url(#castBlur)"/>
+    <!-- Warm brick-red reflection under photographic plate -->
+    <ellipse cx="784" cy="656" rx="180" ry="30" fill="#b04a3a" opacity="0.16" filter="url(#castBlur)"/>
+    <line x1="140" y1="704" x2="1060" y2="704" stroke="#df7a5e" stroke-width="1.4" opacity="0.46"/>
+  </g>
+
+  <!-- 3. Ground Shadows -->
+  <g filter="url(#castBlur)" opacity="0.84">
+    <ellipse cx="364" cy="648" rx="120" ry="26" fill="#040206"/>
+    <ellipse cx="778" cy="662" rx="176" ry="32" fill="#040206"/>
+  </g>
+
+  <!-- 4. Volumetric Ghostly X-Ray Fluorescence Beam projecting from Crookes Tube onto Photographic Plate -->
+  <polygon points="484,332 764,234 794,616 474,474" fill="url(#xrayBeam)" filter="url(#softBlur)"/>
+
+  <!-- 5. Antique Hand-Blown Glass Crookes Cathode-Ray Tube on Wooden Laboratory Stand (Left-Center Hero) -->
+  <g id="crookes-tube-assembly">
+    <!-- Turned Mahogany Laboratory Clamp Stand -->
+    <ellipse cx="348" cy="642" rx="92" ry="22" fill="#180b0d"/>
+    <path d="M 258,628 C 258,650 438,650 438,628 L 428,612 C 428,630 268,630 268,612 Z" fill="url(#mahogStand)"/>
+    <ellipse cx="348" cy="612" rx="80" ry="18" fill="url(#mahogStand)"/>
+    <!-- Vertical turned wooden support column -->
+    <path d="M 332,612 L 338,442 L 358,442 L 364,612 Z" fill="url(#mahogStand)"/>
+    <ellipse cx="348" cy="542" rx="20" ry="6" fill="url(#mahogStand)"/>
+    <!-- Brass thumb-screw laboratory tube clamp -->
+    <rect x="328" y="424" width="40" height="24" rx="4" fill="url(#brassFit)"/>
+    <path d="M 326,426 C 314,398 318,376 348,374 C 378,376 382,398 370,426"
+          stroke="url(#brassFit)" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <rect x="308" y="432" width="22" height="8" rx="2" fill="url(#brassFit)"/>
+    <circle cx="304" cy="436" r="8" fill="url(#brassFit)"/>
+
+    <!-- Coiled Copper High-Voltage Lead Wires entering cathode & anode -->
+    <path d="M 186,626 C 210,564 196,472 222,424 C 230,410 242,404 256,404"
+          stroke="#d96b45" stroke-width="3.8" fill="none" stroke-linecap="round"/>
+    <path d="M 186,625 C 210,563 196,471 222,423 C 230,409 242,403 256,403"
+          stroke="#ffc496" stroke-width="1.3" fill="none" opacity="0.7"/>
+    <path d="M 446,628 C 436,574 422,528 408,494"
+          stroke="#d96b45" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+
+    <!-- Hand-Blown Glass Pear-Shaped Crookes Cathode-Ray Vacuum Tube (tilted slightly upward right) -->
+    <g transform="translate(382,404) rotate(-6)">
+      <!-- Glowing pale cyan-amber interior cathode fluorescence -->
+      <path d="M -112,-14 L -20,-18 C 18,-26 52,-68 92,-68 C 132,-68 156,-34 156,0 C 156,34 132,68 92,68 C 52,68 18,26 -20,18 L -112,14 Z"
+            fill="#6eead6" opacity="0.24" filter="url(#xrayGlow)"/>
+      <!-- Brightest fluorescent green-cyan target patch on right anode glass wall -->
+      <ellipse cx="122" cy="0" rx="34" ry="56" fill="#a8ffec" opacity="0.62" filter="url(#xrayGlow)"/>
+      <ellipse cx="132" cy="0" rx="18" ry="38" fill="#ffffff" opacity="0.72" filter="url(#xrayGlow)"/>
+
+      <!-- Internal cathode electrode rod & concave aluminum cathode disc -->
+      <line x1="-126" y1="0" x2="-68" y2="0" stroke="#e3c694" stroke-width="4"/>
+      <path d="M -68,-14 C -58,-8 -58,8 -68,14 Z" fill="#d8e2ec" stroke="#ffffff" stroke-width="1.2"/>
+      <!-- Focused cathode ray stream inside vacuum tube -->
+      <polygon points="-62,-8 128,-44 128,44 -62,8" fill="#c8fff0" opacity="0.28" filter="url(#softBlur)"/>
+      <!-- Side anode stem & metal anode disc (bottom branch of tube) -->
+      <path d="M 10,22 L 24,84 L 40,80 L 28,26 Z" fill="url(#crookesGlass)" stroke="#a8f0e2" stroke-width="1.2"/>
+      <line x1="30" y1="84" x2="22" y2="42" stroke="#e89a6c" stroke-width="3"/>
+      <ellipse cx="22" cy="40" rx="10" ry="4" fill="#d4dce6" transform="rotate(-14,22,40)"/>
+
+      <!-- Main Hand-Blown Glass Crookes Tube Silhouette -->
+      <path d="M -116,-16
+               L -20,-18
+               C 18,-26 52,-72 94,-72
+               C 138,-72 162,-36 162,0
+               C 162,36 138,72 94,72
+               C 52,72 18,26 -20,18
+               L -116,16
+               C -126,16 -126,-16 -116,-16 Z"
+            fill="url(#crookesGlass)" stroke="#d4fff4" stroke-width="2" stroke-opacity="0.78"/>
+      <!-- Brass cathode end-cap -->
+      <rect x="-132" y="-12" width="16" height="24" rx="3" fill="url(#brassFit)"/>
+      <!-- Crisp blown-glass specular highlights -->
+      <path d="M -102,-10 L -18,-12 C 18,-18 52,-58 92,-58 C 112,-58 128,-48 138,-32"
+            stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" fill="none" opacity="0.78"/>
+      <path d="M 48,54 C 78,66 116,62 142,36"
+            stroke="#ff9f7e" stroke-width="2.6" stroke-linecap="round" fill="none" opacity="0.74" filter="url(#goldGlow)"/>
+    </g>
+  </g>
+
+  <!-- 6. Tilted Dark Photographic Glass Plate Revealing Luminous Translucent Skeletal Hand & Solid-Gold Wedding Band (Right-Center Hero) -->
+  <g id="radiograph-plate" transform="translate(778,434) rotate(4)">
+    <!-- Mahogany laboratory plate-holder easel frame & rear brace -->
+    <polygon points="122,124 198,218 168,224 102,138" fill="url(#mahogStand)"/>
+    <rect x="-148" y="-214" width="296" height="428" rx="8" fill="url(#mahogStand)" stroke="#7c3428" stroke-width="2"/>
+    <!-- Fiery brick-red rim light along outer right wooden frame edge -->
+    <line x1="147" y1="-210" x2="147" y2="210" stroke="#ff9c7a" stroke-width="2.6" opacity="0.82" filter="url(#goldGlow)"/>
+    <!-- Brass corner brackets on mahogany plate holder -->
+    <path d="M -146,-184 L -146,-212 L -118,-212" stroke="url(#brassFit)" stroke-width="5" fill="none"/>
+    <path d="M 118,-212 L 146,-212 L 146,-184" stroke="url(#brassFit)" stroke-width="5" fill="none"/>
+    <path d="M -146,184 L -146,212 L -118,212" stroke="url(#brassFit)" stroke-width="5" fill="none"/>
+    <path d="M 118,212 L 146,212 L 146,184" stroke="url(#brassFit)" stroke-width="5" fill="none"/>
+
+    <!-- Dark Photographic Glass Emulsion Plate -->
+    <rect x="-128" y="-194" width="256" height="388" rx="3" fill="url(#photoPlate)"/>
+    <!-- Eerie cyan-amber radiographic plate exposure halo -->
+    <ellipse cx="0" cy="4" rx="112" ry="164" fill="#6ae0cc" opacity="0.16" filter="url(#softBlur)"/>
+
+    <!-- Ghostly Translucent Soft-Tissue Flesh Silhouette around the Hand -->
+    <path d="M -38,184
+             L -42,112
+             C -68,94 -94,64 -106,36
+             C -114,18 -96,4 -80,18
+             L -54,48
+             L -62,-62
+             C -64,-82 -38,-84 -34,-62
+             L -26,8
+             L -20,-122
+             C -18,-144 8,-144 10,-120
+             L 8,6
+             L 26,-112
+             C 30,-134 54,-130 52,-106
+             L 38,16
+             L 68,-64
+             C 76,-84 96,-74 88,-52
+             L 56,64
+             C 52,102 38,128 32,184 Z"
+          fill="#8af2e0" opacity="0.14" filter="url(#softBlur)"/>
+
+    <!-- ANATOMICALLY ARTICULATED LUMINOUS SKELETAL HUMAN HAND -->
+    <g id="skeletal-hand" filter="url(#xrayGlow)">
+      <!-- Forearm distal radius & ulna bones entering bottom -->
+      <path d="M -30,186 L -28,136 C -28,128 -6,128 -4,136 L -4,186 Z" fill="url(#boneGlow)" opacity="0.82"/>
+      <path d="M 6,186 L 8,140 C 8,132 26,132 28,140 L 28,186 Z" fill="url(#boneGlow)" opacity="0.78"/>
+
+      <!-- Carpal wrist bone cluster (8 sculptural rounded ossicles) -->
+      <g fill="url(#boneGlow)" opacity="0.88">
+        <ellipse cx="-20" cy="118" rx="11" ry="9"/>
+        <ellipse cx="-2" cy="116" rx="10" ry="9"/>
+        <ellipse cx="16" cy="119" rx="10" ry="8.5"/>
+        <ellipse cx="-24" cy="100" rx="10" ry="8.5"/>
+        <ellipse cx="-6" cy="98" rx="11" ry="9"/>
+        <ellipse cx="14" cy="100" rx="10" ry="8.5"/>
+        <ellipse cx="28" cy="106" rx="8" ry="7.5"/>
+      </g>
+
+      <!-- THUMB (1st metacarpal + proximal & distal phalanges) -->
+      <g stroke="url(#boneGlow)" stroke-linecap="round" fill="none">
+        <line x1="-30" y1="98" x2="-60" y2="66" stroke-width="11"/>
+        <line x1="-66" y1="58" x2="-84" y2="38" stroke-width="9"/>
+        <line x1="-88" y1="32" x2="-96" y2="20" stroke-width="7"/>
+      </g>
+
+      <!-- INDEX FINGER (2nd metacarpal + 3 phalanges) -->
+      <g stroke="url(#boneGlow)" stroke-linecap="round" fill="none">
+        <line x1="-22" y1="88" x2="-36" y2="24" stroke-width="10"/>
+        <line x1="-38" y1="12" x2="-46" y2="-28" stroke-width="8.5"/>
+        <line x1="-47" y1="-38" x2="-52" y2="-60" stroke-width="7"/>
+        <line x1="-53" y1="-69" x2="-55" y2="-80" stroke-width="5.5"/>
+      </g>
+
+      <!-- MIDDLE FINGER (3rd metacarpal + 3 phalanges) -->
+      <g stroke="url(#boneGlow)" stroke-linecap="round" fill="none">
+        <line x1="-4" y1="86" x2="-8" y2="14" stroke-width="10.5"/>
+        <line x1="-8" y1="2" x2="-10" y2="-48" stroke-width="8.8"/>
+        <line x1="-10" y1="-58" x2="-11" y2="-92" stroke-width="7.2"/>
+        <line x1="-11" y1="-102" x2="-11" y2="-118" stroke-width="5.5"/>
+      </g>
+
+      <!-- RING FINGER (4th metacarpal + 3 phalanges — WEARS THE ICONIC GOLD WEDDING BAND!) -->
+      <g stroke="url(#boneGlow)" stroke-linecap="round" fill="none">
+        <line x1="12" y1="88" x2="22" y2="18" stroke-width="10"/>
+        <line x1="24" y1="6" x2="32" y2="-40" stroke-width="8.5"/>
+        <line x1="34" y1="-50" x2="38" y2="-80" stroke-width="7"/>
+        <line x1="40" y1="-90" x2="42" y2="-106" stroke-width="5.5"/>
+      </g>
+
+      <!-- PINKY FINGER (5th metacarpal + 3 phalanges) -->
+      <g stroke="url(#boneGlow)" stroke-linecap="round" fill="none">
+        <line x1="26" y1="94" x2="48" y2="34" stroke-width="9"/>
+        <line x1="52" y1="22" x2="64" y2="-16" stroke-width="7.5"/>
+        <line x1="66" y1="-26" x2="73" y2="-48" stroke-width="6.2"/>
+        <line x1="76" y1="-56" x2="80" y2="-68" stroke-width="5"/>
+      </g>
+
+      <!-- Articulated luminous knuckle joint epiphyseal highlights -->
+      <g fill="#ffffff" opacity="0.88">
+        <circle cx="-36" cy="18" r="5"/>
+        <circle cx="-8" cy="8" r="5.5"/>
+        <circle cx="23" cy="12" r="5"/>
+        <circle cx="50" cy="28" r="4.5"/>
+        <circle cx="-63" cy="62" r="4.5"/>
+        <circle cx="-46" cy="-33" r="4"/>
+        <circle cx="-10" cy="-53" r="4.2"/>
+        <circle cx="33" cy="-45" r="4"/>
+        <circle cx="65" cy="-21" r="3.6"/>
+      </g>
+    </g>
+
+    <!-- ICONIC GLEAMING SOLID-GOLD WEDDING BAND ON RING FINGER (Dense radiopaque gold ring!) -->
+    <g id="gold-wedding-band" transform="translate(27,-12) rotate(11)" filter="url(#goldGlow)">
+      <!-- Dense dark radiographic shadow core of solid metal -->
+      <rect x="-15" y="-7.5" width="30" height="15" rx="5" fill="#2a1608" opacity="0.85"/>
+      <!-- Gleaming 3D solid-gold ring band wrapping bone -->
+      <rect x="-14" y="-6.5" width="28" height="13" rx="4.5" fill="url(#solidGoldRing)" stroke="#fff4c4" stroke-width="1.4"/>
+      <line x1="-10" y1="-2.5" x2="10" y2="-2.5" stroke="#ffffff" stroke-width="1.8" opacity="0.88"/>
+    </g>
+
+    <!-- Glass plate diagonal specular sheen -->
+    <polygon points="-124,-190 -56,-190 -124,-64" fill="#ffffff" opacity="0.08"/>
+    <line x1="-126" y1="-192" x2="126" y2="-192" stroke="#c8fff0" stroke-width="1.2" opacity="0.32"/>
+  </g>
+
+  <!-- 7. Eerie Fluorescence Motes & Warm Brick-Red Rim Sparks (Top-left pill zone x:0..420 y:0..110 kept dark & clean) -->
+  <g id="atmosphere-motes" filter="url(#xrayGlow)">
+    <!-- Cyan-amber fluorescence motes near Crookes tube & beam -->
+    <circle cx="486" cy="296" r="2.4" fill="#a8ffec" opacity="0.82"/>
+    <circle cx="534" cy="342" r="2.0" fill="#7ee8d4" opacity="0.76"/>
+    <circle cx="578" cy="276" r="2.2" fill="#d9fff6" opacity="0.72"/>
+    <circle cx="614" cy="388" r="1.9" fill="#9cf5e4" opacity="0.74"/>
+    <circle cx="548" cy="456" r="2.1" fill="#e6cfa0" opacity="0.68"/>
+    <circle cx="462" cy="232" r="1.8" fill="#8ef0de" opacity="0.62"/>
+    <circle cx="634" cy="222" r="2.0" fill="#b8fff0" opacity="0.6"/>
+    <circle cx="596" cy="494" r="1.8" fill="#7adcc8" opacity="0.64"/>
+    <!-- Brick-crimson & amber museum dust motes -->
+    <circle cx="718" cy="176" r="2.1" fill="#f5a582" opacity="0.64"/>
+    <circle cx="826" cy="158" r="1.9" fill="#ffcca2" opacity="0.6"/>
+    <circle cx="928" cy="212" r="2.3" fill="#e87a5e" opacity="0.66"/>
+    <circle cx="994" cy="316" r="2.0" fill="#ffbfa0" opacity="0.6"/>
+    <circle cx="1018" cy="442" r="2.2" fill="#e67355" opacity="0.58"/>
+    <circle cx="964" cy="542" r="1.8" fill="#f29272" opacity="0.54"/>
+    <circle cx="886" cy="142" r="1.6" fill="#ffd9ba" opacity="0.48"/>
+    <circle cx="518" cy="164" r="1.7" fill="#c8fff0" opacity="0.48"/>
+    <circle cx="284" cy="496" r="1.8" fill="#82e6d2" opacity="0.46"/>
+    <circle cx="242" cy="558" r="1.6" fill="#d9674e" opacity="0.42"/>
+  </g>
+
+  <!-- Seamless Obsidian Card Vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

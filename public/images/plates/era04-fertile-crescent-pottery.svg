@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Void -->
+    <radialGradient id="bgVoid" cx="54%" cy="48%" r="66%">
+      <stop offset="0%" stop-color="#171411"/>
+      <stop offset="46%" stop-color="#0b0b10"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Studio Spotlight Cone -->
+    <linearGradient id="spotCone" x1="68%" y1="0%" x2="45%" y2="85%">
+      <stop offset="0%" stop-color="#f0d9ae" stop-opacity="0.22"/>
+      <stop offset="38%" stop-color="#9aa86f" stop-opacity="0.11"/>
+      <stop offset="76%" stop-color="#6b7a4b" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#6b7a4b" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Olive-Sage Studio Rim Backlight -->
+    <radialGradient id="sageRimHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8ea162" stop-opacity="0.46"/>
+      <stop offset="45%" stop-color="#6b7a4b" stop-opacity="0.22"/>
+      <stop offset="80%" stop-color="#3f492d" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Ground Cast Shadow -->
+    <radialGradient id="groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#020205" stop-opacity="0.96"/>
+      <stop offset="64%" stop-color="#040407" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark Slate Museum Plinth -->
+    <linearGradient id="slateTop" x1="15%" y1="10%" x2="88%" y2="90%">
+      <stop offset="0%" stop-color="#2e3136"/>
+      <stop offset="45%" stop-color="#1e2024"/>
+      <stop offset="100%" stop-color="#121317"/>
+    </linearGradient>
+    <linearGradient id="slateFrontLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d1f23"/>
+      <stop offset="100%" stop-color="#0d0e11"/>
+    </linearGradient>
+    <linearGradient id="slateFrontRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#282b30"/>
+      <stop offset="100%" stop-color="#111216"/>
+    </linearGradient>
+
+    <!-- Hero Wide-Bellied Neolithic Terracotta Storage Jar -->
+    <linearGradient id="jarClay" x1="4%" y1="18%" x2="94%" y2="28%">
+      <stop offset="0%" stop-color="#879663"/>
+      <stop offset="11%" stop-color="#5d3824"/>
+      <stop offset="32%" stop-color="#9e5a38"/>
+      <stop offset="60%" stop-color="#d4895d"/>
+      <stop offset="78%" stop-color="#e8a77b"/>
+      <stop offset="92%" stop-color="#8a4c2d"/>
+      <stop offset="100%" stop-color="#351b10"/>
+    </linearGradient>
+    <linearGradient id="jarRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c875a"/>
+      <stop offset="45%" stop-color="#c97d53"/>
+      <stop offset="80%" stop-color="#e8ac82"/>
+      <stop offset="100%" stop-color="#5c311d"/>
+    </linearGradient>
+    <radialGradient id="jarInterior" cx="50%" cy="60%" r="55%">
+      <stop offset="0%" stop-color="#160b07"/>
+      <stop offset="70%" stop-color="#3b1d12"/>
+      <stop offset="100%" stop-color="#693622"/>
+    </radialGradient>
+
+    <!-- Burnished Red-Slip Pouring Bowl -->
+    <linearGradient id="redSlip" x1="5%" y1="10%" x2="95%" y2="45%">
+      <stop offset="0%" stop-color="#7e885b"/>
+      <stop offset="14%" stop-color="#571b14"/>
+      <stop offset="42%" stop-color="#9e3324"/>
+      <stop offset="68%" stop-color="#cc4e37"/>
+      <stop offset="84%" stop-color="#8e2c1e"/>
+      <stop offset="100%" stop-color="#2c0d09"/>
+    </linearGradient>
+    <radialGradient id="bowlInside" cx="42%" cy="45%" r="58%">
+      <stop offset="0%" stop-color="#1c0806"/>
+      <stop offset="65%" stop-color="#4e1812"/>
+      <stop offset="100%" stop-color="#8a2c20"/>
+    </radialGradient>
+
+    <!-- Open Barley Vessel -->
+    <linearGradient id="barleyPot" x1="6%" y1="12%" x2="94%" y2="35%">
+      <stop offset="0%" stop-color="#768557"/>
+      <stop offset="16%" stop-color="#4c2c1c"/>
+      <stop offset="48%" stop-color="#9d603e"/>
+      <stop offset="76%" stop-color="#c9855c"/>
+      <stop offset="100%" stop-color="#3a1f13"/>
+    </linearGradient>
+
+    <!-- Golden Barley Grain Gradient -->
+    <linearGradient id="barleyGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae49c"/>
+      <stop offset="52%" stop-color="#d8a547"/>
+      <stop offset="100%" stop-color="#7c541c"/>
+    </linearGradient>
+
+    <clipPath id="jarClip">
+      <path d="M482,256 C482,276 472,296 446,318 C394,362 356,422 362,504 C368,582 414,638 468,666 C508,680 578,680 618,666 C672,638 718,582 724,504 C730,422 692,362 640,318 C614,296 604,276 604,256 Z"/>
+    </clipPath>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="moteGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Olive-Sage Studio Rim Halo -->
+  <ellipse cx="565" cy="450" rx="390" ry="290" fill="url(#sageRimHalo)" filter="url(#softGlow)"/>
+
+  <!-- Dramatic Chiaroscuro Spotlight Cone -->
+  <polygon points="720,-30 1130,-30 820,780 210,750" fill="url(#spotCone)"/>
+
+  <!-- Ground Cast Shadow Beneath Slate Plinth -->
+  <ellipse cx="600" cy="760" rx="460" ry="86" fill="url(#groundShadow)"/>
+
+  <!-- Sculpted Dark Slate Museum Plinth -->
+  <g id="slate-plinth">
+    <!-- Top Beveled Surface -->
+    <polygon points="186,626 576,542 1018,622 628,738" fill="url(#slateTop)"/>
+    <!-- Front Left Edge -->
+    <polygon points="186,626 628,738 628,772 186,658" fill="url(#slateFrontLeft)"/>
+    <!-- Front Right Edge -->
+    <polygon points="628,738 1018,622 1018,654 628,772" fill="url(#slateFrontRight)"/>
+    <!-- Subtle Slate Rim Specular -->
+    <polyline points="188,626 628,738 1016,622" fill="none" stroke="#6b7a4b" stroke-width="1.8" opacity="0.45"/>
+    <polyline points="188,626 576,542 1016,622" fill="none" stroke="#808b69" stroke-width="1.2" opacity="0.28"/>
+    <!-- Subtle Slate Mineral Grain Lines -->
+    <path d="M292,630 L492,588 M640,602 L898,644 M448,676 L724,622" stroke="#3c4047" stroke-width="1.2" opacity="0.3"/>
+  </g>
+
+  <!-- Cast Shadows on Slate Beneath All Three Vessels -->
+  <ellipse cx="524" cy="664" rx="146" ry="38" fill="#060609" opacity="0.88"/>
+  <ellipse cx="328" cy="662" rx="108" ry="30" fill="#060609" opacity="0.85"/>
+  <ellipse cx="792" cy="660" rx="124" ry="34" fill="#060609" opacity="0.85"/>
+
+  <!-- VESSEL 1 (Hero Center): Hand-Coiled Wide-Bellied Neolithic Terracotta Storage Jar -->
+  <g id="neolithic-storage-jar">
+    <!-- Jar Body Silhouette -->
+    <path d="M482,256 C482,276 472,296 446,318 C394,362 356,422 362,504 C368,582 414,638 468,666 C508,680 578,680 618,666 C672,638 718,582 724,504 C730,422 692,362 640,318 C614,296 604,276 604,256 Z" fill="url(#jarClay)"/>
+
+    <!-- Clipped Painted Geometric Dark-Umber Chevrons & Hand-Coiled Texture -->
+    <g clip-path="url(#jarClip)">
+      <!-- Subtle Hand-Coiled Horizontal Ridges -->
+      <g fill="none" stroke="#452214" stroke-width="1.6" opacity="0.22">
+        <path d="M350,378 Q543,404 736,378"/>
+        <path d="M350,418 Q543,446 736,418"/>
+        <path d="M350,460 Q543,490 736,460"/>
+        <path d="M350,548 Q543,578 736,548"/>
+        <path d="M350,596 Q543,624 736,596"/>
+      </g>
+
+      <!-- Upper Shoulder Geometric Painted Band -->
+      <path d="M372,356 Q543,388 714,356" fill="none" stroke="#2c140c" stroke-width="6" opacity="0.82"/>
+      <path d="M364,370 Q543,402 722,370" fill="none" stroke="#2c140c" stroke-width="3" opacity="0.75"/>
+
+      <!-- Main Painted Dark-Umber Chevron Zigzag Band Around Belly -->
+      <path d="M354,434 L388,396 L426,442 L468,398 L512,448 L556,400 L600,446 L642,398 L680,440 L714,394 L738,426" fill="none" stroke="#28120a" stroke-width="9" stroke-linejoin="miter" opacity="0.86"/>
+      <path d="M354,454 L388,416 L426,462 L468,418 L512,468 L556,420 L600,466 L642,418 L680,460 L714,414 L738,446" fill="none" stroke="#28120a" stroke-width="4.5" stroke-linejoin="miter" opacity="0.78"/>
+
+      <!-- Cross-Hatched Lozenges / Diamonds Below Chevrons -->
+      <g fill="#2b130b" opacity="0.72">
+        <polygon points="426,480 448,498 426,516 404,498"/>
+        <polygon points="512,486 536,504 512,522 488,504"/>
+        <polygon points="600,484 624,502 600,520 576,502"/>
+        <polygon points="680,478 702,496 680,514 658,496"/>
+      </g>
+      <!-- Fine Inner Terracotta Dot Accent Inside Diamonds -->
+      <g fill="#d68b5f" opacity="0.7">
+        <circle cx="426" cy="498" r="4"/>
+        <circle cx="512" cy="504" r="4.5"/>
+        <circle cx="600" cy="502" r="4.5"/>
+        <circle cx="680" cy="496" r="4"/>
+      </g>
+
+      <!-- Lower Belly Framing Band -->
+      <path d="M358,524 Q543,558 728,524" fill="none" stroke="#2a130b" stroke-width="5.5" opacity="0.8"/>
+      <path d="M362,538 Q543,570 724,538" fill="none" stroke="#2a130b" stroke-width="2.5" opacity="0.7"/>
+
+      <!-- Warm Right-Side Specular Highlight Sheen -->
+      <ellipse cx="642" cy="452" rx="34" ry="96" transform="rotate(-8 642 452)" fill="#f8d2ab" opacity="0.22" filter="url(#softGlow)"/>
+    </g>
+
+    <!-- Olive-Sage Left Rim-Light Contour on Jar -->
+    <path d="M478,268 C472,288 456,308 434,328 C384,374 358,430 364,506 C369,568 402,618 448,650" fill="none" stroke="#a6ba75" stroke-width="3.2" stroke-linecap="round" opacity="0.72"/>
+
+    <!-- Flared Hand-Coiled Neck & Mouth Rim -->
+    <path d="M466,246 C466,264 480,276 482,290 C504,298 582,298 604,290 C606,276 620,264 620,246 Z" fill="url(#jarRim)"/>
+    <ellipse cx="543" cy="246" rx="77" ry="24" fill="url(#jarRim)"/>
+    <ellipse cx="543" cy="246" rx="64" ry="17" fill="url(#jarInterior)"/>
+    <path d="M476,240 C506,222 588,222 612,240" fill="none" stroke="#f5cfb0" stroke-width="2.2" opacity="0.65"/>
+  </g>
+
+  <!-- VESSEL 2 (Foreground Left): Burnished Red-Slip Pouring Bowl -->
+  <g id="red-slip-bowl">
+    <!-- Bowl Exterior -->
+    <path d="M236,560 C236,616 266,654 316,664 C354,670 398,660 426,634 C446,612 456,586 458,560 Z" fill="url(#redSlip)"/>
+    <!-- Pinched Pouring Spout on Right Lip -->
+    <path d="M438,546 C458,546 472,554 474,562 C464,572 448,576 436,574 Z" fill="url(#redSlip)"/>
+    <!-- Bowl Rim & Shadowed Interior -->
+    <ellipse cx="347" cy="560" rx="112" ry="30" fill="#a83928"/>
+    <ellipse cx="347" cy="562" rx="100" ry="23" fill="url(#bowlInside)"/>
+    <!-- Glossy Burnished Specular Crescent -->
+    <path d="M362,596 C388,592 414,582 428,572 C418,608 394,634 364,644 C372,626 372,610 362,596 Z" fill="#f7a48a" opacity="0.28"/>
+    <path d="M242,570 C248,608 268,638 302,654" fill="none" stroke="#9db26c" stroke-width="2.6" stroke-linecap="round" opacity="0.65"/>
+    <path d="M258,548 C306,532 396,534 446,550" fill="none" stroke="#f0977e" stroke-width="1.8" opacity="0.58"/>
+  </g>
+
+  <!-- VESSEL 3 (Foreground Right): Open Vessel Brimming with Golden Barley Grains -->
+  <g id="barley-vessel">
+    <!-- Vessel Outer Clay Body -->
+    <path d="M684,524 C676,584 698,638 746,660 C786,674 844,670 878,644 C908,618 918,572 910,524 Z" fill="url(#barleyPot)"/>
+    <!-- Hand-Built Rim Collar -->
+    <ellipse cx="797" cy="524" rx="113" ry="34" fill="#9c5e3b"/>
+    <ellipse cx="797" cy="526" rx="101" ry="27" fill="#3a2013"/>
+
+    <!-- Heaped Mound of Golden Barley Grains -->
+    <path d="M698,526 C714,484 756,466 798,466 C842,466 882,486 896,526 C872,548 724,548 698,526 Z" fill="url(#barleyGold)"/>
+
+    <!-- Sculpted Individual Plump Golden Barley Grains (Layered Mound) -->
+    <g stroke="#6b4514" stroke-width="0.9">
+      <!-- Back row grains -->
+      <ellipse cx="766" cy="480" rx="11" ry="6" transform="rotate(-18 766 480)" fill="#e7bb5a"/>
+      <ellipse cx="796" cy="474" rx="12" ry="6" transform="rotate(6 796 474)" fill="#f6da8a"/>
+      <ellipse cx="826" cy="480" rx="11" ry="6" transform="rotate(22 826 480)" fill="#dfa944"/>
+      <ellipse cx="742" cy="494" rx="11" ry="6" transform="rotate(-24 742 494)" fill="#d6a03e"/>
+      <ellipse cx="776" cy="492" rx="12" ry="6.5" transform="rotate(-6 776 492)" fill="#f8df93"/>
+      <ellipse cx="808" cy="490" rx="12" ry="6.5" transform="rotate(14 808 490)" fill="#ecc162"/>
+      <ellipse cx="844" cy="494" rx="11" ry="6" transform="rotate(28 844 494)" fill="#cf9736"/>
+      <!-- Mid row grains -->
+      <ellipse cx="722" cy="510" rx="11" ry="6" transform="rotate(-16 722 510)" fill="#c88f31"/>
+      <ellipse cx="754" cy="508" rx="12" ry="6.5" transform="rotate(8 754 508)" fill="#f1ca6d"/>
+      <ellipse cx="788" cy="506" rx="13" ry="7" transform="rotate(-10 788 506)" fill="#fae49d"/>
+      <ellipse cx="824" cy="508" rx="12" ry="6.5" transform="rotate(16 824 508)" fill="#eab956"/>
+      <ellipse cx="860" cy="510" rx="11" ry="6" transform="rotate(20 860 510)" fill="#c99033"/>
+      <!-- Front brimming row grains -->
+      <ellipse cx="734" cy="526" rx="12" ry="6.5" transform="rotate(12 734 526)" fill="#e2b14d"/>
+      <ellipse cx="768" cy="524" rx="13" ry="7" transform="rotate(-6 768 524)" fill="#f8df92"/>
+      <ellipse cx="804" cy="526" rx="13" ry="7" transform="rotate(10 804 526)" fill="#f0c869"/>
+      <ellipse cx="840" cy="524" rx="12" ry="6.5" transform="rotate(-14 840 524)" fill="#dba442"/>
+      <ellipse cx="874" cy="526" rx="11" ry="6" transform="rotate(18 874 526)" fill="#bf852b"/>
+      <ellipse cx="788" cy="538" rx="12" ry="6" transform="rotate(4 788 538)" fill="#e9bc5c"/>
+      <ellipse cx="822" cy="538" rx="11" ry="6" transform="rotate(-12 822 538)" fill="#d69d3c"/>
+    </g>
+
+    <!-- Front Rim Overlap & Subtle Olive Rim Light -->
+    <path d="M686,530 C714,556 882,556 908,530" fill="none" stroke="#c8855c" stroke-width="4" opacity="0.82"/>
+    <path d="M686,534 C682,586 704,634 746,656" fill="none" stroke="#9ab06b" stroke-width="2.6" stroke-linecap="round" opacity="0.58"/>
+  </g>
+
+  <!-- Stray Spilled Golden Barley Grains & Bearded Barley Ears on Dark Slate -->
+  <g id="spilled-barley">
+    <!-- Delicate Bearded Barley Stalk on Right Slate -->
+    <path d="M674,696 Q734,686 798,688" fill="none" stroke="#a6813a" stroke-width="2" stroke-linecap="round"/>
+    <g fill="url(#barleyGold)" stroke="#684517" stroke-width="0.7">
+      <ellipse cx="732" cy="686" rx="8" ry="4" transform="rotate(-16 732 686)"/>
+      <ellipse cx="748" cy="685" rx="8" ry="4" transform="rotate(12 748 685)"/>
+      <ellipse cx="764" cy="686" rx="8" ry="4" transform="rotate(-14 764 686)"/>
+      <ellipse cx="780" cy="687" rx="8" ry="4" transform="rotate(14 780 687)"/>
+      <ellipse cx="794" cy="688" rx="7" ry="3.8" transform="rotate(-8 794 688)"/>
+    </g>
+    <!-- Fine Awns / Whiskers -->
+    <g stroke="#e8c874" stroke-width="0.9" opacity="0.68">
+      <line x1="786" y1="684" x2="836" y2="672"/>
+      <line x1="794" y1="688" x2="846" y2="686"/>
+      <line x1="788" y1="691" x2="838" y2="698"/>
+    </g>
+    <!-- Scattered Loose Grains on Slate -->
+    <g fill="url(#barleyGold)" stroke="#5c3b12" stroke-width="0.7">
+      <ellipse cx="644" cy="692" rx="7.5" ry="4" transform="rotate(24 644 692)"/>
+      <ellipse cx="662" cy="704" rx="7" ry="3.8" transform="rotate(-18 662 704)"/>
+      <ellipse cx="684" cy="682" rx="6.8" ry="3.6" transform="rotate(36 684 682)"/>
+      <ellipse cx="622" cy="706" rx="7.2" ry="3.8" transform="rotate(-10 622 706)"/>
+      <ellipse cx="868" cy="672" rx="7" ry="3.8" transform="rotate(15 868 672)"/>
+      <ellipse cx="890" cy="664" rx="6.8" ry="3.6" transform="rotate(-28 890 664)"/>
+      <ellipse cx="598" cy="696" rx="6.5" ry="3.5" transform="rotate(42 598 696)"/>
+    </g>
+  </g>
+
+  <!-- Floating Warm Studio Dust Motes -->
+  <g filter="url(#moteGlow)">
+    <circle cx="496" cy="176" r="2.2" fill="#e8d29d" opacity="0.62"/>
+    <circle cx="614" cy="162" r="1.9" fill="#a8bc7a" opacity="0.65"/>
+    <circle cx="694" cy="212" r="2.5" fill="#f0d9a4" opacity="0.54"/>
+    <circle cx="766" cy="276" r="1.8" fill="#9fb270" opacity="0.6"/>
+    <circle cx="386" cy="256" r="2.0" fill="#8ea162" opacity="0.52"/>
+    <circle cx="332" cy="342" r="1.7" fill="#d9c692" opacity="0.48"/>
+    <circle cx="748" cy="364" r="2.2" fill="#edd59e" opacity="0.52"/>
+    <circle cx="842" cy="338" r="1.6" fill="#a5b877" opacity="0.58"/>
+    <circle cx="912" cy="404" r="2.0" fill="#e6cf99" opacity="0.48"/>
+    <circle cx="274" cy="428" r="1.6" fill="#8da061" opacity="0.46"/>
+    <circle cx="436" cy="218" r="1.5" fill="#b4c485" opacity="0.52"/>
+    <circle cx="654" cy="292" r="1.8" fill="#f2dca8" opacity="0.54"/>
+    <circle cx="808" cy="436" r="1.7" fill="#d5e2a4" opacity="0.48"/>
+    <circle cx="946" cy="486" r="1.9" fill="#9eb06f" opacity="0.46"/>
+    <circle cx="318" cy="494" r="1.5" fill="#e4ce98" opacity="0.44"/>
+    <circle cx="566" cy="144" r="1.8" fill="#ebd6a2" opacity="0.48"/>
+    <circle cx="732" cy="184" r="1.5" fill="#a3b574" opacity="0.45"/>
+    <circle cx="868" cy="248" r="1.6" fill="#dfc992" opacity="0.42"/>
+    <circle cx="688" cy="442" r="1.7" fill="#f4dfa8" opacity="0.5"/>
+    <circle cx="426" cy="444" r="1.5" fill="#9cb06d" opacity="0.48"/>
+  </g>
+
+  <!-- Seamless Outer Card Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

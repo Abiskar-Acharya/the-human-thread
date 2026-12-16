@@ -1,0 +1,391 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Anatolian Twilight Void -->
+    <radialGradient id="voidBg" cx="54%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#1b1615"/>
+      <stop offset="48%" stop-color="#0f0d13"/>
+      <stop offset="82%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Warm Sienna-Ochre Raking Twilight Horizon Glow -->
+    <radialGradient id="twilightHalo" cx="62%" cy="38%" r="54%" fx="68%" fy="28%">
+      <stop offset="0%" stop-color="#e3a65c" stop-opacity="0.28"/>
+      <stop offset="32%" stop-color="#9a7040" stop-opacity="0.16"/>
+      <stop offset="68%" stop-color="#4d351e" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Raking Twilight Sunbeam Shafts -->
+    <linearGradient id="sunShaft" x1="100%" y1="0%" x2="15%" y2="100%">
+      <stop offset="0%" stop-color="#f2c47e" stop-opacity="0.18"/>
+      <stop offset="45%" stop-color="#9a7040" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#9a7040" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Anatolian Hilltop Earth & Cutaway Plinth Gradients -->
+    <linearGradient id="hilltopSoil" x1="18%" y1="0%" x2="88%" y2="100%">
+      <stop offset="0%" stop-color="#3a2c22"/>
+      <stop offset="45%" stop-color="#2a201a"/>
+      <stop offset="82%" stop-color="#1c1614"/>
+      <stop offset="100%" stop-color="#120f12"/>
+    </linearGradient>
+
+    <linearGradient id="plinthStrata" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2b211b"/>
+      <stop offset="48%" stop-color="#181416"/>
+      <stop offset="100%" stop-color="#09090e"/>
+    </linearGradient>
+
+    <radialGradient id="courtFloor" cx="55%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#5e4630"/>
+      <stop offset="48%" stop-color="#3b2c20"/>
+      <stop offset="85%" stop-color="#221914"/>
+      <stop offset="100%" stop-color="#161110"/>
+    </radialGradient>
+
+    <!-- Honey-Limestone Megalithic T-Pillar Gradients -->
+    <linearGradient id="pillarSunlit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2d5a2"/>
+      <stop offset="28%" stop-color="#d4a66a"/>
+      <stop offset="68%" stop-color="#9a7040"/>
+      <stop offset="100%" stop-color="#6b4b28"/>
+    </linearGradient>
+
+    <linearGradient id="pillarTopBevel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0cf"/>
+      <stop offset="50%" stop-color="#dfba82"/>
+      <stop offset="100%" stop-color="#a87c48"/>
+    </linearGradient>
+
+    <linearGradient id="pillarShadowFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#594129"/>
+      <stop offset="48%" stop-color="#38281b"/>
+      <stop offset="100%" stop-color="#1e1511"/>
+    </linearGradient>
+
+    <linearGradient id="pillarOuterLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cfa268"/>
+      <stop offset="45%" stop-color="#8c6338"/>
+      <stop offset="100%" stop-color="#422e1d"/>
+    </linearGradient>
+
+    <!-- Carved High-Relief Limestone Accent -->
+    <linearGradient id="reliefHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae4b8"/>
+      <stop offset="55%" stop-color="#d4a466"/>
+      <stop offset="100%" stop-color="#8c6134"/>
+    </linearGradient>
+
+    <!-- Dry-Stone Ring Wall Gradient -->
+    <linearGradient id="stoneWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6b5138"/>
+      <stop offset="48%" stop-color="#403023"/>
+      <stop offset="100%" stop-color="#201814"/>
+    </linearGradient>
+
+    <!-- Edge Vignette -->
+    <radialGradient id="edgeVignette" cx="52%" cy="52%" r="60%">
+      <stop offset="52%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="84%" stop-color="#08080e" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.98"/>
+    </radialGradient>
+
+    <!-- Soft Glow & Shadow Filters -->
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="sunBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+
+    <filter id="castShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <!-- Obsidian Void Canvas -->
+  <rect width="1200" height="900" fill="url(#voidBg)"/>
+
+  <!-- Warm Sienna-Ochre Twilight Atmosphere & Raking Beams -->
+  <ellipse cx="640" cy="400" rx="510" ry="340" fill="url(#twilightHalo)"/>
+  <g filter="url(#sunBlur)" opacity="0.82">
+    <polygon points="980,90 1120,160 660,720 460,670" fill="url(#sunShaft)"/>
+    <polygon points="840,70 950,120 510,660 360,620" fill="url(#sunShaft)" opacity="0.72"/>
+  </g>
+
+  <!-- Ground Cast Shadow Beneath Hilltop Sanctuary Island -->
+  <ellipse cx="600" cy="804" rx="430" ry="52" fill="#020205" opacity="0.94" filter="url(#castShadow)"/>
+
+  <!-- ANATOLIAN HILLTOP ARCHITECTURAL DIORAMA BASE -->
+  <g id="anatolian-hilltop">
+    <!-- Faceted Geological Cutaway Plinth -->
+    <path d="M 164 624 L 222 722 L 418 784 L 628 796 L 856 762 L 994 696 L 1036 614 L 892 678 L 622 716 L 344 686 Z" fill="url(#plinthStrata)"/>
+    <polygon points="164,624 344,686 418,784 222,722" fill="#1b1514"/>
+    <polygon points="344,686 622,716 628,796 418,784" fill="#110e12"/>
+    <polygon points="622,716 892,678 856,762 628,796" fill="#211916"/>
+    <polygon points="892,678 1036,614 994,696 856,762" fill="#2d211a"/>
+    <!-- Limestone Bedrock Strata Line -->
+    <path d="M 244 700 L 424 752 L 626 764 L 866 730 L 982 674" fill="none" stroke="#594330" stroke-width="1.6" opacity="0.48"/>
+
+    <!-- Dark Anatolian Hilltop Soil Surface -->
+    <ellipse cx="600" cy="608" rx="436" ry="126" fill="url(#hilltopSoil)"/>
+    <!-- Warm Rim Edge Around Hilltop -->
+    <ellipse cx="600" cy="608" rx="436" ry="126" fill="none" stroke="#9a7040" stroke-width="1.4" opacity="0.35"/>
+
+    <!-- SUNKEN CONCENTRIC STONE RING ENCLOSURE (Outer Retaining Wall & Inner Court) -->
+    <!-- Outer Dry-Stone Retaining Ring -->
+    <ellipse cx="600" cy="596" rx="348" ry="102" fill="url(#stoneWall)" stroke="#8c643a" stroke-width="1.6"/>
+    <!-- Recessed Inner Dry-Stone Wall Rim -->
+    <ellipse cx="600" cy="602" rx="306" ry="86" fill="#241b15" stroke="#59422c" stroke-width="2"/>
+    <!-- Sunken Terrazzo-Limestone Sanctuary Floor -->
+    <ellipse cx="600" cy="612" rx="284" ry="76" fill="url(#courtFloor)"/>
+
+    <!-- Concentric Dry-Stone Masonry Course Lines Around Inner Retaining Wall -->
+    <path d="M 304 596 A 296 82 0 0 1 896 596" fill="none" stroke="#18120e" stroke-width="2" stroke-dasharray="18 7" opacity="0.72"/>
+    <path d="M 312 608 A 288 78 0 0 1 888 608" fill="none" stroke="#8f673c" stroke-width="1.4" stroke-dasharray="22 9" opacity="0.45"/>
+    <!-- Carved Stone Perimeter Benches Along Back Inner Ring -->
+    <path d="M 342 574 A 266 70 0 0 1 858 574 L 842 586 A 248 64 0 0 0 358 586 Z" fill="#4f3b28" stroke="#9a7040" stroke-width="1"/>
+  </g>
+
+  <!-- BACK RING OF RADIAL PERIMETER T-SHAPED LIMESTONE PILLARS -->
+  <g id="perimeter-pillars-back">
+    <!-- Far-Left Back T-Pillar -->
+    <g>
+      <polygon points="318,574 344,578 344,444 318,440" fill="url(#pillarShadowFace)"/>
+      <polygon points="344,578 362,572 362,438 344,444" fill="url(#pillarOuterLit)"/>
+      <!-- T-Head Cap -->
+      <polygon points="298,442 356,448 356,410 298,404" fill="url(#pillarShadowFace)"/>
+      <polygon points="356,448 378,440 378,402 356,410" fill="url(#pillarOuterLit)"/>
+      <polygon points="298,404 322,396 378,402 356,410" fill="url(#pillarTopBevel)"/>
+    </g>
+
+    <!-- Upper-Left Back T-Pillar -->
+    <g>
+      <polygon points="402,542 426,545 426,416 402,413" fill="url(#pillarShadowFace)"/>
+      <polygon points="426,545 444,539 444,410 426,416" fill="url(#pillarOuterLit)"/>
+      <polygon points="384,415 440,420 440,384 384,380" fill="url(#pillarShadowFace)"/>
+      <polygon points="440,420 460,413 460,377 440,384" fill="url(#pillarOuterLit)"/>
+      <polygon points="384,380 406,373 460,377 440,384" fill="url(#pillarTopBevel)"/>
+    </g>
+
+    <!-- Center-Back T-Pillar (Framed Behind Twin Monoliths) -->
+    <g>
+      <polygon points="580,524 602,524 602,404 580,404" fill="url(#pillarShadowFace)"/>
+      <polygon points="602,524 618,520 618,400 602,404" fill="url(#pillarOuterLit)"/>
+      <polygon points="562,405 616,405 616,372 562,372" fill="url(#pillarShadowFace)"/>
+      <polygon points="616,405 634,400 634,367 616,372" fill="url(#pillarOuterLit)"/>
+      <polygon points="562,372 582,366 634,367 616,372" fill="url(#pillarTopBevel)"/>
+    </g>
+
+    <!-- Upper-Right Back T-Pillar -->
+    <g>
+      <polygon points="750,544 772,540 772,414 750,418" fill="url(#pillarShadowFace)"/>
+      <polygon points="772,540 792,545 792,419 772,414" fill="url(#pillarOuterLit)"/>
+      <polygon points="734,418 788,412 788,378 734,384" fill="url(#pillarShadowFace)"/>
+      <polygon points="788,412 812,418 812,384 788,378" fill="url(#pillarOuterLit)"/>
+      <polygon points="734,384 758,376 812,384 788,378" fill="url(#pillarTopBevel)"/>
+    </g>
+
+    <!-- Far-Right Back T-Pillar -->
+    <g>
+      <polygon points="834,578 854,572 854,438 834,444" fill="url(#pillarShadowFace)"/>
+      <polygon points="854,572 878,578 878,444 854,438" fill="url(#pillarOuterLit)"/>
+      <polygon points="818,444 876,436 876,400 818,408" fill="url(#pillarShadowFace)"/>
+      <polygon points="876,436 898,444 898,408 876,400" fill="url(#pillarOuterLit)"/>
+      <polygon points="818,408 842,398 898,408 876,400" fill="url(#pillarTopBevel)"/>
+    </g>
+  </g>
+
+  <!-- DRAMATIC LONG RAKING TWILIGHT SHADOWS CAST ACROSS THE SUNKEN COURT -->
+  <g id="court-cast-shadows" opacity="0.68">
+    <!-- Shadow of Left Central Monolith Stretching Bottom-Left -->
+    <polygon points="486,624 548,632 396,676 344,656" fill="#0d0908" filter="url(#softGlow)"/>
+    <!-- Shadow of Right Central Monolith Stretching Bottom-Left -->
+    <polygon points="642,630 706,636 566,684 510,664" fill="#0d0908" filter="url(#softGlow)"/>
+    <!-- Perimeter Pillar Raking Shadows -->
+    <polygon points="750,544 792,545 688,582 652,572" fill="#120c09" opacity="0.6"/>
+    <polygon points="834,578 878,578 764,616 728,604" fill="#120c09" opacity="0.6"/>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- HERO SUBJECT: CENTRAL TWIN MONUMENTAL CARVED T-SHAPED PILLARS          -->
+  <!-- ====================================================================== -->
+
+  <!-- CENTRAL TWIN PILLAR 1 (Left Monumental T-Pillar — Fox & Vulture High Reliefs) -->
+  <g id="central-pillar-left">
+    <!-- Carved Limestone Floor Socket Pedestal -->
+    <polygon points="472,626 556,634 576,620 492,612" fill="#63482d" stroke="#9a7040" stroke-width="1"/>
+    <polygon points="472,626 556,634 556,646 472,638" fill="#2c2016"/>
+    <polygon points="556,634 576,620 576,632 556,646" fill="#473320"/>
+
+    <!-- Narrow Front Shadow Face of Shaft (Left) -->
+    <polygon points="484,626 510,630 510,336 484,332" fill="url(#pillarShadowFace)"/>
+    <!-- Broad Sunlit Honey-Limestone Side Face (Right, Catching Raking Twilight) -->
+    <polygon points="510,630 564,620 564,326 510,336" fill="url(#pillarSunlit)"/>
+
+    <!-- Massive Overhanging T-Head Monolithic Capital -->
+    <!-- Front T-Head Shadow Face -->
+    <polygon points="446,332 510,342 510,256 446,246" fill="url(#pillarShadowFace)"/>
+    <!-- Broad Sunlit Side T-Head Face -->
+    <polygon points="510,342 602,324 602,238 510,256" fill="url(#pillarSunlit)"/>
+    <!-- Sun-Gilded Top Horizontal Slab Bevel -->
+    <polygon points="446,246 538,228 602,238 510,256" fill="url(#pillarTopBevel)"/>
+    <!-- Underside T-Head Shadow Overhang -->
+    <polygon points="446,332 510,342 510,352 456,342" fill="#17100c" opacity="0.82"/>
+    <polygon points="510,342 602,324 564,340 510,352" fill="#3b2817" opacity="0.72"/>
+
+    <!-- Crisp Specular Limestone Corner Ridge -->
+    <line x1="510" y1="256" x2="510" y2="630" stroke="#fae4b8" stroke-width="2" opacity="0.78"/>
+    <line x1="446" y1="246" x2="510" y2="256" stroke="#fff3d6" stroke-width="1.8" opacity="0.85"/>
+    <line x1="510" y1="256" x2="602" y2="238" stroke="#fff3d6" stroke-width="1.8" opacity="0.85"/>
+
+    <!-- Anthropomorphic Low-Relief Folded Arm & Belt Carved Along Pillar -->
+    <path d="M 556 352 L 556 468 L 516 498" fill="none" stroke="#fae4b8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <path d="M 559 354 L 559 470 L 519 500" fill="none" stroke="#422c19" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <!-- Carved Belt & Stylized Fox-Pelt Loincloth on Narrow Front Edge -->
+    <rect x="485" y="514" width="24" height="10" fill="#7c5934" stroke="#d4a466" stroke-width="1"/>
+    <polygon points="492,524 503,524 506,576 497,590 489,576" fill="#4f3822" stroke="#b88850" stroke-width="1"/>
+
+    <!-- INTRICATE HIGH-RELIEF CARVING 1: OUTSTRETCHED VULTURE (Upper Sunlit Face) -->
+    <g id="carved-vulture" transform="translate(518, 282)">
+      <!-- Relief Drop Shadow -->
+      <path d="M 8 28 C 20 12 42 8 68 14 C 54 22 46 28 38 36 C 48 40 58 46 66 56 C 46 50 32 42 22 36 C 16 44 10 48 4 50 C 8 40 10 34 8 28 Z" fill="#422c18" opacity="0.68" transform="translate(-2.5, 2.5)"/>
+      <!-- Carved Raised Limestone Vulture -->
+      <path d="M 8 28 C 20 12 42 8 68 14 C 54 22 46 28 38 36 C 48 40 58 46 66 56 C 46 50 32 42 22 36 C 16 44 10 48 4 50 C 8 40 10 34 8 28 Z" fill="url(#reliefHighlight)" stroke="#fae5bc" stroke-width="1.1"/>
+      <!-- Curved Vulture Neck & Wing Feathers -->
+      <path d="M 16 24 C 12 14 18 8 24 10" fill="none" stroke="#fae5bc" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M 38 18 L 56 16 M 34 24 L 50 24 M 36 42 L 54 48" stroke="#6b4926" stroke-width="1.2"/>
+    </g>
+
+    <!-- INTRICATE HIGH-RELIEF CARVING 2: LEAPING FOX (Mid Sunlit Shaft Face — Iconic Pillar 43/18 Motif) -->
+    <g id="carved-fox" transform="translate(514, 386)">
+      <!-- Carved Relief Drop Shadow -->
+      <path d="M 4 46 C 12 36 22 28 34 22 C 36 16 38 10 42 12 C 44 18 46 22 48 26 C 44 34 38 44 34 56 C 36 66 40 76 42 84 C 36 82 30 74 26 64 C 20 68 12 78 6 92 C 2 84 4 72 10 60 C 6 56 2 52 4 46 Z" fill="#3d2816" opacity="0.72" transform="translate(-2.5, 2.5)"/>
+      <!-- Raised Limestone Leaping Fox (Pointed Ears, Arching Spine, Bushy Tail) -->
+      <path d="M 4 46 C 12 36 22 28 34 22 C 36 16 38 10 42 12 C 44 18 46 22 48 26 C 44 34 38 44 34 56 C 36 66 40 76 42 84 C 36 82 30 74 26 64 C 20 68 12 78 6 92 C 2 84 4 72 10 60 C 6 56 2 52 4 46 Z" fill="url(#reliefHighlight)" stroke="#fae5bc" stroke-width="1.2"/>
+      <!-- Bushy Plumed Fox Tail -->
+      <path d="M 8 68 C 2 80 0 96 6 106 C 14 98 16 84 14 70 Z" fill="url(#reliefHighlight)" stroke="#fae5bc" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- CENTRAL TWIN PILLAR 2 (Right Monumental T-Pillar — Leaping Lion & Bucranium Relief) -->
+  <g id="central-pillar-right">
+    <!-- Carved Limestone Floor Socket Pedestal -->
+    <polygon points="628,634 714,642 736,626 650,618" fill="#694c2f" stroke="#a87c48" stroke-width="1"/>
+    <polygon points="628,634 714,642 714,654 628,646" fill="#2e2116"/>
+    <polygon points="714,642 736,626 736,638 714,654" fill="#4c3621"/>
+
+    <!-- Narrow Front Shadow Face of Shaft -->
+    <polygon points="640,634 668,638 668,314 640,310" fill="url(#pillarShadowFace)"/>
+    <!-- Broad Sunlit Honey-Limestone Side Face (Right, Catching Warm Raking Twilight) -->
+    <polygon points="668,638 726,626 726,302 668,314" fill="url(#pillarSunlit)"/>
+
+    <!-- Massive Overhanging T-Head Capital (Slightly Taller Hero Pillar) -->
+    <polygon points="598,310 668,322 668,228 598,216" fill="url(#pillarShadowFace)"/>
+    <polygon points="668,322 768,302 768,208 668,228" fill="url(#pillarSunlit)"/>
+    <polygon points="598,216 698,196 768,208 668,228" fill="url(#pillarTopBevel)"/>
+    <!-- Underside T-Head Shadow Overhang -->
+    <polygon points="598,310 668,322 668,334 610,322" fill="#17100c" opacity="0.82"/>
+    <polygon points="668,322 768,302 726,318 668,334" fill="#3b2817" opacity="0.72"/>
+
+    <!-- Crisp Specular Limestone Corner Ridge -->
+    <line x1="668" y1="228" x2="668" y2="638" stroke="#fff0cf" stroke-width="2.2" opacity="0.82"/>
+    <line x1="598" y1="216" x2="668" y2="228" stroke="#fff6de" stroke-width="2" opacity="0.88"/>
+    <line x1="668" y1="228" x2="768" y2="208" stroke="#fff6de" stroke-width="2" opacity="0.88"/>
+
+    <!-- Anthropomorphic Low-Relief Folded Arm & Hands Meeting on Front -->
+    <path d="M 716 334 L 716 462 L 674 494" fill="none" stroke="#fae4b8" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <path d="M 719 336 L 719 464 L 677 496" fill="none" stroke="#422c19" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.68"/>
+    <!-- Carved Stylized Hands & Belt on Front Edge -->
+    <path d="M 642 496 L 664 498" stroke="#d4a466" stroke-width="4" stroke-linecap="round" opacity="0.78"/>
+    <rect x="641" y="516" width="26" height="11" fill="#825d36" stroke="#e0b272" stroke-width="1"/>
+    <polygon points="648,527 660,527 663,584 654,598 645,584" fill="#523b24" stroke="#c99658" stroke-width="1"/>
+
+    <!-- INTRICATE HIGH-RELIEF CARVING 3: LEAPING LION / BIG CAT (Sunlit T-Head & Upper Shaft) -->
+    <g id="carved-lion" transform="translate(676, 246)">
+      <!-- Relief Drop Shadow -->
+      <path d="M 6 44 C 18 30 38 22 60 20 C 70 16 78 18 82 26 C 82 34 74 38 64 38 C 56 42 52 50 56 62 L 46 62 C 42 52 38 46 30 44 C 22 48 16 56 12 66 L 4 62 C 8 52 10 46 6 44 Z" fill="#3d2816" opacity="0.74" transform="translate(-2.5, 2.5)"/>
+      <!-- Raised Sculpted Limestone Leaping Lion -->
+      <path d="M 6 44 C 18 30 38 22 60 20 C 70 16 78 18 82 26 C 82 34 74 38 64 38 C 56 42 52 50 56 62 L 46 62 C 42 52 38 46 30 44 C 22 48 16 56 12 66 L 4 62 C 8 52 10 46 6 44 Z" fill="url(#reliefHighlight)" stroke="#fff0cf" stroke-width="1.2"/>
+      <!-- Curled Lion Tail -->
+      <path d="M 8 42 C 2 30 6 18 16 14" fill="none" stroke="#fae5bc" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- INTRICATE HIGH-RELIEF CARVING 4: BUCRANIUM & CRESCENT SYMBOL (Mid Sunlit Shaft) -->
+    <g id="carved-bucranium" transform="translate(678, 378)">
+      <!-- Crescent & Solar Disc Motif -->
+      <path d="M 8 18 A 18 18 0 0 0 40 18 A 14 14 0 0 1 8 18 Z" fill="url(#reliefHighlight)" stroke="#fae5bc" stroke-width="1"/>
+      <circle cx="24" cy="10" r="5" fill="url(#reliefHighlight)" stroke="#fae5bc" stroke-width="1"/>
+      <!-- Stylized Bull Horns (Bucranium) Below -->
+      <path d="M 6 46 C 4 36 10 30 16 36 C 20 40 28 40 32 36 C 38 30 44 36 42 46 C 40 56 32 62 24 68 C 16 62 8 56 6 46 Z" fill="url(#reliefHighlight)" stroke="#fae5bc" stroke-width="1.1"/>
+      <path d="M 14 48 C 18 54 30 54 34 48" fill="none" stroke="#593d22" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- FRONT CURVING DRY-STONE ENCLOSURE WALL & FOREGROUND PERIMETER T-PILLARS -->
+  <g id="foreground-ring">
+    <!-- Front Low Dry-Stone Retaining Wall Arc Framing the Sunken Court -->
+    <path d="M 278 624 C 334 686 458 712 600 712 C 742 712 866 686 922 624 L 900 616 C 846 672 732 694 600 694 C 468 694 354 672 300 616 Z" fill="url(#stoneWall)" stroke="#8c6438" stroke-width="1.2"/>
+    <!-- Individual Stacked Foreground Limestone Blocks -->
+    <g stroke="#1b1410" stroke-width="1.4" opacity="0.72">
+      <line x1="364" y1="654" x2="352" y2="672"/>
+      <line x1="436" y1="676" x2="428" y2="696"/>
+      <line x1="518" y1="688" x2="514" y2="708"/>
+      <line x1="600" y1="694" x2="600" y2="712"/>
+      <line x1="684" y1="688" x2="688" y2="708"/>
+      <line x1="766" y1="676" x2="774" y2="696"/>
+      <line x1="838" y1="654" x2="850" y2="672"/>
+    </g>
+
+    <!-- Foreground Left Perimeter T-Pillar (Slightly Smaller, Framing Entry) -->
+    <g>
+      <polygon points="348,662 372,668 372,544 348,538" fill="url(#pillarShadowFace)"/>
+      <polygon points="372,668 394,660 394,536 372,544" fill="url(#pillarOuterLit)"/>
+      <polygon points="326,538 384,548 384,512 326,502" fill="url(#pillarShadowFace)"/>
+      <polygon points="384,548 412,538 412,502 384,512" fill="url(#pillarOuterLit)"/>
+      <polygon points="326,502 356,492 412,502 384,512" fill="url(#pillarTopBevel)"/>
+    </g>
+
+    <!-- Foreground Right Perimeter T-Pillar (Sun-Raked) -->
+    <g>
+      <polygon points="814,660 836,668 836,544 814,536" fill="url(#pillarShadowFace)"/>
+      <polygon points="836,668 862,658 862,534 836,544" fill="url(#pillarSunlit)"/>
+      <polygon points="794,538 852,548 852,512 794,502" fill="url(#pillarShadowFace)"/>
+      <polygon points="852,548 884,536 884,500 852,512" fill="url(#pillarSunlit)"/>
+      <polygon points="794,502 826,490 884,500 852,512" fill="url(#pillarTopBevel)"/>
+    </g>
+  </g>
+
+  <!-- FLOATING GOLDEN ANATOLIAN TWILIGHT DUST MOTES -->
+  <g id="twilight-motes">
+    <circle cx="792" cy="242" r="2.3" fill="#ffe2a6" opacity="0.78" filter="url(#softGlow)"/>
+    <circle cx="728" cy="186" r="1.8" fill="#f2c47e" opacity="0.64"/>
+    <circle cx="854" cy="284" r="2.0" fill="#ffd996" opacity="0.72"/>
+    <circle cx="624" cy="176" r="1.6" fill="#e6b26c" opacity="0.56"/>
+    <circle cx="524" cy="218" r="1.9" fill="#ffd588" opacity="0.62"/>
+    <circle cx="436" cy="294" r="1.5" fill="#d49a56" opacity="0.52"/>
+    <circle cx="912" cy="346" r="2.2" fill="#ffe0a2" opacity="0.68"/>
+    <circle cx="888" cy="442" r="1.7" fill="#e6b26c" opacity="0.58"/>
+    <circle cx="776" cy="358" r="1.8" fill="#ffd996" opacity="0.66"/>
+    <circle cx="614" cy="348" r="2.0" fill="#ffdf9e" opacity="0.7"/>
+    <circle cx="586" cy="462" r="1.6" fill="#f0c078" opacity="0.62"/>
+    <circle cx="464" cy="436" r="1.4" fill="#c99352" opacity="0.48"/>
+    <circle cx="348" cy="382" r="1.7" fill="#d49e5c" opacity="0.46"/>
+    <circle cx="272" cy="472" r="1.5" fill="#b88448" opacity="0.4"/>
+    <circle cx="956" cy="486" r="1.8" fill="#e6b472" opacity="0.48"/>
+    <circle cx="696" cy="548" r="1.5" fill="#ffe0a6" opacity="0.58"/>
+    <circle cx="534" cy="564" r="1.4" fill="#e0ab66" opacity="0.52"/>
+    <circle cx="764" cy="484" r="1.6" fill="#f2c47e" opacity="0.56"/>
+    <circle cx="412" cy="568" r="1.3" fill="#c48e4c" opacity="0.42"/>
+    <circle cx="942" cy="224" r="1.6" fill="#ffd892" opacity="0.5"/>
+  </g>
+
+  <!-- Seamless Card Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

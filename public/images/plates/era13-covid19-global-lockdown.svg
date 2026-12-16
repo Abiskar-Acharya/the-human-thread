@@ -1,0 +1,536 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian void background -->
+    <radialGradient id="bgVoid" cx="54%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#17132a"/>
+      <stop offset="38%" stop-color="#0e0c1a"/>
+      <stop offset="76%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro overhead museum spotlight -->
+    <linearGradient id="spotCone" x1="56%" y1="0%" x2="50%" y2="85%">
+      <stop offset="0%" stop-color="#8b5cc8" stop-opacity="0.22"/>
+      <stop offset="38%" stop-color="#7a4ab0" stop-opacity="0.09"/>
+      <stop offset="75%" stop-color="#4e3078" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Royal violet rim aura behind the sphere -->
+    <radialGradient id="violetAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a876e8" stop-opacity="0.45"/>
+      <stop offset="35%" stop-color="#7a4ab0" stop-opacity="0.24"/>
+      <stop offset="70%" stop-color="#3c2261" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle crimson-amber glow at sphere core -->
+    <radialGradient id="viralBody" cx="38%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#d5c6f0" stop-opacity="0.58"/>
+      <stop offset="28%" stop-color="#8b66be" stop-opacity="0.48"/>
+      <stop offset="62%" stop-color="#342652" stop-opacity="0.72"/>
+      <stop offset="88%" stop-color="#1b142d" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#9e6ae0" stop-opacity="0.78"/>
+    </radialGradient>
+
+    <!-- Inner frosted core of viral sphere -->
+    <radialGradient id="viralCore" cx="46%" cy="44%" r="52%">
+      <stop offset="0%" stop-color="#ff6b7a" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#7a4ab0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#140f24" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Spike crown head crimson-glass gradient -->
+    <linearGradient id="spikeCrimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8596"/>
+      <stop offset="45%" stop-color="#c93654"/>
+      <stop offset="100%" stop-color="#5e1326"/>
+    </linearGradient>
+
+    <!-- Spike stalk frosted glass -->
+    <linearGradient id="spikeStalk" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c3ade8" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#6c5199" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#2b1e42" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <!-- Isometric city plinth gradients -->
+    <linearGradient id="plinthTop" x1="20%" y1="10%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#1c192b"/>
+      <stop offset="50%" stop-color="#131220"/>
+      <stop offset="100%" stop-color="#0d0c16"/>
+    </linearGradient>
+    <linearGradient id="plinthLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181526"/>
+      <stop offset="100%" stop-color="#0b0a12"/>
+    </linearGradient>
+    <linearGradient id="plinthRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110f1c"/>
+      <stop offset="100%" stop-color="#07070c"/>
+    </linearGradient>
+
+    <!-- Building facet gradients -->
+    <linearGradient id="bldgLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d2746"/>
+      <stop offset="45%" stop-color="#1d1a30"/>
+      <stop offset="100%" stop-color="#110f1d"/>
+    </linearGradient>
+    <linearGradient id="bldgRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1d1831"/>
+      <stop offset="55%" stop-color="#131022"/>
+      <stop offset="100%" stop-color="#0a0913"/>
+    </linearGradient>
+    <linearGradient id="bldgRoof" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4d3d73"/>
+      <stop offset="60%" stop-color="#2c2444"/>
+      <stop offset="100%" stop-color="#1b162d"/>
+    </linearGradient>
+
+    <!-- Wet avenue reflection gradient -->
+    <linearGradient id="avenueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19162b"/>
+      <stop offset="50%" stop-color="#282042"/>
+      <stop offset="100%" stop-color="#12101e"/>
+    </linearGradient>
+
+    <!-- Twilight mist ribbon -->
+    <radialGradient id="mistCloud" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9e82cc" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#604691" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm window glow -->
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd58a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff9933" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Edge vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="58%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="softGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="heavyBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="tinyGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Overhead Chiaroscuro Museum Spotlight Cone -->
+  <polygon points="440,0 790,0 1050,860 190,860" fill="url(#spotCone)"/>
+
+  <!-- Atmospheric Violet Halo Behind Viral Sphere -->
+  <ellipse cx="620" cy="300" rx="280" ry="230" fill="url(#violetAura)" filter="url(#heavyBlur)"/>
+
+  <!-- Ground Cast Shadow Beneath Diorama Plinth -->
+  <ellipse cx="600" cy="765" rx="430" ry="86" fill="#030307" opacity="0.88" filter="url(#heavyBlur)"/>
+
+  <!-- ==================== ISOMETRIC ARCHITECTURAL DIORAMA PLINTH ==================== -->
+  <g id="city-diorama">
+    <!-- Beveled Dark Stone Plinth Base -->
+    <polygon points="600,455 1010,615 600,775 190,615" fill="url(#plinthTop)" stroke="#5b3e8c" stroke-opacity="0.32" stroke-width="1.2"/>
+    <polygon points="190,615 600,775 600,818 190,658" fill="url(#plinthLeft)" stroke="#3d2b5e" stroke-opacity="0.3" stroke-width="1"/>
+    <polygon points="1010,615 600,775 600,818 1010,658" fill="url(#plinthRight)" stroke="#24193a" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Subtle violet rim bevel along front edge -->
+    <polyline points="190,615 600,775 1010,615" fill="none" stroke="#8d62c9" stroke-opacity="0.38" stroke-width="1.4"/>
+
+    <!-- Deserted Isometric Avenues (Cross Intersection) -->
+    <!-- Avenue 1: NW to SE -->
+    <polygon points="358,549 432,520 842,680 768,709" fill="url(#avenueGrad)"/>
+    <!-- Avenue 2: NE to SW -->
+    <polygon points="768,520 842,549 432,709 358,680" fill="url(#avenueGrad)"/>
+    <!-- Central Intersection Square Gloss -->
+    <polygon points="600,582 674,611 600,640 526,611" fill="#2d234a" opacity="0.72"/>
+
+    <!-- Faint Crosswalk Stripes (Deserted) -->
+    <g stroke="#8e7db5" stroke-opacity="0.26" stroke-width="3.2" stroke-linecap="butt">
+      <!-- NW crosswalk -->
+      <line x1="505" y1="598" x2="520" y2="592"/>
+      <line x1="518" y1="593" x2="533" y2="587"/>
+      <line x1="531" y1="588" x2="546" y2="582"/>
+      <line x1="544" y1="583" x2="559" y2="577"/>
+      <!-- SE crosswalk -->
+      <line x1="642" y1="646" x2="657" y2="640"/>
+      <line x1="655" y1="641" x2="670" y2="635"/>
+      <line x1="668" y1="636" x2="683" y2="630"/>
+      <line x1="681" y1="631" x2="696" y2="625"/>
+      <!-- NE crosswalk -->
+      <line x1="642" y1="576" x2="657" y2="582"/>
+      <line x1="655" y1="581" x2="670" y2="587"/>
+      <line x1="668" y1="586" x2="683" y2="592"/>
+      <line x1="681" y1="591" x2="696" y2="597"/>
+      <!-- SW crosswalk -->
+      <line x1="505" y1="624" x2="520" y2="630"/>
+      <line x1="518" y1="629" x2="533" y2="635"/>
+      <line x1="531" y1="634" x2="546" y2="640"/>
+      <line x1="544" y1="639" x2="559" y2="645"/>
+    </g>
+
+    <!-- Faint Center Road Dashed Lines -->
+    <g stroke="#a088cc" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="10 10">
+      <line x1="396" y1="535" x2="528" y2="586"/>
+      <line x1="672" y1="642" x2="804" y2="694"/>
+      <line x1="804" y1="535" x2="672" y2="586"/>
+      <line x1="528" y1="642" x2="396" y2="694"/>
+    </g>
+
+    <!-- Wet Street Reflections of Warm Windows & Violet Light -->
+    <ellipse cx="600" cy="611" rx="48" ry="18" fill="#8b5cc8" opacity="0.24" filter="url(#softGlow)"/>
+    <ellipse cx="558" cy="634" rx="22" ry="7" fill="#ffbe6b" opacity="0.14" filter="url(#tinyGlow)"/>
+    <ellipse cx="655" cy="596" rx="24" ry="8" fill="#ffbe6b" opacity="0.13" filter="url(#tinyGlow)"/>
+
+    <!-- ==================== QUADRANT 1: NORTH (BACK) TOWERS ==================== -->
+    <!-- Tall stepped tower (North-center) -->
+    <g id="tower-north-1">
+      <polygon points="600,362 666,388 600,414 534,388" fill="url(#bldgRoof)"/>
+      <polygon points="534,388 600,414 600,564 534,538" fill="url(#bldgLeft)"/>
+      <polygon points="666,388 600,414 600,564 666,538" fill="url(#bldgRight)"/>
+      <!-- Penthouse crown -->
+      <polygon points="600,336 638,351 600,366 562,351" fill="#5e498c"/>
+      <polygon points="562,351 600,366 600,392 562,377" fill="#322a4e"/>
+      <polygon points="638,351 600,366 600,392 638,377" fill="#1e1833"/>
+      <polyline points="534,388 600,414 666,388" fill="none" stroke="#9d73d6" stroke-opacity="0.45" stroke-width="1"/>
+      <!-- Warm apartment windows -->
+      <g fill="#ffcc7a" filter="url(#tinyGlow)">
+        <polygon points="548,418 559,422 559,431 548,427" opacity="0.82"/>
+        <polygon points="569,446 580,450 580,459 569,455" opacity="0.65"/>
+        <polygon points="548,478 559,482 559,491 548,487" opacity="0.9"/>
+        <polygon points="615,436 626,432 626,441 615,445" opacity="0.72"/>
+        <polygon points="640,468 651,464 651,473 640,477" opacity="0.58"/>
+        <polygon points="618,504 629,500 629,509 618,513" opacity="0.85"/>
+      </g>
+    </g>
+
+    <!-- Shorter mid-rise flanking North-West -->
+    <g id="tower-north-2">
+      <polygon points="502,438 556,459 502,480 448,459" fill="url(#bldgRoof)"/>
+      <polygon points="448,459 502,480 502,554 448,533" fill="url(#bldgLeft)"/>
+      <polygon points="556,459 502,480 502,554 556,533" fill="url(#bldgRight)"/>
+      <polyline points="448,459 502,480 556,459" fill="none" stroke="#8a62c4" stroke-opacity="0.38" stroke-width="0.9"/>
+      <g fill="#ffd282" filter="url(#tinyGlow)">
+        <polygon points="462,486 472,490 472,498 462,494" opacity="0.78"/>
+        <polygon points="518,494 528,490 528,498 518,502" opacity="0.88"/>
+        <polygon points="536,512 546,508 546,516 536,520" opacity="0.55"/>
+      </g>
+    </g>
+
+    <!-- Flanking North-East apartment block -->
+    <g id="tower-north-3">
+      <polygon points="698,432 752,453 698,474 644,453" fill="url(#bldgRoof)"/>
+      <polygon points="644,453 698,474 698,554 644,533" fill="url(#bldgLeft)"/>
+      <polygon points="752,453 698,474 698,554 752,533" fill="url(#bldgRight)"/>
+      <polyline points="644,453 698,474 752,453" fill="none" stroke="#8a62c4" stroke-opacity="0.38" stroke-width="0.9"/>
+      <g fill="#ffc970" filter="url(#tinyGlow)">
+        <polygon points="662,482 672,486 672,494 662,490" opacity="0.7"/>
+        <polygon points="680,506 690,510 690,518 680,514" opacity="0.9"/>
+        <polygon points="716,488 726,484 726,492 716,496" opacity="0.62"/>
+      </g>
+    </g>
+
+    <!-- ==================== QUADRANT 2: WEST BLOCKS ==================== -->
+    <g id="tower-west-1">
+      <polygon points="348,468 424,498 348,528 272,498" fill="url(#bldgRoof)"/>
+      <polygon points="272,498 348,528 348,642 272,612" fill="url(#bldgLeft)"/>
+      <polygon points="424,498 348,528 348,642 424,612" fill="url(#bldgRight)"/>
+      <polyline points="272,498 348,528 424,498" fill="none" stroke="#9b72d4" stroke-opacity="0.45" stroke-width="1"/>
+      <!-- Dim unlit window grid hints -->
+      <g fill="#221e38" opacity="0.65">
+        <polygon points="290,524 304,530 304,539 290,533"/>
+        <polygon points="316,535 330,541 330,550 316,544"/>
+        <polygon points="290,552 304,558 304,567 290,561"/>
+        <polygon points="366,540 380,534 380,543 366,549"/>
+        <polygon points="392,529 406,523 406,532 392,538"/>
+      </g>
+      <!-- Warm lit apartment windows -->
+      <g fill="#ffcf78" filter="url(#tinyGlow)">
+        <polygon points="316,563 330,569 330,578 316,572" opacity="0.92"/>
+        <polygon points="290,582 304,588 304,597 290,591" opacity="0.68"/>
+        <polygon points="366,568 380,562 380,571 366,577" opacity="0.88"/>
+        <polygon points="392,584 406,578 406,587 392,593" opacity="0.76"/>
+      </g>
+    </g>
+
+    <!-- Corner low-rise West-Center -->
+    <g id="tower-west-2">
+      <polygon points="434,538 492,561 434,584 376,561" fill="url(#bldgRoof)"/>
+      <polygon points="376,561 434,584 434,648 376,625" fill="url(#bldgLeft)"/>
+      <polygon points="492,561 434,584 434,648 492,625" fill="url(#bldgRight)"/>
+      <polyline points="376,561 434,584 492,561" fill="none" stroke="#8d65c7" stroke-opacity="0.4" stroke-width="0.9"/>
+      <g fill="#ffd485" filter="url(#tinyGlow)">
+        <polygon points="396,586 408,591 408,599 396,594" opacity="0.8"/>
+        <polygon points="452,592 464,587 464,595 452,600" opacity="0.94"/>
+      </g>
+    </g>
+
+    <!-- ==================== QUADRANT 3: EAST BLOCKS ==================== -->
+    <g id="tower-east-1">
+      <polygon points="852,446 926,475 852,504 778,475" fill="url(#bldgRoof)"/>
+      <polygon points="778,475 852,504 852,638 778,609" fill="url(#bldgLeft)"/>
+      <polygon points="926,475 852,504 852,638 926,609" fill="url(#bldgRight)"/>
+      <!-- Rooftop water tower / mechanical box -->
+      <polygon points="852,428 878,438 852,448 826,438" fill="#4f3e78"/>
+      <polygon points="826,438 852,448 852,468 826,458" fill="#2c2446"/>
+      <polygon points="878,438 852,448 852,468 878,458" fill="#1a152c"/>
+      <polyline points="778,475 852,504 926,475" fill="none" stroke="#9b72d4" stroke-opacity="0.45" stroke-width="1"/>
+      <g fill="#ffce75" filter="url(#tinyGlow)">
+        <polygon points="796,512 810,518 810,527 796,521" opacity="0.86"/>
+        <polygon points="822,542 836,548 836,557 822,551" opacity="0.92"/>
+        <polygon points="796,570 810,576 810,585 796,579" opacity="0.64"/>
+        <polygon points="870,528 884,522 884,531 870,537" opacity="0.74"/>
+        <polygon points="894,558 908,552 908,561 894,567" opacity="0.82"/>
+      </g>
+    </g>
+
+    <!-- Corner mid-rise East-Center -->
+    <g id="tower-east-2">
+      <polygon points="762,532 820,555 762,578 704,555" fill="url(#bldgRoof)"/>
+      <polygon points="704,555 762,578 762,648 704,625" fill="url(#bldgLeft)"/>
+      <polygon points="820,555 762,578 762,648 820,625" fill="url(#bldgRight)"/>
+      <polyline points="704,555 762,578 820,555" fill="none" stroke="#8d65c7" stroke-opacity="0.4" stroke-width="0.9"/>
+      <g fill="#ffcf78" filter="url(#tinyGlow)">
+        <polygon points="722,584 734,589 734,597 722,592" opacity="0.88"/>
+        <polygon points="780,594 792,589 792,597 780,602" opacity="0.72"/>
+      </g>
+    </g>
+
+    <!-- ==================== QUADRANT 4: SOUTH (FRONT) LOW BLOCKS ==================== -->
+    <g id="tower-south-1">
+      <polygon points="600,636 672,664 600,692 528,664" fill="url(#bldgRoof)"/>
+      <polygon points="528,664 600,692 600,746 528,718" fill="url(#bldgLeft)"/>
+      <polygon points="672,664 600,692 600,746 672,718" fill="url(#bldgRight)"/>
+      <polyline points="528,664 600,692 672,664" fill="none" stroke="#9d73d6" stroke-opacity="0.48" stroke-width="1"/>
+      <g fill="#ffd280" filter="url(#tinyGlow)">
+        <polygon points="548,688 560,693 560,702 548,697" opacity="0.82"/>
+        <polygon points="574,704 586,709 586,718 574,713" opacity="0.65"/>
+        <polygon points="618,700 630,695 630,704 618,709" opacity="0.9"/>
+        <polygon points="644,689 656,684 656,693 644,698" opacity="0.7"/>
+      </g>
+    </g>
+
+    <!-- Lone Glowing Streetlamps at Intersection Corners (Tiny Beacons of Solitude) -->
+    <g id="streetlamps">
+      <!-- NW lamp -->
+      <line x1="518" y1="576" x2="518" y2="554" stroke="#6f5a99" stroke-width="1.4"/>
+      <circle cx="518" cy="553" r="2.6" fill="#ffe1a8" filter="url(#tinyGlow)"/>
+      <ellipse cx="518" cy="577" rx="14" ry="5" fill="url(#warmGlow)"/>
+      <!-- NE lamp -->
+      <line x1="682" y1="576" x2="682" y2="554" stroke="#6f5a99" stroke-width="1.4"/>
+      <circle cx="682" cy="553" r="2.6" fill="#ffe1a8" filter="url(#tinyGlow)"/>
+      <ellipse cx="682" cy="577" rx="14" ry="5" fill="url(#warmGlow)"/>
+      <!-- SW lamp -->
+      <line x1="518" y1="646" x2="518" y2="624" stroke="#6f5a99" stroke-width="1.4"/>
+      <circle cx="518" cy="623" r="2.6" fill="#ffe1a8" filter="url(#tinyGlow)"/>
+      <ellipse cx="518" cy="647" rx="14" ry="5" fill="url(#warmGlow)"/>
+      <!-- SE lamp -->
+      <line x1="682" y1="646" x2="682" y2="624" stroke="#6f5a99" stroke-width="1.4"/>
+      <circle cx="682" cy="623" r="2.6" fill="#ffe1a8" filter="url(#tinyGlow)"/>
+      <ellipse cx="682" cy="647" rx="14" ry="5" fill="url(#warmGlow)"/>
+    </g>
+  </g>
+
+  <!-- Twilight Mist Drifting Across the Silent City -->
+  <g id="twilight-mist" opacity="0.88">
+    <ellipse cx="445" cy="545" rx="210" ry="44" fill="url(#mistCloud)" filter="url(#heavyBlur)"/>
+    <ellipse cx="765" cy="560" rx="220" ry="48" fill="url(#mistCloud)" filter="url(#heavyBlur)"/>
+    <ellipse cx="605" cy="490" rx="260" ry="54" fill="url(#mistCloud)" filter="url(#heavyBlur)"/>
+  </g>
+
+  <!-- ==================== HERO SUBJECT: HOVERING FROSTED-GLASS VIRAL SPHERE ==================== -->
+  <g id="viral-sphere" transform="translate(612, 294)">
+    <!-- Soft outer rim bloom -->
+    <circle cx="0" cy="0" r="144" fill="none" stroke="#9c6ae0" stroke-opacity="0.28" stroke-width="10" filter="url(#softGlow)"/>
+
+    <!-- Back-hemisphere spikes (subtle, occluded behind sphere) -->
+    <g opacity="0.48">
+      <g transform="rotate(18)">
+        <rect x="-4" y="-154" width="8" height="36" rx="3" fill="url(#spikeStalk)"/>
+        <path d="M -14,-154 C -14,-166 14,-166 14,-154 C 11,-148 -11,-148 -14,-154 Z" fill="url(#spikeCrimson)"/>
+      </g>
+      <g transform="rotate(64)">
+        <rect x="-4" y="-152" width="8" height="36" rx="3" fill="url(#spikeStalk)"/>
+        <path d="M -13,-152 C -13,-164 13,-164 13,-152 C 10,-146 -10,-146 -13,-152 Z" fill="url(#spikeCrimson)"/>
+      </g>
+      <g transform="rotate(112)">
+        <rect x="-4" y="-154" width="8" height="36" rx="3" fill="url(#spikeStalk)"/>
+        <path d="M -14,-154 C -14,-166 14,-166 14,-154 C 11,-148 -11,-148 -14,-154 Z" fill="url(#spikeCrimson)"/>
+      </g>
+      <g transform="rotate(160)">
+        <rect x="-4" y="-152" width="8" height="36" rx="3" fill="url(#spikeStalk)"/>
+        <path d="M -13,-152 C -13,-164 13,-164 13,-152 C 10,-146 -10,-146 -13,-152 Z" fill="url(#spikeCrimson)"/>
+      </g>
+      <g transform="rotate(208)">
+        <rect x="-4" y="-154" width="8" height="36" rx="3" fill="url(#spikeStalk)"/>
+        <path d="M -14,-154 C -14,-166 14,-166 14,-154 C 11,-148 -11,-148 -14,-154 Z" fill="url(#spikeCrimson)"/>
+      </g>
+      <g transform="rotate(256)">
+        <rect x="-4" y="-152" width="8" height="36" rx="3" fill="url(#spikeStalk)"/>
+        <path d="M -13,-152 C -13,-164 13,-164 13,-152 C 10,-146 -10,-146 -13,-152 Z" fill="url(#spikeCrimson)"/>
+      </g>
+      <g transform="rotate(304)">
+        <rect x="-4" y="-154" width="8" height="36" rx="3" fill="url(#spikeStalk)"/>
+        <path d="M -14,-154 C -14,-166 14,-166 14,-154 C 11,-148 -11,-148 -14,-154 Z" fill="url(#spikeCrimson)"/>
+      </g>
+      <g transform="rotate(344)">
+        <rect x="-4" y="-152" width="8" height="36" rx="3" fill="url(#spikeStalk)"/>
+        <path d="M -13,-152 C -13,-164 13,-164 13,-152 C 10,-146 -10,-146 -13,-152 Z" fill="url(#spikeCrimson)"/>
+      </g>
+    </g>
+
+    <!-- Primary Radial Crown Spikes (12 prominent silhouettes around circumference) -->
+    <g id="outer-spikes">
+      <g transform="rotate(0)">
+        <path d="M -5,-122 L -4,-158 L 4,-158 L 5,-122 Z" fill="url(#spikeStalk)"/>
+        <path d="M -17,-156 C -19,-174 19,-174 17,-156 C 12,-149 -12,-149 -17,-156 Z" fill="url(#spikeCrimson)"/>
+        <ellipse cx="-4" cy="-163" rx="6" ry="2.5" fill="#ffb8c2" opacity="0.65"/>
+      </g>
+      <g transform="rotate(30)">
+        <path d="M -5,-122 L -4,-156 L 4,-156 L 5,-122 Z" fill="url(#spikeStalk)"/>
+        <path d="M -16,-154 C -18,-171 18,-171 16,-154 C 11,-147 -11,-147 -16,-154 Z" fill="url(#spikeCrimson)"/>
+        <ellipse cx="-4" cy="-161" rx="5.5" ry="2.2" fill="#ffb8c2" opacity="0.6"/>
+      </g>
+      <g transform="rotate(60)">
+        <path d="M -5,-122 L -4,-158 L 4,-158 L 5,-122 Z" fill="url(#spikeStalk)"/>
+        <path d="M -17,-156 C -19,-174 19,-174 17,-156 C 12,-149 -12,-149 -17,-156 Z" fill="url(#spikeCrimson)"/>
+        <ellipse cx="-4" cy="-163" rx="6" ry="2.5" fill="#ffb8c2" opacity="0.58"/>
+      </g>
+      <g transform="rotate(90)">
+        <path d="M -5,-122 L -4,-155 L 4,-155 L 5,-122 Z" fill="url(#spikeStalk)"/>
+        <path d="M -16,-153 C -18,-170 18,-170 16,-153 C 11,-146 -11,-146 -16,-153 Z" fill="url(#spikeCrimson)"/>
+      </g>
+      <g transform="rotate(120)">
+        <path d="M -5,-122 L -4,-157 L 4,-157 L 5,-122 Z" fill="url(#spikeStalk)"/>
+        <path d="M -17,-155 C -19,-173 19,-173 17,-155 C 12,-148 -12,-148 -17,-155 Z" fill="url(#spikeCrimson)"/>
+      </g>
+      <g transform="rotate(150)">
+        <path d="M -5,-122 L -4,-154 L 4,-154 L 5,-122 Z" fill="url(#spikeStalk)"/>
+        <path d="M -16,-152 C -18,-169 18,-169 16,-152 C 11,-145 -11,-145 -16,-152 Z" fill="url(#spikeCrimson)"/>
+      </g>
+      <g transform="rotate(180)">
+        <path d="M -5,-122 L -4,-157 L 4,-157 L 5,-122 Z" fill="url(#spikeStalk)"/>
+        <path d="M -17,-155 C -19,-173 19,-173 17,-155 C 12,-148 -12,-148 -17,-155 Z" fill="url(#spikeCrimson)"/>
+      </g>
+      <g transform="rotate(210)">
+        <path d="M -5,-122 L -4,-155 L 4,-155 L 5,-122 Z" fill="url(#spikeStalk)"/>
+        <path d="M -16,-153 C -18,-170 18,-170 16,-153 C 11,-146 -11,-146 -16,-153 Z" fill="url(#spikeCrimson)"/>
+      </g>
+      <g transform="rotate(240)">
+        <path d="M -5,-122 L -4,-158 L 4,-158 L 5,-122 Z" fill="url(#spikeStalk)"/>
+        <path d="M -17,-156 C -19,-174 19,-174 17,-156 C 12,-149 -12,-149 -17,-156 Z" fill="url(#spikeCrimson)"/>
+      </g>
+      <g transform="rotate(270)">
+        <path d="M -5,-122 L -4,-156 L 4,-156 L 5,-122 Z" fill="url(#spikeStalk)"/>
+        <path d="M -16,-154 C -18,-171 18,-171 16,-154 C 11,-147 -11,-147 -16,-154 Z" fill="url(#spikeCrimson)"/>
+        <ellipse cx="-4" cy="-161" rx="5.5" ry="2.2" fill="#ffb8c2" opacity="0.58"/>
+      </g>
+      <g transform="rotate(300)">
+        <path d="M -5,-122 L -4,-158 L 4,-158 L 5,-122 Z" fill="url(#spikeStalk)"/>
+        <path d="M -17,-156 C -19,-174 19,-174 17,-156 C 12,-149 -12,-149 -17,-156 Z" fill="url(#spikeCrimson)"/>
+        <ellipse cx="-4" cy="-163" rx="6" ry="2.5" fill="#ffb8c2" opacity="0.65"/>
+      </g>
+      <g transform="rotate(330)">
+        <path d="M -5,-122 L -4,-156 L 4,-156 L 5,-122 Z" fill="url(#spikeStalk)"/>
+        <path d="M -16,-154 C -18,-171 18,-171 16,-154 C 11,-147 -11,-147 -16,-154 Z" fill="url(#spikeCrimson)"/>
+        <ellipse cx="-4" cy="-161" rx="5.5" ry="2.2" fill="#ffb8c2" opacity="0.68"/>
+      </g>
+    </g>
+
+    <!-- Frosted Translucent Glass Viral Sphere Body -->
+    <circle cx="0" cy="0" r="126" fill="url(#viralBody)" stroke="#b48cf0" stroke-opacity="0.55" stroke-width="1.8"/>
+    <!-- Internal organic glow core -->
+    <circle cx="0" cy="0" r="96" fill="url(#viralCore)"/>
+    <!-- Subtle inner refraction rings -->
+    <circle cx="0" cy="0" r="118" fill="none" stroke="#e4d6ff" stroke-opacity="0.14" stroke-width="3"/>
+    <ellipse cx="-38" cy="-48" rx="46" ry="24" transform="rotate(-28 -38 -48)" fill="#f0e8ff" opacity="0.2" filter="url(#softGlow)"/>
+    <path d="M -92,-56 A 110,110 0 0 1 56,-95" fill="none" stroke="#efe6ff" stroke-opacity="0.45" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 96,42 A 110,110 0 0 1 -36,104" fill="none" stroke="#9e6ae0" stroke-opacity="0.5" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- Foreground Foreshortened Spikes on the Front Face (3D Depth!) -->
+    <g id="front-spikes">
+      <!-- Top-left front spike -->
+      <g transform="translate(-52,-54) rotate(-42)">
+        <ellipse cx="0" cy="4" rx="12" ry="7" fill="#181028" opacity="0.55"/>
+        <ellipse cx="0" cy="-6" rx="14" ry="10" fill="url(#spikeCrimson)"/>
+        <ellipse cx="-3" cy="-9" rx="5" ry="2.8" fill="#ffc4ce" opacity="0.72"/>
+      </g>
+      <!-- Top-right front spike -->
+      <g transform="translate(56,-46) rotate(38)">
+        <ellipse cx="0" cy="4" rx="12" ry="7" fill="#181028" opacity="0.55"/>
+        <ellipse cx="0" cy="-6" rx="14" ry="10" fill="url(#spikeCrimson)"/>
+        <ellipse cx="-3" cy="-9" rx="5" ry="2.8" fill="#ffb8c4" opacity="0.62"/>
+      </g>
+      <!-- Center-left spike -->
+      <g transform="translate(-68,18) rotate(-72)">
+        <ellipse cx="0" cy="4" rx="11" ry="6.5" fill="#181028" opacity="0.55"/>
+        <ellipse cx="0" cy="-5" rx="13" ry="9.5" fill="url(#spikeCrimson)"/>
+        <ellipse cx="-2" cy="-8" rx="4.5" ry="2.5" fill="#ffb8c4" opacity="0.55"/>
+      </g>
+      <!-- Dead-center foreshortened crown spike -->
+      <g transform="translate(4,-4)">
+        <circle cx="0" cy="2" r="15" fill="#160f26" opacity="0.52"/>
+        <circle cx="0" cy="0" r="13.5" fill="url(#spikeCrimson)"/>
+        <circle cx="-3.5" cy="-3.5" r="4.8" fill="#ffc4ce" opacity="0.68"/>
+      </g>
+      <!-- Lower-right front spike -->
+      <g transform="translate(64,34) rotate(68)">
+        <ellipse cx="0" cy="4" rx="11.5" ry="6.5" fill="#181028" opacity="0.55"/>
+        <ellipse cx="0" cy="-5" rx="13" ry="9.5" fill="url(#spikeCrimson)"/>
+        <ellipse cx="-2" cy="-8" rx="4" ry="2.2" fill="#ffa8b8" opacity="0.48"/>
+      </g>
+      <!-- Lower-center front spike -->
+      <g transform="translate(-14,68) rotate(-14)">
+        <ellipse cx="0" cy="-4" rx="11.5" ry="6.5" fill="#181028" opacity="0.55"/>
+        <ellipse cx="0" cy="4" rx="13" ry="9.5" fill="url(#spikeCrimson)"/>
+        <ellipse cx="-2" cy="1" rx="4" ry="2.2" fill="#ffa8b8" opacity="0.44"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Delicate Drifting Twilight Dust Motes & Aerosols (22 particles, keeping top-left clear) -->
+  <g id="twilight-motes">
+    <circle cx="465" cy="158" r="1.8" fill="#d5b8ff" opacity="0.65" filter="url(#tinyGlow)"/>
+    <circle cx="510" cy="112" r="1.4" fill="#a876e8" opacity="0.55"/>
+    <circle cx="755" cy="128" r="2.1" fill="#e0cbff" opacity="0.7" filter="url(#tinyGlow)"/>
+    <circle cx="820" cy="186" r="1.5" fill="#c39cf2" opacity="0.52"/>
+    <circle cx="878" cy="242" r="2.2" fill="#ff9eb0" opacity="0.5" filter="url(#tinyGlow)"/>
+    <circle cx="942" cy="172" r="1.3" fill="#b48cf0" opacity="0.42"/>
+    <circle cx="988" cy="298" r="1.6" fill="#d5b8ff" opacity="0.48"/>
+    <circle cx="408" cy="255" r="1.6" fill="#c39cf2" opacity="0.56"/>
+    <circle cx="352" cy="318" r="2.0" fill="#ff9eb0" opacity="0.46" filter="url(#tinyGlow)"/>
+    <circle cx="284" cy="382" r="1.4" fill="#a876e8" opacity="0.44"/>
+    <circle cx="230" cy="458" r="1.8" fill="#d5b8ff" opacity="0.38"/>
+    <circle cx="818" cy="336" r="1.9" fill="#e6d6ff" opacity="0.62" filter="url(#tinyGlow)"/>
+    <circle cx="912" cy="384" r="1.4" fill="#b48cf0" opacity="0.48"/>
+    <circle cx="972" cy="442" r="1.8" fill="#ffd894" opacity="0.36"/>
+    <circle cx="476" cy="392" r="1.5" fill="#e0cbff" opacity="0.58"/>
+    <circle cx="728" cy="410" r="1.7" fill="#c39cf2" opacity="0.6"/>
+    <circle cx="322" cy="706" r="1.5" fill="#a876e8" opacity="0.42"/>
+    <circle cx="446" cy="756" r="1.3" fill="#ffd894" opacity="0.35"/>
+    <circle cx="776" cy="744" r="1.7" fill="#c39cf2" opacity="0.44"/>
+    <circle cx="894" cy="692" r="1.4" fill="#a876e8" opacity="0.38"/>
+    <circle cx="628" cy="96" r="1.6" fill="#e0cbff" opacity="0.52"/>
+    <circle cx="702" cy="212" r="1.4" fill="#ff9eb0" opacity="0.58"/>
+  </g>
+
+  <!-- Seamless Dark Obsidian Edge Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

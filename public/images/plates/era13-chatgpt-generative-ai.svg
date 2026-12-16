@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian void background -->
+    <radialGradient id="bgVoid" cx="50%" cy="44%" r="68%">
+      <stop offset="0%" stop-color="#191330"/>
+      <stop offset="38%" stop-color="#0e0c1c"/>
+      <stop offset="76%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro museum spotlight -->
+    <linearGradient id="spotCone" x1="50%" y1="0%" x2="50%" y2="88%">
+      <stop offset="0%" stop-color="#a574e6" stop-opacity="0.22"/>
+      <stop offset="40%" stop-color="#7a4ab0" stop-opacity="0.09"/>
+      <stop offset="78%" stop-color="#402469" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Royal violet rim aura -->
+    <radialGradient id="violetAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b585f2" stop-opacity="0.5"/>
+      <stop offset="38%" stop-color="#7a4ab0" stop-opacity="0.24"/>
+      <stop offset="74%" stop-color="#3a1e63" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Golden neural core glow -->
+    <radialGradient id="neuralCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4cc" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#f7be59" stop-opacity="0.52"/>
+      <stop offset="64%" stop-color="#9e6ae0" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#120b24" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark obsidian-glass polyhedron facet gradients -->
+    <linearGradient id="facetLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5d458c" stop-opacity="0.62"/>
+      <stop offset="45%" stop-color="#2b2048" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#140f24" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="facetMid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b2b5e" stop-opacity="0.56"/>
+      <stop offset="60%" stop-color="#1a142c" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#0d0a17" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="facetDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#23193b" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0a0812" stop-opacity="0.86"/>
+    </linearGradient>
+    <linearGradient id="facetRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c39eff" stop-opacity="0.48"/>
+      <stop offset="40%" stop-color="#4e347d" stop-opacity="0.54"/>
+      <stop offset="100%" stop-color="#161026" stop-opacity="0.76"/>
+    </linearGradient>
+
+    <!-- Brushed titanium plinth gradients -->
+    <linearGradient id="titaniumTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#565269"/>
+      <stop offset="35%" stop-color="#333042"/>
+      <stop offset="72%" stop-color="#1e1c29"/>
+      <stop offset="100%" stop-color="#453f59"/>
+    </linearGradient>
+    <linearGradient id="titaniumLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2e2b3d"/>
+      <stop offset="50%" stop-color="#524d66"/>
+      <stop offset="100%" stop-color="#221f2e"/>
+    </linearGradient>
+    <linearGradient id="titaniumRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e1c29"/>
+      <stop offset="50%" stop-color="#38344a"/>
+      <stop offset="100%" stop-color="#14121c"/>
+    </linearGradient>
+
+    <!-- Conversational concentric wave gradient -->
+    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7a4ab0" stop-opacity="0.08"/>
+      <stop offset="28%" stop-color="#c392ff" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#ffe19e" stop-opacity="0.78"/>
+      <stop offset="72%" stop-color="#c392ff" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#7a4ab0" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <!-- Edge vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#08080e" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="strongBloom" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="crispGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Museum Spotlight Cone -->
+  <polygon points="410,0 790,0 1050,860 150,860" fill="url(#spotCone)"/>
+
+  <!-- Royal Violet Rim-Light Halo Behind Polyhedron -->
+  <ellipse cx="600" cy="400" rx="300" ry="270" fill="url(#violetAura)" filter="url(#strongBloom)"/>
+
+  <!-- ==================== LUMINOUS CONCENTRIC CONVERSATIONAL LIGHT WAVES ==================== -->
+  <g id="conversational-waves" fill="none">
+    <!-- Outer expanding resonance ellipses tilted in 3D perspective -->
+    <ellipse cx="600" cy="402" rx="455" ry="154" transform="rotate(-11 600 402)" stroke="url(#waveStroke)" stroke-width="1.3" opacity="0.42"/>
+    <ellipse cx="600" cy="402" rx="380" ry="128" transform="rotate(-11 600 402)" stroke="url(#waveStroke)" stroke-width="1.8" opacity="0.58" filter="url(#crispGlow)"/>
+    <ellipse cx="600" cy="402" rx="308" ry="102" transform="rotate(-11 600 402)" stroke="url(#waveStroke)" stroke-width="2.2" opacity="0.72" filter="url(#crispGlow)"/>
+
+    <!-- Counter-tilted harmonic dialogue waves -->
+    <ellipse cx="600" cy="402" rx="422" ry="138" transform="rotate(13 600 402)" stroke="url(#waveStroke)" stroke-width="1.2" opacity="0.34"/>
+    <ellipse cx="600" cy="402" rx="338" ry="110" transform="rotate(13 600 402)" stroke="url(#waveStroke)" stroke-width="1.7" opacity="0.52"/>
+
+    <!-- Subtle vertical acoustic ripple arcs left and right -->
+    <path d="M 326,288 C 282,354 282,450 326,516" stroke="#b685f5" stroke-opacity="0.34" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 274,254 C 218,342 218,462 274,550" stroke="#905bd4" stroke-opacity="0.2" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M 874,288 C 918,354 918,450 874,516" stroke="#b685f5" stroke-opacity="0.34" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 926,254 C 982,342 982,462 926,550" stroke="#905bd4" stroke-opacity="0.2" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- ==================== BRUSHED-TITANIUM HEXAGONAL MUSEUM PLINTH ==================== -->
+  <g id="titanium-plinth">
+    <!-- Ground shadow -->
+    <ellipse cx="600" cy="790" rx="286" ry="52" fill="#030308" opacity="0.92" filter="url(#strongBloom)"/>
+
+    <!-- Plinth Hexagonal Top Face -->
+    <polygon points="442,672 758,672 826,718 758,764 442,764 374,718" fill="url(#titaniumTop)" stroke="#a884e6" stroke-opacity="0.42" stroke-width="1.3"/>
+    <!-- Inner recessed mirror inlay on plinth top -->
+    <polygon points="476,684 724,684 776,718 724,752 476,752 424,718" fill="#131020" stroke="#7a4ab0" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Reflection of glowing prism core on plinth top -->
+    <ellipse cx="600" cy="718" rx="112" ry="24" fill="#a876e8" opacity="0.28" filter="url(#glow)"/>
+    <ellipse cx="600" cy="718" rx="54" ry="11" fill="#ffd98a" opacity="0.22" filter="url(#glow)"/>
+
+    <!-- Plinth Beveled Vertical Side Facets -->
+    <polygon points="374,718 442,764 442,812 374,766" fill="url(#titaniumLeft)" stroke="#5b5470" stroke-opacity="0.35" stroke-width="0.9"/>
+    <polygon points="442,764 758,764 758,812 442,812" fill="url(#titaniumLeft)" stroke="#685f85" stroke-opacity="0.38" stroke-width="0.9"/>
+    <polygon points="758,764 826,718 826,766 758,812" fill="url(#titaniumRight)" stroke="#3c374f" stroke-opacity="0.35" stroke-width="0.9"/>
+    <!-- Crisp violet rim highlight on front bevel -->
+    <polyline points="374,718 442,764 758,764 826,718" fill="none" stroke="#c79eff" stroke-opacity="0.45" stroke-width="1.3"/>
+  </g>
+
+  <!-- ==================== HERO SCULPTURE: FACETED OBSIDIAN-GLASS TRANSFORMER PRISM ==================== -->
+  <g id="transformer-polyhedron" transform="translate(600, 400)">
+    <!-- Soft outer rim halo -->
+    <polygon points="0,-228 184,-106 184,106 0,228 -184,106 -184,-106"
+             fill="none" stroke="#a876e8" stroke-opacity="0.3" stroke-width="12" filter="url(#glow)"/>
+
+    <!-- Back translucent obsidian facets (creates 3D crystal interior depth) -->
+    <polygon points="0,-226 182,-104 182,104 0,226 -182,104 -182,-104" fill="#100c1e" opacity="0.88"/>
+    <g stroke="#6c49a3" stroke-opacity="0.32" stroke-width="1">
+      <line x1="0" y1="-226" x2="0" y2="226"/>
+      <line x1="-182" y1="-104" x2="182" y2="104"/>
+      <line x1="182" y1="-104" x2="-182" y2="104"/>
+    </g>
+
+    <!-- ==================== INTERNAL GLOWING OPTICAL NEURAL ATTENTION WEB ==================== -->
+    <g id="internal-neural-web">
+      <!-- Radiant central core -->
+      <circle cx="0" cy="0" r="118" fill="url(#neuralCore)" filter="url(#glow)"/>
+
+      <!-- Multi-Head Attention Optical Filaments (Gold & Violet Precision Mesh) -->
+      <g stroke-linecap="round" opacity="0.72">
+        <!-- Violet layer connections -->
+        <g stroke="#b882ff" stroke-width="1.2">
+          <line x1="-112" y1="-58" x2="0" y2="-136"/>
+          <line x1="-112" y1="-58" x2="96" y2="-66"/>
+          <line x1="-112" y1="-58" x2="0" y2="0"/>
+          <line x1="-112" y1="-58" x2="-62" y2="54"/>
+          <line x1="112" y1="-54" x2="0" y2="-136"/>
+          <line x1="112" y1="-54" x2="64" y2="56"/>
+          <line x1="112" y1="-54" x2="0" y2="0"/>
+          <line x1="-114" y1="48" x2="0" y2="138"/>
+          <line x1="-114" y1="48" x2="64" y2="56"/>
+          <line x1="114" y1="52" x2="0" y2="138"/>
+          <line x1="114" y1="52" x2="-62" y2="54"/>
+          <line x1="-68" y1="-98" x2="72" y2="96"/>
+          <line x1="68" y1="-98" x2="-72" y2="96"/>
+        </g>
+        <!-- Bright golden high-weight attention arcs -->
+        <g stroke="#ffd98a" stroke-width="1.6" filter="url(#crispGlow)">
+          <line x1="0" y1="-136" x2="0" y2="0"/>
+          <line x1="0" y1="0" x2="0" y2="138"/>
+          <line x1="-98" y1="-12" x2="0" y2="0"/>
+          <line x1="98" y1="-12" x2="0" y2="0"/>
+          <line x1="-62" y1="-52" x2="64" y2="56"/>
+          <line x1="64" y1="-52" x2="-62" y2="54"/>
+          <path d="M -98,-12 Q 0,-74 98,-12" fill="none"/>
+          <path d="M -98,-12 Q 0,74 98,-12" fill="none"/>
+          <path d="M 0,-136 Q 68,0 0,138" fill="none" stroke="#e5c4ff" stroke-width="1.3"/>
+          <path d="M 0,-136 Q -68,0 0,138" fill="none" stroke="#e5c4ff" stroke-width="1.3"/>
+        </g>
+      </g>
+
+      <!-- Glowing Neural Synaptic Nodes Inside Crystal -->
+      <g filter="url(#crispGlow)">
+        <circle cx="0" cy="0" r="10.5" fill="#fff8e0"/>
+        <circle cx="0" cy="0" r="19" fill="none" stroke="#ffd98a" stroke-opacity="0.7" stroke-width="1.8"/>
+        <circle cx="0" cy="-136" r="5.2" fill="#ffe5a3"/>
+        <circle cx="0" cy="138" r="5.2" fill="#ffe5a3"/>
+        <circle cx="-112" cy="-58" r="4.5" fill="#d9b3ff"/>
+        <circle cx="112" cy="-54" r="4.5" fill="#d9b3ff"/>
+        <circle cx="-114" cy="48" r="4.5" fill="#d9b3ff"/>
+        <circle cx="114" cy="52" r="4.5" fill="#d9b3ff"/>
+        <circle cx="-62" cy="-52" r="4.8" fill="#ffe5a3"/>
+        <circle cx="64" cy="-52" r="4.8" fill="#ffe5a3"/>
+        <circle cx="-62" cy="54" r="4.8" fill="#ffe5a3"/>
+        <circle cx="64" cy="56" r="4.8" fill="#ffe5a3"/>
+        <circle cx="-98" cy="-12" r="4.2" fill="#ffffff"/>
+        <circle cx="98" cy="-12" r="4.2" fill="#ffffff"/>
+        <circle cx="-68" cy="-98" r="3.4" fill="#c392ff"/>
+        <circle cx="68" cy="-98" r="3.4" fill="#c392ff"/>
+        <circle cx="-72" cy="96" r="3.4" fill="#c392ff"/>
+        <circle cx="72" cy="96" r="3.4" fill="#c392ff"/>
+      </g>
+    </g>
+
+    <!-- ==================== SCULPTED TRANSLUCENT ICOSAHEDRAL CRYSTAL FACETS (FRONT) ==================== -->
+    <g id="crystal-facets" stroke="#d5b8ff" stroke-opacity="0.56" stroke-width="1.35" stroke-linejoin="round">
+      <!-- Outer ring of beveled triangular facets -->
+      <!-- Top-left crown facet -->
+      <polygon points="0,-226 -96,-64 -182,-104" fill="url(#facetRim)" opacity="0.56"/>
+      <!-- Top-center crown facet -->
+      <polygon points="0,-226 96,-64 -96,-64" fill="url(#facetLight)" opacity="0.44"/>
+      <!-- Top-right crown facet -->
+      <polygon points="0,-226 182,-104 96,-64" fill="url(#facetMid)" opacity="0.5"/>
+
+      <!-- Mid-left facet -->
+      <polygon points="-182,-104 -96,-64 -182,104" fill="url(#facetRim)" opacity="0.54"/>
+      <!-- Lower-left triangular facet -->
+      <polygon points="-182,104 -96,-64 0,104" fill="url(#facetMid)" opacity="0.42"/>
+      <!-- Central inverted crystal window (most transparent so neural web shines through!) -->
+      <polygon points="-96,-64 96,-64 0,104" fill="url(#facetLight)" opacity="0.24"/>
+      <!-- Lower-right triangular facet -->
+      <polygon points="182,104 96,-64 0,104" fill="url(#facetDark)" opacity="0.48"/>
+      <!-- Mid-right facet -->
+      <polygon points="182,-104 96,-64 182,104" fill="url(#facetDark)" opacity="0.58"/>
+
+      <!-- Bottom-left base facet -->
+      <polygon points="-182,104 0,104 0,226" fill="url(#facetMid)" opacity="0.58"/>
+      <!-- Bottom-right base facet -->
+      <polygon points="182,104 0,104 0,226" fill="url(#facetDark)" opacity="0.68"/>
+    </g>
+
+    <!-- Crisp Specular Crystal Edge Reflections -->
+    <g fill="none" stroke-linecap="round">
+      <polyline points="-182,-104 0,-226 182,-104" stroke="#efe6ff" stroke-opacity="0.82" stroke-width="2.2" filter="url(#crispGlow)"/>
+      <line x1="-96" y1="-64" x2="0" y2="-226" stroke="#ffffff" stroke-opacity="0.68" stroke-width="1.8"/>
+      <line x1="-96" y1="-64" x2="96" y2="-64" stroke="#f0e4ff" stroke-opacity="0.55" stroke-width="1.5"/>
+      <polyline points="-182,104 0,226 182,104" stroke="#9e6ae0" stroke-opacity="0.72" stroke-width="2.2"/>
+    </g>
+
+    <!-- Specular glint at top vertex -->
+    <circle cx="0" cy="-226" r="4" fill="#ffffff" opacity="0.9" filter="url(#crispGlow)"/>
+  </g>
+
+  <!-- Subtle Floating Optical Photons & Dust Motes (22 motes) -->
+  <g id="optical-motes">
+    <circle cx="482" cy="144" r="2.0" fill="#ffe5a0" opacity="0.7" filter="url(#crispGlow)"/>
+    <circle cx="546" cy="112" r="1.4" fill="#d5b8ff" opacity="0.52"/>
+    <circle cx="678" cy="126" r="1.8" fill="#e8d8ff" opacity="0.6" filter="url(#crispGlow)"/>
+    <circle cx="758" cy="162" r="2.2" fill="#ffe5a0" opacity="0.65" filter="url(#crispGlow)"/>
+    <circle cx="848" cy="212" r="1.5" fill="#c392ff" opacity="0.56"/>
+    <circle cx="942" cy="276" r="1.8" fill="#ffe5a0" opacity="0.54"/>
+    <circle cx="998" cy="378" r="1.5" fill="#d5b8ff" opacity="0.48"/>
+    <circle cx="964" cy="496" r="2.0" fill="#c392ff" opacity="0.52" filter="url(#crispGlow)"/>
+    <circle cx="892" cy="586" r="1.4" fill="#ffe5a0" opacity="0.48"/>
+    <circle cx="812" cy="634" r="1.7" fill="#e8d8ff" opacity="0.5"/>
+    <circle cx="384" cy="216" r="1.6" fill="#d5b8ff" opacity="0.54"/>
+    <circle cx="292" cy="284" r="2.0" fill="#ffe5a0" opacity="0.52" filter="url(#crispGlow)"/>
+    <circle cx="222" cy="396" r="1.4" fill="#b48cf0" opacity="0.44"/>
+    <circle cx="256" cy="512" r="1.8" fill="#d5b8ff" opacity="0.48"/>
+    <circle cx="338" cy="602" r="1.5" fill="#ffe5a0" opacity="0.52"/>
+    <circle cx="418" cy="642" r="1.4" fill="#c392ff" opacity="0.48"/>
+    <circle cx="342" cy="738" r="1.6" fill="#a876e8" opacity="0.4"/>
+    <circle cx="868" cy="744" r="1.5" fill="#a876e8" opacity="0.4"/>
+    <circle cx="512" cy="252" r="1.5" fill="#ffe5a0" opacity="0.62"/>
+    <circle cx="694" cy="258" r="1.6" fill="#e8d8ff" opacity="0.6"/>
+    <circle cx="744" cy="496" r="1.4" fill="#ffe5a0" opacity="0.55"/>
+    <circle cx="456" cy="494" r="1.5" fill="#d5b8ff" opacity="0.56"/>
+  </g>
+
+  <!-- Seamless Dark Obsidian Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

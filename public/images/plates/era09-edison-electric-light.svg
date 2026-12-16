@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void illuminated from the center by Edison's lamp -->
+    <radialGradient id="bgVoid" cx="50%" cy="44%" r="64%">
+      <stop offset="0%" stop-color="#3b1912"/>
+      <stop offset="22%" stop-color="#211011"/>
+      <stop offset="52%" stop-color="#0f0b11"/>
+      <stop offset="82%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="50%" cy="50%" r="58%">
+      <stop offset="55%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Radiant molten amber-orange & brick-copper filament illumination aura -->
+    <radialGradient id="lampBloomOuter" cx="50%" cy="42%" r="42%">
+      <stop offset="0%" stop-color="#ffaa4c" stop-opacity="0.62"/>
+      <stop offset="28%" stop-color="#e36c3b" stop-opacity="0.34"/>
+      <stop offset="58%" stop-color="#b04a3a" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#b04a3a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampBloomInner" cx="50%" cy="40%" r="18%">
+      <stop offset="0%" stop-color="#fffce0" stop-opacity="0.96"/>
+      <stop offset="32%" stop-color="#ffcf66" stop-opacity="0.76"/>
+      <stop offset="68%" stop-color="#f27d32" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#b04a3a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark obsidian-walnut laboratory bench plinth -->
+    <linearGradient id="benchTop" x1="12%" y1="0%" x2="88%" y2="100%">
+      <stop offset="0%" stop-color="#171014"/>
+      <stop offset="50%" stop-color="#291716"/>
+      <stop offset="100%" stop-color="#0e0a10"/>
+    </linearGradient>
+    <radialGradient id="benchLightPool" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffae52" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#b04a3a" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Turned walnut-mahogany Menlo Park lamp pedestal -->
+    <linearGradient id="turnedWood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#140a0b"/>
+      <stop offset="25%" stop-color="#3c1b16"/>
+      <stop offset="50%" stop-color="#6b2e22"/>
+      <stop offset="76%" stop-color="#421a16"/>
+      <stop offset="100%" stop-color="#160a0c"/>
+    </linearGradient>
+
+    <!-- Brass screw socket & copper binding posts -->
+    <linearGradient id="brassSocket" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b2511"/>
+      <stop offset="22%" stop-color="#b07c36"/>
+      <stop offset="48%" stop-color="#ffe7a3"/>
+      <stop offset="72%" stop-color="#c9723a"/>
+      <stop offset="92%" stop-color="#9c3f2e"/>
+      <stop offset="100%" stop-color="#4a1e16"/>
+    </linearGradient>
+    <linearGradient id="copperPost" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#36140e"/>
+      <stop offset="30%" stop-color="#b85338"/>
+      <stop offset="56%" stop-color="#ffae7d"/>
+      <stop offset="84%" stop-color="#8c3626"/>
+      <stop offset="100%" stop-color="#2e110e"/>
+    </linearGradient>
+
+    <!-- Hand-blown clear vacuum glass bulb gradient -->
+    <radialGradient id="bulbGlass" cx="46%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#fff4c4" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#ffb86c" stop-opacity="0.1"/>
+      <stop offset="80%" stop-color="#e3724b" stop-opacity="0.24"/>
+      <stop offset="94%" stop-color="#ffbf94" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#b04a3a" stop-opacity="0.38"/>
+    </radialGradient>
+
+    <!-- Internal glass stem press -->
+    <linearGradient id="glassStem" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffd5a8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#fff8e0" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f28c62" stop-opacity="0.52"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="castBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="filamentGlow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="10" result="blurBig"/>
+      <feGaussianBlur stdDeviation="3.5" result="blurTight"/>
+      <feMerge>
+        <feMergeNode in="blurBig"/>
+        <feMergeNode in="blurTight"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="moteGlow" x="-90%" y="-90%" width="280%" height="280%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. Deep Obsidian Void & Volumetric Incandescent Glow -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <ellipse cx="600" cy="390" rx="480" ry="380" fill="url(#lampBloomOuter)"/>
+  <!-- Subtle volumetric rays radiating outward from bulb filament -->
+  <g opacity="0.09" fill="#ffbe6b" filter="url(#softBlur)">
+    <polygon points="600,370 310,120 430,80"/>
+    <polygon points="600,370 790,70 910,130"/>
+    <polygon points="600,370 990,340 970,470"/>
+    <polygon points="600,370 210,350 230,480"/>
+  </g>
+
+  <!-- 2. Dark Reflective Obsidian Laboratory Plinth -->
+  <g id="lab-plinth">
+    <ellipse cx="600" cy="806" rx="465" ry="48" fill="#030307" opacity="0.94" filter="url(#castBlur)"/>
+    <polygon points="154,710 1046,710 1022,796 178,796" fill="#120b0f"/>
+    <polygon points="236,608 964,608 1046,710 154,710" fill="url(#benchTop)"/>
+    <!-- Warm radiant golden-crimson reflection pool cast onto bench -->
+    <ellipse cx="600" cy="662" rx="340" ry="52" fill="url(#benchLightPool)"/>
+    <line x1="158" y1="710" x2="1042" y2="710" stroke="#e37c5a" stroke-width="1.4" opacity="0.46"/>
+  </g>
+
+  <!-- 3. Turned Wood-and-Brass Menlo Park Pedestal Base & Copper Binding Posts -->
+  <g id="menlo-park-base">
+    <!-- Cast ground shadow -->
+    <ellipse cx="600" cy="692" rx="188" ry="36" fill="#040206" opacity="0.88" filter="url(#castBlur)"/>
+
+    <!-- Coiled vintage braided copper lead wires feeding binding posts -->
+    <path d="M 332,692 C 368,690 398,676 426,658 C 440,648 452,642 462,642"
+          stroke="#d96b45" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M 332,691 C 368,689 398,675 426,657 C 440,647 452,641 462,641"
+          stroke="#ffc496" stroke-width="1.6" fill="none" opacity="0.72"/>
+    <path d="M 868,692 C 832,690 802,676 774,658 C 760,648 748,642 738,642"
+          stroke="#d96b45" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M 868,691 C 832,689 802,675 774,657 C 760,647 748,641 738,641"
+          stroke="#ffc496" stroke-width="1.6" fill="none" opacity="0.72"/>
+
+    <!-- Wide stepped turned walnut-mahogany pedestal disc -->
+    <path d="M 424,670 C 424,704 776,704 776,670 L 764,638 C 764,668 436,668 436,638 Z" fill="url(#turnedWood)"/>
+    <ellipse cx="600" cy="638" rx="164" ry="32" fill="url(#turnedWood)"/>
+    <!-- Glowing top bevel of wood base illuminated from overhead filament -->
+    <ellipse cx="600" cy="638" rx="164" ry="32" fill="none" stroke="#ff9c68" stroke-width="2" opacity="0.65"/>
+    <ellipse cx="600" cy="636" rx="134" ry="24" fill="#4f221b" opacity="0.55"/>
+
+    <!-- Left & Right Knurled Copper Binding Posts on Wood Deck -->
+    <g id="left-binding-post" transform="translate(476,634)">
+      <ellipse cx="0" cy="4" rx="22" ry="7" fill="url(#brassSocket)"/>
+      <rect x="-11" y="-26" width="22" height="30" rx="3" fill="url(#copperPost)"/>
+      <rect x="-15" y="-36" width="30" height="12" rx="3" fill="url(#brassSocket)"/>
+      <ellipse cx="0" cy="-36" rx="15" ry="4.5" fill="#ffe8a8"/>
+      <ellipse cx="0" cy="-42" rx="7" ry="3" fill="url(#copperPost)"/>
+    </g>
+    <g id="right-binding-post" transform="translate(724,634)">
+      <ellipse cx="0" cy="4" rx="22" ry="7" fill="url(#brassSocket)"/>
+      <rect x="-11" y="-26" width="22" height="30" rx="3" fill="url(#copperPost)"/>
+      <rect x="-15" y="-36" width="30" height="12" rx="3" fill="url(#brassSocket)"/>
+      <ellipse cx="0" cy="-36" rx="15" ry="4.5" fill="#ffe8a8"/>
+      <ellipse cx="0" cy="-42" rx="7" ry="3" fill="url(#copperPost)"/>
+    </g>
+
+    <!-- Upper turned walnut neck & white glazed porcelain insulator ring -->
+    <path d="M 520,632 C 520,648 680,648 680,632 L 668,596 C 668,610 532,610 532,596 Z" fill="url(#turnedWood)"/>
+    <ellipse cx="600" cy="596" rx="68" ry="14" fill="#d9cbb8"/>
+    <path d="M 534,596 C 534,608 666,608 666,596 L 664,584 C 664,596 536,596 536,584 Z" fill="#efe4d2"/>
+
+    <!-- Threaded Antique Brass Edison Screw Socket Collar -->
+    <path d="M 544,586 C 544,598 656,598 656,586 L 652,520 C 652,532 548,532 548,520 Z" fill="url(#brassSocket)"/>
+    <!-- Threaded spiral screw ridges -->
+    <path d="M 546,536 Q 600,548 654,536" stroke="#5e3619" stroke-width="2.6" fill="none" opacity="0.72"/>
+    <path d="M 546,539 Q 600,551 654,539" stroke="#fff0bd" stroke-width="1.4" fill="none" opacity="0.68"/>
+    <path d="M 546,554 Q 600,566 654,554" stroke="#5e3619" stroke-width="2.6" fill="none" opacity="0.72"/>
+    <path d="M 546,557 Q 600,569 654,557" stroke="#fff0bd" stroke-width="1.4" fill="none" opacity="0.68"/>
+    <path d="M 546,572 Q 600,584 654,572" stroke="#5e3619" stroke-width="2.6" fill="none" opacity="0.72"/>
+    <path d="M 546,575 Q 600,587 654,575" stroke="#fff0bd" stroke-width="1.4" fill="none" opacity="0.68"/>
+    <!-- Brass thumb-key rotary power switch sticking out right side of socket -->
+    <rect x="650" y="544" width="26" height="10" rx="2" fill="url(#brassSocket)"/>
+    <ellipse cx="684" cy="549" rx="14" ry="20" fill="#211212" stroke="#c97242" stroke-width="2"/>
+  </g>
+
+  <!-- 4. Hand-Blown 1879 Pear-Shaped Vacuum Glass Bulb & Blazing Carbonized Bamboo Filament (Center Hero) -->
+  <g id="edison-bulb">
+    <!-- Intense inner incandescent core glow -->
+    <circle cx="600" cy="364" r="190" fill="url(#lampBloomInner)"/>
+
+    <!-- Internal blown-glass stem press & platinum/copper lead-in electrodes -->
+    <path d="M 578,524 C 584,486 588,452 590,424 L 610,424 C 612,452 616,486 622,524 Z" fill="url(#glassStem)"/>
+    <!-- Twin rigid metal lead-in wires rising from glass press to filament clamps -->
+    <path d="M 588,520 L 580,418 C 578,402 562,396 558,386" stroke="#d98a5c" stroke-width="3.2" fill="none"/>
+    <path d="M 612,520 L 620,418 C 622,402 638,396 642,386" stroke="#d98a5c" stroke-width="3.2" fill="none"/>
+    <!-- Tiny platinum filament mounting clamps -->
+    <rect x="553" y="382" width="10" height="14" rx="2" fill="#ffbe85"/>
+    <rect x="637" y="382" width="10" height="14" rx="2" fill="#ffbe85"/>
+
+    <!-- BLAZING HORSESHOE-LOOPED CARBONIZED BAMBOO FILAMENT -->
+    <!-- Layer 1: Wide molten brick-orange radiant bloom -->
+    <path d="M 558,384
+             C 548,342 544,292 558,258
+             C 572,226 628,226 642,258
+             C 656,292 652,342 642,384"
+          stroke="#e8622a" stroke-width="22" stroke-linecap="round" fill="none" opacity="0.58" filter="url(#filamentGlow)"/>
+    <!-- Layer 2: Molten amber-orange filament envelope -->
+    <path d="M 558,384
+             C 548,342 544,292 558,258
+             C 572,226 628,226 642,258
+             C 656,292 652,342 642,384"
+          stroke="#ffae38" stroke-width="10" stroke-linecap="round" fill="none" filter="url(#filamentGlow)"/>
+    <!-- Layer 3: Searing incandescent white-gold horseshoe core -->
+    <path d="M 558,384
+             C 548,342 544,292 558,258
+             C 572,226 628,226 642,258
+             C 656,292 652,342 642,384"
+          stroke="#fffef2" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+    <!-- Hand-Blown Pear-Shaped Clear Glass Vacuum Envelope (with authentic 1879 top evacuation nib!) -->
+    <path d="M 548,524
+             C 542,482 522,452 496,416
+             C 464,370 452,318 468,266
+             C 484,212 532,174 584,166
+             C 592,164 596,154 600,136
+             C 604,154 608,164 616,166
+             C 668,174 716,212 732,266
+             C 748,318 736,370 704,416
+             C 678,452 658,482 652,524 Z"
+          fill="url(#bulbGlass)" stroke="#ffbfa0" stroke-width="2.2" stroke-opacity="0.72"/>
+
+    <!-- Inner glass rim thickness refraction line -->
+    <path d="M 556,518 C 550,478 532,448 506,412 C 476,368 466,320 480,270 C 494,222 536,184 584,176"
+          stroke="#fff4d6" stroke-width="1.6" fill="none" opacity="0.45"/>
+    <path d="M 644,518 C 650,478 668,448 694,412 C 724,368 734,320 720,270 C 706,222 664,184 616,176"
+          stroke="#ff966b" stroke-width="2.2" fill="none" opacity="0.62"/>
+
+    <!-- Crisp Curved Blown-Glass Specular Reflections -->
+    <path d="M 498,256 C 482,294 484,344 504,386"
+          stroke="#ffffff" stroke-width="6.5" stroke-linecap="round" fill="none" opacity="0.54" filter="url(#moteGlow)"/>
+    <path d="M 526,204 C 542,190 562,182 580,180"
+          stroke="#ffffff" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.52"/>
+    <path d="M 702,256 C 718,296 716,346 694,388"
+          stroke="#ff9e78" stroke-width="4.5" stroke-linecap="round" fill="none" opacity="0.58" filter="url(#moteGlow)"/>
+    <!-- Tiny specular glint on the top glass exhaust tip -->
+    <ellipse cx="598" cy="154" rx="2.5" ry="7" fill="#ffffff" opacity="0.78"/>
+  </g>
+
+  <!-- 5. Illuminated Drifting Dust Motes Orbiting the Blazing Bulb (Top-left pill zone x:0..420 y:0..110 kept dark & clean) -->
+  <g id="illuminated-motes" filter="url(#moteGlow)">
+    <!-- Brightest golden motes close to bulb -->
+    <circle cx="436" cy="242" r="2.8" fill="#ffeaa8" opacity="0.88"/>
+    <circle cx="412" cy="326" r="2.2" fill="#ffd180" opacity="0.82"/>
+    <circle cx="448" cy="414" r="2.6" fill="#ffba6b" opacity="0.8"/>
+    <circle cx="486" cy="184" r="2.1" fill="#fff2c2" opacity="0.78"/>
+    <circle cx="758" cy="236" r="2.9" fill="#ffeaa8" opacity="0.9"/>
+    <circle cx="786" cy="318" r="2.4" fill="#ffd285" opacity="0.84"/>
+    <circle cx="748" cy="422" r="2.6" fill="#ffae66" opacity="0.8"/>
+    <circle cx="708" cy="176" r="2.2" fill="#fff0bd" opacity="0.78"/>
+    <circle cx="648" cy="128" r="2.0" fill="#ffcf85" opacity="0.7"/>
+    <circle cx="546" cy="134" r="1.9" fill="#ffe2a6" opacity="0.68"/>
+    <!-- Mid-distance amber-copper motes -->
+    <circle cx="348" cy="264" r="2.0" fill="#f5a26b" opacity="0.62"/>
+    <circle cx="322" cy="382" r="2.2" fill="#e87c54" opacity="0.58"/>
+    <circle cx="378" cy="492" r="1.9" fill="#ffba78" opacity="0.6"/>
+    <circle cx="852" cy="262" r="2.3" fill="#f7a872" opacity="0.68"/>
+    <circle cx="886" cy="364" r="2.1" fill="#e87c54" opacity="0.62"/>
+    <circle cx="834" cy="488" r="2.0" fill="#ffbe82" opacity="0.64"/>
+    <circle cx="812" cy="172" r="1.8" fill="#ffd49c" opacity="0.56"/>
+    <circle cx="932" cy="222" r="1.7" fill="#e67552" opacity="0.48"/>
+    <circle cx="964" cy="436" r="1.8" fill="#d9674a" opacity="0.46"/>
+    <circle cx="268" cy="458" r="1.7" fill="#cf5e44" opacity="0.42"/>
+    <circle cx="478" cy="534" r="2.1" fill="#ffd28c" opacity="0.68"/>
+    <circle cx="728" cy="528" r="2.0" fill="#ffc682" opacity="0.66"/>
+    <circle cx="914" cy="542" r="1.6" fill="#e06e50" opacity="0.46"/>
+    <circle cx="602" cy="92" r="1.8" fill="#ffe5a6" opacity="0.56"/>
+  </g>
+
+  <!-- Seamless Obsidian Card Vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

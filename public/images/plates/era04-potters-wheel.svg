@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Void -->
+    <radialGradient id="bgVoid" cx="52%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#171511"/>
+      <stop offset="46%" stop-color="#0b0b10"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro Spotlight Cone -->
+    <linearGradient id="spotCone" x1="66%" y1="0%" x2="45%" y2="85%">
+      <stop offset="0%" stop-color="#f2ddb0" stop-opacity="0.22"/>
+      <stop offset="38%" stop-color="#9ca96e" stop-opacity="0.10"/>
+      <stop offset="78%" stop-color="#6b7a4b" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#6b7a4b" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Olive-Sage Workshop Rim Aura -->
+    <radialGradient id="sageAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8da062" stop-opacity="0.45"/>
+      <stop offset="46%" stop-color="#6b7a4b" stop-opacity="0.21"/>
+      <stop offset="82%" stop-color="#3a4427" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Ground Cast Shadow -->
+    <radialGradient id="groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#020204" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#040407" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Workshop Stone Plinth -->
+    <linearGradient id="plinthTop" x1="15%" y1="10%" x2="88%" y2="90%">
+      <stop offset="0%" stop-color="#312f2a"/>
+      <stop offset="50%" stop-color="#201e1c"/>
+      <stop offset="100%" stop-color="#121215"/>
+    </linearGradient>
+    <linearGradient id="plinthLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#211f1d"/>
+      <stop offset="100%" stop-color="#0d0d10"/>
+    </linearGradient>
+    <linearGradient id="plinthRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b2824"/>
+      <stop offset="100%" stop-color="#101013"/>
+    </linearGradient>
+
+    <!-- Basalt Pivot Socket Block -->
+    <linearGradient id="basaltSocket" x1="5%" y1="10%" x2="95%" y2="25%">
+      <stop offset="0%" stop-color="#5d684a"/>
+      <stop offset="18%" stop-color="#2f3235"/>
+      <stop offset="58%" stop-color="#484b4f"/>
+      <stop offset="85%" stop-color="#26282c"/>
+      <stop offset="100%" stop-color="#111216"/>
+    </linearGradient>
+
+    <!-- Heavy Carved Stone Potter's Turntable Flywheel -->
+    <linearGradient id="wheelSide" x1="4%" y1="0%" x2="96%" y2="0%">
+      <stop offset="0%" stop-color="#7c8a5a"/>
+      <stop offset="12%" stop-color="#45433d"/>
+      <stop offset="44%" stop-color="#7a7467"/>
+      <stop offset="76%" stop-color="#9e9684"/>
+      <stop offset="92%" stop-color="#585349"/>
+      <stop offset="100%" stop-color="#272522"/>
+    </linearGradient>
+    <radialGradient id="wheelTop" cx="54%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#8c8372"/>
+      <stop offset="48%" stop-color="#615b4f"/>
+      <stop offset="82%" stop-color="#3c3831"/>
+      <stop offset="100%" stop-color="#262420"/>
+    </radialGradient>
+
+    <!-- Luminous Freshly Thrown Wet Terracotta Clay Amphora -->
+    <linearGradient id="wetClay" x1="4%" y1="15%" x2="96%" y2="28%">
+      <stop offset="0%" stop-color="#8a9a65"/>
+      <stop offset="11%" stop-color="#572c1a"/>
+      <stop offset="32%" stop-color="#a6522e"/>
+      <stop offset="56%" stop-color="#df8657"/>
+      <stop offset="72%" stop-color="#f7b98f"/>
+      <stop offset="84%" stop-color="#c4663b"/>
+      <stop offset="100%" stop-color="#33150b"/>
+    </linearGradient>
+    <radialGradient id="wetMouth" cx="50%" cy="62%" r="54%">
+      <stop offset="0%" stop-color="#170905"/>
+      <stop offset="66%" stop-color="#451c0f"/>
+      <stop offset="100%" stop-color="#873c20"/>
+    </radialGradient>
+
+    <!-- Solid-Wood Disc Cart Wheel (Soft Shadowed Background Right) -->
+    <linearGradient id="cartWood" x1="10%" y1="5%" x2="92%" y2="95%">
+      <stop offset="0%" stop-color="#5d523c"/>
+      <stop offset="35%" stop-color="#3b2f21"/>
+      <stop offset="72%" stop-color="#231b13"/>
+      <stop offset="100%" stop-color="#110d0a"/>
+    </linearGradient>
+
+    <clipPath id="amphoraClip">
+      <path d="M478,244 C480,266 472,286 456,304 C422,340 400,384 406,442 C412,494 440,532 454,558 C482,570 572,570 600,558 C614,532 642,494 648,442 C654,384 632,340 598,304 C582,286 574,266 576,244 Z"/>
+    </clipPath>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="moteGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Olive-Sage Workshop Rim Aura -->
+  <ellipse cx="536" cy="452" rx="390" ry="290" fill="url(#sageAura)" filter="url(#softGlow)"/>
+
+  <!-- Chiaroscuro Spotlight Cone -->
+  <polygon points="700,-30 1120,-30 810,790 210,760" fill="url(#spotCone)"/>
+
+  <!-- Ground Cast Shadow Beneath Plinth -->
+  <ellipse cx="600" cy="760" rx="465" ry="86" fill="url(#groundShadow)"/>
+
+  <!-- Dark Clay-Dusted Workshop Stone Plinth -->
+  <g id="workshop-plinth">
+    <polygon points="172,626 588,536 1028,622 612,738" fill="url(#plinthTop)"/>
+    <polygon points="172,626 612,738 612,772 172,658" fill="url(#plinthLeft)"/>
+    <polygon points="612,738 1028,622 1028,656 612,772" fill="url(#plinthRight)"/>
+    <polyline points="174,626 612,738 1026,622" fill="none" stroke="#6b7a4b" stroke-width="1.8" opacity="0.45"/>
+    <!-- Subtle Clay Dust Smudges on Plinth -->
+    <ellipse cx="526" cy="642" rx="185" ry="48" fill="#6b523d" opacity="0.14"/>
+  </g>
+
+  <!-- BACKGROUND RIGHT (In Soft Shadow): Small Solid-Wood Tripartite Disc Cart Wheel -->
+  <g id="wooden-cart-wheel" opacity="0.78">
+    <!-- Soft Ground Shadow Beneath Leaning Cart Wheel -->
+    <ellipse cx="842" cy="602" rx="84" ry="24" fill="#050507" opacity="0.88"/>
+    <g transform="translate(848,474) rotate(14) scale(0.84, 1)">
+      <!-- Thick Solid-Wood Disc Side Rim (3D Extrusion) -->
+      <ellipse cx="16" cy="4" rx="116" ry="116" fill="#18120c"/>
+      <!-- Main Solid-Wood Tripartite Plank Disc Face -->
+      <circle cx="0" cy="0" r="116" fill="url(#cartWood)" stroke="#4c3e2c" stroke-width="2.5"/>
+      <!-- Tripartite Timber Plank Seam Lines (Historical Sumerian Solid Wheel) -->
+      <line x1="-42" y1="-108" x2="-42" y2="108" stroke="#110c08" stroke-width="3.5"/>
+      <line x1="42" y1="-108" x2="42" y2="108" stroke="#110c08" stroke-width="3.5"/>
+      <!-- Cross-Timber Reinforcing Battens & Wooden Pegs -->
+      <rect x="-86" y="-58" width="172" height="16" rx="3" fill="#2d2318" stroke="#140f0a" stroke-width="1.4"/>
+      <rect x="-86" y="42" width="172" height="16" rx="3" fill="#2d2318" stroke="#140f0a" stroke-width="1.4"/>
+      <g fill="#574732">
+        <circle cx="-64" cy="-50" r="3.2"/><circle cx="0" cy="-50" r="3.2"/><circle cx="64" cy="-50" r="3.2"/>
+        <circle cx="-64" cy="50" r="3.2"/><circle cx="0" cy="50" r="3.2"/><circle cx="64" cy="50" r="3.2"/>
+      </g>
+      <!-- Central Carved Square Axle Hub & Dark Bore Hole -->
+      <circle cx="0" cy="0" r="28" fill="#3a2d1e" stroke="#18120c" stroke-width="2.5"/>
+      <rect x="-12" y="-12" width="24" height="24" rx="2" fill="#0b0908"/>
+      <!-- Subtle Olive-Sage Edge Catchlight Along Top-Left Wheel Rim -->
+      <path d="M-98,-62 C-74,-104 -18,-122 36,-110" fill="none" stroke="#85965e" stroke-width="2.4" stroke-linecap="round" opacity="0.58"/>
+    </g>
+  </g>
+
+  <!-- HERO CENTER: Heavy Carved Stone Potter's Turntable on Basalt Pivot Socket -->
+  <g id="potters-wheel">
+    <!-- Cast Shadow Beneath Basalt Socket -->
+    <ellipse cx="528" cy="672" rx="176" ry="44" fill="#050507" opacity="0.9"/>
+
+    <!-- Carved Dark Basalt Pivot Socket Base Block -->
+    <path d="M428,608 L428,654 C428,674 472,688 528,688 C584,688 628,674 628,654 L628,608 Z" fill="url(#basaltSocket)"/>
+    <ellipse cx="528" cy="608" rx="100" ry="28" fill="#34373b"/>
+    <!-- Central Conical Basalt Pivot Spindle & Socket Collar -->
+    <path d="M494,578 L484,616 C494,624 562,624 572,616 L562,578 Z" fill="#1e2024"/>
+    <ellipse cx="528" cy="614" rx="44" ry="12" fill="none" stroke="#7c8a5a" stroke-width="1.6" opacity="0.55"/>
+
+    <!-- Cast Shadow From Heavy Turntable Onto Socket -->
+    <ellipse cx="528" cy="586" rx="174" ry="44" fill="#070709" opacity="0.72"/>
+
+    <!-- Heavy Circular Carved Stone Turntable Flywheel Disc -->
+    <!-- Thick Chiseled Stone Edge Cylinder -->
+    <path d="M324,548 L324,588 C324,624 416,650 528,650 C640,650 732,624 732,588 L732,548 Z" fill="url(#wheelSide)"/>
+    <!-- Subtle Horizontal Motion-Spinning Grooves Around Flywheel Rim -->
+    <path d="M332,566 C394,598 662,598 724,566" fill="none" stroke="#262420" stroke-width="2" opacity="0.55"/>
+    <path d="M332,580 C394,612 662,612 724,580" fill="none" stroke="#b4ac98" stroke-width="1.4" opacity="0.35"/>
+
+    <!-- Top Flat Rotating Surface of Stone Turntable -->
+    <ellipse cx="528" cy="548" rx="204" ry="62" fill="url(#wheelTop)"/>
+    <ellipse cx="528" cy="548" rx="204" ry="62" fill="none" stroke="#a69e8c" stroke-width="2" opacity="0.55"/>
+
+    <!-- Concentric Wet Slip & Rotational Motion Arcs on Spinning Wheel Top -->
+    <g fill="none" stroke-linecap="round">
+      <ellipse cx="528" cy="548" rx="178" ry="52" stroke="#857b69" stroke-width="1.6" stroke-dasharray="68 24 42 18" opacity="0.55"/>
+      <ellipse cx="528" cy="548" rx="146" ry="42" stroke="#c8946e" stroke-width="2" stroke-dasharray="52 28 36 22" opacity="0.45"/>
+      <ellipse cx="528" cy="548" rx="112" ry="32" stroke="#dfaa82" stroke-width="2.2" stroke-dasharray="48 16 32 18" opacity="0.52"/>
+    </g>
+    <!-- Wet Clay Slip Pool & Motion Streak Around Vessel Foot -->
+    <ellipse cx="528" cy="552" rx="92" ry="26" fill="#9c5432" opacity="0.48"/>
+    <path d="M352,554 C368,576 426,594 504,598" fill="none" stroke="#99ac6c" stroke-width="2.4" opacity="0.62"/>
+
+    <!-- Subtle Kinetic Spin-Trail Wisps Floating Outside Wheel Edge -->
+    <g fill="none" stroke="#c8d69a" stroke-linecap="round" opacity="0.35">
+      <path d="M744,538 C760,554 756,574 736,592" stroke-width="2.2"/>
+      <path d="M758,546 C770,558 768,572 752,586" stroke-width="1.4"/>
+      <path d="M310,564 C296,548 302,528 322,512" stroke-width="2"/>
+    </g>
+
+    <!-- HERO VESSEL: Luminous Freshly Thrown Wet Terracotta Amphora with Concentric Finger-Spiral Ridges -->
+    <g id="fresh-wet-amphora">
+      <!-- Vessel Silhouette -->
+      <path d="M478,244 C480,266 472,286 456,304 C422,340 400,384 406,442 C412,494 440,532 454,558 C482,570 572,570 600,558 C614,532 642,494 648,442 C654,384 632,340 598,304 C582,286 574,266 576,244 Z" fill="url(#wetClay)"/>
+
+      <!-- Concentric Freshly Thrown Finger-Spiral Ridges (Wheel-Throwing Rilling) -->
+      <g clip-path="url(#amphoraClip)">
+        <!-- Deep Shadowed Groove Under-Edges -->
+        <g fill="none" stroke="#471d0e" stroke-width="2.4" opacity="0.52">
+          <path d="M438,314 Q527,334 616,314"/>
+          <path d="M416,338 Q527,360 638,338"/>
+          <path d="M402,364 Q527,388 652,364"/>
+          <path d="M396,392 Q527,418 658,392"/>
+          <path d="M396,422 Q527,450 658,422"/>
+          <path d="M400,452 Q527,480 654,452"/>
+          <path d="M408,482 Q527,510 646,482"/>
+          <path d="M422,512 Q527,538 632,512"/>
+          <path d="M438,540 Q527,564 616,540"/>
+        </g>
+        <!-- Glossy Wet Slip Highlight Crests Above Each Finger Ridge -->
+        <g fill="none" stroke="#ffd5b3" stroke-width="1.8" opacity="0.48">
+          <path d="M442,311 Q527,331 612,311"/>
+          <path d="M420,335 Q527,357 634,335"/>
+          <path d="M406,361 Q527,385 648,361"/>
+          <path d="M400,389 Q527,415 654,389"/>
+          <path d="M400,419 Q527,447 654,419"/>
+          <path d="M404,449 Q527,477 650,449"/>
+          <path d="M412,479 Q527,507 642,479"/>
+          <path d="M426,509 Q527,535 628,509"/>
+        </g>
+        <!-- Luminous Vertical Wet-Clay Specular Sheen on Right Curve -->
+        <path d="M582,314 C612,356 624,412 612,472 C602,514 584,540 572,554 C590,536 608,494 614,442 C620,386 604,340 582,314 Z" fill="#ffe2c7" opacity="0.34" filter="url(#softGlow)"/>
+      </g>
+
+      <!-- Olive-Sage Rim Highlight Along Left Profile of Wet Amphora -->
+      <path d="M476,252 C474,274 466,294 452,310 C420,346 402,388 408,442 C414,490 438,526 452,552" fill="none" stroke="#a6ba75" stroke-width="3.2" stroke-linecap="round" opacity="0.72"/>
+
+      <!-- Freshly Pulled Wet Collar Neck & Rolled Lip -->
+      <ellipse cx="527" cy="244" rx="56" ry="18" fill="#d98052"/>
+      <ellipse cx="527" cy="244" rx="45" ry="13" fill="url(#wetMouth)"/>
+      <path d="M476,238 C504,224 556,224 578,238" fill="none" stroke="#ffdfbf" stroke-width="2.4" opacity="0.75"/>
+    </g>
+  </g>
+
+  <!-- FOREGROUND LEFT: Potter's Slip Water Bowl & Wooden Shaping Rib -->
+  <g id="potter-tools">
+    <!-- Shallow Clay Water Bowl -->
+    <ellipse cx="294" cy="642" rx="56" ry="18" fill="#060608" opacity="0.82"/>
+    <path d="M242,612 C244,638 266,650 294,650 C322,650 344,638 346,612 Z" fill="#6b3e26"/>
+    <ellipse cx="294" cy="612" rx="52" ry="16" fill="#9c5e3c"/>
+    <ellipse cx="294" cy="613" rx="44" ry="12" fill="#463a30"/>
+    <path d="M266,613 Q294,608 322,613" fill="none" stroke="#c8b89e" stroke-width="1.4" opacity="0.55"/>
+
+    <!-- Curved Wooden Potter's Shaping Rib Tool -->
+    <g transform="translate(364,668) rotate(-14)">
+      <path d="M-36,-10 C-12,-18 22,-16 42,-6 C46,2 38,14 14,16 C-12,18 -34,10 -36,-10 Z" fill="#6d4e31" stroke="#2d1e12" stroke-width="1.5"/>
+      <path d="M-30,-8 C-8,-14 18,-13 36,-5" fill="none" stroke="#b3885c" stroke-width="1.6" opacity="0.65"/>
+    </g>
+  </g>
+
+  <!-- Floating Workshop Clay Dust & Warm Atmospheric Motes -->
+  <g filter="url(#moteGlow)">
+    <circle cx="468" cy="186" r="2.2" fill="#ebd5a0" opacity="0.62"/>
+    <circle cx="578" cy="164" r="1.9" fill="#a8bc7a" opacity="0.65"/>
+    <circle cx="662" cy="212" r="2.4" fill="#f0d9a4" opacity="0.54"/>
+    <circle cx="732" cy="268" r="1.8" fill="#9fb270" opacity="0.58"/>
+    <circle cx="372" cy="264" r="2.0" fill="#8ea162" opacity="0.54"/>
+    <circle cx="318" cy="348" r="1.7" fill="#d9c692" opacity="0.5"/>
+    <circle cx="708" cy="358" r="2.1" fill="#edd59e" opacity="0.52"/>
+    <circle cx="804" cy="332" r="1.6" fill="#a5b877" opacity="0.52"/>
+    <circle cx="892" cy="384" r="1.8" fill="#e6cf99" opacity="0.44"/>
+    <circle cx="268" cy="434" r="1.6" fill="#8da061" opacity="0.46"/>
+    <circle cx="424" cy="218" r="1.5" fill="#b4c485" opacity="0.52"/>
+    <circle cx="628" cy="296" r="1.8" fill="#f2dca8" opacity="0.54"/>
+    <circle cx="764" cy="442" r="1.7" fill="#d5e2a4" opacity="0.48"/>
+    <circle cx="942" cy="466" r="1.7" fill="#9eb06f" opacity="0.42"/>
+    <circle cx="326" cy="488" r="1.6" fill="#e4ce98" opacity="0.46"/>
+    <circle cx="534" cy="144" r="1.8" fill="#ebd6a2" opacity="0.48"/>
+    <circle cx="696" cy="182" r="1.5" fill="#a3b574" opacity="0.45"/>
+    <circle cx="842" cy="244" r="1.5" fill="#dfc992" opacity="0.42"/>
+    <circle cx="662" cy="472" r="1.8" fill="#f4dfa8" opacity="0.5"/>
+    <circle cx="392" cy="422" r="1.5" fill="#9cb06d" opacity="0.5"/>
+  </g>
+
+  <!-- Seamless Outer Card Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

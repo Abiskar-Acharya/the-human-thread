@@ -1,0 +1,354 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Forge Void -->
+    <radialGradient id="bgVoid" cx="54%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#1d130e"/>
+      <stop offset="44%" stop-color="#0d0c10"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Dual Rim Auras: Olive-Green Left + Furnace-Amber Center -->
+    <radialGradient id="oliveAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c9655" stop-opacity="0.45"/>
+      <stop offset="48%" stop-color="#6b7a4b" stop-opacity="0.20"/>
+      <stop offset="82%" stop-color="#354024" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="furnaceAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffaa38" stop-opacity="0.58"/>
+      <stop offset="35%" stop-color="#e35619" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#7c2208" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro Spotlight Cone -->
+    <linearGradient id="spotCone" x1="64%" y1="0%" x2="46%" y2="85%">
+      <stop offset="0%" stop-color="#f2d6a2" stop-opacity="0.20"/>
+      <stop offset="42%" stop-color="#9ca86c" stop-opacity="0.09"/>
+      <stop offset="80%" stop-color="#6b7a4b" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#6b7a4b" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ground Cast Shadow -->
+    <radialGradient id="groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#020204" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#040407" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Charred Basalt Forge Plinth -->
+    <linearGradient id="basaltTop" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#2c2e2b"/>
+      <stop offset="45%" stop-color="#1e1c1b"/>
+      <stop offset="72%" stop-color="#291c15"/>
+      <stop offset="100%" stop-color="#121114"/>
+    </linearGradient>
+    <linearGradient id="basaltEdgeLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f201e"/>
+      <stop offset="100%" stop-color="#0d0d10"/>
+    </linearGradient>
+    <linearGradient id="basaltEdgeRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#282320"/>
+      <stop offset="100%" stop-color="#100f12"/>
+    </linearGradient>
+
+    <!-- Cracked Terracotta Crucible Gradients -->
+    <linearGradient id="crucibleBody" x1="5%" y1="15%" x2="95%" y2="75%">
+      <stop offset="0%" stop-color="#6f7d52"/>
+      <stop offset="16%" stop-color="#4e3022"/>
+      <stop offset="46%" stop-color="#8b482c"/>
+      <stop offset="76%" stop-color="#c95d2b"/>
+      <stop offset="92%" stop-color="#f28730"/>
+      <stop offset="100%" stop-color="#5a1f0f"/>
+    </linearGradient>
+    <radialGradient id="moltenPool" cx="48%" cy="46%" r="56%">
+      <stop offset="0%" stop-color="#fffce6"/>
+      <stop offset="32%" stop-color="#ffd25a"/>
+      <stop offset="65%" stop-color="#f26b1d"/>
+      <stop offset="100%" stop-color="#8c1f08"/>
+    </radialGradient>
+
+    <!-- Molten Copper Pour Stream -->
+    <linearGradient id="moltenStream" x1="0%" y1="0%" x2="40%" y2="100%">
+      <stop offset="0%" stop-color="#fffbe0"/>
+      <stop offset="28%" stop-color="#ffc94d"/>
+      <stop offset="62%" stop-color="#f06018"/>
+      <stop offset="88%" stop-color="#c4421a"/>
+      <stop offset="100%" stop-color="#7c2b14"/>
+    </linearGradient>
+
+    <!-- Banded Emerald Malachite Copper Ore -->
+    <linearGradient id="malachiteFacet1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8ce098"/>
+      <stop offset="22%" stop-color="#45a365"/>
+      <stop offset="42%" stop-color="#1b5435"/>
+      <stop offset="62%" stop-color="#58b874"/>
+      <stop offset="82%" stop-color="#17452c"/>
+      <stop offset="100%" stop-color="#0b2417"/>
+    </linearGradient>
+    <linearGradient id="malachiteFacet2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#71cf84"/>
+      <stop offset="30%" stop-color="#2c7a49"/>
+      <stop offset="56%" stop-color="#123d26"/>
+      <stop offset="78%" stop-color="#489e64"/>
+      <stop offset="100%" stop-color="#0a1f14"/>
+    </linearGradient>
+    <linearGradient id="malachiteDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e6b44"/>
+      <stop offset="55%" stop-color="#143622"/>
+      <stop offset="100%" stop-color="#08170e"/>
+    </linearGradient>
+
+    <!-- Lustrous Hammered Rose-Copper Metallic Gradient -->
+    <radialGradient id="roseCopperBead" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ffe4cf"/>
+      <stop offset="26%" stop-color="#e89468"/>
+      <stop offset="62%" stop-color="#b45630"/>
+      <stop offset="90%" stop-color="#57210f"/>
+      <stop offset="100%" stop-color="#290d05"/>
+    </radialGradient>
+    <linearGradient id="copperAwlBlade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe2ca"/>
+      <stop offset="38%" stop-color="#de865a"/>
+      <stop offset="75%" stop-color="#9b4322"/>
+      <stop offset="100%" stop-color="#45190a"/>
+    </linearGradient>
+
+    <!-- Glowing Embers -->
+    <radialGradient id="emberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff0a6"/>
+      <stop offset="40%" stop-color="#ff7a1f"/>
+      <stop offset="80%" stop-color="#a82408"/>
+      <stop offset="100%" stop-color="#240905"/>
+    </radialGradient>
+
+    <filter id="hotGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="emberSpark" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Forge Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Olive-Green Back-Left Rim Aura -->
+  <ellipse cx="420" cy="430" rx="340" ry="260" fill="url(#oliveAura)" filter="url(#softGlow)"/>
+
+  <!-- Furnace-Amber Radiant Glow Around Crucible & Embers -->
+  <ellipse cx="620" cy="500" rx="340" ry="250" fill="url(#furnaceAura)" filter="url(#hotGlow)"/>
+
+  <!-- Chiaroscuro Spotlight Cone -->
+  <polygon points="710,-30 1120,-30 820,780 210,760" fill="url(#spotCone)"/>
+
+  <!-- Ground Cast Shadow -->
+  <ellipse cx="600" cy="758" rx="465" ry="88" fill="url(#groundShadow)"/>
+
+  <!-- Charred Basalt Forge Plinth -->
+  <g id="forge-plinth">
+    <polygon points="176,612 588,524 1024,610 612,732" fill="url(#basaltTop)"/>
+    <polygon points="176,612 612,732 612,768 176,646" fill="url(#basaltEdgeLeft)"/>
+    <polygon points="612,732 1024,610 1024,644 612,768" fill="url(#basaltEdgeRight)"/>
+    <!-- Furnace Amber Reflection on Basalt Surface -->
+    <ellipse cx="606" cy="616" rx="220" ry="62" fill="url(#furnaceAura)" opacity="0.65"/>
+    <!-- Subtle Olive Rim Edge Catchlight -->
+    <polyline points="178,612 612,732 1022,610" fill="none" stroke="#6b7a4b" stroke-width="1.8" opacity="0.45"/>
+  </g>
+
+  <!-- Glowing Bed of Charcoal Lumps & Incandescent Embers Beneath Crucible -->
+  <g id="charcoal-embers">
+    <ellipse cx="566" cy="596" rx="164" ry="52" fill="#120906"/>
+    <ellipse cx="566" cy="592" rx="142" ry="40" fill="url(#emberGlow)" opacity="0.88" filter="url(#hotGlow)"/>
+
+    <!-- Sculpted Charred Charcoal Chunks with Glowing Cracks -->
+    <g>
+      <polygon points="438,590 472,568 504,584 486,610 446,608" fill="#1c1513" stroke="#d94d14" stroke-width="1.2"/>
+      <polygon points="496,604 534,586 574,598 558,626 508,622" fill="#181210" stroke="#ff7a1c" stroke-width="1.4"/>
+      <polygon points="566,612 606,592 648,604 632,630 578,628" fill="#1c1411" stroke="#f06818" stroke-width="1.3"/>
+      <polygon points="638,596 676,574 708,588 692,614 646,612" fill="#1a1311" stroke="#c84312" stroke-width="1.2"/>
+      <polygon points="468,566 502,548 532,562 512,580 476,578" fill="#1f1613" stroke="#ff8e26" stroke-width="1.2"/>
+      <!-- Glowing Ember Cores Peeking Between Coals -->
+      <ellipse cx="526" cy="592" rx="16" ry="7" fill="#ffcf54" filter="url(#emberSpark)"/>
+      <ellipse cx="592" cy="602" rx="20" ry="8" fill="#ff982b" filter="url(#emberSpark)"/>
+      <ellipse cx="484" cy="586" rx="11" ry="5" fill="#ff6a18" filter="url(#emberSpark)"/>
+      <ellipse cx="644" cy="588" rx="12" ry="5" fill="#ff8420" filter="url(#emberSpark)"/>
+    </g>
+  </g>
+
+  <!-- HERO CENTER: Cracked Terracotta Smelting Crucible Tilted & Pouring Molten Copper -->
+  <g id="smelting-crucible">
+    <!-- Tilted Crucible Exterior -->
+    <g transform="translate(556,434) rotate(22)">
+      <!-- Crucible Body -->
+      <path d="M-118,-74 C-122,12 -96,102 -46,132 C-12,148 34,148 68,128 C112,98 134,14 128,-74 Z" fill="url(#crucibleBody)"/>
+      <!-- Pouring Lip Spout on Right -->
+      <path d="M98,-84 C132,-88 158,-78 164,-64 C150,-46 124,-42 104,-48 Z" fill="url(#crucibleBody)"/>
+      <!-- Glowing Rim & White-Hot Molten Interior -->
+      <ellipse cx="5" cy="-74" rx="123" ry="38" fill="#823e24"/>
+      <ellipse cx="6" cy="-72" rx="108" ry="30" fill="url(#moltenPool)" filter="url(#hotGlow)"/>
+      <!-- Bright White-Hot Molten Lip at Pour Spout -->
+      <path d="M84,-78 C118,-78 144,-70 156,-62 C136,-56 108,-56 80,-62 Z" fill="#fff8d1" filter="url(#hotGlow)"/>
+
+      <!-- Heat-Cracked Terracotta Fissures Glowing Orange from Within -->
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-48,-36 L-34,6 L-44,44 L-26,78" stroke="#24110a" stroke-width="5"/>
+        <path d="M-48,-36 L-34,6 L-44,44 L-26,78" stroke="#ff9429" stroke-width="2" filter="url(#emberSpark)"/>
+        <path d="M36,-28 L26,18 L44,58 L32,96" stroke="#24110a" stroke-width="4.5"/>
+        <path d="M36,-28 L26,18 L44,58 L32,96" stroke="#ffaa38" stroke-width="1.8" filter="url(#emberSpark)"/>
+        <path d="M-34,6 L-8,22" stroke="#ff7a1c" stroke-width="1.6"/>
+      </g>
+
+      <!-- Olive-Green Back-Left Rim Catchlight on Crucible -->
+      <path d="M-116,-64 C-118,12 -96,94 -52,126" fill="none" stroke="#96ad66" stroke-width="3.2" stroke-linecap="round" opacity="0.72"/>
+    </g>
+
+    <!-- Gleaming Incandescent Molten Copper Stream Pouring Downward -->
+    <g id="molten-pour">
+      <!-- Outer Radiant Glow Halo Around Stream -->
+      <path d="M726,432 C748,468 756,522 752,584 C750,608 758,622 778,632" fill="none" stroke="#ff781c" stroke-width="26" stroke-linecap="round" opacity="0.38" filter="url(#hotGlow)"/>
+      <!-- Main Molten Metal Ribbon -->
+      <path d="M722,428 C744,464 754,522 750,584 C748,608 762,626 786,632 L772,638 C748,630 734,612 736,584 C740,524 732,470 714,434 Z" fill="url(#moltenStream)"/>
+      <!-- White-Hot Core Filament Inside Pour -->
+      <path d="M722,432 C740,468 748,522 744,584 C743,604 752,618 768,626" fill="none" stroke="#fffbe6" stroke-width="4.5" stroke-linecap="round" opacity="0.92"/>
+      <!-- Glowing Splash Pool Hardening on Dark Basalt -->
+      <ellipse cx="754" cy="634" rx="44" ry="15" fill="url(#moltenPool)" filter="url(#hotGlow)"/>
+      <ellipse cx="754" cy="634" rx="22" ry="7" fill="#fff8d4" opacity="0.9"/>
+    </g>
+  </g>
+
+  <!-- LEFT FOREGROUND: Raw Banded Emerald-Green Malachite Copper Ore Chunks -->
+  <g id="malachite-ore">
+    <!-- Cast Shadow Beneath Ore Chunks -->
+    <ellipse cx="326" cy="628" rx="116" ry="30" fill="#050606" opacity="0.88"/>
+
+    <!-- Large Sculptural Primary Malachite Ore Chunk -->
+    <g transform="translate(232,482)">
+      <!-- Left Facet -->
+      <polygon points="8,118 28,46 84,8 106,68 74,136" fill="url(#malachiteFacet1)"/>
+      <!-- Right Facet (Warm Furnace Bounce + Emerald Bands) -->
+      <polygon points="84,8 158,34 176,102 128,144 74,136 106,68" fill="url(#malachiteFacet2)"/>
+      <!-- Lower Shadow Facet -->
+      <polygon points="8,118 74,136 128,144 96,154 24,142" fill="url(#malachiteDark)"/>
+
+      <!-- Concentric Botryoidal Malachite Mineral Banding Curves -->
+      <g fill="none" stroke-linecap="round" opacity="0.72">
+        <path d="M24,96 C46,66 74,56 96,74" stroke="#a6f0b0" stroke-width="3.2"/>
+        <path d="M18,110 C48,78 78,68 100,88" stroke="#123a23" stroke-width="3.5"/>
+        <path d="M36,56 C56,36 80,28 96,42" stroke="#85de92" stroke-width="2.6"/>
+        <path d="M104,68 C126,56 150,62 164,86" stroke="#92e39d" stroke-width="3"/>
+        <path d="M98,90 C124,78 148,86 164,108" stroke="#0d2e1b" stroke-width="3.4"/>
+        <path d="M88,114 C116,104 138,110 150,126" stroke="#6bc77d" stroke-width="2.4"/>
+      </g>
+      <!-- Crisp Specular Crystal Edge Catchlights -->
+      <polyline points="28,46 84,8 158,34" fill="none" stroke="#c3f7c7" stroke-width="2.2" opacity="0.75"/>
+      <line x1="84" y1="8" x2="106" y2="68" stroke="#9beaa4" stroke-width="1.8" opacity="0.65"/>
+      <!-- Warm Furnace Reflection on Right Edge of Ore -->
+      <polyline points="158,34 176,102 128,144" fill="none" stroke="#e89448" stroke-width="2" opacity="0.52"/>
+    </g>
+
+    <!-- Secondary Smaller Malachite Nugget in Front -->
+    <g transform="translate(366,574)">
+      <polygon points="6,54 26,16 68,6 96,36 74,68 22,72" fill="url(#malachiteFacet1)"/>
+      <polygon points="68,6 96,36 74,68 50,42" fill="url(#malachiteFacet2)"/>
+      <path d="M18,48 C34,30 56,26 72,38" fill="none" stroke="#aef2b6" stroke-width="2.4" opacity="0.78"/>
+      <path d="M24,60 C42,46 60,44 76,54" fill="none" stroke="#0f331e" stroke-width="2.4" opacity="0.75"/>
+      <polyline points="26,16 68,6 96,36" fill="none" stroke="#c9f7cc" stroke-width="1.6" opacity="0.7"/>
+    </g>
+  </g>
+
+  <!-- RIGHT FOREGROUND: Hardened Hammered Rose-Copper Beads & Small Copper Awl -->
+  <g id="rose-copper-artifacts">
+    <!-- Cast Shadows -->
+    <ellipse cx="838" cy="656" rx="92" ry="22" fill="#050507" opacity="0.82"/>
+
+    <!-- Forged Tapered Chalcolithic Copper Awl with Dark Bone/Wood Handle -->
+    <g transform="translate(744,658) rotate(-14)">
+      <!-- Dark Carved Handle -->
+      <path d="M0,-8 C18,-12 58,-12 76,-6 L76,8 C58,14 18,14 0,10 C-6,6 -6,-4 0,-8 Z" fill="#2d2018"/>
+      <path d="M6,-7 C24,-10 54,-10 72,-5" fill="none" stroke="#7d6048" stroke-width="2" opacity="0.65"/>
+      <!-- Hammered Copper Ferrule Ring -->
+      <rect x="72" y="-8" width="12" height="16" rx="2" fill="url(#copperAwlBlade)"/>
+      <!-- Gleaming Tapered Rose-Copper Awl Needle Blade -->
+      <polygon points="84,-6 218,0 84,6" fill="url(#copperAwlBlade)"/>
+      <line x1="84" y1="-2" x2="212" y2="0" stroke="#fff0df" stroke-width="1.6" opacity="0.85"/>
+    </g>
+
+    <!-- Lustrous Hammered Rose-Copper Beads Clustered Near Cooled Stream -->
+    <g>
+      <circle cx="816" cy="614" r="17" fill="url(#roseCopperBead)"/>
+      <circle cx="811" cy="608" r="4.5" fill="#fff0df" opacity="0.72"/>
+      <ellipse cx="818" cy="618" rx="4" ry="2.5" fill="#290d05" opacity="0.65"/>
+
+      <circle cx="854" cy="624" r="15" fill="url(#roseCopperBead)"/>
+      <circle cx="850" cy="619" r="3.8" fill="#fff0df" opacity="0.72"/>
+
+      <circle cx="886" cy="608" r="14" fill="url(#roseCopperBead)"/>
+      <circle cx="882" cy="603" r="3.5" fill="#fff0df" opacity="0.68"/>
+
+      <circle cx="842" cy="592" r="13" fill="url(#roseCopperBead)"/>
+      <circle cx="838" cy="588" r="3.2" fill="#fff0df" opacity="0.7"/>
+
+      <circle cx="792" cy="642" r="12" fill="url(#roseCopperBead)"/>
+      <circle cx="788" cy="638" r="3" fill="#fff0df" opacity="0.7"/>
+
+      <!-- Rolled Tubular Hammered Copper Bead -->
+      <g transform="translate(888,638) rotate(22)">
+        <rect x="-18" y="-9" width="36" height="18" rx="6" fill="url(#copperAwlBlade)"/>
+        <line x1="-14" y1="-4" x2="14" y2="-4" stroke="#ffebd8" stroke-width="2" opacity="0.7"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Rising Glowing Furnace Sparks, Embers & Olive-Tinted Forge Motes -->
+  <g filter="url(#emberSpark)">
+    <circle cx="678" cy="368" r="3.2" fill="#ffe68c" opacity="0.92"/>
+    <circle cx="716" cy="322" r="2.6" fill="#ff9e36" opacity="0.88"/>
+    <circle cx="634" cy="296" r="2.2" fill="#ffd970" opacity="0.82"/>
+    <circle cx="754" cy="382" r="2.8" fill="#ff7c24" opacity="0.85"/>
+    <circle cx="586" cy="252" r="2.0" fill="#ffb84d" opacity="0.75"/>
+    <circle cx="782" cy="482" r="2.6" fill="#ffe285" opacity="0.9"/>
+    <circle cx="712" cy="518" r="2.4" fill="#ff8f2c" opacity="0.85"/>
+    <circle cx="776" cy="558" r="3.0" fill="#ffcf5c" opacity="0.88"/>
+    <circle cx="688" cy="552" r="2.2" fill="#ff701c" opacity="0.82"/>
+    <circle cx="642" cy="212" r="1.9" fill="#ffaa3d" opacity="0.68"/>
+    <circle cx="742" cy="264" r="2.1" fill="#ffd66b" opacity="0.72"/>
+    <circle cx="816" cy="336" r="1.8" fill="#ff8a28" opacity="0.65"/>
+    <circle cx="524" cy="288" r="1.9" fill="#a2bc72" opacity="0.62"/>
+    <circle cx="436" cy="336" r="2.1" fill="#8fa862" opacity="0.58"/>
+    <circle cx="352" cy="392" r="1.8" fill="#86d696" opacity="0.55"/>
+    <circle cx="294" cy="442" r="1.6" fill="#9eb572" opacity="0.52"/>
+    <circle cx="868" cy="412" r="1.7" fill="#ffad42" opacity="0.58"/>
+    <circle cx="924" cy="472" r="1.6" fill="#c79e64" opacity="0.48"/>
+    <circle cx="614" cy="174" r="1.7" fill="#ffcf6e" opacity="0.55"/>
+    <circle cx="702" cy="194" r="1.5" fill="#ff9430" opacity="0.52"/>
+    <circle cx="484" cy="216" r="1.6" fill="#adc47c" opacity="0.5"/>
+    <circle cx="834" cy="276" r="1.5" fill="#e8c882" opacity="0.48"/>
+    <circle cx="766" cy="604" r="2.4" fill="#fff0a6" opacity="0.9"/>
+    <circle cx="732" cy="614" r="2.0" fill="#ff8c28" opacity="0.86"/>
+  </g>
+
+  <!-- Seamless Outer Card Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

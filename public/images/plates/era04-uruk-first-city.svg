@@ -1,0 +1,401 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Void -->
+    <radialGradient id="bgVoid" cx="54%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#181611"/>
+      <stop offset="46%" stop-color="#0b0b10"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Warm Olive-Gold Chiaroscuro Spotlight Cone -->
+    <linearGradient id="spotCone" x1="66%" y1="0%" x2="46%" y2="85%">
+      <stop offset="0%" stop-color="#f7e3ae" stop-opacity="0.24"/>
+      <stop offset="38%" stop-color="#a2ad6e" stop-opacity="0.11"/>
+      <stop offset="78%" stop-color="#6b7a4b" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#6b7a4b" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Olive-Gold Backlight Aura Behind White Temple -->
+    <radialGradient id="urukAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b5ad6a" stop-opacity="0.46"/>
+      <stop offset="44%" stop-color="#6b7a4b" stop-opacity="0.22"/>
+      <stop offset="80%" stop-color="#3a4227" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Ground Cast Shadow -->
+    <radialGradient id="groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#020204" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#040407" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark Alluvial River Plain Terrain Island -->
+    <linearGradient id="plainSurface" x1="15%" y1="12%" x2="88%" y2="88%">
+      <stop offset="0%" stop-color="#483f31"/>
+      <stop offset="45%" stop-color="#342d22"/>
+      <stop offset="80%" stop-color="#221d16"/>
+      <stop offset="100%" stop-color="#14110d"/>
+    </linearGradient>
+    <linearGradient id="earthCutLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c251c"/>
+      <stop offset="55%" stop-color="#1b1611"/>
+      <stop offset="100%" stop-color="#0e0c0a"/>
+    </linearGradient>
+    <linearGradient id="earthCutRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a3124"/>
+      <stop offset="55%" stop-color="#221c15"/>
+      <stop offset="100%" stop-color="#100e0b"/>
+    </linearGradient>
+
+    <!-- Stepped Whitewashed Anu Temple Platform & Gleaming White Shrine -->
+    <linearGradient id="zigguratLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5dcc8"/>
+      <stop offset="48%" stop-color="#bfb299"/>
+      <stop offset="100%" stop-color="#877a63"/>
+    </linearGradient>
+    <linearGradient id="zigguratShadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8f8672"/>
+      <stop offset="50%" stop-color="#61594a"/>
+      <stop offset="100%" stop-color="#363128"/>
+    </linearGradient>
+    <linearGradient id="whiteShrineLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="52%" stop-color="#ece5d5"/>
+      <stop offset="100%" stop-color="#c4b89f"/>
+    </linearGradient>
+    <linearGradient id="whiteShrineShade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b8b09c"/>
+      <stop offset="100%" stop-color="#6b6354"/>
+    </linearGradient>
+
+    <!-- Terraced Ochre Mud-Brick Courtyard Houses -->
+    <linearGradient id="ochreLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c99f6c"/>
+      <stop offset="100%" stop-color="#8a653d"/>
+    </linearGradient>
+    <linearGradient id="ochreShade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6e5336"/>
+      <stop offset="100%" stop-color="#3a2a1b"/>
+    </linearGradient>
+    <linearGradient id="ochreRoof" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e875c"/>
+      <stop offset="55%" stop-color="#d4b180"/>
+      <stop offset="100%" stop-color="#a88454"/>
+    </linearGradient>
+
+    <!-- Carved Stone Cylinder Seal (Dark Lapis/Steatite) & Clay Impression Strip -->
+    <linearGradient id="sealStone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5d727c"/>
+      <stop offset="22%" stop-color="#314452"/>
+      <stop offset="52%" stop-color="#192530"/>
+      <stop offset="82%" stop-color="#2b3d4a"/>
+      <stop offset="100%" stop-color="#0e151c"/>
+    </linearGradient>
+    <linearGradient id="clayRoll" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cfa06e"/>
+      <stop offset="55%" stop-color="#9c7046"/>
+      <stop offset="100%" stop-color="#5c3f24"/>
+    </linearGradient>
+
+    <filter id="shrineGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="moteGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Warm Olive-Gold Backlight Aura -->
+  <ellipse cx="595" cy="400" rx="410" ry="285" fill="url(#urukAura)" filter="url(#softGlow)"/>
+
+  <!-- Chiaroscuro Spotlight Cone Illuminating Anu Temple Summit -->
+  <polygon points="710,-30 1130,-30 820,780 210,750" fill="url(#spotCone)"/>
+
+  <!-- Ground Cast Shadow Beneath River Plain Diorama -->
+  <ellipse cx="600" cy="750" rx="472" ry="96" fill="url(#groundShadow)"/>
+
+  <!-- Sweeping Dark Alluvial River Plain Diorama Island -->
+  <g id="river-plain-island">
+    <!-- Stratified Alluvial Cutaway Skirt -->
+    <path d="M150,554 L182,616 C272,704 452,748 646,742 C822,736 968,684 1030,608 L1054,548 C982,622 832,672 642,678 C444,684 260,636 150,554 Z" fill="url(#earthCutLeft)"/>
+    <path d="M612,678 C812,672 972,622 1054,548 L1030,608 C960,686 808,738 626,742 Z" fill="url(#earthCutRight)"/>
+    <!-- Alluvial Strata Lines -->
+    <path d="M204,616 C334,690 508,720 692,714 C832,710 950,668 1020,598" fill="none" stroke="#5d4f3c" stroke-width="1.8" opacity="0.36"/>
+
+    <!-- Top River Plain Plateau -->
+    <path d="M150,554 C194,458 354,404 568,396 C782,388 962,434 1040,510 C1054,524 1058,538 1054,548 C982,622 832,672 642,678 C444,684 260,636 150,554 Z" fill="url(#plainSurface)"/>
+    <path d="M158,546 C204,456 362,404 568,398 C772,390 946,434 1028,504" fill="none" stroke="#92a362" stroke-width="2.4" opacity="0.5"/>
+
+    <!-- Narrow Shimmering Euphrates Canal Skirting Left Rim of City -->
+    <path d="M188,542 C242,586 334,622 456,642 L488,632 C372,612 282,578 228,536 Z" fill="#1e4445"/>
+    <path d="M208,544 C264,584 352,618 466,636" fill="none" stroke="#70b5ad" stroke-width="2.2" opacity="0.52"/>
+
+    <!-- Outer Curved Mud-Brick City Wall Segment Framing Back Edge -->
+    <path d="M234,492 C336,436 492,412 674,418 C806,422 912,452 968,494" fill="none" stroke="#7d6444" stroke-width="11" stroke-linecap="round" opacity="0.72"/>
+    <path d="M234,487 C336,431 492,407 674,413 C806,417 912,447 968,489" fill="none" stroke="#bfa072" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <!-- BACK RING OF CONCENTRIC TERRACED OCHRE COURTYARD HOUSES & GRANARIES -->
+  <g id="back-urban-clusters">
+    <!-- Back-Left Cluster -->
+    <g transform="translate(278,448)">
+      <polygon points="0,30 42,14 82,28 40,46" fill="url(#ochreRoof)"/>
+      <polygon points="18,28 42,20 62,27 38,36" fill="#231910"/>
+      <polygon points="0,30 40,46 40,70 0,54" fill="url(#ochreShade)"/>
+      <polygon points="40,46 82,28 82,52 40,70" fill="url(#ochreLit)"/>
+    </g>
+    <g transform="translate(362,424)">
+      <polygon points="0,24 38,10 74,22 36,38" fill="url(#ochreRoof)"/>
+      <polygon points="16,22 38,15 56,21 34,29" fill="#231910"/>
+      <polygon points="0,24 36,38 36,60 0,46" fill="url(#ochreShade)"/>
+      <polygon points="36,38 74,22 74,44 36,60" fill="url(#ochreLit)"/>
+    </g>
+    <!-- Back-Right Cluster -->
+    <g transform="translate(762,434)">
+      <polygon points="0,24 40,10 78,24 38,40" fill="url(#ochreRoof)"/>
+      <polygon points="18,23 40,15 58,22 36,30" fill="#231910"/>
+      <polygon points="0,24 38,40 38,62 0,46" fill="url(#ochreShade)"/>
+      <polygon points="38,40 78,24 78,46 38,62" fill="url(#ochreLit)"/>
+    </g>
+    <g transform="translate(836,464)">
+      <polygon points="0,26 42,10 82,26 40,42" fill="url(#ochreRoof)"/>
+      <polygon points="18,24 42,16 62,24 38,33" fill="#231910"/>
+      <polygon points="0,26 40,42 40,66 0,50" fill="url(#ochreShade)"/>
+      <polygon points="40,42 82,26 82,50 40,66" fill="url(#ochreLit)"/>
+    </g>
+    <!-- Domed Mud-Brick Granaries (Left & Right Rear) -->
+    <g transform="translate(232,484)">
+      <path d="M4,34 L4,18 C4,6 16,0 26,0 C36,0 48,6 48,18 L48,34 C48,40 36,44 26,44 C16,44 4,40 4,34 Z" fill="url(#ochreLit)"/>
+      <path d="M4,34 L4,18 C4,6 16,0 26,0 L26,44 C16,44 4,40 4,34 Z" fill="url(#ochreShade)" opacity="0.55"/>
+    </g>
+    <g transform="translate(918,488)">
+      <path d="M4,34 L4,18 C4,6 16,0 26,0 C36,0 48,6 48,18 L48,34 C48,40 36,44 26,44 C16,44 4,40 4,34 Z" fill="url(#ochreLit)"/>
+      <path d="M4,34 L4,18 C4,6 16,0 26,0 L26,44 C16,44 4,40 4,34 Z" fill="url(#ochreShade)" opacity="0.55"/>
+    </g>
+  </g>
+
+  <!-- HERO CENTERPIECE: Stepped Whitewashed Mud-Brick Anu Temple Platform & Crown White Shrine -->
+  <g id="anu-ziggurat-temple">
+    <!-- Cast Shadow Beneath Monumental Platform -->
+    <polygon points="392,506 594,598 812,506 606,422" fill="#0d0a07" opacity="0.82"/>
+
+    <!-- LOWER STEPPED BATTERED PLATFORM TIER 1 -->
+    <!-- Left Shaded Battered Wall -->
+    <polygon points="414,486 594,568 594,474 434,404" fill="url(#zigguratShadow)"/>
+    <!-- Right Sunlit Battered Wall -->
+    <polygon points="594,568 784,486 764,404 594,474" fill="url(#zigguratLit)"/>
+    <!-- Tier 1 Flat Terrace Roof -->
+    <polygon points="434,404 594,342 764,404 594,474" fill="#d9ceb8"/>
+
+    <!-- Buttressed & Recessed Sacred Niches Along Tier 1 Facades -->
+    <g opacity="0.45">
+      <polygon points="454,418 470,425 462,504 446,496" fill="#2c261e"/>
+      <polygon points="494,435 510,442 504,524 488,516" fill="#2c261e"/>
+      <polygon points="536,453 552,460 548,544 532,536" fill="#2c261e"/>
+      <polygon points="632,462 648,455 654,538 638,546" fill="#6b5e4b"/>
+      <polygon points="674,444 690,437 698,518 682,526" fill="#6b5e4b"/>
+      <polygon points="716,426 732,419 742,498 726,506" fill="#6b5e4b"/>
+    </g>
+
+    <!-- UPPER STEPPED BATTERED PLATFORM TIER 2 -->
+    <polygon points="462,402 594,460 594,394 476,342" fill="url(#zigguratShadow)"/>
+    <polygon points="594,460 734,402 720,342 594,394" fill="url(#zigguratLit)"/>
+    <!-- Tier 2 Summit Terrace -->
+    <polygon points="476,342 594,294 720,342 594,394" fill="#ebe3d2"/>
+    <!-- Recessed Niches Along Tier 2 -->
+    <g opacity="0.42">
+      <polygon points="496,354 508,359 502,418 490,412" fill="#2e281f"/>
+      <polygon points="534,370 546,375 542,436 530,430" fill="#2e281f"/>
+      <polygon points="632,380 644,375 648,434 636,440" fill="#6b5e4b"/>
+      <polygon points="672,364 684,359 690,416 678,422" fill="#6b5e4b"/>
+    </g>
+
+    <!-- MONUMENTAL CEREMONIAL STAIRCASE ASCENDING FRONT-RIGHT FACE -->
+    <g id="temple-staircase">
+      <!-- Staircase Balustrade Body -->
+      <polygon points="594,474 632,458 632,578 594,596" fill="#d9ceb8"/>
+      <polygon points="594,474 584,470 584,590 594,596" fill="#5e5648"/>
+      <!-- Stepped Treads Descending Ceremonially -->
+      <g stroke="#6b5f4c" stroke-width="2" opacity="0.72">
+        <line x1="594" y1="488" x2="632" y2="472"/>
+        <line x1="594" y1="502" x2="632" y2="486"/>
+        <line x1="594" y1="516" x2="632" y2="500"/>
+        <line x1="594" y1="530" x2="632" y2="514"/>
+        <line x1="594" y1="544" x2="632" y2="528"/>
+        <line x1="594" y1="558" x2="632" y2="542"/>
+        <line x1="594" y1="572" x2="632" y2="556"/>
+      </g>
+    </g>
+
+    <!-- CROWN SUMMIT: GLEAMING WHITEWASHED ANU WHITE TEMPLE SHRINE -->
+    <g id="white-temple">
+      <!-- Soft Radiant Glow Halo Around Gleaming White Shrine -->
+      <ellipse cx="596" cy="296" rx="110" ry="62" fill="#fff7de" opacity="0.22" filter="url(#shrineGlow)"/>
+      <!-- Shrine Left Shaded Gypsum Wall -->
+      <polygon points="522,334 594,364 594,284 522,256" fill="url(#whiteShrineShade)"/>
+      <!-- Shrine Right Gleaming Sunlit Whitewashed Wall -->
+      <polygon points="594,364 672,332 672,254 594,284" fill="url(#whiteShrineLit)"/>
+      <!-- Shrine Flat Roof Terrace with Parapet -->
+      <polygon points="522,256 598,226 672,254 594,284" fill="#fffdf6"/>
+      <polygon points="538,256 598,233 656,254 594,277" fill="#ded6c3"/>
+
+      <!-- Iconic Mesopotamian Buttressed-and-Recessed White Temple Facade -->
+      <g fill="#524a3e" opacity="0.52">
+        <polygon points="534,262 544,266 544,344 534,340"/>
+        <polygon points="554,270 564,274 564,352 554,348"/>
+        <polygon points="574,278 584,282 584,360 574,356"/>
+      </g>
+      <g fill="#a69a84" opacity="0.55">
+        <polygon points="608,280 618,276 618,354 608,358"/>
+        <polygon points="628,272 638,268 638,346 628,350"/>
+        <polygon points="648,264 658,260 658,338 648,342"/>
+      </g>
+      <!-- Dark Recessed Sacred Sanctuary Portal Doorway -->
+      <polygon points="625,351 641,344 641,316 625,323" fill="#241e17"/>
+      <!-- Crisp Sunlit Top Roof Catchlight & Olive Left Rim Edge -->
+      <polyline points="522,256 598,226 672,254" fill="none" stroke="#ffffff" stroke-width="2.2" opacity="0.85"/>
+      <line x1="522" y1="256" x2="522" y2="334" stroke="#b4c684" stroke-width="2.2" opacity="0.65"/>
+    </g>
+  </g>
+
+  <!-- FOREGROUND CONCENTRIC CLUSTERS OF TERRACED OCHRE COURTYARD HOUSES -->
+  <g id="front-urban-clusters">
+    <!-- Left-Midground Dense Urban Quarter -->
+    <g transform="translate(268,510)">
+      <polygon points="0,28 46,10 92,28 46,46" fill="url(#ochreRoof)"/>
+      <polygon points="20,27 46,17 70,27 44,37" fill="#1e150e"/>
+      <polygon points="0,28 46,46 46,74 0,56" fill="url(#ochreShade)"/>
+      <polygon points="46,46 92,28 92,56 46,74" fill="url(#ochreLit)"/>
+    </g>
+    <g transform="translate(362,538)">
+      <polygon points="0,30 50,10 98,30 48,50" fill="url(#ochreRoof)"/>
+      <polygon points="22,29 50,18 76,29 48,40" fill="#1c140d"/>
+      <polygon points="0,30 48,50 48,78 0,58" fill="url(#ochreShade)"/>
+      <polygon points="48,50 98,30 98,58 48,78" fill="url(#ochreLit)"/>
+    </g>
+    <g transform="translate(462,570)">
+      <polygon points="0,26 44,8 88,26 44,44" fill="url(#ochreRoof)"/>
+      <polygon points="18,25 44,15 68,25 42,35" fill="#1e150e"/>
+      <polygon points="0,26 44,44 44,70 0,52" fill="url(#ochreShade)"/>
+      <polygon points="44,44 88,26 88,52 44,70" fill="url(#ochreLit)"/>
+    </g>
+    <!-- Lower-Left Smaller Compound -->
+    <g transform="translate(328,578)">
+      <polygon points="0,22 36,8 72,22 36,36" fill="url(#ochreRoof)"/>
+      <polygon points="16,21 36,13 54,21 34,29" fill="#1b130c"/>
+      <polygon points="0,22 36,36 36,56 0,42" fill="url(#ochreShade)"/>
+      <polygon points="36,36 72,22 72,42 36,56" fill="url(#ochreLit)"/>
+    </g>
+
+    <!-- Right-Midground Dense Urban Quarter -->
+    <g transform="translate(808,512)">
+      <polygon points="0,28 48,10 94,28 46,46" fill="url(#ochreRoof)"/>
+      <polygon points="20,27 48,17 72,27 44,37" fill="#1e150e"/>
+      <polygon points="0,28 46,46 46,74 0,56" fill="url(#ochreShade)"/>
+      <polygon points="46,46 94,28 94,56 46,74" fill="url(#ochreLit)"/>
+    </g>
+    <g transform="translate(712,542)">
+      <polygon points="0,28 48,10 96,28 48,46" fill="url(#ochreRoof)"/>
+      <polygon points="20,27 48,17 74,27 46,37" fill="#1c140d"/>
+      <polygon points="0,28 48,46 48,74 0,56" fill="url(#ochreShade)"/>
+      <polygon points="48,46 96,28 96,56 48,74" fill="url(#ochreLit)"/>
+    </g>
+    <g transform="translate(896,542)">
+      <polygon points="0,22 36,8 72,22 36,36" fill="url(#ochreRoof)"/>
+      <polygon points="16,21 36,13 54,21 34,29" fill="#1b130c"/>
+      <polygon points="0,22 36,36 36,56 0,42" fill="url(#ochreShade)"/>
+      <polygon points="36,36 72,22 72,42 36,56" fill="url(#ochreLit)"/>
+    </g>
+    <!-- Front-Center Small Courtyard Precinct Below Stairs -->
+    <g transform="translate(556,594)">
+      <polygon points="0,22 38,8 76,22 38,36" fill="url(#ochreRoof)"/>
+      <polygon points="16,21 38,13 58,21 36,29" fill="#1e150e"/>
+      <polygon points="0,22 38,36 38,56 0,42" fill="url(#ochreShade)"/>
+      <polygon points="38,36 76,22 76,42 38,56" fill="url(#ochreLit)"/>
+    </g>
+  </g>
+
+  <!-- FOREGROUND RIGHT BASE: Carved Stone Cylinder Seal & Rolled Clay Relief Impression -->
+  <g id="cylinder-seal-artifact" transform="translate(718,622) rotate(-14)">
+    <!-- Cast Shadow -->
+    <ellipse cx="64" cy="36" rx="108" ry="20" fill="#060504" opacity="0.88"/>
+
+    <!-- Rolled Soft Ochre Clay Strip Showing Embossed Seal Relief Impressions -->
+    <path d="M56,10 L176,10 C184,18 182,34 174,40 L56,40 Z" fill="url(#clayRoll)" stroke="#4a311a" stroke-width="1.4"/>
+    <!-- Embossed Geometric Sumerian Temple & Grain Relief Pattern on Clay -->
+    <g fill="none" stroke="#f0cba0" stroke-width="1.6" opacity="0.72">
+      <path d="M74,32 L74,18 L86,18 L86,32 M98,32 L106,18 L114,32 M126,18 L126,32 L138,32 L138,18 M152,32 L160,18 L168,32"/>
+      <line x1="68" y1="14" x2="172" y2="14" stroke="#5e3e22" stroke-width="1.2"/>
+      <line x1="68" y1="36" x2="172" y2="36" stroke="#5e3e22" stroke-width="1.2"/>
+    </g>
+
+    <!-- Carved Cylindrical Dark Steatite / Lapis-Tinted Mesopotamian Stone Seal -->
+    <g>
+      <path d="M-24,4 L54,4 C62,4 66,14 66,24 C66,34 62,44 54,44 L-24,44 Z" fill="url(#sealStone)"/>
+      <!-- Left Circular Flat End of Cylinder Seal with Central Bore Hole -->
+      <ellipse cx="-24" cy="24" rx="10" ry="20" fill="#3a4e5c" stroke="#141e26" stroke-width="1.5"/>
+      <ellipse cx="-24" cy="24" rx="3.5" ry="7" fill="#0b1014"/>
+      <!-- Intaglio Carved Relief Bands Around Cylinder Body -->
+      <g fill="none" stroke="#96b2be" stroke-width="1.4" opacity="0.65">
+        <path d="M-8,8 C-4,16 -4,32 -8,40"/>
+        <path d="M44,8 C48,16 48,32 44,40"/>
+        <path d="M4,12 L16,18 L4,24 L16,30 L4,36"/>
+        <path d="M24,14 L34,14 L34,34 L24,34 Z"/>
+      </g>
+      <!-- Specular Stone Highlight Along Top Crest of Cylinder -->
+      <line x1="-18" y1="11" x2="52" y2="11" stroke="#c8dfe6" stroke-width="2.2" stroke-linecap="round" opacity="0.72"/>
+    </g>
+  </g>
+
+  <!-- Floating Warm Golden-Olive Atmospheric Dust Motes -->
+  <g filter="url(#moteGlow)">
+    <circle cx="486" cy="176" r="2.2" fill="#f5e0a2" opacity="0.65"/>
+    <circle cx="596" cy="144" r="2.5" fill="#fff4c4" opacity="0.62"/>
+    <circle cx="688" cy="186" r="1.9" fill="#a8bc7a" opacity="0.64"/>
+    <circle cx="774" cy="236" r="2.3" fill="#f2da96" opacity="0.58"/>
+    <circle cx="386" cy="242" r="1.8" fill="#95aa68" opacity="0.55"/>
+    <circle cx="852" cy="296" r="2.0" fill="#f7e2a4" opacity="0.52"/>
+    <circle cx="318" cy="316" r="1.7" fill="#ebd594" opacity="0.5"/>
+    <circle cx="534" cy="212" r="2.1" fill="#fff2be" opacity="0.6"/>
+    <circle cx="654" cy="242" r="1.6" fill="#a4b876" opacity="0.62"/>
+    <circle cx="742" cy="304" r="2.1" fill="#f5de9c" opacity="0.55"/>
+    <circle cx="918" cy="356" r="1.8" fill="#9fb270" opacity="0.48"/>
+    <circle cx="256" cy="396" r="1.6" fill="#8fa362" opacity="0.46"/>
+    <circle cx="446" cy="306" r="1.6" fill="#fae29c" opacity="0.52"/>
+    <circle cx="822" cy="378" r="1.8" fill="#f7de96" opacity="0.52"/>
+    <circle cx="968" cy="426" r="1.7" fill="#a6b977" opacity="0.45"/>
+    <circle cx="556" cy="126" r="1.8" fill="#f2d992" opacity="0.5"/>
+    <circle cx="718" cy="146" r="1.5" fill="#9eb26f" opacity="0.46"/>
+    <circle cx="878" cy="222" r="1.6" fill="#eed58e" opacity="0.44"/>
+    <circle cx="404" cy="382" r="1.6" fill="#f7df98" opacity="0.48"/>
+    <circle cx="772" cy="422" r="1.7" fill="#fff2c2" opacity="0.5"/>
+  </g>
+
+  <!-- Seamless Outer Card Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

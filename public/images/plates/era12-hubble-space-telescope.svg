@@ -1,0 +1,446 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Obsidian Void Background -->
+    <radialGradient id="bgVoid" cx="56%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#10182a"/>
+      <stop offset="42%" stop-color="#0a0d18"/>
+      <stop offset="78%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Edge Vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="70%">
+      <stop offset="55%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.98"/>
+    </radialGradient>
+
+    <!-- Museum Chiaroscuro Spotlight Cone -->
+    <linearGradient id="spotBeam" x1="82%" y1="0%" x2="36%" y2="85%">
+      <stop offset="0%" stop-color="#9ec5ff" stop-opacity="0.22"/>
+      <stop offset="35%" stop-color="#3a70b8" stop-opacity="0.11"/>
+      <stop offset="75%" stop-color="#3a70b8" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Hero Cobalt Rim Halo -->
+    <radialGradient id="rimHalo" cx="54%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#5a96e8" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#3a70b8" stop-opacity="0.16"/>
+      <stop offset="78%" stop-color="#1d3866" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Deep-Field Nebula Wisps -->
+    <radialGradient id="nebulaCobalt" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4d8ae0" stop-opacity="0.28"/>
+      <stop offset="48%" stop-color="#254880" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaAmber" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d49558" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#7c4b2c" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6084d4" stop-opacity="0.2"/>
+      <stop offset="55%" stop-color="#1e2952" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Silver Thermal-Foil Cylinder Shading -->
+    <linearGradient id="silverFoilMain" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5282c8"/>
+      <stop offset="12%" stop-color="#d7e4f5"/>
+      <stop offset="26%" stop-color="#ffffff"/>
+      <stop offset="38%" stop-color="#9aa9be"/>
+      <stop offset="56%" stop-color="#4a5568"/>
+      <stop offset="74%" stop-color="#1b2230"/>
+      <stop offset="88%" stop-color="#121824"/>
+      <stop offset="100%" stop-color="#2b4f85"/>
+    </linearGradient>
+
+    <linearGradient id="silverFoilAft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4b7dc6"/>
+      <stop offset="10%" stop-color="#c3d4ea"/>
+      <stop offset="22%" stop-color="#f2f7ff"/>
+      <stop offset="35%" stop-color="#8695ab"/>
+      <stop offset="54%" stop-color="#3c4657"/>
+      <stop offset="76%" stop-color="#151b27"/>
+      <stop offset="92%" stop-color="#0d111a"/>
+      <stop offset="100%" stop-color="#294c82"/>
+    </linearGradient>
+
+    <linearGradient id="goldThermalPanel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c89e5c"/>
+      <stop offset="35%" stop-color="#7c5b2d"/>
+      <stop offset="72%" stop-color="#3a2a16"/>
+      <stop offset="100%" stop-color="#1c150c"/>
+    </linearGradient>
+
+    <linearGradient id="darkBaffle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b263c"/>
+      <stop offset="45%" stop-color="#090c14"/>
+      <stop offset="100%" stop-color="#030408"/>
+    </linearGradient>
+
+    <!-- Primary Mirror Interior Gleam -->
+    <radialGradient id="mirrorGleam" cx="42%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="28%" stop-color="#8cc4ff" stop-opacity="0.72"/>
+      <stop offset="62%" stop-color="#3a70b8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Aperture Door Metallic Rim -->
+    <linearGradient id="doorMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef5ff"/>
+      <stop offset="30%" stop-color="#96acc9"/>
+      <stop offset="65%" stop-color="#384459"/>
+      <stop offset="100%" stop-color="#182132"/>
+    </linearGradient>
+
+    <!-- Solar Wing Cobalt Photovoltaic Gradient -->
+    <linearGradient id="solarPanelTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#69a5f5"/>
+      <stop offset="18%" stop-color="#3a70b8"/>
+      <stop offset="48%" stop-color="#1b3a6e"/>
+      <stop offset="76%" stop-color="#10254a"/>
+      <stop offset="100%" stop-color="#2a5596"/>
+    </linearGradient>
+
+    <linearGradient id="solarPanelBot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f88d6"/>
+      <stop offset="25%" stop-color="#234882"/>
+      <stop offset="62%" stop-color="#12274d"/>
+      <stop offset="88%" stop-color="#0c1b36"/>
+      <stop offset="100%" stop-color="#3a70b8"/>
+    </linearGradient>
+
+    <linearGradient id="solarSheen" x1="0%" y1="0%" x2="100%" y2="40%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="44%" stop-color="#b8d8ff" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#7eb6ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Parabolic Dish Gradient -->
+    <radialGradient id="dishGrad" cx="35%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#eef5ff"/>
+      <stop offset="42%" stop-color="#98abc4"/>
+      <stop offset="78%" stop-color="#39465c"/>
+      <stop offset="100%" stop-color="#182030"/>
+    </radialGradient>
+
+    <!-- Soft Glow Filters -->
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="heavyBloom" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="crispGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Space Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Distant Deep-Field Nebula Field (kept off top-left pill zone) -->
+  <g opacity="0.9">
+    <ellipse cx="830" cy="300" rx="290" ry="150" transform="rotate(-18 830 300)" fill="url(#nebulaCobalt)" filter="url(#heavyBloom)"/>
+    <ellipse cx="900" cy="430" rx="210" ry="110" transform="rotate(24 900 430)" fill="url(#nebulaAmber)" filter="url(#heavyBloom)"/>
+    <ellipse cx="420" cy="640" rx="260" ry="125" transform="rotate(-14 420 640)" fill="url(#nebulaIndigo)" filter="url(#heavyBloom)"/>
+    <ellipse cx="720" cy="590" rx="240" ry="120" transform="rotate(10 720 590)" fill="url(#nebulaCobalt)" filter="url(#heavyBloom)"/>
+  </g>
+
+  <!-- Distant Swirling Pinprick Galaxies -->
+  <g opacity="0.82">
+    <!-- Spiral Galaxy 1 (upper right) -->
+    <g transform="translate(955, 225) rotate(-28)">
+      <ellipse cx="0" cy="0" rx="34" ry="11" fill="#4f88d6" opacity="0.24" filter="url(#crispGlow)"/>
+      <path d="M -26,2 C -14,-8 12,-7 24,-2 M 26,-2 C 14,8 -12,7 -24,2" fill="none" stroke="#a6ceff" stroke-width="1.1" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="6" ry="3.2" fill="#eef6ff" filter="url(#crispGlow)"/>
+    </g>
+    <!-- Spiral Galaxy 2 (mid-right amber) -->
+    <g transform="translate(1035, 445) rotate(22)">
+      <ellipse cx="0" cy="0" rx="26" ry="9" fill="#e2a86b" opacity="0.22" filter="url(#crispGlow)"/>
+      <path d="M -20,1 C -10,-6 10,-6 20,-1 M 19,2 C 8,7 -10,6 -19,1" fill="none" stroke="#f6d4a8" stroke-width="0.9" opacity="0.62"/>
+      <ellipse cx="0" cy="0" rx="4.5" ry="2.5" fill="#fff3e0"/>
+    </g>
+    <!-- Spiral Galaxy 3 (lower left) -->
+    <g transform="translate(245, 670) rotate(-36)">
+      <ellipse cx="0" cy="0" rx="30" ry="10" fill="#528ce0" opacity="0.22" filter="url(#crispGlow)"/>
+      <path d="M -22,2 C -12,-7 10,-6 22,-2 M 21,-1 C 10,7 -11,6 -20,2" fill="none" stroke="#b5d6ff" stroke-width="0.95" opacity="0.58"/>
+      <ellipse cx="0" cy="0" rx="5" ry="2.6" fill="#e8f3ff"/>
+    </g>
+    <!-- Spiral Galaxy 4 (lower center-right) -->
+    <g transform="translate(865, 735) rotate(14)">
+      <ellipse cx="0" cy="0" rx="20" ry="6.5" fill="#6ca0eb" opacity="0.2" filter="url(#crispGlow)"/>
+      <ellipse cx="0" cy="0" rx="3.8" ry="2" fill="#e0efff"/>
+    </g>
+    <!-- Distant Elliptical Galaxy -->
+    <g transform="translate(165, 365) rotate(18)">
+      <ellipse cx="0" cy="0" rx="16" ry="5.5" fill="#d9a773" opacity="0.18" filter="url(#crispGlow)"/>
+      <ellipse cx="0" cy="0" rx="3.5" ry="2" fill="#fff0dc"/>
+    </g>
+  </g>
+
+  <!-- Museum Chiaroscuro Spotlight Cone & Cobalt Halo -->
+  <polygon points="620,0 1180,0 780,900 180,900" fill="url(#spotBeam)"/>
+  <ellipse cx="610" cy="445" rx="420" ry="300" fill="url(#rimHalo)"/>
+
+  <!-- Subtle Floating Space Dust Reflection Base (very delicate obsidian gravity plane) -->
+  <ellipse cx="605" cy="742" rx="330" ry="28" fill="#18325c" opacity="0.16" filter="url(#heavyBloom)"/>
+  <ellipse cx="605" cy="742" rx="190" ry="12" fill="#04050a" opacity="0.55" filter="url(#softGlow)"/>
+
+  <!-- ========================================================= -->
+  <!-- HERO SUBJECT: HUBBLE SPACE TELESCOPE 3D SCULPTURAL MODEL -->
+  <!-- ========================================================= -->
+  <g transform="translate(595, 450) rotate(-23)">
+
+    <!-- Back High-Gain Dish Antenna (behind telescope body) -->
+    <g>
+      <line x1="-135" y1="-65" x2="-195" y2="-152" stroke="#5b7396" stroke-width="4.5" stroke-linecap="round"/>
+      <line x1="-135" y1="-65" x2="-195" y2="-152" stroke="#c8dcf7" stroke-width="1.2" stroke-linecap="round"/>
+      <ellipse cx="-202" cy="-160" rx="28" ry="15" transform="rotate(-35 -202 -160)" fill="url(#dishGrad)" stroke="#7cb0f2" stroke-width="1"/>
+      <ellipse cx="-200" cy="-159" rx="17" ry="8.5" transform="rotate(-35 -200 -159)" fill="#1d2b44" opacity="0.55"/>
+      <line x1="-202" y1="-160" x2="-185" y2="-173" stroke="#d9e8ff" stroke-width="1.6"/>
+      <circle cx="-184" cy="-174" r="3" fill="#ffffff"/>
+    </g>
+
+    <!-- UPPER SOLAR WING (stretched gracefully up-left, well clear of top-left pill) -->
+    <g>
+      <!-- Rotating Mast & Structural Yoke -->
+      <rect x="-46" y="-102" width="16" height="44" rx="4" fill="url(#silverFoilMain)" stroke="#88b8f5" stroke-width="0.9"/>
+      <line x1="-38" y1="-102" x2="-38" y2="-328" stroke="#8ea4c2" stroke-width="4.5"/>
+      <line x1="-38" y1="-102" x2="-38" y2="-328" stroke="#eef6ff" stroke-width="1.3"/>
+      <!-- Cross spreader bars -->
+      <line x1="-98" y1="-116" x2="22" y2="-116" stroke="#9eb5d4" stroke-width="4"/>
+      <line x1="-98" y1="-325" x2="22" y2="-325" stroke="#9eb5d4" stroke-width="4"/>
+
+      <!-- Left Wing Panel -->
+      <polygon points="-98,-118 -44,-118 -44,-323 -98,-323" fill="url(#solarPanelTop)" stroke="#6fa8f5" stroke-width="1.5"/>
+      <!-- Right Wing Panel -->
+      <polygon points="-32,-118 22,-118 22,-323 -32,-323" fill="url(#solarPanelTop)" stroke="#88bcf9" stroke-width="1.5"/>
+
+      <!-- Photovoltaic Cell Grid Lines (Upper Wing) -->
+      <g stroke="#7db7ff" stroke-opacity="0.38" stroke-width="0.85">
+        <line x1="-98" y1="-144" x2="-44" y2="-144"/>
+        <line x1="-98" y1="-170" x2="-44" y2="-170"/>
+        <line x1="-98" y1="-196" x2="-44" y2="-196"/>
+        <line x1="-98" y1="-222" x2="-44" y2="-222"/>
+        <line x1="-98" y1="-248" x2="-44" y2="-248"/>
+        <line x1="-98" y1="-274" x2="-44" y2="-274"/>
+        <line x1="-98" y1="-300" x2="-44" y2="-300"/>
+        <line x1="-80" y1="-118" x2="-80" y2="-323"/>
+        <line x1="-62" y1="-118" x2="-62" y2="-323"/>
+
+        <line x1="-32" y1="-144" x2="22" y2="-144"/>
+        <line x1="-32" y1="-170" x2="22" y2="-170"/>
+        <line x1="-32" y1="-196" x2="22" y2="-196"/>
+        <line x1="-32" y1="-222" x2="22" y2="-222"/>
+        <line x1="-32" y1="-248" x2="22" y2="-248"/>
+        <line x1="-32" y1="-274" x2="22" y2="-274"/>
+        <line x1="-32" y1="-300" x2="22" y2="-300"/>
+        <line x1="-14" y1="-118" x2="-14" y2="-323"/>
+        <line x1="4" y1="-118" x2="4" y2="-323"/>
+      </g>
+
+      <!-- Specular Sheen Sweep across Upper Solar Wing -->
+      <polygon points="-98,-118 -44,-118 -44,-323 -98,-323" fill="url(#solarSheen)"/>
+      <polygon points="-32,-118 22,-118 22,-323 -32,-323" fill="url(#solarSheen)"/>
+      <!-- Cobalt Rim Edge Highlight -->
+      <line x1="22" y1="-118" x2="22" y2="-323" stroke="#b3d7ff" stroke-width="2" filter="url(#crispGlow)"/>
+    </g>
+
+    <!-- ================================================= -->
+    <!-- MAIN TELESCOPE BODY: AFT SHROUD + OPTICAL TUBE    -->
+    <!-- ================================================= -->
+
+    <!-- Rear Bulkhead & Aft Shroud (wider scientific instrument section) -->
+    <g>
+      <!-- Aft Rear Cap -->
+      <ellipse cx="-250" cy="0" rx="22" ry="84" fill="#161f30" stroke="#4c7bc4" stroke-width="1.5"/>
+      <!-- Aft Shroud Cylinder -->
+      <path d="M -250,-84 L -56,-84 A 24,84 0 0,1 -56,84 L -250,84 A 22,84 0 0,1 -250,-84 Z" fill="url(#silverFoilAft)"/>
+
+      <!-- Sculpted Thermal Foil Panel Seams & Ribs on Aft Shroud -->
+      <path d="M -212,-84 A 22,84 0 0,1 -212,84" fill="none" stroke="#0d1320" stroke-width="2.2" opacity="0.72"/>
+      <path d="M -210,-84 A 22,84 0 0,1 -210,84" fill="none" stroke="#cfe2ff" stroke-width="1" opacity="0.5"/>
+      <path d="M -154,-84 A 23,84 0 0,1 -154,84" fill="none" stroke="#0c121e" stroke-width="2.5" opacity="0.76"/>
+      <path d="M -151,-84 A 23,84 0 0,1 -151,84" fill="none" stroke="#dcebff" stroke-width="1.1" opacity="0.58"/>
+      <path d="M -98,-84 A 23,84 0 0,1 -98,84" fill="none" stroke="#0d1320" stroke-width="2.2" opacity="0.72"/>
+
+      <!-- Equipment Bay Access Doors (subtle beveled plates) -->
+      <path d="M -204,-42 L -160,-42 L -160,12 L -204,12 Z" fill="url(#goldThermalPanel)" opacity="0.65" stroke="#b9c8dc" stroke-width="1"/>
+      <path d="M -144,-22 L -106,-22 L -106,34 L -144,34 Z" fill="#1d2738" opacity="0.78" stroke="#7da8e0" stroke-width="1"/>
+      <!-- Subtle silver handrail / thermal crinkle specular strips -->
+      <path d="M -235,-58 L -75,-58" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity="0.58"/>
+      <path d="M -242,-44 L -68,-44" stroke="#a8cbff" stroke-width="1.3" stroke-linecap="round" opacity="0.5"/>
+      <path d="M -238,76 L -64,76" stroke="#3a70b8" stroke-width="2.4" stroke-linecap="round" opacity="0.78" filter="url(#crispGlow)"/>
+
+      <!-- Transition Ring Collar (Aft Shroud to Forward OTA) -->
+      <path d="M -58,-84 L -40,-66 A 20,66 0 0,1 -40,66 L -58,84 A 24,84 0 0,0 -58,-84 Z" fill="url(#silverFoilMain)" stroke="#92bcf7" stroke-width="1"/>
+    </g>
+
+    <!-- Forward Optical Tube Assembly (Iconic Mirror-Bright Silver Foil Cylinder) -->
+    <g>
+      <path d="M -42,-66 L 218,-66 A 20,66 0 0,1 218,66 L -42,66 A 20,66 0 0,0 -42,-66 Z" fill="url(#silverFoilMain)"/>
+
+      <!-- Silver Thermal-Foil Faceted Sheen & Circumferential Structural Rings -->
+      <path d="M 18,-66 A 20,66 0 0,1 18,66" fill="none" stroke="#101726" stroke-width="2.2" opacity="0.65"/>
+      <path d="M 21,-66 A 20,66 0 0,1 21,66" fill="none" stroke="#e4f0ff" stroke-width="1.1" opacity="0.65"/>
+      <path d="M 88,-66 A 20,66 0 0,1 88,66" fill="none" stroke="#101726" stroke-width="2.2" opacity="0.65"/>
+      <path d="M 91,-66 A 20,66 0 0,1 91,66" fill="none" stroke="#e4f0ff" stroke-width="1.1" opacity="0.65"/>
+      <path d="M 158,-66 A 20,66 0 0,1 158,66" fill="none" stroke="#101726" stroke-width="2.2" opacity="0.68"/>
+      <path d="M 161,-66 A 20,66 0 0,1 161,66" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.7"/>
+
+      <!-- Mirror-Bright Specular Foil Crinkle Highlights -->
+      <path d="M -28,-46 L 205,-46" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" opacity="0.72"/>
+      <path d="M -22,-36 L 198,-36" stroke="#c8e2ff" stroke-width="1.8" stroke-linecap="round" opacity="0.58"/>
+      <path d="M -18,-56 L 200,-56" stroke="#7cb4ff" stroke-width="1.4" stroke-linecap="round" opacity="0.65"/>
+      <!-- Subtle Foil Facet Shimmer Patches -->
+      <polygon points="28,-52 78,-50 74,-28 24,-30" fill="#ffffff" opacity="0.16"/>
+      <polygon points="104,-50 148,-52 144,-26 100,-28" fill="#ffffff" opacity="0.22"/>
+      <polygon points="168,-49 204,-48 202,-26 166,-28" fill="#ffffff" opacity="0.18"/>
+
+      <!-- Fine Guidance Sensor & External Handrail -->
+      <rect x="46" y="-8" width="66" height="14" rx="4" fill="#233047" stroke="#7aa8e4" stroke-width="0.9"/>
+      <line x1="126" y1="22" x2="188" y2="22" stroke="#b9d4f7" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+      <!-- Strong Cobalt Rim Light along Bottom Edge -->
+      <path d="M -38,62 L 210,62" stroke="#4d8ae0" stroke-width="2.8" stroke-linecap="round" opacity="0.88" filter="url(#crispGlow)"/>
+    </g>
+
+    <!-- Forward Aperture Ring, Dark Baffled Interior & Polished Mirror Gleam -->
+    <g>
+      <!-- Outer Beveled Silver Rim -->
+      <ellipse cx="218" cy="0" rx="22" ry="67" fill="url(#doorMetal)" stroke="#cce3ff" stroke-width="1.8"/>
+      <!-- Deep Obsidian Baffled Tube Interior -->
+      <ellipse cx="218" cy="0" rx="17" ry="59" fill="url(#darkBaffle)"/>
+      <!-- Concentric Optical Baffle Rings inside Tube -->
+      <ellipse cx="215" cy="0" rx="13.5" ry="48" fill="none" stroke="#223454" stroke-width="1.4" opacity="0.75"/>
+      <ellipse cx="212" cy="0" rx="10" ry="37" fill="none" stroke="#314e7d" stroke-width="1.2" opacity="0.7"/>
+      <!-- Polished Primary Mirror Interior Gleam -->
+      <ellipse cx="213" cy="-3" rx="13" ry="42" fill="url(#mirrorGleam)" filter="url(#softGlow)"/>
+      <path d="M 210,-28 C 219,-16 219,14 210,28" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.9" filter="url(#crispGlow)"/>
+      <circle cx="215" cy="-12" r="3.2" fill="#ffffff" filter="url(#crispGlow)"/>
+    </g>
+
+    <!-- OPEN APERTURE DOOR (hinged gracefully upward at the front rim) -->
+    <g>
+      <!-- Hinge Bracket -->
+      <rect x="208" y="-73" width="16" height="10" rx="2" fill="#9fb5d4" stroke="#e4f0ff" stroke-width="0.8"/>
+      <!-- Open Circular Lid in 3D Foreshortening -->
+      <ellipse cx="248" cy="-102" rx="54" ry="20" transform="rotate(-36 248 -102)" fill="url(#doorMetal)" stroke="#cce3ff" stroke-width="1.6"/>
+      <ellipse cx="250" cy="-100" rx="46" ry="15" transform="rotate(-36 250 -100)" fill="#162033" stroke="#4d82cc" stroke-width="1"/>
+      <!-- Subtle specular gleam on open door -->
+      <path d="M 214,-82 C 234,-100 264,-116 286,-122" fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.75"/>
+    </g>
+
+    <!-- Front High-Gain Dish Antenna (lower aft) -->
+    <g>
+      <line x1="-120" y1="68" x2="-155" y2="152" stroke="#5b7396" stroke-width="4.5" stroke-linecap="round"/>
+      <line x1="-120" y1="68" x2="-155" y2="152" stroke="#c8dcf7" stroke-width="1.2" stroke-linecap="round"/>
+      <ellipse cx="-162" cy="162" rx="29" ry="15" transform="rotate(28 -162 162)" fill="url(#dishGrad)" stroke="#7cb0f2" stroke-width="1.1"/>
+      <ellipse cx="-161" cy="161" rx="18" ry="8.5" transform="rotate(28 -161 161)" fill="#18253c" opacity="0.6"/>
+      <line x1="-162" y1="162" x2="-145" y2="177" stroke="#d9e8ff" stroke-width="1.6"/>
+      <circle cx="-144" cy="178" r="3" fill="#ffffff"/>
+    </g>
+
+    <!-- LOWER SOLAR WING (stretched gracefully down-right in foreground) -->
+    <g>
+      <!-- Rotating Mast & Structural Yoke -->
+      <rect x="-46" y="58" width="16" height="44" rx="4" fill="url(#silverFoilMain)" stroke="#88b8f5" stroke-width="0.9"/>
+      <line x1="-38" y1="102" x2="-38" y2="332" stroke="#7d95b5" stroke-width="4.8"/>
+      <line x1="-38" y1="102" x2="-38" y2="332" stroke="#d7e8ff" stroke-width="1.4"/>
+      <!-- Spreader bars -->
+      <line x1="-98" y1="116" x2="22" y2="116" stroke="#8ea7c9" stroke-width="4"/>
+      <line x1="-98" y1="328" x2="22" y2="328" stroke="#8ea7c9" stroke-width="4"/>
+
+      <!-- Left Panel -->
+      <polygon points="-98,118 -44,118 -44,326 -98,326" fill="url(#solarPanelBot)" stroke="#5b95e0" stroke-width="1.5"/>
+      <!-- Right Panel -->
+      <polygon points="-32,118 22,118 22,326 -32,326" fill="url(#solarPanelBot)" stroke="#7db7ff" stroke-width="1.5"/>
+
+      <!-- Photovoltaic Cell Grid Lines (Lower Wing) -->
+      <g stroke="#74b0ff" stroke-opacity="0.34" stroke-width="0.85">
+        <line x1="-98" y1="144" x2="-44" y2="144"/>
+        <line x1="-98" y1="170" x2="-44" y2="170"/>
+        <line x1="-98" y1="196" x2="-44" y2="196"/>
+        <line x1="-98" y1="222" x2="-44" y2="222"/>
+        <line x1="-98" y1="248" x2="-44" y2="248"/>
+        <line x1="-98" y1="274" x2="-44" y2="274"/>
+        <line x1="-98" y1="300" x2="-44" y2="300"/>
+        <line x1="-80" y1="118" x2="-80" y2="326"/>
+        <line x1="-62" y1="118" x2="-62" y2="326"/>
+
+        <line x1="-32" y1="144" x2="22" y2="144"/>
+        <line x1="-32" y1="170" x2="22" y2="170"/>
+        <line x1="-32" y1="196" x2="22" y2="196"/>
+        <line x1="-32" y1="222" x2="22" y2="222"/>
+        <line x1="-32" y1="248" x2="22" y2="248"/>
+        <line x1="-32" y1="274" x2="22" y2="274"/>
+        <line x1="-32" y1="300" x2="22" y2="300"/>
+        <line x1="-14" y1="118" x2="-14" y2="326"/>
+        <line x1="4" y1="118" x2="4" y2="326"/>
+      </g>
+
+      <!-- Specular Sheen & Rim Edge -->
+      <polygon points="-98,118 -44,118 -44,326 -98,326" fill="url(#solarSheen)"/>
+      <polygon points="-32,118 22,118 22,326 -32,326" fill="url(#solarSheen)"/>
+      <line x1="22" y1="118" x2="22" y2="326" stroke="#a6ceff" stroke-width="2" filter="url(#crispGlow)"/>
+    </g>
+  </g>
+
+  <!-- Crisp Deep-Field Starfield & Drifting Light Motes (clear of top-left pill zone) -->
+  <g>
+    <circle cx="515" cy="142" r="1.8" fill="#e8f3ff" opacity="0.9"/>
+    <circle cx="642" cy="96" r="1.4" fill="#9bc6ff" opacity="0.75"/>
+    <circle cx="775" cy="130" r="2.2" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="888" cy="165" r="1.3" fill="#ffd9a8" opacity="0.8"/>
+    <circle cx="1048" cy="148" r="1.7" fill="#b4d5ff" opacity="0.85"/>
+    <circle cx="1115" cy="276" r="1.2" fill="#ffffff" opacity="0.72"/>
+    <circle cx="998" cy="342" r="2.1" fill="#8bc0ff" filter="url(#crispGlow)"/>
+    <circle cx="1085" cy="540" r="1.5" fill="#e8f3ff" opacity="0.8"/>
+    <circle cx="965" cy="618" r="1.9" fill="#ffe1b8" opacity="0.78"/>
+    <circle cx="1020" cy="742" r="1.3" fill="#9cc6ff" opacity="0.7"/>
+    <circle cx="745" cy="798" r="1.7" fill="#ffffff" opacity="0.75"/>
+    <circle cx="612" cy="822" r="1.4" fill="#7ab2ff" opacity="0.65"/>
+    <circle cx="445" cy="775" r="2.0" fill="#d9ebff" filter="url(#crispGlow)"/>
+    <circle cx="322" cy="810" r="1.2" fill="#ffffff" opacity="0.65"/>
+    <circle cx="185" cy="742" r="1.8" fill="#8ec2ff" opacity="0.8"/>
+    <circle cx="122" cy="596" r="1.5" fill="#ffe4be" opacity="0.75"/>
+    <circle cx="152" cy="482" r="2.1" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="215" cy="245" r="1.4" fill="#9ec8ff" opacity="0.72"/>
+    <circle cx="315" cy="178" r="1.6" fill="#ffffff" opacity="0.76"/>
+    <circle cx="462" cy="235" r="1.1" fill="#89bdff" opacity="0.62"/>
+    <circle cx="835" cy="508" r="1.4" fill="#ffffff" opacity="0.7"/>
+    <circle cx="525" cy="655" r="1.3" fill="#a8d0ff" opacity="0.68"/>
+    <circle cx="695" cy="260" r="1.5" fill="#ffffff" opacity="0.82"/>
+    <circle cx="928" cy="310" r="1.2" fill="#ffdba8" opacity="0.75"/>
+    <circle cx="368" cy="530" r="1.3" fill="#9ac5ff" opacity="0.7"/>
+    <!-- Subtle 4-point diffraction star glints -->
+    <g stroke="#d8ecff" stroke-width="0.9" opacity="0.75">
+      <line x1="775" y1="120" x2="775" y2="140"/>
+      <line x1="765" y1="130" x2="785" y2="130"/>
+      <line x1="152" y1="473" x2="152" y2="491"/>
+      <line x1="143" y1="482" x2="161" y2="482"/>
+      <line x1="998" y1="334" x2="998" y2="350"/>
+      <line x1="990" y1="342" x2="1006" y2="342"/>
+    </g>
+  </g>
+
+  <!-- Seamless Obsidian Card Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

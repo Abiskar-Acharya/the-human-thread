@@ -1,0 +1,344 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Void -->
+    <radialGradient id="voidBg" cx="52%" cy="54%" r="68%">
+      <stop offset="0%" stop-color="#191412"/>
+      <stop offset="46%" stop-color="#0e0c10"/>
+      <stop offset="82%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Warm Ochre Tallow-Lamp Upward Chiaroscuro Illumination -->
+    <radialGradient id="lampGlowWall" cx="44%" cy="82%" r="66%" fx="44%" fy="80%">
+      <stop offset="0%" stop-color="#ffbe66" stop-opacity="0.72"/>
+      <stop offset="22%" stop-color="#d49044" stop-opacity="0.46"/>
+      <stop offset="50%" stop-color="#9a7040" stop-opacity="0.22"/>
+      <stop offset="80%" stop-color="#47301a" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Sculpted Pale Chauvet Limestone Wall Contours -->
+    <radialGradient id="limestoneWall" cx="46%" cy="72%" r="64%" fx="45%" fy="78%">
+      <stop offset="0%" stop-color="#ebd2ab"/>
+      <stop offset="26%" stop-color="#c9a574"/>
+      <stop offset="54%" stop-color="#8f6b44"/>
+      <stop offset="78%" stop-color="#4e3926"/>
+      <stop offset="100%" stop-color="#221915"/>
+    </radialGradient>
+
+    <linearGradient id="limestoneRidge" x1="0%" y1="100%" x2="80%" y2="0%">
+      <stop offset="0%" stop-color="#f2dbb6" stop-opacity="0.52"/>
+      <stop offset="42%" stop-color="#b58954" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2b1f16" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <linearGradient id="limestoneCrevice" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d1511" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#38281b" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#171210" stop-opacity="0.78"/>
+    </linearGradient>
+
+    <linearGradient id="wallEdgeDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#362920"/>
+      <stop offset="50%" stop-color="#1f1815"/>
+      <stop offset="100%" stop-color="#0e0c10"/>
+    </linearGradient>
+
+    <!-- Cave Floor Plinth Gradients -->
+    <linearGradient id="floorTop" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#5e452e"/>
+      <stop offset="42%" stop-color="#38291d"/>
+      <stop offset="78%" stop-color="#1c1513"/>
+      <stop offset="100%" stop-color="#100e12"/>
+    </linearGradient>
+
+    <linearGradient id="floorCut" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#251d1a"/>
+      <stop offset="55%" stop-color="#141115"/>
+      <stop offset="100%" stop-color="#09090e"/>
+    </linearGradient>
+
+    <!-- Carved Stone Tallow Lamp -->
+    <linearGradient id="lampStone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b89368"/>
+      <stop offset="42%" stop-color="#6e5237"/>
+      <stop offset="82%" stop-color="#33251b"/>
+      <stop offset="100%" stop-color="#1c1512"/>
+    </linearGradient>
+
+    <radialGradient id="flameOuter" cx="50%" cy="62%" r="50%">
+      <stop offset="0%" stop-color="#fff8d6"/>
+      <stop offset="32%" stop-color="#ffca62"/>
+      <stop offset="68%" stop-color="#e07b26"/>
+      <stop offset="100%" stop-color="#9a4212" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="flameHalo" cx="50%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#ffcb6e" stop-opacity="0.72"/>
+      <stop offset="38%" stop-color="#c9853b" stop-opacity="0.32"/>
+      <stop offset="75%" stop-color="#9a7040" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#9a7040" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Charcoal Shading Gradients for Paleolithic Drawings -->
+    <linearGradient id="charcoalShade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14100e" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#29211c" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#3d3026" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="charcoalStump" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#171210" stop-opacity="0.88"/>
+      <stop offset="60%" stop-color="#2f251e" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#4a392b" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Edge Vignette -->
+    <radialGradient id="edgeVignette" cx="52%" cy="52%" r="60%">
+      <stop offset="54%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="84%" stop-color="#08080e" stop-opacity="0.66"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.98"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="flameBloom" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="charcoalSoft" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="castShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+
+    <!-- Clip Path for Curved Limestone Cavern Wall Face -->
+    <clipPath id="cavernWallClip">
+      <path d="M 244 636 C 224 510 232 362 288 264 C 354 196 488 164 644 166 C 788 168 906 218 948 318 C 974 422 968 538 940 644 C 814 676 626 694 422 680 C 338 672 276 658 244 636 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#voidBg)"/>
+
+  <!-- Warm Ochre Rim Halo Behind Cavern Wall Monolith -->
+  <ellipse cx="600" cy="460" rx="455" ry="320" fill="#9a7040" opacity="0.14" filter="url(#castShadow)"/>
+
+  <!-- Ground Cast Shadow Beneath Diorama -->
+  <ellipse cx="600" cy="798" rx="395" ry="48" fill="#020205" opacity="0.94" filter="url(#castShadow)"/>
+
+  <!-- DIORAMA BASE: Sculpted Cave Floor Plinth -->
+  <g id="cave-floor-plinth">
+    <path d="M 218 676 L 268 742 L 430 784 L 634 794 L 848 766 L 966 710 L 992 648 L 936 644 L 620 698 L 264 656 Z" fill="url(#floorCut)"/>
+    <polygon points="218,676 392,704 430,784 268,742" fill="#171315"/>
+    <polygon points="392,704 636,722 634,794 430,784" fill="#100e12"/>
+    <polygon points="636,722 864,698 848,766 634,794" fill="#1b1616"/>
+    <polygon points="864,698 992,648 966,710 848,766" fill="#241c1a"/>
+    <!-- Cave Floor Top Surface -->
+    <path d="M 218 676 L 274 624 L 938 624 L 992 648 L 864 698 L 636 722 L 392 704 Z" fill="url(#floorTop)"/>
+    <!-- Floor Warm Lamp Reflection Pool -->
+    <ellipse cx="496" cy="686" rx="195" ry="42" fill="url(#flameHalo)"/>
+  </g>
+
+  <!-- CURVED CHAUVET LIMESTONE CAVERN WALL MONOLITH -->
+  <g id="chauvet-wall">
+    <!-- Thick 3D Sculpted Rock Back-Edge & Side Depth -->
+    <path d="M 244 636 L 218 616 C 198 494 206 346 266 248 C 336 176 474 142 636 146 C 788 150 916 202 964 306 C 992 414 984 532 956 636 L 940 644 C 968 538 974 422 948 318 C 906 218 788 168 644 166 C 488 164 354 196 288 264 C 232 362 224 510 244 636 Z" fill="url(#wallEdgeDark)"/>
+
+    <!-- Main Sculpted Concave Limestone Face -->
+    <path d="M 244 636 C 224 510 232 362 288 264 C 354 196 488 164 644 166 C 788 168 906 218 948 318 C 974 422 968 538 940 644 C 814 676 626 694 422 680 C 338 672 276 658 244 636 Z" fill="url(#limestoneWall)"/>
+
+    <!-- Natural Undulating Limestone Contours, Calcite Ridges & Recesses (Clipped to Wall) -->
+    <g clip-path="url(#cavernWallClip)">
+      <!-- Concave Shadow Recesses -->
+      <path d="M 228 240 C 310 310 356 434 316 668 L 220 660 Z" fill="url(#limestoneCrevice)" opacity="0.52"/>
+      <path d="M 824 184 C 884 284 912 436 868 662 L 986 658 L 976 230 Z" fill="url(#limestoneCrevice)" opacity="0.62"/>
+      <!-- Natural Rock Swells Catching Warm Up-Light -->
+      <path d="M 332 454 C 424 416 536 420 618 468 C 562 496 438 504 332 454 Z" fill="url(#limestoneRidge)"/>
+      <path d="M 548 358 C 646 318 776 324 868 386 C 792 414 656 418 548 358 Z" fill="url(#limestoneRidge)" opacity="0.82"/>
+      <path d="M 366 312 C 452 272 562 268 648 308 C 574 334 458 342 366 312 Z" fill="url(#limestoneRidge)" opacity="0.7"/>
+      <!-- Vertical Calcite Drip Flutes & Subtle Cracks -->
+      <path d="M 326 218 C 334 312 318 424 334 558" fill="none" stroke="#423020" stroke-width="2.5" opacity="0.4"/>
+      <path d="M 556 176 C 564 264 544 358 552 444" fill="none" stroke="#3b2a1c" stroke-width="2" opacity="0.34"/>
+      <path d="M 792 194 C 782 288 804 398 786 524" fill="none" stroke="#362619" stroke-width="2.4" opacity="0.42"/>
+      <path d="M 852 224 C 846 328 866 442 848 584" fill="none" stroke="#241912" stroke-width="3" opacity="0.52"/>
+      <!-- Hanging Upper Stalactite Ridges -->
+      <polygon points="392,166 424,164 406,226" fill="#4f3b28" opacity="0.72"/>
+      <polygon points="736,166 766,174 748,236" fill="#3a2a1c" opacity="0.78"/>
+      <polygon points="824,196 854,212 836,272" fill="#2b1e15" opacity="0.82"/>
+
+      <!-- ========================================================= -->
+      <!-- MASTERFUL CHAUVET BLACK-CHARCOAL ARTWORK ON LIMESTONE     -->
+      <!-- ========================================================= -->
+
+      <!-- GROUP 1: ICONIC OVERLAPPING CHAUVET WILD HORSES (Left-Center) -->
+      <g id="chauvet-horses">
+        <!-- Soft Charcoal Stumping Shading Behind Horse Frieze -->
+        <path d="M 332 346 C 378 302 466 286 544 328 C 566 372 534 446 472 474 C 396 484 336 436 332 346 Z" fill="#1c1512" opacity="0.22" filter="url(#charcoalSoft)"/>
+
+        <!-- Horse 3 (Upper Background Overlapping Profile) -->
+        <g opacity="0.78">
+          <path d="M 412 318 C 438 286 476 276 516 286 C 534 292 548 306 558 322 L 542 332 C 524 316 498 310 472 316 C 452 322 434 334 420 348 Z" fill="url(#charcoalStump)"/>
+          <path d="M 404 328 C 424 294 466 274 512 284 C 522 270 532 266 534 282 C 546 292 558 312 562 326 C 564 334 554 340 544 336 C 530 330 518 326 508 338" fill="none" stroke="#181310" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Bristled Ice Age Mane Strokes -->
+          <path d="M 426 300 L 420 288 M 440 291 L 435 278 M 456 284 L 453 271 M 472 280 L 471 268 M 488 280 L 489 268 M 502 282 L 505 271" stroke="#181310" stroke-width="2.8" stroke-linecap="round"/>
+        </g>
+
+        <!-- Horse 2 (Middle Overlapping Galloping Profile) -->
+        <g opacity="0.9">
+          <path d="M 358 394 C 386 350 432 328 484 334 C 504 338 524 352 536 376 C 522 396 494 402 468 396 C 432 406 392 428 368 456 Z" fill="url(#charcoalStump)"/>
+          <path d="M 346 414 C 370 364 422 326 482 332 C 492 316 504 314 504 332 C 520 342 534 364 538 380 C 540 390 526 398 514 394 C 498 388 486 386 474 400 C 460 416 440 426 420 428" fill="none" stroke="#14100d" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Cheek Swell, Eye & Nostril -->
+          <circle cx="496" cy="354" r="3.4" fill="#120e0c"/>
+          <path d="M 526 378 C 529 382 526 386 522 384" fill="none" stroke="#120e0c" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M 470 374 C 482 384 494 382 504 374" fill="none" stroke="#241c17" stroke-width="3" opacity="0.7"/>
+          <!-- Pale Scraped Highlight Inside Jaw -->
+          <path d="M 464 366 C 478 362 492 366 500 372" fill="none" stroke="#ebd3ae" stroke-width="2.5" opacity="0.45"/>
+          <!-- Bristled Mane -->
+          <path d="M 378 368 L 368 354 M 394 354 L 386 340 M 412 344 L 406 329 M 430 336 L 426 322 M 448 332 L 447 318 M 466 330 L 467 317" stroke="#14100d" stroke-width="3.2" stroke-linecap="round"/>
+        </g>
+
+        <!-- Horse 1 (Hero Foreground Head & Neck — Iconic Chauvet Shaded Charcoal) -->
+        <g>
+          <path d="M 304 492 C 330 436 378 398 438 396 C 464 396 488 416 502 448 C 498 462 480 468 464 464 C 446 460 434 470 422 488 C 398 518 358 538 318 548 Z" fill="url(#charcoalShade)"/>
+          <!-- Expressive Bold Charcoal Contour -->
+          <path d="M 296 506 C 318 446 372 396 436 394 C 446 376 460 374 462 394 C 482 406 498 432 504 450 C 506 462 492 472 476 468 C 460 464 446 466 432 484 C 414 508 386 528 352 544" fill="none" stroke="#0f0b09" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Shaded Muzzle & Cheek Highlight -->
+          <path d="M 412 436 C 436 426 464 432 484 448" fill="none" stroke="#f0d8b2" stroke-width="3.2" opacity="0.48"/>
+          <circle cx="456" cy="418" r="4.2" fill="#0d0a08"/>
+          <circle cx="457" cy="417" r="1.2" fill="#e6c89e" opacity="0.7"/>
+          <path d="M 488 448 C 494 452 490 458 484 456" fill="none" stroke="#0d0a08" stroke-width="2.8" stroke-linecap="round"/>
+          <!-- Dark Charcoal Mane Tuft -->
+          <path d="M 326 458 L 312 444 M 342 440 L 330 424 M 360 424 L 350 408 M 380 412 L 372 396 M 400 402 L 395 386 M 420 396 L 418 382" stroke="#110d0b" stroke-width="3.8" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <!-- GROUP 2: PROWLING CHAUVET CAVE LIONS (Center to Right, Fluid Motion) -->
+      <g id="chauvet-lions">
+        <!-- Soft Motion Smudge Behind Lions -->
+        <path d="M 556 364 C 662 340 784 356 878 424 C 864 486 742 528 594 504 Z" fill="#1a1410" opacity="0.2" filter="url(#charcoalSoft)"/>
+
+        <!-- Back Lion (Upper Stalking Silhouette Creating Overlapping Pack Depth) -->
+        <g opacity="0.74">
+          <path d="M 596 368 C 646 348 708 352 764 366 C 788 358 814 360 834 374 C 844 382 840 398 824 402 C 804 404 786 398 766 404 C 718 418 656 414 606 396 Z" fill="url(#charcoalStump)"/>
+          <path d="M 588 378 C 636 352 706 350 762 366 C 774 354 786 354 786 366 C 806 364 826 368 840 382 C 844 392 834 402 818 402 C 798 402 782 396 764 404" fill="none" stroke="#16110e" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Rounded Lion Ear & Eye -->
+          <path d="M 772 362 C 774 352 786 352 786 362" fill="none" stroke="#16110e" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="810" cy="378" r="2.8" fill="#140f0c"/>
+        </g>
+
+        <!-- Hero Prowling Cave Lion 1 (Center-Right Foreground — Stretched Low Hunt Stride) -->
+        <g>
+          <!-- Sculpted Charcoal Body Stumping -->
+          <path d="M 548 456 C 602 424 676 416 746 432 C 776 420 812 424 838 442 C 848 452 842 472 824 478 C 802 482 778 474 756 486 C 724 504 662 508 606 492 C 578 484 558 474 548 456 Z" fill="url(#charcoalShade)"/>
+          <!-- Muscular Back, Low Sloped Forehead, Blunt Muzzle -->
+          <path d="M 538 470 C 578 426 654 412 738 430 C 756 416 774 418 776 430 C 802 426 828 432 844 450 C 848 462 838 476 820 478 C 798 480 780 472 764 484 C 742 500 714 508 682 504" fill="none" stroke="#0f0b09" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Rounded Cave Lion Ear -->
+          <path d="M 758 426 C 760 412 778 412 778 426" fill="#211914" stroke="#0f0b09" stroke-width="3.6" stroke-linecap="round"/>
+          <!-- Fierce Focused Eye, Whisker Dots & Jaw Line -->
+          <circle cx="808" cy="446" r="3.8" fill="#0d0908"/>
+          <path d="M 804 468 C 818 470 832 466 840 458" fill="none" stroke="#0f0b09" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="826" cy="456" r="1.5" fill="#0f0b09"/>
+          <circle cx="832" cy="460" r="1.5" fill="#0f0b09"/>
+          <circle cx="822" cy="462" r="1.5" fill="#0f0b09"/>
+          <!-- Taut Shoulder Blade & Sweeping Striding Limbs -->
+          <path d="M 728 456 C 742 478 754 514 768 548 C 774 558 764 566 752 562" fill="none" stroke="#110d0b" stroke-width="5.2" stroke-linecap="round"/>
+          <path d="M 702 476 C 712 504 714 532 706 558" fill="none" stroke="#1a1410" stroke-width="4.4" stroke-linecap="round"/>
+          <path d="M 596 476 C 584 508 564 538 542 562" fill="none" stroke="#120e0b" stroke-width="5" stroke-linecap="round"/>
+          <path d="M 622 486 C 618 516 610 542 598 564" fill="none" stroke="#1c1511" stroke-width="4.2" stroke-linecap="round"/>
+          <!-- Sweeping Curved Tail -->
+          <path d="M 548 458 C 514 446 492 462 474 492 C 464 506 472 518 484 512" fill="none" stroke="#14100d" stroke-width="4.2" stroke-linecap="round"/>
+          <!-- Pale Scraped Shoulder & Belly Highlight -->
+          <path d="M 624 446 C 668 438 712 442 746 456" fill="none" stroke="#f0d8b2" stroke-width="3" opacity="0.44"/>
+        </g>
+
+        <!-- Lion 3 (Lower Foreground Overlapping Lion Head Advancing Right) -->
+        <g opacity="0.88">
+          <path d="M 738 518 C 774 502 818 504 854 522 C 878 516 900 524 912 542 C 912 558 894 568 874 564 C 846 560 818 566 788 574 C 756 564 740 544 738 518 Z" fill="url(#charcoalStump)"/>
+          <path d="M 734 526 C 772 504 824 504 862 522 C 874 510 886 512 886 524 C 902 526 914 536 916 550 C 914 562 898 568 880 564 C 858 560 838 564 818 576" fill="none" stroke="#110d0b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="892" cy="542" r="3.2" fill="#0d0908"/>
+        </g>
+      </g>
+
+      <!-- Warm Torchlight Glow Wash Sweeping Up Across Painted Wall -->
+      <ellipse cx="496" cy="610" rx="440" ry="380" fill="url(#lampGlowWall)"/>
+    </g>
+
+    <!-- Rim Light Highlight Along Curved Cavern Lip -->
+    <path d="M 244 636 C 224 510 232 362 288 264 C 354 196 488 164 644 166 C 788 168 906 218 948 318" fill="none" stroke="#c99356" stroke-width="2" opacity="0.38"/>
+  </g>
+
+  <!-- CARVED PALEOLITHIC STONE TALLOW LAMP (Lower Foreground Center-Left) -->
+  <g id="tallow-lamp">
+    <!-- Cast Shadow on Cave Floor -->
+    <ellipse cx="494" cy="706" rx="92" ry="20" fill="#070506" opacity="0.88" filter="url(#softGlow)"/>
+
+    <!-- Carved Limestone Handle Extending Left -->
+    <path d="M 412 686 C 426 676 446 676 464 680 L 460 698 C 440 702 420 698 412 686 Z" fill="url(#lampStone)" stroke="#8c6742" stroke-width="1"/>
+    <!-- Hollowed Stone Bowl Body -->
+    <path d="M 454 674 C 464 664 536 664 548 674 C 554 692 536 708 500 710 C 464 708 448 692 454 674 Z" fill="url(#lampStone)"/>
+    <!-- Carved Bowl Rim Catching Golden Flame Light -->
+    <ellipse cx="501" cy="674" rx="47" ry="13" fill="#4f3a26" stroke="#d9a562" stroke-width="1.8"/>
+    <!-- Soot-Blackened Inner Basin & Glowing Melted Tallow Pool -->
+    <ellipse cx="501" cy="674" rx="35" ry="9" fill="#1c130e"/>
+    <ellipse cx="501" cy="675" rx="24" ry="6" fill="#c97d32" opacity="0.85"/>
+    <ellipse cx="501" cy="675" rx="14" ry="3.5" fill="#ffd98a" opacity="0.9"/>
+
+    <!-- Flickering Golden Tallow Lamp Flame With Chiaroscuro Bloom -->
+    <g filter="url(#flameBloom)">
+      <ellipse cx="501" cy="650" rx="52" ry="48" fill="url(#flameHalo)"/>
+      <!-- Outer Tear-Drop Flame -->
+      <path d="M 501 674 C 484 666 484 646 496 626 C 500 618 504 608 503 600 C 514 616 520 638 516 656 C 514 666 508 673 501 674 Z" fill="url(#flameOuter)"/>
+      <!-- Bright Incandescent Core -->
+      <path d="M 501 672 C 493 666 494 652 501 636 C 508 650 510 664 501 672 Z" fill="#fff7d6"/>
+    </g>
+  </g>
+
+  <!-- Loose Limestone Floor Pebbles & Charcoal Fragments -->
+  <g id="floor-details">
+    <ellipse cx="634" cy="694" rx="18" ry="8" fill="#2c221b" stroke="#664b33" stroke-width="1"/>
+    <ellipse cx="674" cy="702" rx="12" ry="6" fill="#211916" stroke="#4d3927" stroke-width="1"/>
+    <path d="M 578 696 L 604 690 L 608 696 L 582 702 Z" fill="#141110" stroke="#473527" stroke-width="0.8"/>
+    <ellipse cx="364" cy="684" rx="16" ry="7" fill="#291f1a" stroke="#5e452f" stroke-width="1"/>
+  </g>
+
+  <!-- FLOATING GOLDEN TORCHLIGHT DUST MOTES & WARM SPARKS -->
+  <g id="atmosphere-motes">
+    <circle cx="482" cy="594" r="2.2" fill="#ffe29c" opacity="0.86" filter="url(#softGlow)"/>
+    <circle cx="526" cy="568" r="1.9" fill="#ffbe66" opacity="0.78"/>
+    <circle cx="468" cy="534" r="1.6" fill="#e6a95c" opacity="0.68"/>
+    <circle cx="552" cy="512" r="2.0" fill="#ffd282" opacity="0.72"/>
+    <circle cx="424" cy="496" r="1.5" fill="#d4964c" opacity="0.58"/>
+    <circle cx="614" cy="488" r="1.8" fill="#e0a65c" opacity="0.62"/>
+    <circle cx="508" cy="446" r="1.7" fill="#ffcf7d" opacity="0.66"/>
+    <circle cx="678" cy="422" r="1.5" fill="#c98e49" opacity="0.52"/>
+    <circle cx="386" cy="398" r="1.6" fill="#d99f58" opacity="0.54"/>
+    <circle cx="584" cy="356" r="1.4" fill="#e3ad68" opacity="0.48"/>
+    <circle cx="742" cy="348" r="1.8" fill="#c48a46" opacity="0.46"/>
+    <circle cx="458" cy="296" r="1.5" fill="#d49b56" opacity="0.44"/>
+    <circle cx="662" cy="272" r="1.3" fill="#b88242" opacity="0.4"/>
+    <circle cx="818" cy="472" r="1.6" fill="#c48a46" opacity="0.45"/>
+    <circle cx="878" cy="554" r="1.4" fill="#9a7040" opacity="0.38"/>
+    <circle cx="312" cy="564" r="1.5" fill="#c99352" opacity="0.44"/>
+    <circle cx="272" cy="444" r="1.3" fill="#9a7040" opacity="0.32"/>
+    <circle cx="916" cy="382" r="1.5" fill="#b58145" opacity="0.36"/>
+    <circle cx="598" cy="624" r="1.8" fill="#ffd588" opacity="0.64"/>
+    <circle cx="416" cy="628" r="1.6" fill="#ffca72" opacity="0.6"/>
+  </g>
+
+  <!-- Seamless Card Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

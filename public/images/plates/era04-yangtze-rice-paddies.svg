@@ -1,0 +1,324 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Void -->
+    <radialGradient id="bgVoid" cx="54%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#101813"/>
+      <stop offset="48%" stop-color="#0a0d0e"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro Spotlight Cone -->
+    <linearGradient id="spotCone" x1="66%" y1="0%" x2="46%" y2="85%">
+      <stop offset="0%" stop-color="#d7e4a8" stop-opacity="0.20"/>
+      <stop offset="38%" stop-color="#7c9658" stop-opacity="0.11"/>
+      <stop offset="78%" stop-color="#6b7a4b" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#6b7a4b" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Luminous Olive-Emerald Rim Aura -->
+    <radialGradient id="emeraldAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#88a85e" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#6b7a4b" stop-opacity="0.22"/>
+      <stop offset="82%" stop-color="#364628" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Ground Cast Shadow -->
+    <radialGradient id="groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#020305" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#040608" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark Alluvial Wetland Cutaway Earth -->
+    <linearGradient id="siltCutLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a2922"/>
+      <stop offset="55%" stop-color="#191914"/>
+      <stop offset="100%" stop-color="#0e0f0c"/>
+    </linearGradient>
+    <linearGradient id="siltCutRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#373629"/>
+      <stop offset="52%" stop-color="#1e1f18"/>
+      <stop offset="100%" stop-color="#0f110d"/>
+    </linearGradient>
+
+    <!-- Wet Mud Embankment Ridges -->
+    <linearGradient id="bundLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6c7a4d"/>
+      <stop offset="32%" stop-color="#484a36"/>
+      <stop offset="72%" stop-color="#27271d"/>
+      <stop offset="100%" stop-color="#141510"/>
+    </linearGradient>
+
+    <!-- Dark Mirror-Still Flooded Paddy Water -->
+    <linearGradient id="waterTier1" x1="12%" y1="0%" x2="88%" y2="100%">
+      <stop offset="0%" stop-color="#172821"/>
+      <stop offset="45%" stop-color="#294839"/>
+      <stop offset="72%" stop-color="#4a6e52"/>
+      <stop offset="100%" stop-color="#15241d"/>
+    </linearGradient>
+    <linearGradient id="waterTier2" x1="8%" y1="10%" x2="92%" y2="90%">
+      <stop offset="0%" stop-color="#12211c"/>
+      <stop offset="42%" stop-color="#264538"/>
+      <stop offset="68%" stop-color="#537957"/>
+      <stop offset="100%" stop-color="#14231d"/>
+    </linearGradient>
+    <linearGradient id="waterTier3" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#0f1c18"/>
+      <stop offset="48%" stop-color="#233f33"/>
+      <stop offset="76%" stop-color="#43654a"/>
+      <stop offset="100%" stop-color="#101b17"/>
+    </linearGradient>
+
+    <!-- Golden Grain Panicle Gradient -->
+    <linearGradient id="goldPanicle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7de8c"/>
+      <stop offset="50%" stop-color="#d8a848"/>
+      <stop offset="100%" stop-color="#8c6320"/>
+    </linearGradient>
+
+    <!-- Wooden Bone Spade (Hemudu Si) -->
+    <linearGradient id="boneBlade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ece2c9"/>
+      <stop offset="48%" stop-color="#c3b494"/>
+      <stop offset="100%" stop-color="#6b614e"/>
+    </linearGradient>
+    <linearGradient id="woodShaft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c5d3c"/>
+      <stop offset="50%" stop-color="#4e3721"/>
+      <stop offset="100%" stop-color="#26190e"/>
+    </linearGradient>
+
+    <!-- Mist Band -->
+    <linearGradient id="mistBand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8da874" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#9cb780" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#b4cc94" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#8da874" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="waterReflect" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <filter id="moteGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Olive-Emerald Rim Aura -->
+  <ellipse cx="600" cy="450" rx="410" ry="270" fill="url(#emeraldAura)" filter="url(#softGlow)"/>
+
+  <!-- Spotlight Cone -->
+  <polygon points="720,-30 1140,-30 840,780 230,750" fill="url(#spotCone)"/>
+
+  <!-- Ground Cast Shadow -->
+  <ellipse cx="600" cy="744" rx="468" ry="92" fill="url(#groundShadow)"/>
+
+  <!-- Sculpted Curved Yangtze Wetland Terrace Diorama -->
+  <g id="wetland-diorama">
+    <!-- Stratified Alluvial Silt Cutaway Base -->
+    <path d="M158,546 L192,616 C288,704 476,748 672,734 C842,722 976,670 1034,598 L1056,536 C982,606 838,658 656,670 C456,684 268,634 158,546 Z" fill="url(#siltCutLeft)"/>
+    <path d="M620,672 C816,660 968,610 1056,536 L1034,598 C966,672 824,724 636,736 Z" fill="url(#siltCutRight)"/>
+    <!-- Wet Clay Sediment Strata Lines -->
+    <path d="M210,614 C346,690 526,716 706,704 C844,694 956,654 1024,590" fill="none" stroke="#535942" stroke-width="2" opacity="0.38"/>
+    <path d="M236,638 C372,704 548,726 724,714 C848,706 946,670 1012,608" fill="none" stroke="#0c0e0a" stroke-width="3" opacity="0.72"/>
+
+    <!-- Outer Wet Earth Rim Base -->
+    <path d="M158,546 C192,436 334,358 538,340 C742,322 932,374 1028,468 C1054,494 1062,518 1056,536 C982,606 838,658 656,670 C456,684 268,634 158,546 Z" fill="url(#bundLit)"/>
+
+    <!-- TIER 1 (Uppermost Back Flooded Crescent Terrace) -->
+    <path d="M268,448 C332,378 486,348 656,356 C792,362 902,398 946,446 C872,482 732,494 576,488 C424,482 312,468 268,448 Z" fill="url(#waterTier1)"/>
+    <path d="M268,448 C332,378 486,348 656,356 C792,362 902,398 946,446" fill="none" stroke="#98b470" stroke-width="2.2" opacity="0.55"/>
+
+    <!-- Curved Wet Mud Bund 1 (Separating Tier 1 & Tier 2) -->
+    <path d="M250,458 C346,496 512,508 684,498 C812,490 914,468 966,440 L982,456 C926,488 818,512 686,520 C510,530 338,516 234,474 Z" fill="url(#bundLit)"/>
+    <path d="M250,458 C346,496 512,508 684,498 C812,490 914,468 966,440" fill="none" stroke="#9ab46e" stroke-width="2.4" opacity="0.5"/>
+
+    <!-- TIER 2 (Middle Sweeping Flooded Terrace) -->
+    <path d="M212,516 C224,494 236,480 246,476 C352,516 518,528 692,518 C824,510 928,486 984,458 C1006,474 1018,492 1018,508 C942,562 802,592 628,596 C446,600 294,572 212,516 Z" fill="url(#waterTier2)"/>
+
+    <!-- Curved Wet Mud Bund 2 (Separating Tier 2 & Tier 3) -->
+    <path d="M196,522 C288,580 448,608 634,602 C806,596 946,564 1024,506 L1038,522 C956,584 812,618 636,624 C446,630 282,600 182,538 Z" fill="url(#bundLit)"/>
+    <path d="M196,522 C288,580 448,608 634,602 C806,596 946,564 1024,506" fill="none" stroke="#a6bf78" stroke-width="2.6" opacity="0.55"/>
+
+    <!-- TIER 3 (Lower Foreground Flooded Crescent Terrace) -->
+    <path d="M226,564 C324,616 476,634 646,626 C798,620 924,592 1002,544 C942,604 808,648 646,658 C464,668 308,628 226,564 Z" fill="url(#waterTier3)"/>
+
+    <!-- Water Mirror Shimmer Lines Across All Three Terraces -->
+    <g stroke="#c6dfb0" stroke-linecap="round" opacity="0.32">
+      <path d="M376,412 Q472,404 568,410" fill="none" stroke-width="1.6"/>
+      <path d="M620,420 Q714,414 812,424" fill="none" stroke-width="1.4"/>
+      <path d="M324,528 Q434,536 552,532" fill="none" stroke-width="1.8"/>
+      <path d="M640,540 Q762,534 888,518" fill="none" stroke-width="1.8"/>
+      <path d="M370,564 Q492,576 624,572" fill="none" stroke-width="1.5"/>
+      <path d="M412,638 Q536,646 672,638" fill="none" stroke-width="1.6"/>
+    </g>
+
+    <!-- Soft Vertical Water Reflections Beneath Rice Clusters -->
+    <g filter="url(#waterReflect)" opacity="0.48">
+      <!-- Tier 1 reflections -->
+      <path d="M388,430 L386,464 M438,424 L436,462 M508,420 L506,462 M584,420 L584,462 M664,422 L666,464 M746,426 L748,464 M816,432 L818,464" stroke="#53864d" stroke-width="5" stroke-linecap="round"/>
+      <path d="M518,428 L522,456 M674,430 L678,458 M756,434 L760,456" stroke="#c8a24a" stroke-width="3.5" stroke-linecap="round"/>
+      <!-- Tier 2 reflections -->
+      <path d="M312,536 L308,574 M388,554 L384,590 M474,562 L472,598 M562,566 L560,602 M656,562 L658,598 M752,554 L756,590 M844,536 L848,570" stroke="#4f8549" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M402,560 L406,588 M576,570 L582,598 M672,568 L678,594 M766,558 L772,584" stroke="#cfa64c" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Emerald-Green Rice Shoots & Drooping Golden Grain Panicles -->
+  <!-- Tier 1 Rice Clusters (Upper Back) -->
+  <g id="rice-tier-1" stroke-linecap="round" fill="none">
+    <!-- Cluster A -->
+    <g transform="translate(388,430)">
+      <path d="M0,0 Q-10,-32 -22,-52 M0,0 Q-2,-42 -6,-66 M0,0 Q8,-38 18,-58 M2,0 Q14,-28 28,-42" stroke="#578c49" stroke-width="2.4"/>
+      <path d="M-2,0 Q4,-44 16,-62 Q24,-60 28,-48" stroke="#7fb35c" stroke-width="2.2"/>
+      <path d="M16,-62 Q25,-58 30,-44" stroke="url(#goldPanicle)" stroke-width="4.5"/>
+    </g>
+    <!-- Cluster B -->
+    <g transform="translate(454,420)">
+      <path d="M0,0 Q-14,-34 -26,-56 M0,0 Q-4,-48 -4,-74 M0,0 Q10,-42 22,-64 M2,0 Q18,-30 32,-44" stroke="#5c944c" stroke-width="2.6"/>
+      <path d="M-2,0 Q-12,-46 -22,-66 Q-32,-62 -36,-48" stroke="#85ba61" stroke-width="2.2"/>
+      <path d="M-22,-66 Q-32,-60 -36,-44" stroke="url(#goldPanicle)" stroke-width="5"/>
+      <path d="M22,-64 Q32,-58 36,-42" stroke="url(#goldPanicle)" stroke-width="4.5"/>
+    </g>
+    <!-- Cluster C (Tall Center) -->
+    <g transform="translate(534,416)">
+      <path d="M0,0 Q-16,-40 -30,-68 M0,0 Q-4,-54 -6,-86 M0,0 Q8,-52 20,-78 M2,0 Q20,-36 34,-54" stroke="#629e50" stroke-width="2.8"/>
+      <path d="M-4,-84 Q12,-88 26,-70" stroke="url(#goldPanicle)" stroke-width="5.5"/>
+      <path d="M20,-78 Q34,-72 40,-52" stroke="url(#goldPanicle)" stroke-width="5"/>
+      <path d="M-30,-68 Q-40,-60 -42,-44" stroke="url(#goldPanicle)" stroke-width="4.5"/>
+    </g>
+    <!-- Cluster D -->
+    <g transform="translate(622,418)">
+      <path d="M0,0 Q-14,-38 -26,-64 M0,0 Q-2,-52 0,-84 M0,0 Q12,-46 24,-72 M4,0 Q22,-34 36,-50" stroke="#68a653" stroke-width="2.8"/>
+      <path d="M0,-84 Q16,-84 28,-66" stroke="url(#goldPanicle)" stroke-width="5.5"/>
+      <path d="M-26,-64 Q-36,-56 -38,-40" stroke="url(#goldPanicle)" stroke-width="4.5"/>
+    </g>
+    <!-- Cluster E -->
+    <g transform="translate(714,424)">
+      <path d="M0,0 Q-14,-36 -26,-60 M0,0 Q0,-48 4,-78 M0,0 Q14,-42 26,-64 M4,0 Q22,-28 36,-42" stroke="#5f994d" stroke-width="2.6"/>
+      <path d="M4,-78 Q18,-76 30,-58" stroke="url(#goldPanicle)" stroke-width="5.2"/>
+      <path d="M26,-64 Q38,-56 42,-38" stroke="url(#goldPanicle)" stroke-width="4.5"/>
+    </g>
+    <!-- Cluster F -->
+    <g transform="translate(806,432)">
+      <path d="M0,0 Q-12,-32 -22,-54 M0,0 Q2,-42 8,-66 M2,0 Q16,-32 28,-48" stroke="#568947" stroke-width="2.4"/>
+      <path d="M8,-66 Q20,-62 28,-46" stroke="url(#goldPanicle)" stroke-width="4.5"/>
+    </g>
+  </g>
+
+  <!-- Tier 2 Hero Rice Clusters (Larger, Lush Midground) -->
+  <g id="rice-tier-2" stroke-linecap="round" fill="none">
+    <!-- Left Hero Cluster -->
+    <g transform="translate(318,536)">
+      <path d="M0,0 Q-20,-42 -36,-76 M0,0 Q-8,-58 -12,-96 M0,0 Q6,-56 18,-88 M4,0 Q20,-42 36,-66 M6,0 Q28,-28 46,-42" stroke="#5b934c" stroke-width="3.2"/>
+      <path d="M-12,-96 Q-28,-94 -38,-72" stroke="url(#goldPanicle)" stroke-width="6"/>
+      <path d="M18,-88 Q34,-82 42,-60" stroke="url(#goldPanicle)" stroke-width="5.5"/>
+    </g>
+
+    <!-- Center-Left Hero Cluster -->
+    <g transform="translate(418,556)">
+      <path d="M0,0 Q-22,-50 -40,-88 M0,0 Q-10,-68 -14,-114 M0,0 Q6,-66 20,-106 M4,0 Q24,-52 44,-82 M6,0 Q34,-34 54,-52" stroke="#66a453" stroke-width="3.4"/>
+      <path d="M-14,-114 Q4,-120 22,-98" stroke="url(#goldPanicle)" stroke-width="6.8"/>
+      <path d="M20,-106 Q40,-98 50,-72" stroke="url(#goldPanicle)" stroke-width="6.2"/>
+      <path d="M-40,-88 Q-54,-78 -58,-56" stroke="url(#goldPanicle)" stroke-width="5.2"/>
+    </g>
+
+    <!-- Central Master Rice Cluster -->
+    <g transform="translate(544,566)">
+      <path d="M0,0 Q-26,-56 -48,-98 M0,0 Q-12,-76 -16,-128 M0,0 Q4,-78 18,-122 M4,0 Q26,-62 48,-96 M8,0 Q38,-40 62,-62 M-4,0 Q-34,-36 -54,-58" stroke="#72b55b" stroke-width="3.8"/>
+      <path d="M-16,-128 Q4,-136 26,-110" stroke="url(#goldPanicle)" stroke-width="7.5"/>
+      <path d="M18,-122 Q42,-114 54,-84" stroke="url(#goldPanicle)" stroke-width="7"/>
+      <path d="M-48,-98 Q-64,-86 -68,-60" stroke="url(#goldPanicle)" stroke-width="6"/>
+      <path d="M48,-96 Q64,-84 68,-58" stroke="url(#goldPanicle)" stroke-width="5.8"/>
+      <!-- Individual Gleaming Grain Dots on Center Panicles -->
+      <g fill="#fae6a0" stroke="none">
+        <circle cx="4" cy="-126" r="2.8"/><circle cx="14" cy="-120" r="2.6"/><circle cx="22" cy="-112" r="2.4"/>
+        <circle cx="36" cy="-108" r="2.8"/><circle cx="46" cy="-98" r="2.6"/><circle cx="52" cy="-86" r="2.3"/>
+      </g>
+    </g>
+
+    <!-- Center-Right Hero Cluster -->
+    <g transform="translate(676,560)">
+      <path d="M0,0 Q-22,-52 -40,-92 M0,0 Q-8,-72 -10,-118 M0,0 Q10,-66 26,-106 M4,0 Q26,-48 46,-76 M8,0 Q36,-32 54,-46" stroke="#6aad56" stroke-width="3.5"/>
+      <path d="M-10,-118 Q10,-122 28,-98" stroke="url(#goldPanicle)" stroke-width="6.8"/>
+      <path d="M26,-106 Q44,-96 52,-70" stroke="url(#goldPanicle)" stroke-width="6.2"/>
+      <path d="M-40,-92 Q-54,-82 -58,-60" stroke="url(#goldPanicle)" stroke-width="5.2"/>
+    </g>
+
+    <!-- Far-Right Cluster -->
+    <g transform="translate(808,542)">
+      <path d="M0,0 Q-18,-44 -32,-78 M0,0 Q-4,-58 -4,-96 M2,0 Q14,-52 28,-82 M6,0 Q26,-36 42,-56" stroke="#5d964d" stroke-width="3.1"/>
+      <path d="M-4,-96 Q14,-98 28,-76" stroke="url(#goldPanicle)" stroke-width="6"/>
+      <path d="M28,-82 Q42,-74 48,-52" stroke="url(#goldPanicle)" stroke-width="5.4"/>
+    </g>
+  </g>
+
+  <!-- Ancient Wooden-Hafted Bone Spade Resting Against Lower Bund (Right Foreground) -->
+  <g id="bone-spade" transform="translate(760,578) rotate(28)">
+    <!-- Soft Cast Shadow -->
+    <ellipse cx="32" cy="64" rx="54" ry="12" fill="#070806" opacity="0.72"/>
+    <!-- Wooden Handle Shaft -->
+    <path d="M-16,-62 L-8,-64 L16,52 L6,54 Z" fill="url(#woodShaft)"/>
+    <path d="M-15,-62 L9,52" fill="none" stroke="#a68158" stroke-width="1.6" opacity="0.65"/>
+    <!-- Carved Scapula Bone Blade -->
+    <path d="M-10,36 C-16,54 -22,82 -14,102 C-4,114 26,114 38,100 C44,82 36,54 26,36 C16,32 0,32 -10,36 Z" fill="url(#boneBlade)"/>
+    <path d="M-10,38 C-14,56 -19,82 -12,98" fill="none" stroke="#faf2de" stroke-width="2" opacity="0.65"/>
+    <!-- Twin Perforated Lash Holes & Rattan Cord Binding -->
+    <path d="M-7,44 L23,42 M-8,50 L25,48 M-7,56 L26,54" stroke="#6b4b28" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M-6,44 L22,42 M-7,50 L24,48" stroke="#b68953" stroke-width="1.2" opacity="0.75"/>
+  </g>
+
+  <!-- Subtle Drifting Wetland Mist Wisps -->
+  <ellipse cx="590" cy="368" rx="340" ry="34" fill="url(#mistBand)" filter="url(#softGlow)"/>
+  <ellipse cx="660" cy="442" rx="290" ry="26" fill="url(#mistBand)" filter="url(#softGlow)"/>
+
+  <!-- Luminous Wetland Dew, Mist & Golden Pollen Motes -->
+  <g filter="url(#moteGlow)">
+    <circle cx="472" cy="236" r="2.2" fill="#d9e8a8" opacity="0.65"/>
+    <circle cx="566" cy="198" r="2.6" fill="#f0d98e" opacity="0.6"/>
+    <circle cx="648" cy="244" r="1.9" fill="#9ec076" opacity="0.7"/>
+    <circle cx="728" cy="286" r="2.3" fill="#e8d48b" opacity="0.58"/>
+    <circle cx="812" cy="322" r="1.8" fill="#a2c479" opacity="0.62"/>
+    <circle cx="386" cy="292" r="1.7" fill="#93b36b" opacity="0.55"/>
+    <circle cx="314" cy="358" r="2.0" fill="#d5e5a6" opacity="0.5"/>
+    <circle cx="518" cy="306" r="2.1" fill="#f3de94" opacity="0.64"/>
+    <circle cx="604" cy="332" r="1.6" fill="#a6c87d" opacity="0.65"/>
+    <circle cx="696" cy="354" r="2.4" fill="#efd88e" opacity="0.55"/>
+    <circle cx="882" cy="382" r="1.9" fill="#9bb873" opacity="0.5"/>
+    <circle cx="942" cy="434" r="1.6" fill="#d8e7a8" opacity="0.48"/>
+    <circle cx="268" cy="422" r="1.7" fill="#95b56d" opacity="0.48"/>
+    <circle cx="446" cy="380" r="1.5" fill="#f2dc91" opacity="0.55"/>
+    <circle cx="758" cy="396" r="1.8" fill="#b4d48c" opacity="0.52"/>
+    <circle cx="546" cy="158" r="1.8" fill="#d3e3a4" opacity="0.5"/>
+    <circle cx="672" cy="172" r="1.6" fill="#ebd58c" opacity="0.48"/>
+    <circle cx="852" cy="264" r="1.5" fill="#96b66f" opacity="0.44"/>
+    <circle cx="488" cy="492" r="1.7" fill="#f4df96" opacity="0.5"/>
+    <circle cx="632" cy="488" r="1.6" fill="#b8d690" opacity="0.54"/>
+    <circle cx="776" cy="486" r="1.8" fill="#eed78c" opacity="0.46"/>
+    <circle cx="352" cy="472" r="1.5" fill="#a5c47c" opacity="0.5"/>
+  </g>
+
+  <!-- Seamless Outer Card Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

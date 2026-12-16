@@ -1,0 +1,333 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian void -->
+    <radialGradient id="fc-bg" cx="56%" cy="46%" r="66%">
+      <stop offset="0%" stop-color="#1d121a"/>
+      <stop offset="42%" stop-color="#100b13"/>
+      <stop offset="78%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Museum spotlight -->
+    <linearGradient id="fc-spot" x1="65%" y1="0%" x2="45%" y2="85%">
+      <stop offset="0%" stop-color="#eab8c9" stop-opacity="0.22"/>
+      <stop offset="38%" stop-color="#8a5068" stop-opacity="0.14"/>
+      <stop offset="78%" stop-color="#8a5068" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Breach backlit sunrise & mauve-rose glow -->
+    <radialGradient id="fc-breach-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd599" stop-opacity="0.88"/>
+      <stop offset="32%" stop-color="#d97b62" stop-opacity="0.52"/>
+      <stop offset="65%" stop-color="#8a5068" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8a5068" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Mauve rim backlight -->
+    <radialGradient id="fc-rim-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b56c8a" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#8a5068" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#8a5068" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Sculpted dark basalt diorama plinth -->
+    <linearGradient id="fc-plinth-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221c24"/>
+      <stop offset="55%" stop-color="#141118"/>
+      <stop offset="100%" stop-color="#0c0a10"/>
+    </linearGradient>
+    <linearGradient id="fc-plinth-side" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0a0910"/>
+      <stop offset="30%" stop-color="#231924"/>
+      <stop offset="70%" stop-color="#2d1d29"/>
+      <stop offset="100%" stop-color="#0a0910"/>
+    </linearGradient>
+
+    <!-- Cast bronze Basilica bombard barrel -->
+    <linearGradient id="fc-bronze-barrel" x1="20%" y1="0%" x2="38%" y2="100%">
+      <stop offset="0%" stop-color="#f2cf94"/>
+      <stop offset="18%" stop-color="#c99352"/>
+      <stop offset="44%" stop-color="#8a5b32"/>
+      <stop offset="72%" stop-color="#482c1d"/>
+      <stop offset="92%" stop-color="#2b1915"/>
+      <stop offset="100%" stop-color="#694348"/>
+    </linearGradient>
+    <linearGradient id="fc-bronze-ring" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbe2b0"/>
+      <stop offset="28%" stop-color="#d49e58"/>
+      <stop offset="65%" stop-color="#6e4524"/>
+      <stop offset="100%" stop-color="#301c16"/>
+    </linearGradient>
+    <radialGradient id="fc-muzzle-bore" cx="42%" cy="45%" r="58%">
+      <stop offset="0%" stop-color="#070508"/>
+      <stop offset="65%" stop-color="#120c10"/>
+      <stop offset="100%" stop-color="#3a231c"/>
+    </radialGradient>
+
+    <!-- Heavy oak siege timbers -->
+    <linearGradient id="fc-oak" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5d3b28"/>
+      <stop offset="40%" stop-color="#3a2319"/>
+      <stop offset="100%" stop-color="#1b100e"/>
+    </linearGradient>
+    <linearGradient id="fc-oak-side" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d251b"/>
+      <stop offset="100%" stop-color="#180e0c"/>
+    </linearGradient>
+
+    <!-- Spherical carved limestone cannonball -->
+    <radialGradient id="fc-stone-ball" cx="34%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#dcd0c2"/>
+      <stop offset="35%" stop-color="#9e9086"/>
+      <stop offset="72%" stop-color="#4e4548"/>
+      <stop offset="100%" stop-color="#221d24"/>
+    </radialGradient>
+
+    <!-- Byzantine triple-tiered walls masonry -->
+    <linearGradient id="fc-wall-lit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8c716f"/>
+      <stop offset="45%" stop-color="#58464c"/>
+      <stop offset="100%" stop-color="#2a212a"/>
+    </linearGradient>
+    <linearGradient id="fc-wall-shade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4c3d46"/>
+      <stop offset="60%" stop-color="#29212a"/>
+      <stop offset="100%" stop-color="#15121a"/>
+    </linearGradient>
+    <linearGradient id="fc-brick-band" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3e45"/>
+      <stop offset="50%" stop-color="#5c2d37"/>
+      <stop offset="100%" stop-color="#3a1c26"/>
+    </linearGradient>
+
+    <!-- Drifting gunpowder smoke -->
+    <radialGradient id="fc-smoke" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#cbb4c0" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#8a5068" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2c1d28" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="fc-blur-lg" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="fc-blur-sm" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="fc-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep obsidian void -->
+  <rect width="1200" height="900" fill="url(#fc-bg)"/>
+  <polygon points="540,0 920,0 1120,840 160,840" fill="url(#fc-spot)"/>
+
+  <!-- Atmospheric backlighting behind breach & cannon -->
+  <ellipse cx="460" cy="480" rx="310" ry="220" fill="url(#fc-rim-aura)" filter="url(#fc-blur-lg)"/>
+  <ellipse cx="835" cy="405" rx="220" ry="185" fill="url(#fc-breach-glow)" filter="url(#fc-blur-lg)"/>
+
+  <!-- Ground shadow under diorama plinth -->
+  <ellipse cx="600" cy="774" rx="455" ry="62" fill="#030306" opacity="0.92" filter="url(#fc-blur-sm)"/>
+
+  <!-- Sculpted basalt stone diorama terrain plinth -->
+  <g id="siege-plinth">
+    <path d="M 168,690 C 168,742 362,782 600,782 C 838,782 1032,742 1032,690 L 1032,718 C 1032,770 838,810 600,810 C 362,810 168,770 168,718 Z" fill="url(#fc-plinth-side)"/>
+    <ellipse cx="600" cy="690" rx="432" ry="92" fill="url(#fc-plinth-top)" stroke="#4c3342" stroke-width="1.3"/>
+    <!-- Subtle rocky siege earth ridge -->
+    <path d="M 215,698 Q 370,648 540,664 Q 715,678 962,658 Q 845,738 600,746 C 410,750 280,726 215,698 Z" fill="#18131d"/>
+  </g>
+
+  <!-- TRIPLE-TIERED BYZANTINE THEODOSIAN WALLS WITH BREACH (Background right) -->
+  <g id="byzantine-walls">
+    <!-- Inner tall citadel wall & left tower -->
+    <polygon points="575,260 662,250 662,568 575,585" fill="url(#fc-wall-shade)" stroke="#6c515c" stroke-width="1"/>
+    <polygon points="662,250 712,262 712,562 662,568" fill="url(#fc-wall-lit)" stroke="#9e7880" stroke-width="0.9"/>
+    <!-- Crenellations on tall tower -->
+    <path d="M 575,260 L 575,238 L 594,236 L 594,254 L 614,252 L 614,234 L 634,232 L 634,250 L 652,248 L 652,230 L 672,232 L 672,250 L 692,254 L 692,236 L 712,240 L 712,262" fill="url(#fc-wall-lit)" stroke="#a68186" stroke-width="0.8"/>
+    <!-- Characteristic Byzantine red-brick horizontal banding -->
+    <polygon points="575,330 662,322 712,332 712,344 662,334 575,342" fill="url(#fc-brick-band)" opacity="0.85"/>
+    <polygon points="575,416 662,408 712,418 712,430 662,420 575,428" fill="url(#fc-brick-band)" opacity="0.8"/>
+    <!-- Arched tower windows -->
+    <path d="M 612,302 A 9,12 0 0 1 630,302 L 630,318 L 612,318 Z" fill="#120c13"/>
+    <path d="M 612,374 A 9,12 0 0 1 630,374 L 630,390 L 612,390 Z" fill="#120c13"/>
+
+    <!-- Far right broken fortress bastion -->
+    <polygon points="908,296 982,312 982,638 908,618" fill="url(#fc-wall-shade)" stroke="#7f5b69" stroke-width="1"/>
+    <polygon points="866,314 908,296 908,618 866,608" fill="url(#fc-wall-lit)" stroke="#c7979d" stroke-width="1.1"/>
+    <!-- Brick bands on right bastion -->
+    <polygon points="866,372 908,358 982,374 982,386 908,370 866,384" fill="url(#fc-brick-band)" opacity="0.8"/>
+    <polygon points="866,462 908,450 982,466 982,478 908,462 866,474" fill="url(#fc-brick-band)" opacity="0.78"/>
+    <!-- Shattered crenellations on right bastion -->
+    <path d="M 866,314 L 876,298 L 892,304 L 908,284 L 926,288 L 926,304 L 946,308 L 946,292 L 966,296 L 966,312 L 982,312" fill="url(#fc-wall-lit)"/>
+
+    <!-- SUNLIT BREACH GAP between towers with jagged collapsed wall profile -->
+    <path d="M 712,310 L 736,348 L 758,396 L 784,432 L 818,448 L 844,412 L 866,348 L 866,608 L 712,578 Z" fill="#1b121b"/>
+    <!-- Golden-rose breach light rays pouring through gap -->
+    <polygon points="738,348 864,348 920,624 670,582" fill="url(#fc-breach-glow)" opacity="0.72" filter="url(#fc-blur-sm)"/>
+
+    <!-- Second (middle) curtain wall tier with breach -->
+    <polygon points="562,438 746,456 762,516 742,602 562,598" fill="url(#fc-wall-shade)" stroke="#7c5c69" stroke-width="1"/>
+    <polygon points="834,474 996,500 996,652 820,636" fill="url(#fc-wall-shade)" stroke="#8e6978" stroke-width="1"/>
+    <!-- Jagged sunlit rim along middle wall fracture -->
+    <polyline points="746,456 756,482 742,508 758,536 738,568 746,602" fill="none" stroke="#f5cb92" stroke-width="2.2" opacity="0.82"/>
+    <polyline points="834,474 822,504 836,534 818,566 828,600 820,636" fill="none" stroke="#f5cb92" stroke-width="2.2" opacity="0.82"/>
+
+    <!-- Outer (third) lower defensive wall & moat parapet -->
+    <polygon points="582,554 736,568 726,640 582,636" fill="#2c222e" stroke="#6d4f5d" stroke-width="1"/>
+    <polygon points="840,584 988,604 988,668 830,656" fill="#281f2a" stroke="#6d4f5d" stroke-width="1"/>
+
+    <!-- Fallen carved stone rubble mound inside the breach -->
+    <g fill="#4f3f48" stroke="#9e7880" stroke-width="0.7">
+      <polygon points="712,624 748,588 784,610 762,646"/>
+      <polygon points="756,634 794,598 832,616 810,652" fill="#3d313b"/>
+      <polygon points="732,648 776,626 816,646 778,668" fill="#5e4a52"/>
+      <polygon points="798,644 838,622 868,644 836,668" fill="#463741"/>
+      <polygon points="694,644 724,626 746,646 718,660" fill="#352a34"/>
+    </g>
+  </g>
+
+  <!-- DRIFTING GUNPOWDER SMOKE PLUMES -->
+  <g id="gunpowder-smoke" filter="url(#fc-blur-lg)">
+    <ellipse cx="788" cy="472" rx="145" ry="95" fill="url(#fc-smoke)"/>
+    <ellipse cx="678" cy="378" rx="125" ry="72" fill="url(#fc-smoke)"/>
+    <ellipse cx="868" cy="360" rx="115" ry="68" fill="url(#fc-smoke)"/>
+    <ellipse cx="592" cy="442" rx="110" ry="64" fill="url(#fc-smoke)"/>
+  </g>
+
+  <!-- Ground shadow under Basilica bombard & cannonballs -->
+  <ellipse cx="436" cy="672" rx="230" ry="44" fill="#040308" opacity="0.9" filter="url(#fc-blur-sm)"/>
+  <ellipse cx="680" cy="706" rx="92" ry="22" fill="#040308" opacity="0.88" filter="url(#fc-blur-sm)"/>
+
+  <!-- COLOSSAL OTTOMAN BASILICA BOMBARD CANNON ON OAK TIMBER CARRIAGE -->
+  <g id="basilica-cannon">
+    <!-- Heavy rear recoil oak timber block & wedge -->
+    <polygon points="186,612 248,572 288,588 228,634" fill="url(#fc-oak)" stroke="#7c5546" stroke-width="1"/>
+    <polygon points="186,612 228,634 228,684 186,658" fill="url(#fc-oak-side)"/>
+    <polygon points="228,634 288,588 288,644 228,684" fill="#241512"/>
+
+    <!-- Long stepped heavy oak siege carriage rails -->
+    <polygon points="222,630 572,562 612,584 266,660" fill="url(#fc-oak)" stroke="#886150" stroke-width="1.1"/>
+    <polygon points="222,630 266,660 266,704 222,672" fill="#211310"/>
+    <polygon points="266,660 612,584 612,626 266,704" fill="url(#fc-oak-side)" stroke="#4c3127" stroke-width="1"/>
+    <!-- Cross-tie sleeper beams beneath carriage -->
+    <polygon points="295,692 346,680 374,698 320,712" fill="url(#fc-oak)" stroke="#6b4a3d" stroke-width="0.9"/>
+    <polygon points="418,664 468,652 496,670 444,684" fill="url(#fc-oak)" stroke="#6b4a3d" stroke-width="0.9"/>
+    <polygon points="534,638 584,626 614,644 562,658" fill="url(#fc-oak)" stroke="#6b4a3d" stroke-width="0.9"/>
+
+    <!-- Forged iron carriage binding straps & rivets -->
+    <g fill="#2e2830" stroke="#7d6c7a" stroke-width="0.9">
+      <polygon points="312,612 328,608 328,690 312,694"/>
+      <polygon points="434,588 450,584 450,663 434,667"/>
+      <polygon points="546,566 562,562 562,638 546,642"/>
+    </g>
+    <g fill="#b49aa8">
+      <circle cx="320" cy="634" r="2.6"/><circle cx="320" cy="672" r="2.6"/>
+      <circle cx="442" cy="608" r="2.6"/><circle cx="442" cy="646" r="2.6"/>
+      <circle cx="554" cy="586" r="2.6"/><circle cx="554" cy="622" r="2.6"/>
+    </g>
+
+    <!-- MAIN CAST-BRONZE BOMBARD BARREL (angled upward right toward the breach) -->
+    <g transform="rotate(-14 430 520)">
+      <!-- Breech cascabel & rear hemispherical end -->
+      <ellipse cx="212" cy="526" rx="22" ry="44" fill="url(#fc-bronze-ring)" stroke="#6b4528" stroke-width="1.2"/>
+      <circle cx="192" cy="526" r="16" fill="url(#fc-bronze-ring)"/>
+      <!-- Rear narrower powder-chamber section -->
+      <path d="M 214,482 L 352,474 L 352,578 L 214,570 Z" fill="url(#fc-bronze-barrel)"/>
+      <!-- Heavy mid-joint reinforcing collar (screw-joint of Ottoman two-piece bombard) -->
+      <path d="M 346,462 L 386,460 L 386,592 L 346,590 Z" fill="url(#fc-bronze-ring)" stroke="#f5d59c" stroke-width="1" stroke-opacity="0.6"/>
+      <!-- Massive forward barrel chase -->
+      <path d="M 384,464 L 642,456 L 642,596 L 384,588 Z" fill="url(#fc-bronze-barrel)"/>
+
+      <!-- Ornate cast relief reinforcing rings along the barrel -->
+      <g>
+        <rect x="252" y="476" width="14" height="100" rx="4" fill="url(#fc-bronze-ring)"/>
+        <rect x="304" y="472" width="15" height="108" rx="4" fill="url(#fc-bronze-ring)"/>
+        <rect x="424" y="458" width="18" height="136" rx="5" fill="url(#fc-bronze-ring)"/>
+        <rect x="498" y="456" width="18" height="140" rx="5" fill="url(#fc-bronze-ring)"/>
+        <rect x="572" y="454" width="16" height="144" rx="5" fill="url(#fc-bronze-ring)"/>
+      </g>
+
+      <!-- Subtle engraved Ottoman geometric band motif between rings (pure geometry, zero text) -->
+      <g fill="none" stroke="#f2cf94" stroke-width="1.3" opacity="0.45">
+        <path d="M 450,482 L 468,496 L 486,482 L 468,468 Z"/>
+        <path d="M 450,524 L 468,538 L 486,524 L 468,510 Z"/>
+        <path d="M 524,482 L 542,496 L 560,482 L 542,468 Z"/>
+        <path d="M 524,524 L 542,538 L 560,524 L 542,510 Z"/>
+      </g>
+
+      <!-- Twin cast bronze lifting rings / handles on top -->
+      <path d="M 358,462 C 358,438 380,438 380,462" fill="none" stroke="url(#fc-bronze-ring)" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M 500,456 C 500,432 522,432 522,456" fill="none" stroke="url(#fc-bronze-ring)" stroke-width="6.5" stroke-linecap="round"/>
+
+      <!-- Flared muzzle astragal lip & dark cavernous bore -->
+      <ellipse cx="644" cy="526" rx="26" ry="74" fill="url(#fc-bronze-ring)" stroke="#fbe2b0" stroke-width="1.5" stroke-opacity="0.7"/>
+      <ellipse cx="649" cy="526" rx="19" ry="58" fill="url(#fc-muzzle-bore)" stroke="#7a5130" stroke-width="1.4"/>
+
+      <!-- Crisp top specular rim light running length of barrel -->
+      <line x1="224" y1="487" x2="628" y2="466" stroke="#fff0cc" stroke-width="3" opacity="0.65" stroke-linecap="round"/>
+      <!-- Mauve-rose under-rim reflection -->
+      <line x1="230" y1="564" x2="622" y2="585" stroke="#c77d9b" stroke-width="2.5" opacity="0.45" stroke-linecap="round"/>
+    </g>
+
+    <!-- Heavy iron retaining hoops clamping barrel to oak carriage -->
+    <path d="M 326,512 C 344,548 352,584 344,616" fill="none" stroke="#362f3a" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 326,512 C 344,548 352,584 344,616" fill="none" stroke="#9e8798" stroke-width="1.6" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 468,476 C 488,516 498,556 488,588" fill="none" stroke="#362f3a" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 468,476 C 488,516 498,556 488,588" fill="none" stroke="#a68e9e" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <!-- GIANT CARVED SPHERICAL STONE SHOT beside the carriage -->
+  <g id="stone-cannonballs">
+    <!-- Rear stone ball -->
+    <circle cx="718" cy="666" r="36" fill="url(#fc-stone-ball)"/>
+    <path d="M 692,644 A 34,34 0 0 1 734,638" fill="none" stroke="#f0d9c2" stroke-width="1.6" opacity="0.5"/>
+    <!-- Front-left larger stone ball -->
+    <circle cx="648" cy="688" r="42" fill="url(#fc-stone-ball)"/>
+    <path d="M 618,664 A 39,39 0 0 1 666,654" fill="none" stroke="#f7e2ca" stroke-width="1.8" opacity="0.58"/>
+    <path d="M 632,724 A 38,38 0 0 0 682,704" fill="none" stroke="#a86480" stroke-width="1.4" opacity="0.55"/>
+    <!-- Chiseled stone texture flecks -->
+    <circle cx="638" cy="676" r="2.2" fill="#2d262e" opacity="0.45"/>
+    <circle cx="662" cy="698" r="3" fill="#2d262e" opacity="0.38"/>
+    <circle cx="652" cy="672" r="1.5" fill="#e8ddd0" opacity="0.4"/>
+    <!-- Small foreground right stone ball -->
+    <circle cx="744" cy="702" r="30" fill="url(#fc-stone-ball)"/>
+    <path d="M 724,682 A 28,28 0 0 1 760,678" fill="none" stroke="#f2dbc4" stroke-width="1.4" opacity="0.55"/>
+  </g>
+
+  <!-- Soft smoke wisp curling from cannon muzzle -->
+  <path d="M 644,442 C 675,418 708,424 728,392 C 742,368 775,356 804,364" fill="none" stroke="#d4bcc8" stroke-width="16" stroke-linecap="round" opacity="0.16" filter="url(#fc-blur-sm)"/>
+  <path d="M 652,438 C 682,422 702,402 722,374" fill="none" stroke="#f0dbe4" stroke-width="6" stroke-linecap="round" opacity="0.2" filter="url(#fc-blur-sm)"/>
+
+  <!-- 24 Glowing siege embers & drifting dust motes -->
+  <g id="embers">
+    <circle cx="758" cy="396" r="2.4" fill="#ffcf82" opacity="0.92" filter="url(#fc-glow)"/>
+    <circle cx="792" cy="348" r="2" fill="#f79f79" opacity="0.88" filter="url(#fc-glow)"/>
+    <circle cx="826" cy="422" r="2.2" fill="#ffd996" opacity="0.85" filter="url(#fc-glow)"/>
+    <circle cx="716" cy="322" r="1.8" fill="#f4b28a" opacity="0.78" filter="url(#fc-glow)"/>
+    <circle cx="848" cy="288" r="1.7" fill="#ffd18a" opacity="0.75"/>
+    <circle cx="688" cy="458" r="2" fill="#e8949a" opacity="0.7" filter="url(#fc-glow)"/>
+    <circle cx="774" cy="516" r="1.8" fill="#ffd592" opacity="0.8"/>
+    <circle cx="912" cy="436" r="2.1" fill="#f5a582" opacity="0.7"/>
+    <circle cx="628" cy="344" r="1.6" fill="#d994af" opacity="0.6"/>
+    <circle cx="548" cy="392" r="1.8" fill="#f5c694" opacity="0.62"/>
+    <circle cx="496" cy="312" r="1.6" fill="#d994af" opacity="0.5"/>
+    <circle cx="418" cy="378" r="1.9" fill="#f2bc8c" opacity="0.55"/>
+    <circle cx="342" cy="442" r="1.5" fill="#d994af" opacity="0.5"/>
+    <circle cx="242" cy="508" r="1.7" fill="#c7829e" opacity="0.45"/>
+    <circle cx="958" cy="344" r="1.6" fill="#f7c888" opacity="0.6"/>
+    <circle cx="1028" cy="468" r="1.5" fill="#c7829e" opacity="0.42"/>
+    <circle cx="886" cy="242" r="1.8" fill="#ffd391" opacity="0.65" filter="url(#fc-glow)"/>
+    <circle cx="764" cy="252" r="1.5" fill="#e8a4bc" opacity="0.58"/>
+    <circle cx="654" cy="212" r="1.4" fill="#d994af" opacity="0.48"/>
+    <circle cx="578" cy="288" r="1.5" fill="#f2c496" opacity="0.52"/>
+    <circle cx="604" cy="528" r="1.6" fill="#ffd18a" opacity="0.7"/>
+    <circle cx="852" cy="552" r="1.9" fill="#f7a884" opacity="0.75"/>
+    <circle cx="964" cy="574" r="1.5" fill="#d994af" opacity="0.52"/>
+    <circle cx="506" cy="616" r="1.4" fill="#e8a4bc" opacity="0.45"/>
+  </g>
+</svg>

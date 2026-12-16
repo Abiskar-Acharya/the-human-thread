@@ -1,0 +1,316 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Twilight Obsidian Void -->
+    <radialGradient id="bg-void" cx="52%" cy="48%" r="64%">
+      <stop offset="0%" stop-color="#1c192d"/>
+      <stop offset="38%" stop-color="#11101d"/>
+      <stop offset="72%" stop-color="#090911"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Cool Twilight Slate-Lavender & Pale Moonlight Halo -->
+    <radialGradient id="moon-halo" cx="50%" cy="44%" r="38%">
+      <stop offset="0%" stop-color="#dcd5f2" stop-opacity="0.28"/>
+      <stop offset="32%" stop-color="#8878b0" stop-opacity="0.24"/>
+      <stop offset="68%" stop-color="#574a7d" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm Diya Lamp Radiance -->
+    <radialGradient id="diya-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4cc" stop-opacity="0.9"/>
+      <stop offset="25%" stop-color="#f5b856" stop-opacity="0.45"/>
+      <stop offset="62%" stop-color="#c9722a" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="moon-beam" x1="56%" y1="0%" x2="48%" y2="85%">
+      <stop offset="0%" stop-color="#d5ccf0" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#8878b0" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8878b0" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Terraced Earth & Stone Island -->
+    <linearGradient id="terrace-top" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#2c283d"/>
+      <stop offset="48%" stop-color="#1b1928"/>
+      <stop offset="100%" stop-color="#11101a"/>
+    </linearGradient>
+    <linearGradient id="terrace-edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#242033"/>
+      <stop offset="50%" stop-color="#13121c"/>
+      <stop offset="100%" stop-color="#09080f"/>
+    </linearGradient>
+
+    <!-- Sculpted Bodhi Tree Bark -->
+    <linearGradient id="bark-grad" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#8b7da8"/>
+      <stop offset="22%" stop-color="#53495f"/>
+      <stop offset="58%" stop-color="#2d2633"/>
+      <stop offset="88%" stop-color="#19151e"/>
+      <stop offset="100%" stop-color="#4e4038"/>
+    </linearGradient>
+    <linearGradient id="bark-warm" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8a5c39"/>
+      <stop offset="45%" stop-color="#3c313d"/>
+      <stop offset="100%" stop-color="#201b29"/>
+    </linearGradient>
+
+    <!-- Bodhi Heart-Shaped Leaf Gradients -->
+    <linearGradient id="leaf-moon" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#cfc5eb"/>
+      <stop offset="30%" stop-color="#6b728e"/>
+      <stop offset="70%" stop-color="#2d3942"/>
+      <stop offset="100%" stop-color="#151b22"/>
+    </linearGradient>
+    <linearGradient id="leaf-deep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c759c"/>
+      <stop offset="42%" stop-color="#334347"/>
+      <stop offset="100%" stop-color="#12181d"/>
+    </linearGradient>
+    <linearGradient id="leaf-lit" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#d49d57"/>
+      <stop offset="42%" stop-color="#5c626d"/>
+      <stop offset="100%" stop-color="#a596cc"/>
+    </linearGradient>
+
+    <!-- Carved Sandstone Vajrasana Lotus Throne -->
+    <linearGradient id="sandstone-top" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#d6c6b2"/>
+      <stop offset="40%" stop-color="#ad967d"/>
+      <stop offset="78%" stop-color="#6c594b"/>
+      <stop offset="100%" stop-color="#9e8ec4"/>
+    </linearGradient>
+    <linearGradient id="sandstone-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#baa286"/>
+      <stop offset="38%" stop-color="#7c6654"/>
+      <stop offset="78%" stop-color="#3c302b"/>
+      <stop offset="100%" stop-color="#231c1e"/>
+    </linearGradient>
+    <linearGradient id="lotus-petal" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#e5d5bc"/>
+      <stop offset="45%" stop-color="#a88b6e"/>
+      <stop offset="100%" stop-color="#4b3a30"/>
+    </linearGradient>
+    <linearGradient id="diya-clay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d48454"/>
+      <stop offset="50%" stop-color="#874528"/>
+      <stop offset="100%" stop-color="#3b1b12"/>
+    </linearGradient>
+    <radialGradient id="flame-grad" cx="50%" cy="65%" r="55%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="38%" stop-color="#ffe799"/>
+      <stop offset="78%" stop-color="#f09838"/>
+      <stop offset="100%" stop-color="#c94f1c" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Reusable Heart-Shaped Bodhi Leaf Symbol -->
+    <g id="bodhi-leaf">
+      <path d="M 0,-18 C 12,-18 18,-8 14,4 C 11,12 3,16 0,26 C -3,16 -11,12 -14,4 C -18,-8 -12,-18 0,-18 Z"/>
+      <path d="M 0,-15 L 0,21" stroke="#d8d0f0" stroke-width="0.7" opacity="0.45"/>
+    </g>
+
+    <filter id="soft-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="shadow-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="glow-soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Twilight Backdrop -->
+  <rect width="1200" height="900" fill="url(#bg-void)"/>
+
+  <!-- Pale Moonlight Shaft & Radiant Violet Halo -->
+  <polygon points="590,-20 920,-20 790,780 340,780" fill="url(#moon-beam)" filter="url(#soft-blur)"/>
+  <circle cx="595" cy="435" r="290" fill="url(#moon-halo)"/>
+  <!-- Serene Faint Moonlight Nimbus Ring Behind Seat -->
+  <circle cx="585" cy="488" r="148" fill="none" stroke="#c8bce8" stroke-width="1.2" opacity="0.22"/>
+  <circle cx="585" cy="488" r="176" fill="none" stroke="#8878b0" stroke-width="0.9" stroke-dasharray="3 9" opacity="0.28"/>
+
+  <!-- Sculpted Stone Sanctuary Terrace Base -->
+  <g id="sanctuary-base">
+    <ellipse cx="600" cy="754" rx="430" ry="68" fill="#030306" opacity="0.94" filter="url(#soft-blur)"/>
+    <!-- Lower carved circular stone terrace -->
+    <path d="M 228,676 C 228,732 395,774 600,774 C 805,774 972,732 972,676 L 972,708 C 972,764 805,806 600,806 C 395,806 228,764 228,708 Z"
+          fill="url(#terrace-edge)"/>
+    <ellipse cx="600" cy="676" rx="372" ry="96" fill="url(#terrace-top)" stroke="#9a8ac4" stroke-width="1.3" stroke-opacity="0.48"/>
+    <!-- Subtle concentric paved stone rings -->
+    <ellipse cx="600" cy="676" rx="290" ry="70" fill="none" stroke="#7c6ca6" stroke-width="0.9" opacity="0.24"/>
+    <ellipse cx="600" cy="676" rx="205" ry="48" fill="none" stroke="#a696d1" stroke-width="0.9" opacity="0.2"/>
+  </g>
+
+  <!-- Ground Contact Shadows -->
+  <g filter="url(#shadow-blur)" opacity="0.88">
+    <ellipse cx="585" cy="662" rx="168" ry="38" fill="#040408"/>
+    <ellipse cx="758" cy="628" rx="95" ry="28" fill="#040408"/>
+  </g>
+
+  <!-- ANCIENT SCULPTED BODHI TREE (Trunk, Buttress Roots & Spreading Arching Branches) -->
+  <g id="bodhi-tree">
+    <!-- Gnarled Trunk & Buttress Roots wrapping right-back of throne -->
+    <path d="M 712,626 C 724,562 728,488 708,424 C 686,356 648,306 592,272 C 556,250 512,240 460,248 C 406,256 364,284 338,318 C 374,296 418,284 468,284 C 522,284 568,300 606,330 C 646,362 666,416 668,476 C 670,536 654,588 632,626 C 668,638 712,644 756,640 C 788,636 818,622 838,608 C 804,610 778,596 762,562 C 748,530 744,484 748,434 C 760,374 794,328 848,298 C 814,306 782,326 758,358 C 748,322 726,284 688,256 C 714,288 726,326 724,368 C 708,334 684,302 646,274 C 674,308 696,354 704,408 C 714,474 708,554 688,618 Z"
+          fill="url(#bark-grad)" stroke="#a99bd1" stroke-width="1.2" stroke-opacity="0.52"/>
+
+    <!-- Warm Lamp-lit Inner Trunk Facet -->
+    <path d="M 668,488 C 670,540 656,584 636,618 C 654,622 670,620 682,610 C 696,568 698,518 688,468 Z"
+          fill="url(#bark-warm)" opacity="0.65"/>
+
+    <!-- Secondary Sweeping Arching Branches -->
+    <path d="M 656,312 C 620,248 552,202 472,196 C 414,192 362,212 318,248 C 368,224 422,216 476,224 C 542,234 596,268 632,318 Z"
+          fill="url(#bark-grad)" stroke="#b8a8de" stroke-width="0.9" stroke-opacity="0.45"/>
+    <path d="M 702,322 C 728,258 776,214 842,202 C 884,194 920,206 948,226 C 908,216 868,218 828,236 C 778,258 742,296 724,344 Z"
+          fill="url(#bark-grad)" stroke="#b8a8de" stroke-width="0.9" stroke-opacity="0.45"/>
+
+    <!-- Graceful Aerial Tendrils hanging softly from canopy -->
+    <g stroke="#6c5f8a" stroke-width="1.2" fill="none" opacity="0.48">
+      <path d="M 412,286 C 406,336 410,382 402,428"/>
+      <path d="M 448,274 C 446,318 450,356 446,392"/>
+      <path d="M 796,298 C 802,344 796,386 804,432"/>
+      <path d="M 834,316 C 840,358 836,392 842,426"/>
+    </g>
+
+    <!-- Layered Heart-Shaped Bodhi Leaf Canopy (Deep Layer) -->
+    <g fill="url(#leaf-deep)" stroke="#8878b0" stroke-width="0.6" stroke-opacity="0.45">
+      <use href="#bodhi-leaf" transform="translate(362,272) rotate(32) scale(1.15)"/>
+      <use href="#bodhi-leaf" transform="translate(404,236) rotate(18) scale(1.25)"/>
+      <use href="#bodhi-leaf" transform="translate(466,204) rotate(8) scale(1.3)"/>
+      <use href="#bodhi-leaf" transform="translate(534,186) rotate(-4) scale(1.35)"/>
+      <use href="#bodhi-leaf" transform="translate(604,182) rotate(-10) scale(1.35)"/>
+      <use href="#bodhi-leaf" transform="translate(676,192) rotate(-18) scale(1.3)"/>
+      <use href="#bodhi-leaf" transform="translate(748,208) rotate(-24) scale(1.25)"/>
+      <use href="#bodhi-leaf" transform="translate(822,226) rotate(-32) scale(1.2)"/>
+      <use href="#bodhi-leaf" transform="translate(888,256) rotate(-42) scale(1.12)"/>
+      <use href="#bodhi-leaf" transform="translate(318,314) rotate(44) scale(1.05)"/>
+      <use href="#bodhi-leaf" transform="translate(454,258) rotate(22) scale(1.15)"/>
+      <use href="#bodhi-leaf" transform="translate(526,242) rotate(6) scale(1.2)"/>
+      <use href="#bodhi-leaf" transform="translate(600,236) rotate(-8) scale(1.2)"/>
+      <use href="#bodhi-leaf" transform="translate(674,244) rotate(-20) scale(1.18)"/>
+      <use href="#bodhi-leaf" transform="translate(768,266) rotate(-28) scale(1.12)"/>
+      <use href="#bodhi-leaf" transform="translate(848,292) rotate(-38) scale(1.08)"/>
+    </g>
+
+    <!-- Moonlit Heart-Shaped Bodhi Leaves (Mid & Rim-lit Upper Canopy) -->
+    <g fill="url(#leaf-moon)" stroke="#d8cef2" stroke-width="0.85" stroke-opacity="0.72">
+      <use href="#bodhi-leaf" transform="translate(342,256) rotate(36) scale(1.12)"/>
+      <use href="#bodhi-leaf" transform="translate(392,216) rotate(24) scale(1.22)"/>
+      <use href="#bodhi-leaf" transform="translate(446,184) rotate(12) scale(1.28)"/>
+      <use href="#bodhi-leaf" transform="translate(508,164) rotate(4) scale(1.32)"/>
+      <use href="#bodhi-leaf" transform="translate(574,156) rotate(-4) scale(1.36)"/>
+      <use href="#bodhi-leaf" transform="translate(642,162) rotate(-12) scale(1.32)"/>
+      <use href="#bodhi-leaf" transform="translate(710,176) rotate(-20) scale(1.28)"/>
+      <use href="#bodhi-leaf" transform="translate(778,196) rotate(-28) scale(1.22)"/>
+      <use href="#bodhi-leaf" transform="translate(844,224) rotate(-36) scale(1.16)"/>
+      <use href="#bodhi-leaf" transform="translate(902,262) rotate(-46) scale(1.05)"/>
+      <use href="#bodhi-leaf" transform="translate(492,226) rotate(10) scale(1.14)"/>
+      <use href="#bodhi-leaf" transform="translate(562,214) rotate(-2) scale(1.18)"/>
+      <use href="#bodhi-leaf" transform="translate(634,218) rotate(-14) scale(1.16)"/>
+      <use href="#bodhi-leaf" transform="translate(718,236) rotate(-24) scale(1.12)"/>
+    </g>
+
+    <!-- Lower Arching Leaves catching Warm Golden Diya Underglow -->
+    <g fill="url(#leaf-lit)" stroke="#f0d7a2" stroke-width="0.75" stroke-opacity="0.65">
+      <use href="#bodhi-leaf" transform="translate(384,308) rotate(26) scale(1.02)"/>
+      <use href="#bodhi-leaf" transform="translate(436,288) rotate(16) scale(1.06)"/>
+      <use href="#bodhi-leaf" transform="translate(498,274) rotate(6) scale(1.08)"/>
+      <use href="#bodhi-leaf" transform="translate(566,268) rotate(-4) scale(1.1)"/>
+      <use href="#bodhi-leaf" transform="translate(628,276) rotate(-14) scale(1.06)"/>
+      <use href="#bodhi-leaf" transform="translate(788,314) rotate(-30) scale(1.0)"/>
+      <use href="#bodhi-leaf" transform="translate(866,326) rotate(-42) scale(0.95)"/>
+    </g>
+  </g>
+
+  <!-- CARVED SANDSTONE VAJRASANA (DIAMOND LOTUS THRONE) -->
+  <g id="vajrasana-throne">
+    <!-- Stepped Plinth Base -->
+    <path d="M 442,644 L 728,644 L 748,668 L 422,668 Z" fill="#2c2427" stroke="#8a7ab0" stroke-width="0.9" stroke-opacity="0.45"/>
+    <rect x="448" y="618" width="274" height="28" rx="4" fill="url(#sandstone-body)" stroke="#9a88b8" stroke-width="0.9" stroke-opacity="0.45"/>
+
+    <!-- Carved Sandstone Altar Pedestal Body -->
+    <rect x="466" y="556" width="238" height="64" rx="5" fill="url(#sandstone-body)" stroke="#b6a6d6" stroke-width="1" stroke-opacity="0.5"/>
+    <!-- Recessed Relief Panel on Altar Front -->
+    <rect x="484" y="568" width="202" height="40" rx="3" fill="#292123" stroke="#8a745d" stroke-width="1" opacity="0.8"/>
+
+    <!-- Sculpted Carved Lotus Petals Encircling Altar Rim -->
+    <g fill="url(#lotus-petal)" stroke="#3d2d25" stroke-width="1">
+      <path d="M 464,558 C 464,536 476,522 490,522 C 504,522 516,536 516,558 Z"/>
+      <path d="M 502,558 C 502,534 518,518 536,518 C 554,518 568,534 568,558 Z"/>
+      <path d="M 552,558 C 552,532 568,514 585,514 C 602,514 618,532 618,558 Z"/>
+      <path d="M 602,558 C 602,534 616,518 634,518 C 652,518 668,534 668,558 Z"/>
+      <path d="M 654,558 C 654,536 666,522 680,522 C 694,522 706,536 706,558 Z"/>
+    </g>
+
+    <!-- Smooth Carved Sandstone Throne Slab (Top Seat) -->
+    <ellipse cx="585" cy="534" rx="134" ry="26" fill="url(#sandstone-top)" stroke="#dfd6f5" stroke-width="1.3" stroke-opacity="0.72"/>
+    <ellipse cx="585" cy="532" rx="108" ry="18" fill="none" stroke="#f0e2c6" stroke-width="0.9" opacity="0.45"/>
+
+    <!-- Carved Serene Stone Cushion / Lotus Medallion on Seat -->
+    <ellipse cx="585" cy="526" rx="74" ry="13" fill="url(#sandstone-top)" stroke="#e6dcc6" stroke-width="1" opacity="0.88"/>
+    <!-- Subtle Warm Reflection on Stone Front from Diya Lamp -->
+    <ellipse cx="585" cy="596" rx="72" ry="26" fill="#f5b856" opacity="0.16" filter="url(#soft-blur)"/>
+  </g>
+
+  <!-- SINGLE GLOWING CLAY OIL DIYA LAMP (Foreground-Center) -->
+  <g id="clay-diya-lamp">
+    <!-- Radiant Golden Lamp Glow Halo -->
+    <circle cx="585" cy="672" r="108" fill="url(#diya-glow)"/>
+    <!-- Contact shadow beneath diya -->
+    <ellipse cx="585" cy="708" rx="44" ry="10" fill="#050408" opacity="0.85" filter="url(#shadow-blur)"/>
+    <!-- Sculpted Clay Bowl -->
+    <path d="M 548,686 C 548,704 566,712 585,712 C 606,712 622,704 628,690 C 632,684 636,682 640,680 C 630,678 620,676 610,676 L 560,676 C 552,678 548,682 548,686 Z"
+          fill="url(#diya-clay)" stroke="#f5cb86" stroke-width="1" stroke-opacity="0.65"/>
+    <!-- Oil Pool inside Diya -->
+    <ellipse cx="586" cy="683" rx="30" ry="6.5" fill="#4f2814" stroke="#f2c478" stroke-width="0.8" opacity="0.9"/>
+    <ellipse cx="592" cy="683" rx="16" ry="3.5" fill="#f7c873" opacity="0.55"/>
+    <!-- Cotton Wick -->
+    <path d="M 602,682 Q 618,682 628,678" fill="none" stroke="#3b2010" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Luminous Teardrop Flame -->
+    <path d="M 628,678 C 618,668 620,652 628,638 C 636,652 638,668 628,678 Z" fill="url(#flame-grad)" filter="url(#glow-soft)"/>
+    <path d="M 628,675 C 624,668 625,658 628,650 C 631,658 632,668 628,675 Z" fill="#ffffff" opacity="0.92"/>
+  </g>
+
+  <!-- Two Delicate Fallen Bodhi Leaves on Terrace -->
+  <g fill="url(#leaf-lit)" opacity="0.72" stroke="#d8c8a0" stroke-width="0.6">
+    <use href="#bodhi-leaf" transform="translate(426,698) rotate(76) scale(0.7)"/>
+    <use href="#bodhi-leaf" transform="translate(744,686) rotate(-68) scale(0.68)"/>
+  </g>
+
+  <!-- Floating Golden Dust Motes & Cool Twilight Moonlight Motes (top-left clear) -->
+  <g filter="url(#glow-soft)">
+    <!-- Warm Golden Motes rising softly from diya -->
+    <circle cx="614" cy="614" r="2.2" fill="#ffe6a3" opacity="0.85"/>
+    <circle cx="642" cy="592" r="1.7" fill="#ffd982" opacity="0.72"/>
+    <circle cx="576" cy="628" r="1.5" fill="#ffe4a1" opacity="0.68"/>
+    <circle cx="602" cy="566" r="2.0" fill="#ffd678" opacity="0.78"/>
+    <circle cx="556" cy="584" r="1.4" fill="#ffe8b0" opacity="0.62"/>
+    <circle cx="634" cy="534" r="1.8" fill="#ffd273" opacity="0.65"/>
+    <circle cx="588" cy="494" r="1.6" fill="#ffe6a8" opacity="0.68"/>
+    <circle cx="534" cy="508" r="1.5" fill="#f7c873" opacity="0.55"/>
+    <circle cx="658" cy="472" r="1.4" fill="#ffe19e" opacity="0.52"/>
+    <circle cx="596" cy="436" r="2.1" fill="#fff0c4" opacity="0.7"/>
+    <circle cx="546" cy="422" r="1.3" fill="#ffd67d" opacity="0.5"/>
+    <circle cx="628" cy="396" r="1.6" fill="#ffe8b3" opacity="0.58"/>
+    <circle cx="512" cy="368" r="1.4" fill="#f5c976" opacity="0.48"/>
+
+    <!-- Cool Twilight Lavender / Moonlight Specks -->
+    <circle cx="508" cy="118" r="1.8" fill="#dfd7f7" opacity="0.62"/>
+    <circle cx="654" cy="108" r="2.1" fill="#cfc4ed" opacity="0.68"/>
+    <circle cx="788" cy="144" r="1.6" fill="#dfd7f7" opacity="0.55"/>
+    <circle cx="892" cy="186" r="1.9" fill="#b8a8de" opacity="0.52"/>
+    <circle cx="956" cy="312" r="1.7" fill="#d5ccf2" opacity="0.45"/>
+    <circle cx="944" cy="478" r="1.5" fill="#b8a8de" opacity="0.4"/>
+    <circle cx="294" cy="382" r="1.6" fill="#cfc4ed" opacity="0.46"/>
+    <circle cx="264" cy="512" r="1.8" fill="#b8a8de" opacity="0.38"/>
+    <circle cx="348" cy="574" r="1.4" fill="#dfd7f7" opacity="0.5"/>
+    <circle cx="834" cy="552" r="1.5" fill="#cfc4ed" opacity="0.46"/>
+    <circle cx="484" cy="792" r="1.3" fill="#b8a8de" opacity="0.32"/>
+    <circle cx="712" cy="798" r="1.4" fill="#cfc4ed" opacity="0.35"/>
+  </g>
+</svg>

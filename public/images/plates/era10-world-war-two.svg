@@ -1,0 +1,357 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="voidBg" cx="54%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#171914"/>
+      <stop offset="38%" stop-color="#0d0e0d"/>
+      <stop offset="74%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Somber overhead museum spotlight -->
+    <linearGradient id="spotCone" x1="54%" y1="0%" x2="48%" y2="88%">
+      <stop offset="0%" stop-color="#cdd4bd" stop-opacity="0.15"/>
+      <stop offset="40%" stop-color="#6a7d4a" stop-opacity="0.08"/>
+      <stop offset="76%" stop-color="#5d7040" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Military olive rim glow -->
+    <radialGradient id="oliveRim" cx="52%" cy="46%" r="40%">
+      <stop offset="0%" stop-color="#758f4e" stop-opacity="0.38"/>
+      <stop offset="44%" stop-color="#5d7040" stop-opacity="0.2"/>
+      <stop offset="78%" stop-color="#2a331d" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Low amber horizon firelight glow -->
+    <radialGradient id="horizonFire" cx="56%" cy="58%" r="36%">
+      <stop offset="0%" stop-color="#e87a24" stop-opacity="0.44"/>
+      <stop offset="45%" stop-color="#9e3d12" stop-opacity="0.2"/>
+      <stop offset="80%" stop-color="#451908" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="58%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Fractured carved-stone Europe relief map -->
+    <linearGradient id="stoneTop" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#3c4239"/>
+      <stop offset="42%" stop-color="#252826"/>
+      <stop offset="78%" stop-color="#151718"/>
+      <stop offset="100%" stop-color="#0b0c10"/>
+    </linearGradient>
+
+    <linearGradient id="stoneCliff" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c312b"/>
+      <stop offset="55%" stop-color="#151719"/>
+      <stop offset="100%" stop-color="#08090d"/>
+    </linearGradient>
+
+    <!-- Armored gunmetal tank steel -->
+    <linearGradient id="tankArmorTop" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#768762"/>
+      <stop offset="32%" stop-color="#47523e"/>
+      <stop offset="68%" stop-color="#252a25"/>
+      <stop offset="100%" stop-color="#121415"/>
+    </linearGradient>
+
+    <linearGradient id="tankArmorSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#454e3e"/>
+      <stop offset="45%" stop-color="#252925"/>
+      <stop offset="100%" stop-color="#101214"/>
+    </linearGradient>
+
+    <linearGradient id="cannonBarrel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#96a87d"/>
+      <stop offset="35%" stop-color="#4d5744"/>
+      <stop offset="72%" stop-color="#1d211e"/>
+      <stop offset="100%" stop-color="#0d0e11"/>
+    </linearGradient>
+
+    <!-- Miniature brass rotary radar dish -->
+    <radialGradient id="radarDishGrad" cx="38%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#f0d998"/>
+      <stop offset="38%" stop-color="#b48f45"/>
+      <stop offset="76%" stop-color="#634b20"/>
+      <stop offset="100%" stop-color="#281e0c"/>
+    </radialGradient>
+
+    <linearGradient id="radarBeam" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#9ab868" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#5d7040" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ash smoke ribbons -->
+    <linearGradient id="ashRibbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2b2e28" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#6b6e5e" stop-opacity="0.22"/>
+      <stop offset="68%" stop-color="#a67c52" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2b2e28" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="blurLg" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="blurMd" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="emberGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. OBSIDIAN VOID, MILITARY OLIVE RIM & LOW AMBER HORIZON FIRELIGHT -->
+  <rect width="1200" height="900" fill="url(#voidBg)"/>
+  <polygon points="490,-20 940,-20 1120,880 120,880" fill="url(#spotCone)"/>
+  <ellipse cx="590" cy="435" rx="430" ry="260" fill="url(#oliveRim)" filter="url(#blurLg)"/>
+  <ellipse cx="640" cy="520" rx="380" ry="140" fill="url(#horizonFire)" filter="url(#blurLg)"/>
+
+  <!-- 2. TWIN SCULPTURAL AIRCRAFT SILHOUETTES EMERGING THROUGH ASH (UPPER RIGHT) -->
+  <g id="aircraft-formation">
+    <!-- Faint radar sweep cone reaching up toward approaching aircraft -->
+    <polygon points="884,486 588,218 762,158" fill="url(#radarBeam)"/>
+
+    <!-- Lead aircraft silhouette (banked 3/4 view, sleek fighter/bomber profile) -->
+    <g transform="translate(768,264) rotate(-14)">
+      <!-- Fuselage -->
+      <path d="M-54,0 L48,-4 L62,0 L48,5 L-54,3 Z" fill="#1a1e1c" stroke="#859c64" stroke-width="1.2"/>
+      <!-- Swept main wings with engine nacelles -->
+      <path d="M-12,-2 L-28,-66 L-12,-68 L18,-2 Z" fill="#222623" stroke="#99b074" stroke-width="1.2"/>
+      <path d="M-12,3 L-22,64 L-6,66 L18,3 Z" fill="#171a19" stroke="#6d8052" stroke-width="1.1"/>
+      <!-- Twin engine pods -->
+      <ellipse cx="4" cy="-24" rx="12" ry="4" fill="#2d332c" stroke="#c2985c" stroke-width="0.9"/>
+      <ellipse cx="4" cy="24" rx="12" ry="4" fill="#232824" stroke="#b07b42" stroke-width="0.9"/>
+      <!-- Tailplane -->
+      <path d="M-44,-1 L-56,-22 L-46,-23 L-34,-1 Z" fill="#202421" stroke="#7c915c" stroke-width="1"/>
+      <path d="M-44,2 L-54,20 L-44,21 L-34,2 Z" fill="#181b19" stroke="#627349" stroke-width="1"/>
+      <!-- Amber horizon rim glint along underside -->
+      <line x1="-22" y1="5" x2="54" y2="2" stroke="#f09a4a" stroke-width="1.2" opacity="0.72"/>
+    </g>
+
+    <!-- Wingman aircraft silhouette (smaller, deeper in smoky haze) -->
+    <g transform="translate(918,224) rotate(-16) scale(0.72)" opacity="0.82">
+      <path d="M-54,0 L48,-4 L62,0 L48,5 L-54,3 Z" fill="#171a18" stroke="#788c5a" stroke-width="1.2"/>
+      <path d="M-12,-2 L-28,-66 L-12,-68 L18,-2 Z" fill="#1e221f" stroke="#8aa168" stroke-width="1.2"/>
+      <path d="M-12,3 L-22,64 L-6,66 L18,3 Z" fill="#141716" stroke="#5d7040" stroke-width="1.1"/>
+      <path d="M-44,-1 L-56,-22 L-46,-23 L-34,-1 Z" fill="#1c201d"/>
+      <path d="M-44,2 L-54,20 L-44,21 L-34,2 Z" fill="#151817"/>
+      <line x1="-20" y1="5" x2="52" y2="2" stroke="#e6883c" stroke-width="1.3" opacity="0.65"/>
+    </g>
+  </g>
+
+  <!-- 3. FRACTURED CARVED-STONE EUROPEAN RELIEF MAP DIORAMA ISLAND -->
+  <g id="fractured-europe-relief">
+    <!-- Deep museum base cast shadow -->
+    <ellipse cx="600" cy="786" rx="474" ry="58" fill="#030306" opacity="0.94" filter="url(#blurMd)"/>
+
+    <!-- Glowing molten-ember seam deep inside the fractured stone border fissures -->
+    <path d="M518,568 L566,612 L548,668 L592,728" fill="none" stroke="#e86f20" stroke-width="5" opacity="0.58" filter="url(#emberGlow)"/>
+    <path d="M714,578 L672,626 L696,684 L662,742" fill="none" stroke="#d45c18" stroke-width="4" opacity="0.5" filter="url(#emberGlow)"/>
+
+    <!-- Western sculpted stone European continent slab (left-center) -->
+    <g id="west-stone-slab">
+      <!-- Vertical dark basalt cliff side -->
+      <path d="M148,656 L224,724 L374,758 L576,756 L588,732 L548,668 L566,612 L518,568 L148,632 Z" fill="url(#stoneCliff)"/>
+      <!-- Top carved European topographic relief surface -->
+      <path d="M148,632 L212,584 L298,554 L392,542 L518,568 L566,612 L548,668 L588,732 L374,734 L224,702 Z" fill="url(#stoneTop)" stroke="#5d7040" stroke-width="1.5"/>
+      <!-- Carved topographic elevation contour ridges -->
+      <path d="M214,618 C274,588 352,576 442,588 C492,594 524,618 518,652 C454,674 344,682 246,664 Z" fill="#2c312b" stroke="#64754d" stroke-width="1" opacity="0.72"/>
+      <path d="M276,634 C332,616 404,612 464,626" fill="none" stroke="#859966" stroke-width="1.1" opacity="0.45"/>
+      <!-- Carved border hairline fractures -->
+      <path d="M324,552 L356,608 L312,672 L348,728" fill="none" stroke="#0d0e11" stroke-width="2.4"/>
+    </g>
+
+    <!-- Central-Southern fractured relief block (slightly shifted downward along fault) -->
+    <g id="central-stone-slab">
+      <path d="M598,736 L662,748 L696,684 L672,626 L714,578 L544,572 L580,618 L564,672 Z" fill="url(#stoneCliff)"/>
+      <path d="M544,572 L624,556 L714,578 L672,626 L696,684 L662,728 L598,718 L564,672 L580,618 Z" fill="url(#stoneTop)" stroke="#53633c" stroke-width="1.4"/>
+      <path d="M582,608 L646,602 L668,648 L612,678 Z" fill="#2a2f2a" stroke="#6b7d51" stroke-width="0.9" opacity="0.68"/>
+    </g>
+
+    <!-- Eastern & Alpine elevated stone slab (right, hosting radar ridge) -->
+    <g id="east-stone-slab">
+      <path d="M680,746 L868,742 L1046,682 L1054,650 L728,576 L686,628 L710,686 Z" fill="url(#stoneCliff)"/>
+      <path d="M728,576 L836,554 L946,574 L1054,650 L958,696 L856,722 L680,726 L710,686 L686,628 Z" fill="url(#stoneTop)" stroke="#627546" stroke-width="1.5"/>
+      <!-- Raised ridge platform for radar dish -->
+      <path d="M768,582 L894,572 L978,616 L916,658 L786,654 L742,616 Z" fill="#31372f" stroke="#7c915c" stroke-width="1.2"/>
+      <!-- Carved frontier crack -->
+      <path d="M846,560 L824,622 L858,678 L832,722" fill="none" stroke="#0d0e11" stroke-width="2.4"/>
+    </g>
+
+    <!-- Ground shadows under tank & radar tripod -->
+    <ellipse cx="448" cy="614" rx="188" ry="44" fill="#040407" opacity="0.88" filter="url(#blurMd)"/>
+    <ellipse cx="876" cy="612" rx="84" ry="24" fill="#040407" opacity="0.84" filter="url(#blurMd)"/>
+  </g>
+
+  <!-- 4. MINIATURE BRASS ROTARY RADAR DISH (RIGHT STRATEGIC RIDGE) -->
+  <g id="brass-radar-dish" transform="translate(882,532)">
+    <!-- Riveted steel tripod tower plinth -->
+    <polygon points="-46,82 -20,24 20,24 46,82 32,86 12,38 -12,38 -32,86" fill="#232824" stroke="#627349" stroke-width="1.3"/>
+    <line x1="-30" y1="60" x2="30" y2="60" stroke="#4c593c" stroke-width="3"/>
+    <line x1="-22" y1="44" x2="22" y2="44" stroke="#4c593c" stroke-width="2.5"/>
+    <!-- Brass azimuth turntable collar -->
+    <ellipse cx="0" cy="24" rx="26" ry="9" fill="url(#radarDishGrad)" stroke="#f0d998" stroke-width="1.2"/>
+    <rect x="-12" y="-12" width="24" height="36" rx="3" fill="#363d33" stroke="#85966a" stroke-width="1.2"/>
+
+    <!-- Tilted parabolic brass mesh radar reflector dish -->
+    <g transform="translate(-8,-38) rotate(-32)">
+      <!-- Rear dish shell depth -->
+      <ellipse cx="8" cy="6" rx="68" ry="86" fill="#3a2c12" stroke="#7c622b" stroke-width="1.6"/>
+      <!-- Inner concave golden-brass reflector bowl -->
+      <ellipse cx="0" cy="0" rx="68" ry="86" fill="url(#radarDishGrad)" stroke="#f6e3aa" stroke-width="2.2"/>
+      <!-- Concentric wire mesh ribs inside parabolic dish -->
+      <ellipse cx="-2" cy="0" rx="50" ry="64" fill="none" stroke="#423214" stroke-width="1.3" opacity="0.72"/>
+      <ellipse cx="-4" cy="0" rx="32" ry="42" fill="none" stroke="#423214" stroke-width="1.3" opacity="0.72"/>
+      <ellipse cx="-6" cy="0" rx="16" ry="22" fill="none" stroke="#423214" stroke-width="1.2" opacity="0.72"/>
+      <!-- Radial structural brass spokes -->
+      <g stroke="#3d2e12" stroke-width="1.4" opacity="0.75">
+        <line x1="0" y1="-84" x2="0" y2="84"/>
+        <line x1="-66" y1="0" x2="66" y2="0"/>
+        <line x1="-46" y1="-60" x2="46" y2="60"/>
+        <line x1="46" y1="-60" x2="-46" y2="60"/>
+      </g>
+      <!-- Protruding central dipole feed horn & tripod struts -->
+      <line x1="0" y1="-58" x2="-52" y2="0" stroke="#c8ab60" stroke-width="2"/>
+      <line x1="0" y1="58" x2="-52" y2="0" stroke="#c8ab60" stroke-width="2"/>
+      <line x1="46" y1="0" x2="-52" y2="0" stroke="#e8cf86" stroke-width="2.4"/>
+      <circle cx="-54" cy="0" r="6" fill="#f5e3ac" stroke="#5d7040" stroke-width="1.4" filter="url(#emberGlow)"/>
+    </g>
+  </g>
+
+  <!-- 5. HERO SUBJECT: SCULPTED DARK GUNMETAL ARMORED TANK MINIATURE -->
+  <g id="armored-tank" transform="translate(432,538)">
+    <!-- A. FAR RIGHT TRACK ASSEMBLY (PARTIALLY VISIBLE UNDER HULL) -->
+    <path d="M-112,48 L128,12 C152,10 164,28 156,48 L138,76 L-102,110 C-128,112 -140,86 -112,48 Z" fill="#101214" stroke="#2c3329" stroke-width="1.5"/>
+
+    <!-- B. NEAR HEAVY ARMORED CATERPILLAR TREADS & ROAD WHEELS -->
+    <g id="tank-treads">
+      <!-- Outer heavy track belt silhouette -->
+      <path d="M-164,34 L98,-12 C132,-16 154,10 144,44 L124,78 C114,94 94,104 68,108 L-138,136 C-168,138 -186,112 -182,78 C-178,54 -172,40 -164,34 Z" fill="#141617" stroke="#5d7040" stroke-width="2.4"/>
+      <!-- Individual armored steel track cleats along lower & upper runs -->
+      <g stroke="#7a8c62" stroke-width="2.4" stroke-linecap="round" opacity="0.72">
+        <line x1="-156" y1="36" x2="-142" y2="42"/><line x1="-126" y1="30" x2="-112" y2="36"/>
+        <line x1="-96" y1="24" x2="-82" y2="30"/><line x1="-66" y1="18" x2="-52" y2="24"/>
+        <line x1="-36" y1="12" x2="-22" y2="18"/><line x1="-6" y1="6" x2="8" y2="12"/>
+        <line x1="24" y1="0" x2="38" y2="6"/><line x1="54" y1="-5" x2="68" y2="1"/>
+        <line x1="84" y1="-10" x2="98" y2="-4"/>
+      </g>
+      <!-- Inner recessed dark suspension housing -->
+      <path d="M-148,56 L92,16 C116,14 128,32 120,54 L106,76 L-128,118 C-152,120 -162,96 -148,56 Z" fill="#0d0f11"/>
+
+      <!-- 6 Heavy bogie road wheels + front drive sprocket + rear idler -->
+      <g fill="#262b26" stroke="#6f8058" stroke-width="2.2">
+        <circle cx="-138" cy="86" r="21"/><circle cx="-138" cy="86" r="8" fill="#121415"/>
+        <circle cx="-90" cy="80" r="22"/><circle cx="-90" cy="80" r="8" fill="#121415"/>
+        <circle cx="-40" cy="72" r="22"/><circle cx="-40" cy="72" r="8" fill="#121415"/>
+        <circle cx="10" cy="64" r="22"/><circle cx="10" cy="64" r="8" fill="#121415"/>
+        <circle cx="60" cy="56" r="22"/><circle cx="60" cy="56" r="8" fill="#121415"/>
+        <circle cx="106" cy="40" r="20"/><circle cx="106" cy="40" r="7" fill="#121415"/>
+      </g>
+    </g>
+
+    <!-- C. SLOPED RIVETED GUNMETAL ARMORED HULL -->
+    <g id="tank-hull">
+      <!-- Armored side skirt & sponson -->
+      <polygon points="-172,38 112,-14 144,6 108,28 -148,70 -184,54" fill="url(#tankArmorSide)" stroke="#6c7d56" stroke-width="1.5"/>
+      <!-- Sloped front glacis armor plate -->
+      <polygon points="112,-14 144,6 92,-46 44,-52" fill="url(#tankArmorTop)" stroke="#92a674" stroke-width="1.6"/>
+      <!-- Upper main armored hull deck -->
+      <polygon points="-164,14 44,-52 92,-46 112,-14 -148,38" fill="url(#tankArmorTop)" stroke="#889c6b" stroke-width="1.6"/>
+      <!-- Rear engine louver deck grille -->
+      <g stroke="#1b1f1c" stroke-width="2.2">
+        <line x1="-132" y1="8" x2="-92" y2="-4"/>
+        <line x1="-122" y1="14" x2="-82" y2="2"/>
+        <line x1="-112" y1="20" x2="-72" y2="8"/>
+      </g>
+      <!-- Rivets & armored vision slit on glacis -->
+      <rect x="64" y="-32" width="22" height="5" transform="rotate(14 64 -32)" fill="#0d0e11" stroke="#b6c79a" stroke-width="0.9"/>
+      <g fill="#9ab07c" opacity="0.68">
+        <circle cx="-122" cy="42" r="2"/><circle cx="-86" cy="36" r="2"/><circle cx="-48" cy="29" r="2"/>
+        <circle cx="-10" cy="22" r="2"/><circle cx="28" cy="15" r="2"/><circle cx="66" cy="8" r="2"/>
+      </g>
+    </g>
+
+    <!-- D. CAST GUNMETAL TURRET & LONG RIFLED MAIN CANNON BARREL -->
+    <g id="tank-turret">
+      <!-- Long rifled steel main gun barrel extending forward-right toward the fractured horizon -->
+      <g transform="translate(56,-76) rotate(-13)">
+        <!-- Armored gun mantlet shield -->
+        <rect x="-18" y="-14" width="32" height="28" rx="4" fill="url(#tankArmorSide)" stroke="#8ca16e" stroke-width="1.4"/>
+        <!-- Tapered gun barrel tube -->
+        <polygon points="12,-8 198,-5 198,5 12,8" fill="url(#cannonBarrel)" stroke="#7c8f62" stroke-width="1.2"/>
+        <!-- Slotted muzzle brake at barrel tip -->
+        <rect x="192" y="-9" width="24" height="18" rx="2" fill="#2c332b" stroke="#a6ba85" stroke-width="1.4"/>
+        <line x1="200" y1="-7" x2="200" y2="7" stroke="#0b0c0e" stroke-width="2.4"/>
+        <line x1="208" y1="-7" x2="208" y2="7" stroke="#0b0c0e" stroke-width="2.4"/>
+        <!-- Specular steel highlight along top of barrel -->
+        <line x1="16" y1="-5" x2="190" y2="-3" stroke="#c8d9ac" stroke-width="1.5" opacity="0.72"/>
+      </g>
+
+      <!-- Cast armored turret body (faceted sloped steel) -->
+      <path d="M-86,-36 L-56,-98 L36,-106 L74,-72 L62,-32 L-58,-12 Z" fill="url(#tankArmorSide)" stroke="#7c8f60" stroke-width="1.8"/>
+      <!-- Top turret roof catching olive spotlight -->
+      <polygon points="-56,-98 36,-106 64,-82 -26,-70" fill="url(#tankArmorTop)" stroke="#a8bd88" stroke-width="1.5"/>
+      <!-- Commander's cupola hatch -->
+      <ellipse cx="-16" cy="-98" rx="24" ry="9" fill="#3b4534" stroke="#b0c48e" stroke-width="1.5"/>
+      <ellipse cx="-16" cy="-102" rx="18" ry="6" fill="#262d23" stroke="#7c8f60" stroke-width="1"/>
+      <!-- Whip radio antenna rising into smoky air -->
+      <line x1="-58" y1="-94" x2="-92" y2="-224" stroke="#85966a" stroke-width="1.6" opacity="0.75"/>
+      <!-- Subtle warm amber horizon firelight bounce along right armor cheek -->
+      <line x1="64" y1="-76" x2="58" y2="-34" stroke="#e8893c" stroke-width="2" opacity="0.58"/>
+    </g>
+  </g>
+
+  <!-- 6. DRIFTING ASH RIBBONS & RISING AMBER EMBERS -->
+  <g id="war-atmosphere">
+    <ellipse cx="480" cy="496" rx="310" ry="28" fill="url(#ashRibbon)" filter="url(#blurMd)"/>
+    <ellipse cx="820" cy="442" rx="280" ry="26" fill="url(#ashRibbon)" filter="url(#blurMd)"/>
+
+    <!-- Rising hot glowing amber embers -->
+    <g filter="url(#emberGlow)">
+      <circle cx="556" cy="542" r="2.2" fill="#ff9e42"/>
+      <circle cx="628" cy="486" r="2.5" fill="#ff842b"/>
+      <circle cx="688" cy="442" r="2" fill="#ffb057"/>
+      <circle cx="742" cy="508" r="2.4" fill="#ff7a24"/>
+      <circle cx="596" cy="396" r="1.9" fill="#ffa347"/>
+      <circle cx="718" cy="364" r="2.2" fill="#ff8f36"/>
+      <circle cx="814" cy="412" r="1.8" fill="#ffb35c"/>
+      <circle cx="648" cy="312" r="1.7" fill="#ff9438"/>
+      <circle cx="786" cy="328" r="2" fill="#ff7e29"/>
+      <circle cx="524" cy="348" r="1.6" fill="#ffa84d"/>
+    </g>
+
+    <!-- Drifting pale ash & military olive dust motes -->
+    <g fill="#c2cab4" opacity="0.56">
+      <circle cx="486" cy="186" r="1.5"/>
+      <circle cx="594" cy="162" r="1.6"/>
+      <circle cx="696" cy="196" r="1.4"/>
+      <circle cx="852" cy="178" r="1.5"/>
+      <circle cx="436" cy="252" r="1.3"/>
+      <circle cx="548" cy="242" r="1.5"/>
+      <circle cx="888" cy="296" r="1.4"/>
+      <circle cx="964" cy="336" r="1.6"/>
+      <circle cx="342" cy="318" r="1.3"/>
+      <circle cx="272" cy="404" r="1.4"/>
+      <circle cx="988" cy="442" r="1.5"/>
+      <circle cx="224" cy="512" r="1.3"/>
+      <circle cx="1012" cy="548" r="1.4"/>
+      <circle cx="384" cy="708" r="1.2"/>
+      <circle cx="942" cy="696" r="1.3"/>
+    </g>
+  </g>
+
+  <!-- 7. SEAMLESS MUSEUM CARD VIGNETTE -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

@@ -1,0 +1,345 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Obsidian museum void -->
+    <radialGradient id="bgVoid" cx="58%" cy="46%" r="70%">
+      <stop offset="0%" stop-color="#111e26"/>
+      <stop offset="44%" stop-color="#0a1017"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#05060b"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="54%" cy="48%" r="64%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.93"/>
+    </radialGradient>
+
+    <!-- Cool Era 11 teal spotlight & network glow -->
+    <linearGradient id="spotCone" x1="54%" y1="0%" x2="48%" y2="85%">
+      <stop offset="0%" stop-color="#87d8eb" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#4a8898" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#4a8898" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="constellationAura" cx="68%" cy="44%" r="36%">
+      <stop offset="0%" stop-color="#6ed4ea" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#4a8898" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#4a8898" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 1983 Brushed-Steel & Slate-Blue IMP Mainframe Cabinet -->
+    <linearGradient id="cabinetFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cde4ec"/>
+      <stop offset="28%" stop-color="#6c8b99"/>
+      <stop offset="68%" stop-color="#2c3d47"/>
+      <stop offset="100%" stop-color="#151f26"/>
+    </linearGradient>
+
+    <linearGradient id="slateBlueFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#487587"/>
+      <stop offset="38%" stop-color="#294857"/>
+      <stop offset="78%" stop-color="#162833"/>
+      <stop offset="100%" stop-color="#0d1820"/>
+    </linearGradient>
+
+    <linearGradient id="cabinetSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f3440"/>
+      <stop offset="55%" stop-color="#111d24"/>
+      <stop offset="100%" stop-color="#090f14"/>
+    </linearGradient>
+
+    <linearGradient id="cabinetTop" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#5c8a9c"/>
+      <stop offset="55%" stop-color="#2c4957"/>
+      <stop offset="100%" stop-color="#182b36"/>
+    </linearGradient>
+
+    <!-- Glowing Optical Fiber Thread -->
+    <linearGradient id="fiberTeal" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#b4f5ff"/>
+      <stop offset="50%" stop-color="#5cc5db"/>
+      <stop offset="100%" stop-color="#4a8898"/>
+    </linearGradient>
+
+    <linearGradient id="fiberAmber" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#ffe5a3"/>
+      <stop offset="50%" stop-color="#f2a849"/>
+      <stop offset="100%" stop-color="#5cc5db"/>
+    </linearGradient>
+
+    <!-- Luminous Glass Packet Node Sphere -->
+    <radialGradient id="nodeTeal" cx="38%" cy="32%" r="62%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#9cf2ff"/>
+      <stop offset="65%" stop-color="#4a8898"/>
+      <stop offset="100%" stop-color="#122b36"/>
+    </radialGradient>
+
+    <radialGradient id="nodeAmber" cx="38%" cy="32%" r="62%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#ffe094"/>
+      <stop offset="68%" stop-color="#d4842c"/>
+      <stop offset="100%" stop-color="#3d1e07"/>
+    </radialGradient>
+
+    <!-- Plinth surface -->
+    <linearGradient id="plinthTop" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#1f2d36"/>
+      <stop offset="50%" stop-color="#121a21"/>
+      <stop offset="100%" stop-color="#090d12"/>
+    </linearGradient>
+
+    <filter id="opticGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="lampGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <polygon points="440,0 820,0 740,800 180,800" fill="url(#spotCone)" filter="url(#softBlur)"/>
+  <ellipse cx="775" cy="405" rx="340" ry="270" fill="url(#constellationAura)"/>
+
+  <!-- Sculpted Obsidian Museum Plinth -->
+  <g id="plinth">
+    <ellipse cx="560" cy="804" rx="420" ry="44" fill="#030408" opacity="0.94"/>
+    <polygon points="180,714 915,692 980,762 240,792" fill="url(#plinthTop)" stroke="#4a8898" stroke-opacity="0.34" stroke-width="1.2"/>
+    <polygon points="180,714 240,792 240,818 180,740" fill="#0a0e14"/>
+    <polygon points="240,792 980,762 980,788 240,818" fill="#111820"/>
+    <line x1="240" y1="792" x2="980" y2="762" stroke="#6ec0d4" stroke-opacity="0.38" stroke-width="1.2"/>
+    <!-- Subtle specular glow reflection of the network constellation on the obsidian floor -->
+    <ellipse cx="730" cy="738" rx="185" ry="22" fill="#4a8898" opacity="0.16"/>
+    <!-- Heavy cast shadow of mainframe cabinet -->
+    <polygon points="222,728 498,748 564,734 316,704" fill="#030509" opacity="0.82"/>
+  </g>
+
+  <!-- 1983 INTERFACE MESSAGE PROCESSOR (IMP) MAINFRAME ROUTER CABINET -->
+  <g id="imp-mainframe">
+    <!-- Top angled steel lid -->
+    <polygon points="246,238 438,214 514,244 322,272" fill="url(#cabinetTop)" stroke="#8bd4e6" stroke-width="1.4" stroke-opacity="0.65"/>
+    <!-- Left shadowed cabinet side -->
+    <polygon points="246,238 322,272 322,744 246,698" fill="url(#cabinetSide)" stroke="#385b6b" stroke-width="1"/>
+    <!-- Side brushed steel trim rails -->
+    <line x1="258" y1="252" x2="258" y2="698" stroke="#4a8898" stroke-width="1.2" stroke-opacity="0.32"/>
+
+    <!-- Front Brushed-Steel Outer Bezel Frame -->
+    <polygon points="322,272 514,244 514,724 322,744" fill="url(#cabinetFrame)" stroke="#a6e2f0" stroke-width="1.5" stroke-opacity="0.58"/>
+    <!-- Inner Recessed Slate-Blue Mainframe Face -->
+    <polygon points="334,284 502,260 502,712 334,730" fill="url(#slateBlueFront)" stroke="#0d171f" stroke-width="2"/>
+
+    <!-- Section 1 (Upper Console): Recessed Dark Obsidian Lamp & Switch Panel -->
+    <polygon points="344,296 492,276 492,418 344,436" fill="#0d151c" stroke="#629cad" stroke-width="1.2" stroke-opacity="0.52"/>
+
+    <!-- Neat Rows of Glowing Amber & Electric-Teal Indicator Lamps (zero text) -->
+    <g filter="url(#lampGlow)">
+      <!-- Row 1: Teal status lamps -->
+      <circle cx="362" cy="316" r="4.2" fill="#8df5ff"/>
+      <circle cx="380" cy="314" r="4.2" fill="#8df5ff"/>
+      <circle cx="398" cy="311" r="4.2" fill="#2c5360"/>
+      <circle cx="416" cy="309" r="4.2" fill="#8df5ff"/>
+      <circle cx="434" cy="306" r="4.2" fill="#ffbe5c"/>
+      <circle cx="452" cy="304" r="4.2" fill="#8df5ff"/>
+      <circle cx="470" cy="301" r="4.2" fill="#8df5ff"/>
+
+      <!-- Row 2: Amber packet-register lamps -->
+      <circle cx="362" cy="338" r="4.2" fill="#ffbe5c"/>
+      <circle cx="380" cy="336" r="4.2" fill="#3a2a14"/>
+      <circle cx="398" cy="333" r="4.2" fill="#ffbe5c"/>
+      <circle cx="416" cy="331" r="4.2" fill="#ffbe5c"/>
+      <circle cx="434" cy="328" r="4.2" fill="#3a2a14"/>
+      <circle cx="452" cy="326" r="4.2" fill="#ffbe5c"/>
+      <circle cx="470" cy="323" r="4.2" fill="#8df5ff"/>
+
+      <!-- Row 3: Dual-mode address lamps -->
+      <circle cx="362" cy="360" r="3.6" fill="#8df5ff"/>
+      <circle cx="380" cy="358" r="3.6" fill="#ffbe5c"/>
+      <circle cx="398" cy="355" r="3.6" fill="#8df5ff"/>
+      <circle cx="416" cy="353" r="3.6" fill="#24424d"/>
+      <circle cx="434" cy="350" r="3.6" fill="#8df5ff"/>
+      <circle cx="452" cy="348" r="3.6" fill="#ffbe5c"/>
+      <circle cx="470" cy="345" r="3.6" fill="#24424d"/>
+    </g>
+
+    <!-- Brushed Chrome Paddle Toggle Switches Row -->
+    <g>
+      <rect x="357" y="388" width="9" height="18" rx="2" fill="#d9eef5" stroke="#18252e" stroke-width="1"/>
+      <rect x="375" y="386" width="9" height="18" rx="2" fill="#8db4c2" stroke="#18252e" stroke-width="1"/>
+      <rect x="393" y="384" width="9" height="18" rx="2" fill="#d9eef5" stroke="#18252e" stroke-width="1"/>
+      <rect x="411" y="382" width="9" height="18" rx="2" fill="#e8b25a" stroke="#3b2609" stroke-width="1"/>
+      <rect x="429" y="379" width="9" height="18" rx="2" fill="#d9eef5" stroke="#18252e" stroke-width="1"/>
+      <rect x="447" y="377" width="9" height="18" rx="2" fill="#8db4c2" stroke="#18252e" stroke-width="1"/>
+      <rect x="465" y="374" width="9" height="18" rx="2" fill="#d9eef5" stroke="#18252e" stroke-width="1"/>
+    </g>
+
+    <!-- Section 2 (Middle Bay): Optical Patch-Port & Magnetic Core Module Bay -->
+    <polygon points="344,452 492,434 492,554 344,570" fill="#172934" stroke="#5b91a3" stroke-width="1.1" stroke-opacity="0.45"/>
+    <!-- Recessed aluminum rack drawer handles -->
+    <line x1="358" y1="476" x2="358" y2="546" stroke="#b9dce6" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="478" y1="460" x2="478" y2="532" stroke="#b9dce6" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Glowing optical coupler ports along right front face -->
+    <g filter="url(#lampGlow)">
+      <circle cx="458" cy="466" r="5" fill="#9cf3ff"/>
+      <circle cx="458" cy="488" r="5" fill="#ffca6b"/>
+      <circle cx="458" cy="510" r="5" fill="#9cf3ff"/>
+      <circle cx="458" cy="532" r="5" fill="#9cf3ff"/>
+    </g>
+    <!-- Twin recessed status gauges (pure circular geometric dials, zero text) -->
+    <circle cx="402" cy="498" r="24" fill="#091117" stroke="#7cb4c4" stroke-width="1.4"/>
+    <path d="M 386,498 A 16,16 0 0,1 418,498" fill="none" stroke="#5bb4c7" stroke-width="1.5"/>
+    <line x1="402" y1="504" x2="412" y2="486" stroke="#ffc666" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Section 3 (Lower Bay): Perforated Steel Cooling Louvers -->
+    <polygon points="344,586 492,570 492,698 344,714" fill="#101d26" stroke="#4a8898" stroke-width="1" stroke-opacity="0.38"/>
+    <g stroke="#070d12" stroke-width="4.5" stroke-linecap="round">
+      <line x1="358" y1="604" x2="478" y2="590"/>
+      <line x1="358" y1="620" x2="478" y2="606"/>
+      <line x1="358" y1="636" x2="478" y2="622"/>
+      <line x1="358" y1="652" x2="478" y2="638"/>
+      <line x1="358" y1="668" x2="478" y2="654"/>
+      <line x1="358" y1="684" x2="478" y2="670"/>
+      <line x1="358" y1="698" x2="478" y2="684"/>
+    </g>
+    <g stroke="#558c9e" stroke-width="0.9" stroke-opacity="0.45">
+      <line x1="358" y1="606" x2="478" y2="592"/>
+      <line x1="358" y1="622" x2="478" y2="608"/>
+      <line x1="358" y1="638" x2="478" y2="624"/>
+      <line x1="358" y1="654" x2="478" y2="640"/>
+      <line x1="358" y1="670" x2="478" y2="656"/>
+      <line x1="358" y1="686" x2="478" y2="672"/>
+    </g>
+
+    <!-- Heavy Industrial Steel Caster Base -->
+    <polygon points="322,744 514,724 514,740 322,760" fill="#0d141a"/>
+  </g>
+
+  <!-- LUMINOUS GLASS OPTICAL THREADS & RESILIENT TCP/IP PACKET CONSTELLATION -->
+  <g id="optical-network">
+    <!-- Primary luminous optical threads fanning out from the 1983 IMP optical bay -->
+    <g fill="none" stroke-linecap="round" filter="url(#opticGlow)">
+      <!-- Main trunk optical fibers leaving cabinet -->
+      <path d="M 462,466 C 538,448 566,342 632,298" stroke="url(#fiberTeal)" stroke-width="2.6" stroke-opacity="0.88"/>
+      <path d="M 462,488 C 556,482 608,434 696,422" stroke="url(#fiberAmber)" stroke-width="2.8" stroke-opacity="0.92"/>
+      <path d="M 462,510 C 554,536 604,562 678,554" stroke="url(#fiberTeal)" stroke-width="2.4" stroke-opacity="0.84"/>
+      <path d="M 462,532 C 532,598 588,632 664,638" stroke="url(#fiberTeal)" stroke-width="2.0" stroke-opacity="0.72"/>
+
+      <!-- Redundant Packet-Switched Mesh Interconnections (TCP/IP topology) -->
+      <path d="M 632,298 L 764,218 L 912,262 L 998,376 L 946,518 L 804,598 L 678,554 Z" stroke="#5ec5db" stroke-width="1.7" stroke-opacity="0.65"/>
+      <path d="M 632,298 L 696,422 L 836,368 L 912,262" stroke="#9cf2ff" stroke-width="2.1" stroke-opacity="0.82"/>
+      <path d="M 764,218 L 836,368 L 946,518" stroke="url(#fiberAmber)" stroke-width="1.9" stroke-opacity="0.82"/>
+      <path d="M 696,422 L 804,598" stroke="#6cc9de" stroke-width="1.7" stroke-opacity="0.68"/>
+      <path d="M 696,422 L 678,554 L 664,638 L 804,598" stroke="#4a8898" stroke-width="1.5" stroke-opacity="0.62"/>
+      <path d="M 836,368 L 998,376" stroke="#9ef4ff" stroke-width="1.9" stroke-opacity="0.8"/>
+      <path d="M 764,218 L 664,178 L 584,226 L 632,298" stroke="#4a8898" stroke-width="1.4" stroke-opacity="0.54"/>
+      <path d="M 912,262 L 1022,226 L 998,376" stroke="#4a8898" stroke-width="1.3" stroke-opacity="0.5"/>
+      <path d="M 946,518 L 1038,544 L 998,376" stroke="#4a8898" stroke-width="1.3" stroke-opacity="0.5"/>
+      <path d="M 804,598 L 892,646 L 946,518" stroke="#4a8898" stroke-width="1.4" stroke-opacity="0.54"/>
+      <!-- Cross-routing diagonal packet links -->
+      <path d="M 632,298 L 836,368" stroke="#7de3f7" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 6"/>
+      <path d="M 696,422 L 946,518" stroke="#7de3f7" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 6"/>
+      <path d="M 836,368 L 804,598" stroke="#ffd27d" stroke-width="1.4" stroke-opacity="0.62" stroke-dasharray="5 7"/>
+    </g>
+
+    <!-- Glowing Data Packet Pulses traveling along optical threads -->
+    <g filter="url(#lampGlow)">
+      <ellipse cx="568" cy="462" rx="7" ry="3" transform="rotate(-16 568 462)" fill="#fff0c4"/>
+      <ellipse cx="758" cy="396" rx="7" ry="3" transform="rotate(-22 758 396)" fill="#ffffff"/>
+      <ellipse cx="892" cy="442" rx="6" ry="2.8" transform="rotate(52 892 442)" fill="#ffd885"/>
+      <ellipse cx="574" cy="368" rx="6" ry="2.6" transform="rotate(-48 574 368)" fill="#b8f8ff"/>
+    </g>
+
+    <!-- Floating Geometric Faceted Packet Nodes (Glass Spheres + Octahedral Halo Rings) -->
+    <!-- Major Core Hub Nodes -->
+    <g filter="url(#opticGlow)">
+      <!-- Hub 1: Central Gateway Node -->
+      <g transform="translate(696, 422)">
+        <circle cx="0" cy="0" r="24" fill="none" stroke="#8deeff" stroke-width="1.3" stroke-opacity="0.6" stroke-dasharray="10 6"/>
+        <polygon points="0,-16 14,0 0,16 -14,0" fill="none" stroke="#d8f9ff" stroke-width="1.2" stroke-opacity="0.72"/>
+        <circle cx="0" cy="0" r="11" fill="url(#nodeAmber)"/>
+      </g>
+
+      <!-- Hub 2: Upper-Right Router Node -->
+      <g transform="translate(836, 368)">
+        <circle cx="0" cy="0" r="26" fill="none" stroke="#96f2ff" stroke-width="1.4" stroke-opacity="0.65"/>
+        <polygon points="0,-18 16,0 0,18 -16,0" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.78"/>
+        <circle cx="0" cy="0" r="12" fill="url(#nodeTeal)"/>
+      </g>
+
+      <!-- Hub 3: Upper-Center Node -->
+      <g transform="translate(764, 218)">
+        <circle cx="0" cy="0" r="20" fill="none" stroke="#6ecae0" stroke-width="1.2" stroke-opacity="0.58"/>
+        <circle cx="0" cy="0" r="9.5" fill="url(#nodeTeal)"/>
+      </g>
+
+      <!-- Hub 4: Mid-Left Node -->
+      <g transform="translate(632, 298)">
+        <circle cx="0" cy="0" r="19" fill="none" stroke="#76d6eb" stroke-width="1.2" stroke-opacity="0.55"/>
+        <circle cx="0" cy="0" r="9" fill="url(#nodeTeal)"/>
+      </g>
+
+      <!-- Hub 5: Far-Right Node -->
+      <g transform="translate(998, 376)">
+        <circle cx="0" cy="0" r="21" fill="none" stroke="#76d6eb" stroke-width="1.2" stroke-opacity="0.58"/>
+        <circle cx="0" cy="0" r="9.5" fill="url(#nodeAmber)"/>
+      </g>
+
+      <!-- Hub 6: Lower-Right Node -->
+      <g transform="translate(946, 518)">
+        <circle cx="0" cy="0" r="22" fill="none" stroke="#85e6fa" stroke-width="1.2" stroke-opacity="0.6"/>
+        <circle cx="0" cy="0" r="10" fill="url(#nodeTeal)"/>
+      </g>
+
+      <!-- Hub 7: Lower-Center Node -->
+      <g transform="translate(804, 598)">
+        <circle cx="0" cy="0" r="18" fill="none" stroke="#6ecae0" stroke-width="1.2" stroke-opacity="0.55"/>
+        <circle cx="0" cy="0" r="8.5" fill="url(#nodeTeal)"/>
+      </g>
+
+      <!-- Secondary Perimeter Packet Nodes -->
+      <circle cx="912" cy="262" r="8" fill="url(#nodeTeal)"/>
+      <circle cx="678" cy="554" r="7.5" fill="url(#nodeTeal)"/>
+      <circle cx="664" cy="638" r="6.5" fill="url(#nodeAmber)"/>
+      <circle cx="664" cy="178" r="6" fill="url(#nodeTeal)"/>
+      <circle cx="584" cy="226" r="5.5" fill="url(#nodeTeal)"/>
+      <circle cx="1022" cy="226" r="6" fill="url(#nodeTeal)"/>
+      <circle cx="1038" cy="544" r="6.5" fill="url(#nodeTeal)"/>
+      <circle cx="892" cy="646" r="6" fill="url(#nodeTeal)"/>
+    </g>
+  </g>
+
+  <!-- Subtle Floating Photonic Motes & Dust (clear of top-left 0..420 x 0..110) -->
+  <g fill="#9beeff" opacity="0.56">
+    <circle cx="512" cy="126" r="1.5"/>
+    <circle cx="614" cy="112" r="1.8"/>
+    <circle cx="722" cy="138" r="1.4"/>
+    <circle cx="852" cy="146" r="1.9" opacity="0.5"/>
+    <circle cx="964" cy="162" r="1.5"/>
+    <circle cx="1078" cy="296" r="1.6"/>
+    <circle cx="1096" cy="442" r="1.4"/>
+    <circle cx="1018" cy="626" r="1.8" opacity="0.48"/>
+    <circle cx="748" cy="672" r="1.5"/>
+    <circle cx="578" cy="678" r="1.3"/>
+    <circle cx="182" cy="286" r="1.4" opacity="0.4"/>
+    <circle cx="146" cy="412" r="1.7" opacity="0.42"/>
+    <circle cx="192" cy="564" r="1.3" opacity="0.38"/>
+    <circle cx="788" cy="296" r="1.6" fill="#ffe29c" opacity="0.72"/>
+    <circle cx="878" cy="452" r="1.5" fill="#ffe29c" opacity="0.65"/>
+    <circle cx="616" cy="496" r="1.4" fill="#ffe29c" opacity="0.6"/>
+  </g>
+
+  <!-- Seamless Card Vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

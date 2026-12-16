@@ -1,0 +1,341 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="bgVoid" cx="55%" cy="46%" r="66%">
+      <stop offset="0%" stop-color="#211211"/>
+      <stop offset="35%" stop-color="#120c10"/>
+      <stop offset="70%" stop-color="#09080f"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="50%" cy="50%" r="58%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro spotlight cone & brick-amber rim glow -->
+    <linearGradient id="spotCone" x1="76%" y1="0%" x2="36%" y2="85%">
+      <stop offset="0%" stop-color="#f79b68" stop-opacity="0.22"/>
+      <stop offset="40%" stop-color="#b04a3a" stop-opacity="0.11"/>
+      <stop offset="80%" stop-color="#b04a3a" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="amberHalo" cx="52%" cy="45%" r="38%">
+      <stop offset="0%" stop-color="#d46444" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#b04a3a" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#b04a3a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Volcanic Galapagos basalt lava rock -->
+    <linearGradient id="lavaTop" x1="12%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#221e24"/>
+      <stop offset="45%" stop-color="#332a2e"/>
+      <stop offset="80%" stop-color="#5a342e"/>
+      <stop offset="100%" stop-color="#964938"/>
+    </linearGradient>
+    <linearGradient id="lavaLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19171e"/>
+      <stop offset="65%" stop-color="#100f16"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </linearGradient>
+    <linearGradient id="lavaRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4e2b26"/>
+      <stop offset="55%" stop-color="#25171a"/>
+      <stop offset="100%" stop-color="#09080e"/>
+    </linearGradient>
+
+    <!-- Hammered-brass phylogenetic tree -->
+    <linearGradient id="hammeredBrass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#473016"/>
+      <stop offset="28%" stop-color="#bd8d3f"/>
+      <stop offset="52%" stop-color="#fce3a2"/>
+      <stop offset="76%" stop-color="#c4723d"/>
+      <stop offset="94%" stop-color="#b8533c"/>
+      <stop offset="100%" stop-color="#ffab82"/>
+    </linearGradient>
+
+    <!-- Sculpted Galapagos Finch plumage gradients -->
+    <linearGradient id="finchDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5e524b"/>
+      <stop offset="42%" stop-color="#362e2d"/>
+      <stop offset="82%" stop-color="#1d181a"/>
+      <stop offset="100%" stop-color="#8c4436"/>
+    </linearGradient>
+    <linearGradient id="finchWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9c7e5e"/>
+      <stop offset="45%" stop-color="#614938"/>
+      <stop offset="82%" stop-color="#2c201c"/>
+      <stop offset="100%" stop-color="#b85c42"/>
+    </linearGradient>
+    <linearGradient id="finchOchre" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c9a573"/>
+      <stop offset="48%" stop-color="#7c5c3e"/>
+      <stop offset="85%" stop-color="#38271e"/>
+      <stop offset="100%" stop-color="#c96548"/>
+    </linearGradient>
+    <linearGradient id="beakHorn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2d5a2"/>
+      <stop offset="50%" stop-color="#a88052"/>
+      <stop offset="100%" stop-color="#3d291d"/>
+    </linearGradient>
+
+    <!-- Mineralized fossil ammonite -->
+    <radialGradient id="ammoniteShell" cx="44%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#f0cfa0"/>
+      <stop offset="42%" stop-color="#b88c5c"/>
+      <stop offset="76%" stop-color="#6e4b36"/>
+      <stop offset="100%" stop-color="#2c1b18"/>
+    </radialGradient>
+
+    <!-- Pocket brass magnifier lens -->
+    <radialGradient id="magnifierGlass" cx="38%" cy="35%" r="62%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.52"/>
+      <stop offset="38%" stop-color="#b8d0dc" stop-opacity="0.22"/>
+      <stop offset="78%" stop-color="#524654" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f29b78" stop-opacity="0.46"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="castBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="emberGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. Deep Obsidian Void & Warm Natural History Chiaroscuro -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <ellipse cx="610" cy="430" rx="460" ry="340" fill="url(#amberHalo)"/>
+  <polygon points="730,-20 1160,-20 770,830 220,830" fill="url(#spotCone)"/>
+
+  <!-- 2. Dark Volcanic Galapagos Basalt Lava Rock Pedestal -->
+  <g id="galapagos-lava-rock">
+    <ellipse cx="600" cy="794" rx="465" ry="52" fill="#030307" opacity="0.92" filter="url(#castBlur)"/>
+    <!-- Jagged faceted volcanic lava rock mound -->
+    <polygon points="164,678 294,588 486,554 714,552 918,596 1038,682 888,754 318,758" fill="url(#lavaTop)"/>
+    <!-- Left shadowed basalt cliffs -->
+    <polygon points="164,678 318,758 298,792 184,728" fill="url(#lavaLeft)"/>
+    <polygon points="318,758 606,758 594,796 298,792" fill="#121118"/>
+    <!-- Right warm brick-amber lit cliffs -->
+    <polygon points="606,758 888,754 868,792 594,796" fill="url(#lavaRight)"/>
+    <polygon points="888,754 1038,682 1014,730 868,792" fill="url(#lavaRight)"/>
+    <!-- Sculpted lava fissures & ridges -->
+    <polygon points="294,588 486,554 448,628 316,644" fill="#28232a" opacity="0.72"/>
+    <polygon points="486,554 714,552 678,618 524,626" fill="#472b28" opacity="0.56"/>
+    <polygon points="714,552 918,596 862,648 678,618" fill="#5e332b" opacity="0.5"/>
+    <polyline points="486,554 714,552 918,596 1036,680" stroke="#e87f5c" stroke-width="1.8" fill="none" opacity="0.56"/>
+  </g>
+
+  <!-- 3. Hammered-Brass Phylogenetic Branching Tree (Center Hero) -->
+  <g id="phylogenetic-brass-tree">
+    <!-- Shadow on lava rock -->
+    <ellipse cx="600" cy="604" rx="140" ry="26" fill="#040206" opacity="0.82" filter="url(#softBlur)"/>
+
+    <!-- Rooted hammered brass mounting collar gripping basalt rock -->
+    <path d="M 548,602 C 566,584 584,578 600,578 C 616,578 634,584 652,602 C 632,610 568,610 548,602 Z" fill="url(#hammeredBrass)"/>
+    <!-- Delicate brass root tendrils hugging lava contours -->
+    <path d="M 564,596 C 538,604 516,614 494,618" stroke="url(#hammeredBrass)" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M 636,596 C 664,604 688,612 712,616" stroke="url(#hammeredBrass)" stroke-width="6" stroke-linecap="round" fill="none"/>
+
+    <!-- Primary central trunk rising & forking (Darwin's branching tree motif!) -->
+    <path d="M 600,586 C 600,524 600,486 600,446" stroke="url(#hammeredBrass)" stroke-width="18" stroke-linecap="round" fill="none"/>
+
+    <!-- Major Left Clade Branch -> Splits to Finch 1 (far left) & Finch 2 (upper-center-left) -->
+    <path d="M 600,452 C 556,422 502,396 446,368" stroke="url(#hammeredBrass)" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <!-- Far-left perch branch (Large Ground Finch) -->
+    <path d="M 452,370 C 396,366 336,382 282,402" stroke="url(#hammeredBrass)" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <!-- Upper-left perch branch (Cactus Finch) -->
+    <path d="M 454,368 C 446,316 462,272 504,244" stroke="url(#hammeredBrass)" stroke-width="8.5" stroke-linecap="round" fill="none"/>
+    <!-- Fine phylogenetic twig terminals -->
+    <path d="M 382,374 L 348,342 M 462,292 L 424,268" stroke="url(#hammeredBrass)" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+    <!-- Major Right Clade Branch -> Splits to Finch 3 (upper-center-right) & Finch 4 (far right) -->
+    <path d="M 600,452 C 646,418 704,394 762,366" stroke="url(#hammeredBrass)" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <!-- Upper-right perch branch (Woodpecker/Tree Finch) -->
+    <path d="M 754,368 C 744,316 718,274 686,256" stroke="url(#hammeredBrass)" stroke-width="8.5" stroke-linecap="round" fill="none"/>
+    <!-- Far-right perch branch (Warbler Finch) -->
+    <path d="M 758,366 C 818,358 874,376 922,406" stroke="url(#hammeredBrass)" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <!-- Fine phylogenetic twig terminals -->
+    <path d="M 824,366 L 856,334 M 734,306 L 768,282" stroke="url(#hammeredBrass)" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+    <!-- Brass node medallions at evolutionary divergence forks -->
+    <circle cx="600" cy="452" r="11" fill="url(#hammeredBrass)" stroke="#3d2412" stroke-width="2"/>
+    <circle cx="452" cy="368" r="8.5" fill="url(#hammeredBrass)" stroke="#3d2412" stroke-width="1.6"/>
+    <circle cx="756" cy="366" r="8.5" fill="url(#hammeredBrass)" stroke="#3d2412" stroke-width="1.6"/>
+
+    <!-- Crisp crimson-gold specular rim highlight along brass branches -->
+    <path d="M 604,580 L 604,454 C 650,420 706,396 762,368 C 820,360 874,378 920,406"
+          stroke="#ffcaa2" stroke-width="2" fill="none" opacity="0.72"/>
+    <path d="M 456,366 C 450,316 464,274 504,244" stroke="#ffe5a8" stroke-width="1.8" fill="none" opacity="0.68"/>
+  </g>
+
+  <!-- 4. Four Sculpted Galapagos Finch Specimens with Dramatically Distinct Beaks -->
+
+  <!-- FINCH 1 (Far Left): Large Ground Finch (Geospiza magnirostris) — MASSIVE heavy nut-cracking conical beak -->
+  <g id="finch-large-ground" transform="translate(342,356)">
+    <!-- Tail feathers -->
+    <path d="M -52,22 L -102,48 L -90,58 L -38,34 Z" fill="#1e191d"/>
+    <!-- Rounded sculpted torso -->
+    <path d="M -54,18 C -46,-14 -14,-34 22,-28 C 46,-24 58,-4 54,18 C 46,38 14,44 -18,38 C -42,34 -56,28 -54,18 Z"
+          fill="url(#finchDark)"/>
+    <!-- Layered folded wing feathers -->
+    <path d="M -42,8 C -22,-10 8,-8 28,8 C 12,24 -18,28 -44,20 Z" fill="#4d413d" stroke="#181316" stroke-width="1.2"/>
+    <path d="M -30,12 C -12,4 6,6 22,12" stroke="#9e745e" stroke-width="1.3" fill="none" opacity="0.6"/>
+    <!-- Broad heavy head -->
+    <circle cx="38" cy="-22" r="24" fill="url(#finchDark)"/>
+    <!-- ICONIC MASSIVE DEEP CONICAL SEED-CRUSHING BEAK -->
+    <path d="M 52,-38 C 76,-38 96,-26 106,-10 C 90,-4 72,-2 52,-4 Z" fill="url(#beakHorn)"/>
+    <path d="M 54,-18 L 105,-10" stroke="#241812" stroke-width="2.2"/>
+    <path d="M 56,-36 C 76,-35 94,-24 104,-11" stroke="#fff0c8" stroke-width="1.8" fill="none" opacity="0.78"/>
+    <!-- Bright sculpted eye & perch claws -->
+    <circle cx="44" cy="-26" r="4" fill="#0d0b10"/>
+    <circle cx="45.2" cy="-27.2" r="1.4" fill="#ffffff"/>
+    <path d="M 0,34 L -4,48 M 12,34 L 10,46" stroke="#b88856" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- FINCH 2 (Upper Center-Left): Cactus Finch (Geospiza scandens) — LONG slender probing spear-like beak -->
+  <g id="finch-cactus" transform="translate(502,226)">
+    <!-- Tail feathers -->
+    <path d="M -44,18 L -88,42 L -78,52 L -32,28 Z" fill="#291f1c"/>
+    <!-- Sleek sculpted body -->
+    <path d="M -46,14 C -38,-14 -8,-30 22,-22 C 42,-16 52,2 44,20 C 34,36 6,38 -20,32 C -38,28 -48,22 -46,14 Z"
+          fill="url(#finchWarm)"/>
+    <!-- Layered wing plumage -->
+    <path d="M -34,6 C -16,-8 10,-6 26,8 C 10,20 -14,22 -36,16 Z" fill="#7c5d46" stroke="#241814" stroke-width="1.2"/>
+    <path d="M -22,10 C -6,4 8,6 20,10" stroke="#d49e78" stroke-width="1.3" fill="none" opacity="0.65"/>
+    <!-- Head -->
+    <circle cx="34" cy="-20" r="20" fill="url(#finchWarm)"/>
+    <!-- ICONIC LONG SLENDER SPEAR-LIKE CACTUS-PROBING BEAK -->
+    <path d="M 48,-28 C 76,-28 102,-20 122,-10 C 100,-8 74,-8 48,-12 Z" fill="url(#beakHorn)"/>
+    <path d="M 50,-19 L 120,-10" stroke="#261912" stroke-width="1.6"/>
+    <path d="M 52,-27 C 78,-26 102,-19 120,-11" stroke="#fff2cf" stroke-width="1.6" fill="none" opacity="0.82"/>
+    <!-- Eye & perch claws -->
+    <circle cx="40" cy="-24" r="3.6" fill="#0d0b10"/>
+    <circle cx="41.2" cy="-25.2" r="1.3" fill="#ffffff"/>
+    <path d="M -2,28 L -4,42 M 10,28 L 8,40" stroke="#c9965c" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- FINCH 3 (Upper Center-Right): Tree/Woodpecker Finch (Camarhynchus) — Curved grasping insect-probing beak (facing left) -->
+  <g id="finch-tree" transform="translate(696,238)">
+    <!-- Tail feathers pointing right -->
+    <path d="M 44,18 L 90,42 L 80,52 L 34,28 Z" fill="#2c211b"/>
+    <!-- Sculpted torso -->
+    <path d="M 46,14 C 38,-14 8,-30 -22,-22 C -42,-16 -52,2 -44,20 C -34,36 -6,38 20,32 C 38,28 48,22 46,14 Z"
+          fill="url(#finchOchre)"/>
+    <!-- Layered wing plumage -->
+    <path d="M 34,6 C 16,-8 -10,-6 -26,8 C -10,20 14,22 36,16 Z" fill="#9c7852" stroke="#2b1e16" stroke-width="1.2"/>
+    <path d="M 22,10 C 6,4 -8,6 -20,10" stroke="#f0be8c" stroke-width="1.4" fill="none" opacity="0.7"/>
+    <!-- Head facing left -->
+    <circle cx="-34" cy="-20" r="20" fill="url(#finchOchre)"/>
+    <!-- ICONIC CURVED PARROT-LIKE GRASPING TREE FINCH BEAK -->
+    <path d="M -48,-30 C -72,-32 -88,-22 -96,-4 C -82,-8 -68,-8 -48,-10 Z" fill="url(#beakHorn)"/>
+    <path d="M -50,-18 C -68,-20 -82,-14 -94,-5" stroke="#241610" stroke-width="1.8" fill="none"/>
+    <path d="M -52,-28 C -72,-29 -86,-20 -94,-6" stroke="#fff0c8" stroke-width="1.5" fill="none" opacity="0.78"/>
+    <!-- Rim light along back & head -->
+    <path d="M -24,-38 C 6,-38 34,-18 46,12" stroke="#ff9e7d" stroke-width="2" fill="none" opacity="0.75"/>
+    <!-- Eye & claws -->
+    <circle cx="-40" cy="-24" r="3.6" fill="#0d0b10"/>
+    <circle cx="-38.8" cy="-25.2" r="1.3" fill="#ffffff"/>
+    <path d="M 2,28 L 4,42 M -10,28 L -8,40" stroke="#c9965c" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- FINCH 4 (Far Right): Warbler Finch (Certhidea olivacea) — Tiny delicate needle-fine insect beak (facing left) -->
+  <g id="finch-warbler" transform="translate(868,360)">
+    <!-- Tail feathers pointing right -->
+    <path d="M 38,14 L 84,34 L 76,44 L 30,24 Z" fill="#2e241f"/>
+    <!-- Petite slender warbler body -->
+    <path d="M 40,12 C 34,-12 8,-26 -18,-20 C -36,-14 -44,2 -38,18 C -30,30 -4,34 18,28 C 34,24 42,18 40,12 Z"
+          fill="url(#finchWarm)"/>
+    <!-- Delicate folded wing -->
+    <path d="M 28,6 C 14,-6 -8,-4 -22,8 C -8,18 12,20 30,14 Z" fill="#8c6c50" stroke="#261a14" stroke-width="1.1"/>
+    <!-- Petite head -->
+    <circle cx="-28" cy="-18" r="17" fill="url(#finchWarm)"/>
+    <!-- ICONIC DELICATE NEEDLE-FINE WARBLER BEAK -->
+    <path d="M -42,-22 L -78,-15 L -42,-12 Z" fill="url(#beakHorn)"/>
+    <line x1="-42" y1="-17" x2="-77" y2="-15" stroke="#221610" stroke-width="1.1"/>
+    <line x1="-44" y1="-21" x2="-75" y2="-15.5" stroke="#fff3d1" stroke-width="1.2" opacity="0.82"/>
+    <!-- Fiery crimson rim light along right silhouette -->
+    <path d="M -18,-34 C 12,-32 34,-14 42,12" stroke="#ff9d7a" stroke-width="2.2" fill="none" opacity="0.82" filter="url(#emberGlow)"/>
+    <!-- Eye & slender claws -->
+    <circle cx="-33" cy="-21" r="3.2" fill="#0d0b10"/>
+    <circle cx="-32" cy="-22" r="1.2" fill="#ffffff"/>
+    <path d="M 2,26 L 4,38 M -8,26 L -6,38" stroke="#c9965c" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- 5. Mineralized Ribbed Fossil Ammonite (Foreground Left on Lava Rock) -->
+  <g id="fossil-ammonite" transform="translate(362,642) rotate(-14)">
+    <ellipse cx="4" cy="36" rx="74" ry="22" fill="#040206" opacity="0.84" filter="url(#softBlur)"/>
+    <!-- Spiral coiled fossil ammonite shell -->
+    <path d="M 64,2 C 64,38 32,64 -8,60 C -48,56 -74,24 -68,-14 C -62,-48 -28,-66 8,-60 C 42,-54 64,-28 64,2 Z"
+          fill="url(#ammoniteShell)" stroke="#382218" stroke-width="2"/>
+    <!-- Logarithmic inner spiral coil -->
+    <path d="M 62,4 C 60,36 28,56 -6,52 C -40,48 -60,20 -54,-10 C -48,-36 -22,-50 4,-44 C 28,-38 40,-16 34,6 C 28,24 8,32 -10,26 C -24,20 -30,4 -22,-10 C -14,-20 0,-22 10,-14 C 16,-8 14,4 4,8"
+          stroke="#361f16" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <!-- Sculpted radial ammonite suture ribs -->
+    <g stroke="#543322" stroke-width="2.2" opacity="0.72" fill="none">
+      <path d="M 38,-44 Q 48,-24 58,-12"/>
+      <path d="M 14,-56 Q 20,-34 32,-26"/>
+      <path d="M -16,-56 Q -10,-34 -2,-26"/>
+      <path d="M -44,-40 Q -30,-24 -24,-14"/>
+      <path d="M -62,-12 Q -42,-6 -34,2"/>
+      <path d="M -58,20 Q -38,18 -26,18"/>
+      <path d="M -38,46 Q -22,36 -12,28"/>
+      <path d="M -4,56 Q 2,42 8,32"/>
+      <path d="M 32,48 Q 32,34 30,22"/>
+      <path d="M 54,26 Q 46,16 38,8"/>
+    </g>
+    <!-- Highlight sheen along upper fossil whorl -->
+    <path d="M -16,-58 C 18,-62 52,-40 62,-6" stroke="#ffcca6" stroke-width="2.2" fill="none" opacity="0.75"/>
+  </g>
+
+  <!-- 6. Antique Brass Pocket Magnifying Glass (Foreground Right on Lava Rock) -->
+  <g id="brass-magnifier" transform="translate(804,648) rotate(18)">
+    <ellipse cx="14" cy="24" rx="116" ry="26" fill="#040206" opacity="0.82" filter="url(#softBlur)"/>
+    <!-- Turned ebony & brass handle -->
+    <rect x="46" y="-8" width="22" height="16" rx="3" fill="url(#hammeredBrass)"/>
+    <path d="M 66,-10 L 146,-14 C 158,-14 162,14 146,14 L 66,10 Z" fill="#1e1518" stroke="#69342a" stroke-width="1.2"/>
+    <ellipse cx="152" cy="0" rx="7" ry="13" fill="url(#hammeredBrass)"/>
+    <line x1="72" y1="-6" x2="144" y2="-9" stroke="#e89476" stroke-width="1.5" opacity="0.55"/>
+    <!-- Heavy circular turned brass bezel frame -->
+    <ellipse cx="-18" cy="0" rx="68" ry="44" fill="none" stroke="url(#hammeredBrass)" stroke-width="14"/>
+    <ellipse cx="-18" cy="0" rx="60" ry="37" fill="url(#magnifierGlass)"/>
+    <!-- Specular curved reflection across glass magnifying lens -->
+    <path d="M -56,-14 C -36,-32 4,-34 26,-16" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity="0.74" fill="none"/>
+    <ellipse cx="-18" cy="0" rx="68" ry="44" fill="none" stroke="#ffbd98" stroke-width="1.6" opacity="0.65"/>
+  </g>
+
+  <!-- 7. Warm Brick-Amber Atmospheric Dust Motes (Top-left pill zone x:0..420 y:0..110 kept dark & clean) -->
+  <g id="natural-motes" filter="url(#emberGlow)">
+    <circle cx="548" cy="158" r="2.2" fill="#ffe2a8" opacity="0.66"/>
+    <circle cx="642" cy="144" r="1.9" fill="#f5a582" opacity="0.6"/>
+    <circle cx="728" cy="186" r="2.4" fill="#ffd9a0" opacity="0.68"/>
+    <circle cx="814" cy="162" r="1.8" fill="#e87a5e" opacity="0.56"/>
+    <circle cx="892" cy="226" r="2.3" fill="#ffcca2" opacity="0.64"/>
+    <circle cx="964" cy="284" r="2.0" fill="#f0896b" opacity="0.6"/>
+    <circle cx="1018" cy="378" r="1.8" fill="#ffd4b0" opacity="0.52"/>
+    <circle cx="848" cy="288" r="2.1" fill="#ffe5b5" opacity="0.62"/>
+    <circle cx="606" cy="312" r="2.4" fill="#ffbd8c" opacity="0.68"/>
+    <circle cx="524" cy="368" r="1.9" fill="#f08f72" opacity="0.58"/>
+    <circle cx="672" cy="408" r="2.0" fill="#ffe0a8" opacity="0.62"/>
+    <circle cx="764" cy="462" r="1.8" fill="#e67355" opacity="0.56"/>
+    <circle cx="924" cy="492" r="2.1" fill="#ffbfa0" opacity="0.58"/>
+    <circle cx="448" cy="468" r="1.9" fill="#e87a5e" opacity="0.52"/>
+    <circle cx="312" cy="474" r="1.7" fill="#d9674e" opacity="0.46"/>
+    <circle cx="248" cy="542" r="1.6" fill="#c95a46" opacity="0.4"/>
+    <circle cx="768" cy="126" r="1.5" fill="#ffd9ba" opacity="0.46"/>
+    <circle cx="468" cy="176" r="1.6" fill="#f29272" opacity="0.48"/>
+  </g>
+
+  <!-- Seamless Obsidian Card Vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

@@ -1,0 +1,325 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep interstellar obsidian space -->
+    <radialGradient id="deepSpace" cx="62%" cy="48%" r="72%">
+      <stop offset="0%" stop-color="#111d26"/>
+      <stop offset="44%" stop-color="#0a0f17"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#05060b"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="54%" cy="48%" r="64%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.93"/>
+    </radialGradient>
+
+    <!-- Cool Era 11 cosmic teal-silver rim halo -->
+    <radialGradient id="cosmicHalo" cx="64%" cy="48%" r="44%">
+      <stop offset="0%" stop-color="#69b8ca" stop-opacity="0.30"/>
+      <stop offset="48%" stop-color="#4a8898" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#4a8898" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm golden reflection aura around the Voyager Record -->
+    <radialGradient id="goldAura" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#ffdf8a" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#c98e32" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Lustrous 12-inch Gold-Plated Copper Voyager Record surface -->
+    <linearGradient id="goldDisc" x1="12%" y1="10%" x2="88%" y2="90%">
+      <stop offset="0%" stop-color="#fff4c8"/>
+      <stop offset="18%" stop-color="#f0c358"/>
+      <stop offset="38%" stop-color="#9e671c"/>
+      <stop offset="52%" stop-color="#ffeaab"/>
+      <stop offset="68%" stop-color="#c98829"/>
+      <stop offset="86%" stop-color="#693f0d"/>
+      <stop offset="100%" stop-color="#e5b34e"/>
+    </linearGradient>
+
+    <linearGradient id="goldEdgeBevel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff5cc"/>
+      <stop offset="35%" stop-color="#b57a24"/>
+      <stop offset="70%" stop-color="#472a08"/>
+      <stop offset="100%" stop-color="#8cd5e6"/>
+    </linearGradient>
+
+    <!-- Anisotropic conical turntable specular reflection wedge -->
+    <linearGradient id="goldSheenWedge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="55%" stop-color="#ffe7a3" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffe7a3" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Voyager White High-Gain Parabolic Dish Antenna -->
+    <linearGradient id="dishConcave" x1="78%" y1="18%" x2="18%" y2="85%">
+      <stop offset="0%" stop-color="#eef4f7"/>
+      <stop offset="28%" stop-color="#b4c8d1"/>
+      <stop offset="58%" stop-color="#58707d"/>
+      <stop offset="86%" stop-color="#202e38"/>
+      <stop offset="100%" stop-color="#0f171e"/>
+    </linearGradient>
+
+    <linearGradient id="dishOuterShell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#688492"/>
+      <stop offset="45%" stop-color="#253540"/>
+      <stop offset="100%" stop-color="#0d141b"/>
+    </linearGradient>
+
+    <linearGradient id="probeFoil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d9a441"/>
+      <stop offset="50%" stop-color="#704a16"/>
+      <stop offset="100%" stop-color="#2b1b07"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <filter id="starGlint" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="recordClip">
+      <circle cx="725" cy="458" r="228"/>
+    </clipPath>
+  </defs>
+
+  <!-- Interstellar Obsidian Background -->
+  <rect width="1200" height="900" fill="url(#deepSpace)"/>
+  <ellipse cx="640" cy="455" rx="460" ry="340" fill="url(#cosmicHalo)"/>
+
+  <!-- Rich Interstellar Starfield (kept clear of top-left pill zone 0..420 x 0..110) -->
+  <g fill="#dff5fc">
+    <circle cx="486" cy="76" r="1.4" opacity="0.65"/>
+    <circle cx="562" cy="112" r="1.8" opacity="0.72"/>
+    <circle cx="648" cy="64" r="1.2" opacity="0.5"/>
+    <circle cx="734" cy="96" r="2.0" opacity="0.78"/>
+    <circle cx="842" cy="72" r="1.4" opacity="0.62"/>
+    <circle cx="928" cy="118" r="1.6" opacity="0.7"/>
+    <circle cx="1014" cy="86" r="1.9" opacity="0.76"/>
+    <circle cx="1088" cy="154" r="1.2" opacity="0.55"/>
+    <circle cx="1044" cy="242" r="1.5" opacity="0.6"/>
+    <circle cx="1118" cy="316" r="1.8" opacity="0.68"/>
+    <circle cx="1062" cy="436" r="1.3" opacity="0.5"/>
+    <circle cx="1128" cy="548" r="1.6" opacity="0.6"/>
+    <circle cx="1038" cy="642" r="1.2" opacity="0.48"/>
+    <circle cx="972" cy="744" r="1.7" opacity="0.64"/>
+    <circle cx="864" cy="792" r="1.3" opacity="0.52"/>
+    <circle cx="696" cy="806" r="1.5" opacity="0.58"/>
+    <circle cx="546" cy="788" r="1.2" opacity="0.46"/>
+    <circle cx="412" cy="812" r="1.6" opacity="0.55"/>
+    <circle cx="176" cy="184" r="1.4" opacity="0.52"/>
+    <circle cx="118" cy="286" r="1.8" opacity="0.62"/>
+    <circle cx="94" cy="412" r="1.2" opacity="0.45"/>
+    <circle cx="136" cy="546" r="1.5" opacity="0.54"/>
+    <circle cx="104" cy="672" r="1.9" opacity="0.64"/>
+    <circle cx="218" cy="756" r="1.3" opacity="0.5"/>
+    <circle cx="468" cy="196" r="1.1" opacity="0.48"/>
+    <circle cx="892" cy="186" r="1.3" fill="#ffeab5" opacity="0.7"/>
+    <circle cx="1012" cy="518" r="1.5" fill="#ffeab5" opacity="0.6"/>
+    <circle cx="268" cy="162" r="1.2" fill="#9fe0f0" opacity="0.55"/>
+  </g>
+
+  <!-- VOYAGER SPACECRAFT HIGH-GAIN DISH ANTENNA & BOOM (Background Left) -->
+  <g id="voyager-probe">
+    <!-- Long lattice magnetometer boom extending toward bottom-left -->
+    <g stroke="#5b7c8a" stroke-width="1.4" stroke-opacity="0.65">
+      <line x1="256" y1="628" x2="54" y2="832"/>
+      <line x1="274" y1="644" x2="74" y2="848"/>
+      <line x1="230" y1="654" x2="248" y2="670"/>
+      <line x1="202" y1="682" x2="220" y2="698"/>
+      <line x1="174" y1="710" x2="192" y2="726"/>
+      <line x1="146" y1="738" x2="164" y2="754"/>
+      <line x1="118" y1="766" x2="136" y2="782"/>
+      <line x1="90" y1="794" x2="108" y2="810"/>
+    </g>
+
+    <!-- Rear Decagonal Thermal-Blanketed Spacecraft Bus -->
+    <polygon points="186,522 288,484 364,562 324,658 220,664 164,594" fill="url(#probeFoil)" stroke="#1b1409" stroke-width="1.4"/>
+    <polygon points="220,664 324,658 342,616 254,616" fill="#2c1d09" opacity="0.7"/>
+    <!-- RTG power boom extending top-left behind dish -->
+    <polygon points="228,452 108,392 116,374 238,434" fill="#222e36" stroke="#5c8a99" stroke-width="1"/>
+    <line x1="112" y1="383" x2="232" y2="442" stroke="#85bfd0" stroke-width="1" stroke-opacity="0.5"/>
+
+    <!-- Back structural shell of 3.7m High-Gain Parabolic Dish -->
+    <ellipse cx="332" cy="442" rx="168" ry="242" transform="rotate(-18 332 442)" fill="url(#dishOuterShell)" stroke="#4a8898" stroke-width="1.2" stroke-opacity="0.45"/>
+
+    <!-- Main White Concave Parabolic Dish Face (tilted toward upper-right) -->
+    <ellipse cx="352" cy="436" rx="164" ry="238" transform="rotate(-18 352 436)" fill="url(#dishConcave)" stroke="#d8f0f7" stroke-width="2" stroke-opacity="0.72"/>
+
+    <!-- Concentric parabolic dish panel rings & radial seam lines -->
+    <g fill="none" stroke="#304450" stroke-opacity="0.34" stroke-width="1.1">
+      <ellipse cx="352" cy="436" rx="122" ry="178" transform="rotate(-18 352 436)"/>
+      <ellipse cx="352" cy="436" rx="78" ry="114" transform="rotate(-18 352 436)"/>
+      <ellipse cx="352" cy="436" rx="34" ry="50" transform="rotate(-18 352 436)"/>
+      <line x1="278" y1="210" x2="426" y2="662"/>
+      <line x1="196" y1="486" x2="508" y2="386"/>
+      <line x1="230" y1="306" x2="474" y2="566"/>
+    </g>
+
+    <!-- Central Dish Feed Horn & Tripod Sub-Reflector Struts -->
+    <ellipse cx="356" cy="436" rx="22" ry="30" transform="rotate(-18 356 436)" fill="#24333e" stroke="#88bccb" stroke-width="1.2"/>
+    <line x1="286" y1="258" x2="466" y2="394" stroke="#b9d6e0" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="236" y1="536" x2="466" y2="394" stroke="#7d9aa6" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="428" y1="612" x2="466" y2="394" stroke="#98b8c4" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- Suspended Sub-Reflector Cone -->
+    <ellipse cx="468" cy="394" rx="24" ry="34" transform="rotate(-18 468 394)" fill="url(#dishConcave)" stroke="#e4f5fa" stroke-width="1.5"/>
+    <ellipse cx="472" cy="394" rx="11" ry="15" transform="rotate(-18 472 394)" fill="#2b3d48"/>
+  </g>
+
+  <!-- HERO SCULPTURE: NASA VOYAGER GOLDEN RECORD (12-INCH GOLD-PLATED COPPER DISC) -->
+  <g id="voyager-golden-record">
+    <!-- Radiant Golden + Cool Teal Backlight Halo -->
+    <circle cx="725" cy="458" r="286" fill="url(#goldAura)"/>
+    <circle cx="748" cy="458" r="236" fill="#4a8898" opacity="0.16" filter="url(#softGlow)"/>
+
+    <!-- 3D Beveled Metallic Edge Depth (gives thick machined aluminum/gold-plated disc mass) -->
+    <circle cx="715" cy="462" r="232" fill="url(#goldEdgeBevel)" stroke="#3d2408" stroke-width="1.5"/>
+    <!-- Main Gleaming Gold-Plated Copper Disc -->
+    <circle cx="725" cy="458" r="228" fill="url(#goldDisc)" stroke="#ffe8a3" stroke-width="1.8" stroke-opacity="0.82"/>
+
+    <!-- Anisotropic Conical Specular Light Butterfly & Fine Etched Sound Grooves -->
+    <g clip-path="url(#recordClip)">
+      <!-- Conical brushed-gold sheen wedges -->
+      <polygon points="725,458 565,205 715,195" fill="url(#goldSheenWedge)"/>
+      <polygon points="725,458 885,710 740,722" fill="url(#goldSheenWedge)" opacity="0.72"/>
+      <!-- Dark specular contrast wedges -->
+      <polygon points="725,458 955,345 965,455" fill="#2c1704" opacity="0.22"/>
+      <polygon points="725,458 492,555 486,445" fill="#2c1704" opacity="0.22"/>
+
+      <!-- Fine Concentric Etched Sound Grooves around outer band -->
+      <g fill="none" stroke="#5e370a" stroke-opacity="0.34" stroke-width="0.9">
+        <circle cx="725" cy="458" r="218"/>
+        <circle cx="725" cy="458" r="211"/>
+        <circle cx="725" cy="458" r="204"/>
+        <circle cx="725" cy="458" r="197"/>
+        <circle cx="725" cy="458" r="190"/>
+        <circle cx="725" cy="458" r="183"/>
+        <circle cx="725" cy="458" r="176"/>
+      </g>
+      <g fill="none" stroke="#fff2c2" stroke-opacity="0.28" stroke-width="0.8">
+        <circle cx="725" cy="458" r="214.5"/>
+        <circle cx="725" cy="458" r="200.5"/>
+        <circle cx="725" cy="458" r="186.5"/>
+        <circle cx="725" cy="458" r="172.5"/>
+      </g>
+
+      <!-- ABSTRACT GEOMETRIC GOLDEN RECORD COVER ENGRAVINGS (Zero letters, zero digits!) -->
+      <g stroke="#4a2a07" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <!-- 1. LOWER-LEFT QUADRANT: ICONIC 14-RAY RADIAL PULSAR MAP -->
+        <g transform="translate(642, 542)">
+          <circle cx="0" cy="0" r="4.5" fill="#4a2a07"/>
+          <!-- 14 Radial pulsar rays of varying historical lengths & angles -->
+          <line x1="0" y1="0" x2="-92" y2="-46" stroke-width="1.8"/>
+          <line x1="0" y1="0" x2="-74" y2="-82" stroke-width="1.6"/>
+          <line x1="0" y1="0" x2="-28" y2="-104" stroke-width="1.7"/>
+          <line x1="0" y1="0" x2="26" y2="-92" stroke-width="1.6"/>
+          <line x1="0" y1="0" x2="68" y2="-76" stroke-width="1.5"/>
+          <line x1="0" y1="0" x2="96" y2="-32" stroke-width="1.7"/>
+          <line x1="0" y1="0" x2="108" y2="14" stroke-width="1.8"/>
+          <line x1="0" y1="0" x2="84" y2="56" stroke-width="1.6"/>
+          <line x1="0" y1="0" x2="46" y2="86" stroke-width="1.5"/>
+          <line x1="0" y1="0" x2="-6" y2="94" stroke-width="1.7"/>
+          <line x1="0" y1="0" x2="-54" y2="76" stroke-width="1.6"/>
+          <line x1="0" y1="0" x2="-94" y2="42" stroke-width="1.8"/>
+          <line x1="0" y1="0" x2="-106" y2="-4" stroke-width="1.6"/>
+          <line x1="0" y1="0" x2="132" y2="-6" stroke-width="1.9" stroke-dasharray="14 6"/>
+
+          <!-- Pure geometric perpendicular tick markers along pulsar rays -->
+          <g stroke-width="1.4">
+            <line x1="-58" y1="-22" x2="-52" y2="-34"/>
+            <line x1="-70" y1="-28" x2="-64" y2="-40"/>
+            <line x1="-22" y1="-62" x2="-10" y2="-66"/>
+            <line x1="-26" y1="-76" x2="-14" y2="-80"/>
+            <line x1="42" y1="-54" x2="50" y2="-44"/>
+            <line x1="68" y1="4" x2="68" y2="16"/>
+            <line x1="82" y1="6" x2="82" y2="18"/>
+            <line x1="-68" y1="24" x2="-62" y2="36"/>
+            <line x1="-42" y1="50" x2="-32" y2="58"/>
+          </g>
+        </g>
+
+        <!-- 2. UPPER-LEFT QUADRANT: Abstract Geometric Phonograph Disc & Stylus Diagram -->
+        <g transform="translate(636, 362)">
+          <circle cx="0" cy="0" r="54" stroke-width="2.2"/>
+          <circle cx="0" cy="0" r="42" stroke-width="1.2" stroke-dasharray="10 6"/>
+          <circle cx="0" cy="0" r="14" stroke-width="1.6"/>
+          <circle cx="0" cy="0" r="4" fill="#4a2a07"/>
+          <!-- Tonearm geometric bar -->
+          <line x1="44" y1="-34" x2="18" y2="26" stroke-width="2.4"/>
+          <circle cx="44" cy="-34" r="5" fill="#4a2a07"/>
+          <!-- Side elevation stylus profile -->
+          <line x1="-56" y1="68" x2="56" y2="68" stroke-width="2.2"/>
+          <polyline points="26,56 38,68 48,56" stroke-width="1.8"/>
+        </g>
+
+        <!-- 3. UPPER-RIGHT QUADRANT: Abstract Geometric Signal Waveform & Raster Frame -->
+        <g transform="translate(816, 364)">
+          <!-- Geometric raster frame with concentric circle inside -->
+          <rect x="-46" y="-44" width="92" height="62" rx="4" stroke-width="2.1"/>
+          <circle cx="0" cy="-13" r="22" stroke-width="1.8"/>
+          <line x1="-34" y1="-30" x2="34" y2="-30" stroke-width="1.1"/>
+          <line x1="-34" y1="4" x2="34" y2="4" stroke-width="1.1"/>
+          <!-- Abstract sinusoidal wave pulse beneath -->
+          <path d="M -52,40 L -36,40 L -28,28 L -18,52 L -8,32 L 2,48 L 14,34 L 26,44 L 52,44" stroke-width="2"/>
+          <path d="M -52,60 L -24,60 L -16,52 L -6,68 L 6,54 L 22,60 L 52,60" stroke-width="1.5"/>
+        </g>
+
+        <!-- 4. LOWER-RIGHT QUADRANT: Abstract Hydrogen Spin-Flip Geometric Circles -->
+        <g transform="translate(812, 558)">
+          <circle cx="-38" cy="0" r="24" stroke-width="2.1"/>
+          <circle cx="38" cy="0" r="24" stroke-width="2.1"/>
+          <line x1="-14" y1="0" x2="14" y2="0" stroke-width="2.1"/>
+          <circle cx="-38" cy="0" r="4" fill="#4a2a07"/>
+          <circle cx="38" cy="0" r="4" fill="#4a2a07"/>
+          <!-- Vertical spin-axis markers -->
+          <line x1="-38" y1="-36" x2="-38" y2="-24" stroke-width="2"/>
+          <line x1="38" y1="-36" x2="38" y2="-24" stroke-width="2"/>
+          <line x1="-38" y1="24" x2="-38" y2="36" stroke-width="2"/>
+          <line x1="38" y1="24" x2="38" y2="36" stroke-width="2"/>
+          <!-- Geometric balance bar beneath -->
+          <line x1="-46" y1="50" x2="46" y2="50" stroke-width="1.8"/>
+          <line x1="0" y1="44" x2="0" y2="56" stroke-width="2.2"/>
+        </g>
+      </g>
+
+      <!-- Bright Etched Highlight Echoes (gives deep carved metallic engraving feel) -->
+      <g stroke="#fff5cc" stroke-opacity="0.45" stroke-width="0.9" fill="none">
+        <circle cx="637" cy="363" r="54"/>
+        <rect x="771" y="321" width="92" height="62" rx="4"/>
+        <circle cx="775" cy="559" r="24"/>
+        <circle cx="851" cy="559" r="24"/>
+      </g>
+    </g>
+
+    <!-- Central Beveled Spindle Ring & Hole -->
+    <circle cx="725" cy="458" r="24" fill="url(#goldEdgeBevel)" stroke="#ffe9a6" stroke-width="1.2"/>
+    <circle cx="725" cy="458" r="11" fill="#070a10" stroke="#7d5218" stroke-width="1.6"/>
+
+    <!-- Crisp Cool Teal-Silver Rim Light along Right Edge of the Golden Record -->
+    <path d="M 838,260 A 228,228 0 0,1 854,648" fill="none" stroke="#9be6f7" stroke-width="2.4" stroke-opacity="0.72"/>
+
+    <!-- Star Specular Glints on Gold Edge & Dish Rim -->
+    <g filter="url(#starGlint)" opacity="0.92">
+      <g transform="translate(612, 260)">
+        <line x1="-22" y1="0" x2="22" y2="0" stroke="#fff8de" stroke-width="1.4"/>
+        <line x1="0" y1="-22" x2="0" y2="22" stroke="#fff8de" stroke-width="1.4"/>
+        <circle cx="0" cy="0" r="3.8" fill="#ffffff"/>
+      </g>
+      <g transform="translate(888, 304)">
+        <line x1="-14" y1="0" x2="14" y2="0" stroke="#c8f4ff" stroke-width="1.1"/>
+        <line x1="0" y1="-14" x2="0" y2="14" stroke="#c8f4ff" stroke-width="1.1"/>
+        <circle cx="0" cy="0" r="2.6" fill="#ffffff"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Seamless Card Vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

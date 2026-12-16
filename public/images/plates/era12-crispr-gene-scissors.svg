@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Obsidian Void Background -->
+    <radialGradient id="bgVoid" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#111a2e"/>
+      <stop offset="44%" stop-color="#0a0d17"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="70%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.98"/>
+    </radialGradient>
+
+    <!-- Spotlight & Cobalt Halo -->
+    <linearGradient id="spotCone" x1="56%" y1="0%" x2="48%" y2="88%">
+      <stop offset="0%" stop-color="#a8ceff" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#3a70b8" stop-opacity="0.1"/>
+      <stop offset="82%" stop-color="#3a70b8" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="enzymeHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5da2f7" stop-opacity="0.38"/>
+      <stop offset="45%" stop-color="#3a70b8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Frosted Translucent Ceramic-and-Glass Cas9 Enzyme Lobes -->
+    <radialGradient id="cas9UpperLobe" cx="42%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#eef5ff" stop-opacity="0.52"/>
+      <stop offset="32%" stop-color="#9cb6d9" stop-opacity="0.34"/>
+      <stop offset="68%" stop-color="#324c75" stop-opacity="0.4"/>
+      <stop offset="90%" stop-color="#192a47" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#5c9cf0" stop-opacity="0.72"/>
+    </radialGradient>
+    <radialGradient id="cas9LowerLobe" cx="45%" cy="38%" r="66%">
+      <stop offset="0%" stop-color="#d5e5f7" stop-opacity="0.44"/>
+      <stop offset="36%" stop-color="#6d8cb8" stop-opacity="0.32"/>
+      <stop offset="72%" stop-color="#223557" stop-opacity="0.46"/>
+      <stop offset="92%" stop-color="#111d33" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#4e8ee0" stop-opacity="0.72"/>
+    </radialGradient>
+
+    <!-- Cobalt Glass DNA Ribbon Gradients -->
+    <linearGradient id="dnaRibbonTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2b5ca3"/>
+      <stop offset="28%" stop-color="#7eb8ff"/>
+      <stop offset="50%" stop-color="#e8f5ff"/>
+      <stop offset="72%" stop-color="#5da0f5"/>
+      <stop offset="100%" stop-color="#234b85"/>
+    </linearGradient>
+    <linearGradient id="dnaRibbonBot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d3d73"/>
+      <stop offset="35%" stop-color="#3a70b8"/>
+      <stop offset="50%" stop-color="#9ecfff"/>
+      <stop offset="72%" stop-color="#3a70b8"/>
+      <stop offset="100%" stop-color="#17325e"/>
+    </linearGradient>
+
+    <!-- Luminous Golden-Cyan Guide RNA Ribbon -->
+    <linearGradient id="guideRnaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4c4"/>
+      <stop offset="32%" stop-color="#f5c049"/>
+      <stop offset="68%" stop-color="#52e3eb"/>
+      <stop offset="100%" stop-color="#9ef7ff"/>
+    </linearGradient>
+
+    <!-- Sculpted Crystalline Cleavage Blade Gradient -->
+    <linearGradient id="crystalBlade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#c4ebff"/>
+      <stop offset="70%" stop-color="#4f95eb"/>
+      <stop offset="100%" stop-color="#1c3b6e"/>
+    </linearGradient>
+
+    <!-- Cleavage Spark Core -->
+    <radialGradient id="cleaveBurst" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="30%" stop-color="#fff0b0" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#5ce8ff" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#3a70b8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Obsidian Circular Specimen Base -->
+    <linearGradient id="stageTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2738"/>
+      <stop offset="50%" stop-color="#111622"/>
+      <stop offset="100%" stop-color="#090c14"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="crispGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="heavyBloom" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Spotlight & Cobalt Rim Halo -->
+  <polygon points="340,0 910,0 1060,900 140,900" fill="url(#spotCone)"/>
+  <ellipse cx="605" cy="445" rx="390" ry="260" fill="url(#enzymeHalo)" filter="url(#heavyBloom)"/>
+
+  <!-- ========================================================= -->
+  <!-- SUBTLE OBSIDIAN SPECIMEN STAGE BELOW                      -->
+  <!-- ========================================================= -->
+  <g>
+    <ellipse cx="600" cy="788" rx="400" ry="46" fill="#020306" opacity="0.92" filter="url(#heavyBloom)"/>
+    <path d="M 245,738 L 245,762 A 355,48 0 0,0 955,762 L 955,738 Z" fill="#131c2e"/>
+    <ellipse cx="600" cy="738" rx="355" ry="48" fill="url(#stageTop)" stroke="#3a70b8" stroke-width="1.2"/>
+    <!-- Reflected Molecular Glow on Obsidian Mirror -->
+    <ellipse cx="605" cy="734" rx="195" ry="24" fill="#3a70b8" opacity="0.24" filter="url(#heavyBloom)"/>
+    <ellipse cx="612" cy="734" rx="70" ry="12" fill="#f5c049" opacity="0.2" filter="url(#softGlow)"/>
+    <ellipse cx="600" cy="740" rx="145" ry="16" fill="#020306" opacity="0.72" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- BACK LAYER OF FROSTED CERAMIC-AND-GLASS Cas9 ENZYME       -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Rear Translucent Protein Shadow Cavity cradling DNA -->
+    <path d="M 358,412 C 332,310 412,212 528,198 C 632,186 742,226 812,306 C 858,360 865,442 835,512 C 798,598 708,658 592,658 C 478,658 386,588 358,496 C 348,464 348,442 358,412 Z" fill="#16233b" fill-opacity="0.56" stroke="#4d84cf" stroke-width="1.4" stroke-opacity="0.52"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- GLOWING COBALT DNA DOUBLE HELIX (UNWOUND INSIDE ENZYME)   -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- LEFT INTACT DOUBLE HELIX (x: 135..435) -->
+    <!-- Base-Pair Rungs (Left Intact Section) -->
+    <g stroke="#7eb8ff" stroke-width="4" stroke-linecap="round" opacity="0.82" filter="url(#crispGlow)">
+      <line x1="172" y1="422" x2="172" y2="480"/>
+      <line x1="202" y1="406" x2="202" y2="496"/>
+      <line x1="232" y1="414" x2="232" y2="488"/>
+      <line x1="262" y1="436" x2="262" y2="466"/>
+      <line x1="316" y1="426" x2="316" y2="476"/>
+      <line x1="346" y1="404" x2="346" y2="498"/>
+      <line x1="376" y1="408" x2="376" y2="494"/>
+      <line x1="406" y1="428" x2="406" y2="474"/>
+    </g>
+
+    <!-- RIGHT INTACT DOUBLE HELIX (x: 785..1065) -->
+    <g stroke="#7eb8ff" stroke-width="4" stroke-linecap="round" opacity="0.82" filter="url(#crispGlow)">
+      <line x1="812" y1="422" x2="812" y2="480"/>
+      <line x1="842" y1="406" x2="842" y2="496"/>
+      <line x1="872" y1="412" x2="872" y2="490"/>
+      <line x1="902" y1="434" x2="902" y2="468"/>
+      <line x1="956" y1="424" x2="956" y2="478"/>
+      <line x1="986" y1="406" x2="986" y2="496"/>
+      <line x1="1016" y1="414" x2="1016" y2="488"/>
+    </g>
+
+    <!-- DNA STRAND A (Upper Arc through Enzyme -> CLEANLY PARTED at x=608) -->
+    <!-- Left-to-Cut Upper Strand -->
+    <path d="M 135,472 C 185,388 240,388 288,452 C 336,514 388,512 436,442 C 475,382 528,354 596,368" fill="none" stroke="url(#dnaRibbonTop)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 135,472 C 185,388 240,388 288,452 C 336,514 388,512 436,442 C 475,382 528,354 596,368" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.82"/>
+    <!-- Cut-to-Right Upper Strand (cleanly severed gap at x=608..624!) -->
+    <path d="M 624,372 C 688,360 742,388 784,442 C 832,512 884,512 932,452 C 978,390 1024,394 1065,456" fill="none" stroke="url(#dnaRibbonTop)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 624,372 C 688,360 742,388 784,442 C 832,512 884,512 932,452 C 978,390 1024,394 1065,456" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.82"/>
+
+    <!-- DNA STRAND B (Lower Target Arc through Enzyme -> CLEANLY PARTED at x=608) -->
+    <!-- Left-to-Cut Lower Strand -->
+    <path d="M 135,432 C 185,514 240,514 288,452 C 336,388 388,390 436,462 C 478,526 532,542 596,528" fill="none" stroke="url(#dnaRibbonBot)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 135,432 C 185,514 240,514 288,452 C 336,388 388,390 436,462 C 478,526 532,542 596,528" fill="none" stroke="#a8d4ff" stroke-width="2.2" stroke-linecap="round" opacity="0.78"/>
+    <!-- Cut-to-Right Lower Strand (cleanly severed gap at x=608..624!) -->
+    <path d="M 624,524 C 688,538 742,516 784,462 C 832,390 884,390 932,452 C 978,512 1024,510 1065,448" fill="none" stroke="url(#dnaRibbonBot)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 624,524 C 688,538 742,516 784,462 C 832,390 884,390 932,452 C 978,512 1024,510 1065,448" fill="none" stroke="#a8d4ff" stroke-width="2.2" stroke-linecap="round" opacity="0.78"/>
+
+    <!-- Unwound Base-Pair Teeth inside the R-Loop Bubble -->
+    <g stroke="#8ec8ff" stroke-width="3.6" stroke-linecap="round" filter="url(#crispGlow)">
+      <line x1="478" y1="396" x2="484" y2="418"/>
+      <line x1="512" y1="376" x2="516" y2="400"/>
+      <line x1="548" y1="366" x2="550" y2="390"/>
+      <line x1="582" y1="366" x2="582" y2="390"/>
+      <line x1="646" y1="368" x2="644" y2="392"/>
+      <line x1="682" y1="374" x2="678" y2="398"/>
+      <line x1="718" y1="392" x2="712" y2="414"/>
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- LUMINOUS GOLDEN-CYAN GUIDE RNA (sgRNA) RIBBON             -->
+    <!-- ========================================================= -->
+    <g filter="url(#crispGlow)">
+      <!-- Hairpin Stem-Loop rising into upper Cas9 cradle & aligning along lower target DNA -->
+      <path d="M 745,258 C 778,224 736,192 706,222 C 676,252 728,312 724,382 C 720,446 688,488 628,494 L 594,494 C 534,498 486,482 456,456" fill="none" stroke="url(#guideRnaGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <path d="M 745,258 C 778,224 736,192 706,222 C 676,252 728,312 724,382 C 720,446 688,488 628,494 L 594,494 C 534,498 486,482 456,456" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" opacity="0.82"/>
+
+      <!-- Precision Hybridized Guide-to-Target Base Rungs (Golden-Cyan Alignment) -->
+      <g stroke="#ffe38a" stroke-width="3.2" stroke-linecap="round">
+        <line x1="482" y1="474" x2="480" y2="504"/>
+        <line x1="516" y1="488" x2="514" y2="520"/>
+        <line x1="550" y1="494" x2="550" y2="526"/>
+        <line x1="582" y1="494" x2="582" y2="526"/>
+        <line x1="646" y1="492" x2="646" y2="524"/>
+        <line x1="682" y1="484" x2="684" y2="514"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- FOREGROUND FROSTED TRANSLUCENT CERAMIC Cas9 ENZYME LOBES  -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Upper Translucent Ceramic REC Lobe (cradling upper groove, translucent over helix) -->
+    <path d="M 382,386 C 362,312 422,226 522,208 C 608,192 698,218 756,274 C 795,312 802,364 762,386 C 726,406 672,366 610,362 C 546,358 488,408 428,408 C 402,408 388,402 382,386 Z" fill="url(#cas9UpperLobe)" stroke="#a8d4ff" stroke-width="1.6" stroke-opacity="0.72"/>
+    <!-- Sculpted Frosted Ceramic Specular Highlights on Upper Lobe -->
+    <path d="M 426,282 C 468,236 544,218 616,226 C 556,238 488,262 444,306 Z" fill="#ffffff" opacity="0.34"/>
+    <path d="M 412,356 C 468,324 538,312 606,322" fill="none" stroke="#d9eeff" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+
+    <!-- Lower Translucent Ceramic NUC Lobe (cradling lower target DNA) -->
+    <path d="M 386,512 C 422,492 486,536 562,542 C 646,548 724,504 776,506 C 814,508 824,552 786,596 C 736,652 652,672 562,664 C 472,656 394,606 376,548 C 370,530 374,518 386,512 Z" fill="url(#cas9LowerLobe)" stroke="#7cb8ff" stroke-width="1.6" stroke-opacity="0.72"/>
+    <!-- Frosted Ceramic Rim Sheen on Lower Lobe -->
+    <path d="M 436,612 C 508,652 622,658 712,626" fill="none" stroke="#6aaeff" stroke-width="2.6" stroke-linecap="round" opacity="0.72" filter="url(#crispGlow)"/>
+    <path d="M 456,574 C 522,596 616,596 694,568" fill="none" stroke="#d8eeff" stroke-width="1.6" stroke-linecap="round" opacity="0.32"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- RAZOR-SHARP SCULPTED CRYSTALLINE CLEAVAGE POINT           -->
+  <!-- Cleanly parting a single glowing base-pair rung           -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Radiant Cleavage Energy Bloom at Exact Center -->
+    <circle cx="610" cy="446" r="68" fill="url(#cleaveBurst)" filter="url(#softGlow)"/>
+
+    <!-- Razor-Sharp Vertical Crystalline Severance Beam -->
+    <line x1="610" y1="322" x2="610" y2="572" stroke="#ffffff" stroke-width="2.6" opacity="0.92" filter="url(#crispGlow)"/>
+    <line x1="610" y1="340" x2="610" y2="554" stroke="#85f0ff" stroke-width="6" opacity="0.34" filter="url(#softGlow)"/>
+
+    <!-- Upper Sculpted Diamond-Crystal Cleavage Wedge (HNH/RuvC Nuclease Site) -->
+    <polygon points="610,432 590,348 610,322 630,348" fill="url(#crystalBlade)" stroke="#ffffff" stroke-width="1.4" filter="url(#crispGlow)"/>
+    <polygon points="610,432 610,322 630,348" fill="#3a70b8" opacity="0.45"/>
+
+    <!-- Lower Sculpted Diamond-Crystal Cleavage Wedge -->
+    <polygon points="610,460 590,544 610,570 630,544" fill="url(#crystalBlade)" stroke="#ffffff" stroke-width="1.4" filter="url(#crispGlow)"/>
+    <polygon points="610,460 610,570 630,544" fill="#3a70b8" opacity="0.45"/>
+
+    <!-- Cleanly Parted Glowing Base-Pair Halves Drifting Apart -->
+    <line x1="596" y1="368" x2="596" y2="412" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" filter="url(#crispGlow)"/>
+    <line x1="624" y1="372" x2="624" y2="412" stroke="#ffe38a" stroke-width="4.5" stroke-linecap="round" filter="url(#crispGlow)"/>
+    <line x1="596" y1="482" x2="596" y2="528" stroke="#5ce8ff" stroke-width="4.5" stroke-linecap="round" filter="url(#crispGlow)"/>
+    <line x1="624" y1="482" x2="624" y2="524" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" filter="url(#crispGlow)"/>
+
+    <!-- Central Razor-Sharp Spark Star at Cleavage Point -->
+    <circle cx="610" cy="446" r="8" fill="#ffffff" filter="url(#crispGlow)"/>
+    <path d="M 610,424 L 614,442 L 634,446 L 614,450 L 610,468 L 606,450 L 586,446 L 606,442 Z" fill="#ffffff" filter="url(#crispGlow)"/>
+  </g>
+
+  <!-- Drifting Molecular Light Motes (Sapphire, Cyan & Gold - 24 motes) -->
+  <g>
+    <circle cx="485" cy="142" r="1.8" fill="#d9eeff" filter="url(#crispGlow)"/>
+    <circle cx="622" cy="118" r="1.5" fill="#9bcaff" opacity="0.8"/>
+    <circle cx="775" cy="158" r="2.0" fill="#ffe496" filter="url(#crispGlow)"/>
+    <circle cx="885" cy="232" r="1.6" fill="#5ce8ff" opacity="0.78"/>
+    <circle cx="962" cy="342" r="1.5" fill="#8cc4ff" opacity="0.72"/>
+    <circle cx="1015" cy="542" r="1.7" fill="#d8eeff" opacity="0.7"/>
+    <circle cx="892" cy="612" r="1.5" fill="#7cb8ff" opacity="0.68"/>
+    <circle cx="765" cy="685" r="1.8" fill="#ffe6a0" opacity="0.72"/>
+    <circle cx="322" cy="222" r="1.6" fill="#9ecbff" opacity="0.75"/>
+    <circle cx="242" cy="312" r="1.9" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="195" cy="548" r="1.5" fill="#8cc4ff" opacity="0.68"/>
+    <circle cx="288" cy="635" r="1.4" fill="#5ce8ff" opacity="0.68"/>
+    <circle cx="432" cy="688" r="1.6" fill="#9bc8ff" opacity="0.65"/>
+    <circle cx="578" cy="412" r="1.8" fill="#ffffff" opacity="0.9"/>
+    <circle cx="642" cy="472" r="1.9" fill="#ffe496" opacity="0.9"/>
+    <circle cx="572" cy="482" r="1.6" fill="#5ce8ff" opacity="0.88"/>
+    <circle cx="645" cy="416" r="1.5" fill="#ffffff" opacity="0.85"/>
+    <circle cx="542" cy="268" r="1.5" fill="#d9eeff" opacity="0.82"/>
+    <circle cx="668" cy="282" r="1.7" fill="#ffe496" opacity="0.82"/>
+    <circle cx="835" cy="348" r="1.4" fill="#a8d4ff" opacity="0.75"/>
+    <circle cx="378" cy="322" r="1.5" fill="#85beff" opacity="0.72"/>
+    <circle cx="595" cy="698" r="1.4" fill="#ffffff" opacity="0.68"/>
+    <circle cx="942" cy="252" r="1.3" fill="#b4dbff" opacity="0.65"/>
+    <circle cx="165" cy="368" r="1.4" fill="#7eb8ff" opacity="0.65"/>
+  </g>
+
+  <!-- Seamless Obsidian Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

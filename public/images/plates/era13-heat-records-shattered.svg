@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian planetary void -->
+    <radialGradient id="bgVoid" cx="52%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#1d132b"/>
+      <stop offset="38%" stop-color="#100b1a"/>
+      <stop offset="76%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro museum spotlight -->
+    <linearGradient id="spotCone" x1="52%" y1="0%" x2="50%" y2="88%">
+      <stop offset="0%" stop-color="#a574e6" stop-opacity="0.22"/>
+      <stop offset="40%" stop-color="#7a4ab0" stop-opacity="0.1"/>
+      <stop offset="78%" stop-color="#4d265e" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Combined Royal Violet Rim + Fiery Amber Thermal Aura -->
+    <radialGradient id="violetThermalAura" cx="46%" cy="42%" r="54%">
+      <stop offset="0%" stop-color="#ff8547" stop-opacity="0.34"/>
+      <stop offset="42%" stop-color="#9e5cd4" stop-opacity="0.28"/>
+      <stop offset="76%" stop-color="#4c247a" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Sculpted Dark-Obsidian Earth Sphere -->
+    <radialGradient id="obsidianGlobe" cx="36%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#3c2f59"/>
+      <stop offset="28%" stop-color="#221b36"/>
+      <stop offset="64%" stop-color="#110e1d"/>
+      <stop offset="90%" stop-color="#080710"/>
+      <stop offset="100%" stop-color="#9e6ae0"/>
+    </radialGradient>
+
+    <!-- Molten-Amber to Fiery-Coral Thermal Ribbon Gradients -->
+    <linearGradient id="thermalRibbon1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0a8"/>
+      <stop offset="28%" stop-color="#ff993b"/>
+      <stop offset="65%" stop-color="#ff4d4d"/>
+      <stop offset="100%" stop-color="#c93678"/>
+    </linearGradient>
+    <linearGradient id="thermalRibbon2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd269"/>
+      <stop offset="40%" stop-color="#ff6b47"/>
+      <stop offset="80%" stop-color="#b83268"/>
+      <stop offset="100%" stop-color="#7a4ab0"/>
+    </linearGradient>
+
+    <!-- Translucent Pale-Blue Glacial Ice Slab Facets -->
+    <linearGradient id="iceTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3f6ff" stop-opacity="0.88"/>
+      <stop offset="40%" stop-color="#9cd6f7" stop-opacity="0.72"/>
+      <stop offset="80%" stop-color="#5896c9" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#8b70c7" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="iceFrontLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b8e6ff" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#528bc4" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#223e6e" stop-opacity="0.86"/>
+    </linearGradient>
+    <linearGradient id="iceFrontRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7dbbe8" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#356199" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#17274d" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <!-- Dark Mirror Water Basin Surface -->
+    <radialGradient id="darkWater" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#1e223d"/>
+      <stop offset="52%" stop-color="#101224"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Clip Path for Earth Globe -->
+    <clipPath id="globeClip">
+      <circle cx="600" cy="368" r="186"/>
+    </clipPath>
+
+    <!-- Edge vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="strongBloom" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="crispGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Chiaroscuro Spotlight Cone -->
+  <polygon points="410,0 810,0 1070,870 140,870" fill="url(#spotCone)"/>
+
+  <!-- Atmospheric Royal Violet + Amber Heat Aura Behind Globe -->
+  <ellipse cx="600" cy="374" rx="320" ry="270" fill="url(#violetThermalAura)" filter="url(#strongBloom)"/>
+
+  <!-- ==================== DARK MIRROR WATER BASIN & RIPPLES ==================== -->
+  <g id="dark-water-basin">
+    <ellipse cx="600" cy="744" rx="460" ry="92" fill="url(#darkWater)" stroke="#5b6ca8" stroke-opacity="0.22" stroke-width="1.2"/>
+    <!-- Concentric ripples where weeping meltwater droplets strike dark water -->
+    <g fill="none" stroke="#9cd6f7" stroke-linecap="round">
+      <ellipse cx="388" cy="746" rx="44" ry="10" stroke-opacity="0.34" stroke-width="1.2"/>
+      <ellipse cx="388" cy="746" rx="22" ry="5" stroke-opacity="0.52" stroke-width="1.4"/>
+      <ellipse cx="786" cy="756" rx="52" ry="12" stroke-opacity="0.32" stroke-width="1.2"/>
+      <ellipse cx="786" cy="756" rx="24" ry="5.5" stroke-opacity="0.54" stroke-width="1.4"/>
+      <ellipse cx="600" cy="774" rx="76" ry="15" stroke-opacity="0.26" stroke-width="1.1"/>
+      <ellipse cx="600" cy="774" rx="34" ry="7" stroke-opacity="0.46" stroke-width="1.3"/>
+    </g>
+    <!-- Soft Warm Amber & Violet Heat Reflection in Water -->
+    <ellipse cx="600" cy="746" rx="190" ry="26" fill="#ff7b47" opacity="0.16" filter="url(#glow)"/>
+    <ellipse cx="600" cy="738" rx="280" ry="38" fill="#04040a" opacity="0.72" filter="url(#glow)"/>
+  </g>
+
+  <!-- ==================== FRACTURED CALVING TRANSLUCENT GLACIAL ICE SLAB ==================== -->
+  <g id="calving-glacier">
+    <!-- Main Central Glacial Ice Block supporting the Globe -->
+    <!-- Top sculpted glacial table -->
+    <polygon points="354,562 496,522 722,526 834,566 762,626 608,644 432,624"
+             fill="url(#iceTop)" stroke="#e6f8ff" stroke-opacity="0.72" stroke-width="1.4"/>
+    <!-- Left-Front Faceted Ice Cliff -->
+    <polygon points="354,562 432,624 446,698 372,642" fill="url(#iceFrontLeft)" stroke="#c7eeff" stroke-opacity="0.52" stroke-width="1.2"/>
+    <polygon points="432,624 608,644 596,722 446,698" fill="url(#iceFrontLeft)" stroke="#d9f4ff" stroke-opacity="0.58" stroke-width="1.2"/>
+    <!-- Right-Front Faceted Ice Cliff -->
+    <polygon points="608,644 762,626 742,704 596,722" fill="url(#iceFrontRight)" stroke="#a3d8f7" stroke-opacity="0.5" stroke-width="1.2"/>
+    <polygon points="762,626 834,566 808,648 742,704" fill="url(#iceFrontRight)" stroke="#91ccf2" stroke-opacity="0.45" stroke-width="1.1"/>
+
+    <!-- Deep Glacial Fracture Crevasses Splitting the Ice Slab -->
+    <path d="M 484,598 L 522,634 L 512,708" fill="none" stroke="#162a52" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M 484,598 L 522,634 L 512,708" fill="none" stroke="#d9f4ff" stroke-opacity="0.65" stroke-width="1.1"/>
+    <path d="M 684,588 L 656,638 L 668,712" fill="none" stroke="#122245" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M 684,588 L 656,638 L 668,712" fill="none" stroke="#bfe8ff" stroke-opacity="0.6" stroke-width="1.1"/>
+
+    <!-- Calving Broken Glacial Ice Shard Separating Left -->
+    <g id="calving-shard-left" transform="translate(-14, 16) rotate(-7 320 650)">
+      <polygon points="274,606 346,586 382,636 312,658" fill="url(#iceTop)" stroke="#e6f8ff" stroke-opacity="0.68" stroke-width="1.2"/>
+      <polygon points="274,606 312,658 326,712 288,668" fill="url(#iceFrontLeft)" stroke="#b8e6ff" stroke-opacity="0.5" stroke-width="1"/>
+      <polygon points="312,658 382,636 376,694 326,712" fill="url(#iceFrontRight)" stroke="#8cc8f0" stroke-opacity="0.45" stroke-width="1"/>
+    </g>
+
+    <!-- Calving Broken Glacial Ice Shard Separating Right -->
+    <g id="calving-shard-right" transform="translate(18, 18) rotate(8 860 650)">
+      <polygon points="824,594 892,580 924,626 854,644" fill="url(#iceTop)" stroke="#dff6ff" stroke-opacity="0.64" stroke-width="1.2"/>
+      <polygon points="824,594 854,644 844,700 814,656" fill="url(#iceFrontLeft)" stroke="#a3d8f7" stroke-opacity="0.48" stroke-width="1"/>
+      <polygon points="854,644 924,626 902,684 844,700" fill="url(#iceFrontRight)" stroke="#7dbbe8" stroke-opacity="0.42" stroke-width="1"/>
+    </g>
+
+    <!-- Warm Molten-Amber Glow Reflecting Onto Top of Melting Ice Slab -->
+    <ellipse cx="600" cy="576" rx="146" ry="30" fill="#ff7840" opacity="0.34" filter="url(#glow)"/>
+    <ellipse cx="600" cy="572" rx="92" ry="18" fill="#180c1c" opacity="0.58" filter="url(#glow)"/>
+
+    <!-- Shimmering Falling Meltwater Droplets Weeping Into Dark Water -->
+    <g fill="#d6f4ff" filter="url(#crispGlow)">
+      <path d="M 388,694 C 388,694 393,704 393,708 C 393,711 390.8,713.5 388,713.5 C 385.2,713.5 383,711 383,708 C 383,704 388,694 388,694 Z"/>
+      <path d="M 526,718 C 526,718 530,726 530,729.5 C 530,732 528.2,734 526,734 C 523.8,734 522,732 522,729.5 C 522,726 526,718 526,718 Z"/>
+      <path d="M 600,732 C 600,732 604.5,741 604.5,745 C 604.5,748 602.5,750 600,750 C 597.5,750 595.5,748 595.5,745 C 595.5,741 600,732 600,732 Z"/>
+      <path d="M 786,706 C 786,706 790.5,715 790.5,719 C 790.5,722 788.5,724 786,724 C 783.5,724 781.5,722 781.5,719 C 781.5,715 786,706 786,706 Z"/>
+      <circle cx="446" cy="722" r="2.6" opacity="0.85"/>
+      <circle cx="716" cy="726" r="2.8" opacity="0.85"/>
+    </g>
+  </g>
+
+  <!-- ==================== HERO SUBJECT: OBSIDIAN EARTH SPHERE & MOLTEN THERMAL RIBBONS ==================== -->
+  <g id="heated-earth-globe">
+    <!-- Back Orbiting Thermal Ribbon (Passing Behind Globe) -->
+    <path d="M 358,412 C 330,298 468,184 646,192 C 792,198 872,276 838,354"
+          fill="none" stroke="url(#thermalRibbon2)" stroke-opacity="0.48" stroke-width="14" stroke-linecap="round" filter="url(#glow)"/>
+    <path d="M 358,412 C 330,298 468,184 646,192 C 792,198 872,276 838,354"
+          fill="none" stroke="#ffad66" stroke-opacity="0.58" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Royal Violet Atmospheric Rim Halo Around Earth -->
+    <circle cx="600" cy="368" r="196" fill="none" stroke="#9e6ae0" stroke-opacity="0.42" stroke-width="12" filter="url(#glow)"/>
+
+    <!-- Dark-Obsidian Sculpted Earth Sphere -->
+    <circle cx="600" cy="368" r="186" fill="url(#obsidianGlobe)" stroke="#c79eff" stroke-opacity="0.62" stroke-width="1.8"/>
+
+    <!-- Clipped Sculptural Continental Reliefs & Glowing Molten Ocean Currents on Globe -->
+    <g clip-path="url(#globeClip)">
+      <!-- Subtle dark volcanic continental silhouettes (Americas / Europe-Africa hint) -->
+      <path d="M 454,244 C 492,232 536,246 544,284 C 550,316 516,342 528,382 C 540,422 572,448 552,494 C 534,524 494,510 478,468 C 466,434 452,388 438,342 C 428,302 430,262 454,244 Z"
+            fill="#27203d" opacity="0.72" stroke="#574580" stroke-opacity="0.38" stroke-width="1.2"/>
+      <path d="M 656,226 C 712,218 764,256 774,312 C 782,358 756,412 728,452 C 704,486 676,474 662,434 C 652,396 626,368 622,324 C 618,282 628,236 656,226 Z"
+            fill="#231c38" opacity="0.74" stroke="#574580" stroke-opacity="0.36" stroke-width="1.2"/>
+
+      <!-- Glowing Molten-Amber & Fiery-Coral Ocean Thermal Current Veins -->
+      <g fill="none" stroke-linecap="round">
+        <!-- Broad thermal glow beneath veins -->
+        <path d="M 404,352 C 474,312 552,334 624,378 C 692,418 746,410 798,368"
+              stroke="#ff6338" stroke-opacity="0.52" stroke-width="16" filter="url(#glow)"/>
+        <path d="M 420,442 C 504,474 598,464 686,422 C 742,396 778,344 794,296"
+              stroke="#ff8a3d" stroke-opacity="0.45" stroke-width="12" filter="url(#glow)"/>
+        <path d="M 432,286 C 514,254 612,262 696,306 C 742,330 774,364 794,404"
+              stroke="#ff4757" stroke-opacity="0.4" stroke-width="10" filter="url(#glow)"/>
+
+        <!-- Crisp incandescent thermal filaments -->
+        <path d="M 404,352 C 474,312 552,334 624,378 C 692,418 746,410 798,368"
+              stroke="url(#thermalRibbon1)" stroke-width="4.5" filter="url(#crispGlow)"/>
+        <path d="M 420,442 C 504,474 598,464 686,422 C 742,396 778,344 794,296"
+              stroke="url(#thermalRibbon2)" stroke-width="3.6" filter="url(#crispGlow)"/>
+        <path d="M 432,286 C 514,254 612,262 696,306 C 742,330 774,364 794,404"
+              stroke="#ffc978" stroke-opacity="0.88" stroke-width="2.4" filter="url(#crispGlow)"/>
+        <path d="M 484,518 C 562,502 648,478 732,486"
+              stroke="#ff7847" stroke-opacity="0.72" stroke-width="2.8" filter="url(#crispGlow)"/>
+      </g>
+
+      <!-- Subtle latitude/longitude glass meridian etchings -->
+      <ellipse cx="600" cy="368" rx="186" ry="58" fill="none" stroke="#d5b8ff" stroke-opacity="0.12" stroke-width="1"/>
+      <ellipse cx="600" cy="368" rx="74" ry="186" fill="none" stroke="#d5b8ff" stroke-opacity="0.12" stroke-width="1"/>
+    </g>
+
+    <!-- Crisp Glass Specular Highlight Arc on Upper-Left Hemisphere -->
+    <path d="M 454,288 A 170,170 0 0 1 628,198" fill="none" stroke="#efe6ff" stroke-opacity="0.54" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="524" cy="264" rx="48" ry="22" transform="rotate(-32 524 264)" fill="#ffffff" opacity="0.15" filter="url(#glow)"/>
+
+    <!-- Foreground Encirling Molten-Amber Thermal Ribbons Sweeping Across the Front of Earth -->
+    <g id="front-thermal-ribbons" fill="none" stroke-linecap="round">
+      <!-- Glow under primary ribbon -->
+      <path d="M 358,412 C 394,492 544,504 688,452 C 786,416 854,368 838,354"
+            stroke="#ff6b3d" stroke-opacity="0.52" stroke-width="20" filter="url(#glow)"/>
+      <!-- Primary sculptural molten-amber ribbon -->
+      <path d="M 358,412 C 394,492 544,504 688,452 C 786,416 854,368 838,354"
+            stroke="url(#thermalRibbon1)" stroke-width="8" filter="url(#crispGlow)"/>
+      <path d="M 366,416 C 402,488 544,498 684,448 C 776,415 838,372 832,358"
+            stroke="#fff3c4" stroke-opacity="0.78" stroke-width="2.2"/>
+
+      <!-- Secondary delicate coral-amber orbital thermal stream -->
+      <path d="M 382,318 C 448,396 606,422 762,364 C 818,342 858,312 868,284"
+            stroke="url(#thermalRibbon2)" stroke-opacity="0.78" stroke-width="4.4" filter="url(#crispGlow)"/>
+    </g>
+  </g>
+
+  <!-- Rising Thermal Embers & Glacial Vapor Motes (22 particles) -->
+  <g id="heat-motes">
+    <circle cx="486" cy="148" r="2.0" fill="#ffae5e" opacity="0.72" filter="url(#crispGlow)"/>
+    <circle cx="562" cy="122" r="1.6" fill="#ffd98a" opacity="0.64"/>
+    <circle cx="678" cy="134" r="2.2" fill="#ff7854" opacity="0.68" filter="url(#crispGlow)"/>
+    <circle cx="764" cy="168" r="1.8" fill="#d5b8ff" opacity="0.58"/>
+    <circle cx="848" cy="224" r="2.1" fill="#ffae5e" opacity="0.66" filter="url(#crispGlow)"/>
+    <circle cx="916" cy="312" r="1.5" fill="#c392ff" opacity="0.52"/>
+    <circle cx="944" cy="428" r="1.8" fill="#ff7854" opacity="0.56"/>
+    <circle cx="892" cy="512" r="1.5" fill="#b8e6ff" opacity="0.58"/>
+    <circle cx="364" cy="242" r="1.8" fill="#ffae5e" opacity="0.62" filter="url(#crispGlow)"/>
+    <circle cx="298" cy="346" r="1.6" fill="#d5b8ff" opacity="0.5"/>
+    <circle cx="268" cy="456" r="1.9" fill="#ff7854" opacity="0.52"/>
+    <circle cx="312" cy="534" r="1.5" fill="#b8e6ff" opacity="0.58"/>
+    <circle cx="228" cy="618" r="1.5" fill="#9cd6f7" opacity="0.46"/>
+    <circle cx="964" cy="624" r="1.6" fill="#9cd6f7" opacity="0.48"/>
+    <circle cx="468" cy="516" r="1.8" fill="#ffd98a" opacity="0.72" filter="url(#crispGlow)"/>
+    <circle cx="732" cy="508" r="1.9" fill="#ff9955" opacity="0.7" filter="url(#crispGlow)"/>
+    <circle cx="418" cy="726" r="1.5" fill="#d6f4ff" opacity="0.52"/>
+    <circle cx="836" cy="722" r="1.4" fill="#d6f4ff" opacity="0.5"/>
+    <circle cx="628" cy="102" r="1.5" fill="#e8d8ff" opacity="0.48"/>
+    <circle cx="812" cy="462" r="1.7" fill="#ffd98a" opacity="0.64"/>
+    <circle cx="394" cy="472" r="1.6" fill="#ff7854" opacity="0.6"/>
+    <circle cx="712" cy="196" r="1.5" fill="#fff0b8" opacity="0.68"/>
+  </g>
+
+  <!-- Seamless Dark Obsidian Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

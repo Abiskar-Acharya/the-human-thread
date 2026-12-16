@@ -1,0 +1,361 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="voidBg" cx="54%" cy="48%" r="66%">
+      <stop offset="0%" stop-color="#141814"/>
+      <stop offset="38%" stop-color="#0c0e0d"/>
+      <stop offset="74%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Quiet overhead museum spotlight -->
+    <linearGradient id="spotCone" x1="56%" y1="0%" x2="48%" y2="88%">
+      <stop offset="0%" stop-color="#d5dec6" stop-opacity="0.16"/>
+      <stop offset="40%" stop-color="#758a54" stop-opacity="0.08"/>
+      <stop offset="76%" stop-color="#5d7040" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Muted olive-sage rim aura -->
+    <radialGradient id="oliveSageHalo" cx="54%" cy="46%" r="38%">
+      <stop offset="0%" stop-color="#7c9457" stop-opacity="0.36"/>
+      <stop offset="45%" stop-color="#5d7040" stop-opacity="0.18"/>
+      <stop offset="78%" stop-color="#2a331e" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm amber refraction glow behind apothecary bottle -->
+    <radialGradient id="amberGlow" cx="50%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#d98932" stop-opacity="0.4"/>
+      <stop offset="52%" stop-color="#7d4716" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="58%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Aged dark laboratory slate plinth -->
+    <linearGradient id="slateTop" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#272c28"/>
+      <stop offset="45%" stop-color="#181b1b"/>
+      <stop offset="100%" stop-color="#0b0c10"/>
+    </linearGradient>
+
+    <linearGradient id="slateBevel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c0d11"/>
+      <stop offset="30%" stop-color="#31392b"/>
+      <stop offset="58%" stop-color="#5d7040"/>
+      <stop offset="82%" stop-color="#212621"/>
+      <stop offset="100%" stop-color="#0a0a0f"/>
+    </linearGradient>
+
+    <!-- Folded white cotton gauze mask -->
+    <linearGradient id="gauzeTop" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#f5f2e8"/>
+      <stop offset="34%" stop-color="#ded8c7"/>
+      <stop offset="72%" stop-color="#a8a290"/>
+      <stop offset="100%" stop-color="#6b6c5c"/>
+    </linearGradient>
+
+    <linearGradient id="gauzeFold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c9c2b0"/>
+      <stop offset="50%" stop-color="#878372"/>
+      <stop offset="100%" stop-color="#4e4f43"/>
+    </linearGradient>
+
+    <linearGradient id="gauzeTie" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a29d8b"/>
+      <stop offset="45%" stop-color="#e4dfd0"/>
+      <stop offset="100%" stop-color="#6f6e5f"/>
+    </linearGradient>
+
+    <!-- Antique brass stethoscope -->
+    <linearGradient id="brassTube" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0d998"/>
+      <stop offset="35%" stop-color="#b5924a"/>
+      <stop offset="72%" stop-color="#6b5224"/>
+      <stop offset="100%" stop-color="#2b210e"/>
+    </linearGradient>
+
+    <linearGradient id="rubberTubing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3c403c"/>
+      <stop offset="45%" stop-color="#1e2021"/>
+      <stop offset="100%" stop-color="#0d0e11"/>
+    </linearGradient>
+
+    <!-- Frosted amber apothecary glass bottle -->
+    <linearGradient id="amberGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4e290b" stop-opacity="0.92"/>
+      <stop offset="24%" stop-color="#b86b21" stop-opacity="0.86"/>
+      <stop offset="48%" stop-color="#e6a34c" stop-opacity="0.78"/>
+      <stop offset="74%" stop-color="#8c4c15" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#2d1706" stop-opacity="0.94"/>
+    </linearGradient>
+
+    <linearGradient id="amberLiquid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3c1b06"/>
+      <stop offset="36%" stop-color="#9e4e12"/>
+      <stop offset="62%" stop-color="#cf7622"/>
+      <stop offset="100%" stop-color="#261104"/>
+    </linearGradient>
+
+    <linearGradient id="agedPaper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dcd2b8"/>
+      <stop offset="55%" stop-color="#b5a888"/>
+      <stop offset="100%" stop-color="#7c7259"/>
+    </linearGradient>
+
+    <!-- Glass mercury thermometer -->
+    <linearGradient id="thermoGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eef5ee" stop-opacity="0.82"/>
+      <stop offset="45%" stop-color="#b8c9bc" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#5d7040" stop-opacity="0.52"/>
+    </linearGradient>
+
+    <linearGradient id="mercurySilver" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8f9c98"/>
+      <stop offset="50%" stop-color="#f2f7f5"/>
+      <stop offset="100%" stop-color="#a2b0ab"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="blurLg" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="blurMd" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. OBSIDIAN VOID & SPOTLIGHT -->
+  <rect width="1200" height="900" fill="url(#voidBg)"/>
+  <polygon points="510,-20 960,-20 1120,880 120,880" fill="url(#spotCone)"/>
+  <ellipse cx="600" cy="460" rx="420" ry="250" fill="url(#oliveSageHalo)" filter="url(#blurLg)"/>
+
+  <!-- 2. AGED DARK LABORATORY SLATE TABLETOP PLINTH -->
+  <g id="aged-slate-plinth">
+    <ellipse cx="600" cy="776" rx="474" ry="60" fill="#030306" opacity="0.94" filter="url(#blurMd)"/>
+    <!-- Perspective chamfered slate slab -->
+    <polygon points="154,664 334,536 882,536 1054,664 1018,754 188,754" fill="url(#slateTop)" stroke="#333c2e" stroke-width="1.5"/>
+    <!-- Front sculpted cleaved slate edge -->
+    <polygon points="188,754 1018,754 1018,776 188,776" fill="url(#slateBevel)" opacity="0.9"/>
+    <polygon points="154,664 188,754 188,776 154,686" fill="#121514"/>
+    <polygon points="1054,664 1018,754 1018,776 1054,686" fill="#101213"/>
+    <!-- Subtle slate mineral grain veining -->
+    <g stroke="#404a3b" stroke-width="1" opacity="0.28" fill="none">
+      <path d="M240,618 Q480,602 742,616"/>
+      <path d="M204,692 Q520,676 912,698"/>
+      <path d="M286,734 Q612,724 948,738"/>
+    </g>
+
+    <!-- Soft cast ground shadows beneath each medical artifact -->
+    <ellipse cx="448" cy="648" rx="192" ry="52" fill="#040407" opacity="0.86" filter="url(#blurMd)"/>
+    <ellipse cx="834" cy="596" rx="108" ry="32" fill="#040407" opacity="0.84" filter="url(#blurMd)"/>
+    <ellipse cx="642" cy="712" rx="176" ry="20" fill="#040407" opacity="0.78" filter="url(#blurMd)"/>
+  </g>
+
+  <!-- 3. ANTIQUE BRASS-AND-RUBBER BINAURAL STETHOSCOPE -->
+  <g id="antique-stethoscope">
+    <!-- Coiled dark ribbed rubber Y-tubing resting across slate -->
+    <path d="M566,464 C554,536 602,588 686,596 C764,604 824,644 776,688 C734,724 646,722 608,684" fill="none" stroke="#111315" stroke-width="18" stroke-linecap="round"/>
+    <path d="M566,464 C554,536 602,588 686,596 C764,604 824,644 776,688 C734,724 646,722 608,684" fill="none" stroke="url(#rubberTubing)" stroke-width="14" stroke-linecap="round"/>
+    <!-- Rubber specular ridge -->
+    <path d="M568,468 C558,534 606,584 686,592 C760,600 818,642 774,684" fill="none" stroke="#626d5a" stroke-width="2" opacity="0.45" stroke-linecap="round"/>
+
+    <!-- Brass Y-connector junction -->
+    <path d="M566,468 L544,418 M566,468 L610,418" stroke="url(#brassTube)" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="566" cy="468" r="9" fill="url(#brassTube)" stroke="#2e240f" stroke-width="1.4"/>
+
+    <!-- Dual curved antique brass binaural ear tubes -->
+    <path d="M544,418 C504,352 518,266 574,234" fill="none" stroke="url(#brassTube)" stroke-width="8.5" stroke-linecap="round"/>
+    <path d="M610,418 C674,368 692,282 648,236" fill="none" stroke="url(#brassTube)" stroke-width="8.5" stroke-linecap="round"/>
+    <!-- Specular highlights on brass ear tubes -->
+    <path d="M542,414 C506,352 520,268 572,236" fill="none" stroke="#faf0c8" stroke-width="1.8" opacity="0.72" stroke-linecap="round"/>
+    <path d="M612,414 C672,366 688,284 646,238" fill="none" stroke="#faf0c8" stroke-width="1.8" opacity="0.72" stroke-linecap="round"/>
+
+    <!-- Central flat brass binaural tension spring bow -->
+    <path d="M530,378 Q584,412 638,382" fill="none" stroke="url(#brassTube)" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M532,374 Q584,404 636,378" fill="none" stroke="#f2dfa6" stroke-width="1.4" opacity="0.65"/>
+
+    <!-- Dark turned ebonite ear-tips -->
+    <ellipse cx="580" cy="232" rx="11" ry="8" transform="rotate(-24 580 232)" fill="#181a1b" stroke="#5d6854" stroke-width="1.2"/>
+    <ellipse cx="642" cy="234" rx="11" ry="8" transform="rotate(24 642 234)" fill="#181a1b" stroke="#5d6854" stroke-width="1.2"/>
+
+    <!-- Turned antique brass bell & diaphragm chestpiece in foreground -->
+    <g transform="translate(598,676)">
+      <!-- Lower rim thickness -->
+      <path d="M-40,0 A40,24 0 0,0 40,0 L40,14 A40,24 0 0,1 -40,14 Z" fill="url(#brassTube)" stroke="#2c220f" stroke-width="1.4"/>
+      <!-- Top machined brass face -->
+      <ellipse cx="0" cy="0" rx="40" ry="24" fill="url(#brassTube)" stroke="#f6e3ac" stroke-width="1.5"/>
+      <!-- Recessed dark ebonite diaphragm center -->
+      <ellipse cx="0" cy="-2" rx="28" ry="16" fill="#1d201d" stroke="#7d622b" stroke-width="1.8"/>
+      <ellipse cx="0" cy="-2" rx="18" ry="10" fill="none" stroke="#5d7040" stroke-width="1" opacity="0.6"/>
+      <!-- Brass acoustic stem -->
+      <path d="M26,-10 L44,-18 L48,-8 L30,2 Z" fill="url(#brassTube)"/>
+    </g>
+  </g>
+
+  <!-- 4. FROSTED AMBER GLASS APOTHECARY MEDICINE BOTTLE (RIGHT) -->
+  <g id="apothecary-bottle">
+    <!-- Warm translucent amber caustic glow cast on dark slate -->
+    <ellipse cx="836" cy="596" rx="118" ry="38" fill="url(#amberGlow)" filter="url(#blurMd)"/>
+
+    <!-- Ground-glass faceted bottle stopper -->
+    <g transform="translate(836,274)">
+      <ellipse cx="0" cy="0" rx="34" ry="12" fill="#e6b064" opacity="0.72" stroke="#fae2b6" stroke-width="1.2"/>
+      <path d="M-34,0 L-24,26 C-12,32 12,32 24,26 L34,0 Z" fill="url(#amberGlass)" stroke="#c7883c" stroke-width="1.2"/>
+      <rect x="-18" y="26" width="36" height="24" fill="#9c5a1d" opacity="0.75"/>
+    </g>
+
+    <!-- Bottle neck lip ring -->
+    <ellipse cx="836" cy="316" rx="32" ry="9" fill="#c77e30" stroke="#f5d59c" stroke-width="1.4"/>
+    <path d="M808,316 L808,354 C808,364 864,364 864,354 L864,316 Z" fill="url(#amberGlass)"/>
+
+    <!-- Shouldered cylindrical frosted amber glass bottle body -->
+    <path d="M808,352 C776,368 758,392 758,420 L758,578 C758,608 914,608 914,578 L914,420 C914,392 896,368 864,352 Z" fill="url(#amberGlass)" stroke="#c47e32" stroke-width="1.6"/>
+
+    <!-- Interior amber tincture liquid meniscus & body -->
+    <path d="M764,458 L764,574 C764,600 908,600 908,574 L908,458 Z" fill="url(#amberLiquid)" opacity="0.82"/>
+    <ellipse cx="836" cy="458" rx="72" ry="14" fill="#e8a446" opacity="0.62" stroke="#f7cf86" stroke-width="1"/>
+
+    <!-- Blank vintage parchment apothecary label (ZERO text/digits, subtle decorative border rule only) -->
+    <path d="M764,448 C808,464 864,464 908,448 L908,548 C864,564 808,564 764,548 Z" fill="url(#agedPaper)" opacity="0.9" stroke="#695e47" stroke-width="1.2"/>
+    <!-- Decorative double-line border inside blank label -->
+    <path d="M772,458 C812,472 860,472 900,458 L900,538 C860,552 812,552 772,538 Z" fill="none" stroke="#4f4735" stroke-width="1.2" opacity="0.65"/>
+    <!-- Minimalist antique apothecary cross emblem (pure geometry, zero text) -->
+    <g transform="translate(836,502)" fill="#5d7040" opacity="0.78">
+      <rect x="-4" y="-16" width="8" height="32" rx="1"/>
+      <rect x="-16" y="-4" width="32" height="8" rx="1"/>
+    </g>
+
+    <!-- Frosted glass vertical specular highlights -->
+    <path d="M776,412 L776,574" stroke="#fff2d6" stroke-width="7" opacity="0.34" stroke-linecap="round"/>
+    <path d="M792,388 L792,580" stroke="#ffffff" stroke-width="2.2" opacity="0.45" stroke-linecap="round"/>
+    <path d="M896,418 L896,572" stroke="#a6ba80" stroke-width="3" opacity="0.38" stroke-linecap="round"/>
+  </g>
+
+  <!-- 5. HERO ARTIFACT: 1918 FOLDED WHITE COTTON GAUZE SURGICAL MASK (CENTER-LEFT) -->
+  <g id="cotton-gauze-mask">
+    <!-- Four slender woven cotton tie ribbons draped gracefully across dark slate -->
+    <g fill="none" stroke="url(#gauzeTie)" stroke-linecap="round">
+      <!-- Top-left ribbon -->
+      <path d="M294,546 C244,522 198,536 168,568 C154,584 176,604 202,598" stroke-width="7.5"/>
+      <!-- Bottom-left ribbon -->
+      <path d="M276,634 C232,658 206,694 238,718 C264,738 308,718 336,728" stroke-width="7.5"/>
+      <!-- Top-right ribbon -->
+      <path d="M562,516 C618,498 666,518 698,546" stroke-width="7"/>
+      <!-- Bottom-right ribbon -->
+      <path d="M558,608 C598,622 642,616 672,642" stroke-width="7"/>
+    </g>
+
+    <!-- Multi-layered folded cotton gauze stack (bottom to top layers showing depth) -->
+    <!-- Layer 1 (lowest cushion resting on slate) -->
+    <path d="M270,636 C362,656 468,644 562,614 L574,586 C480,616 374,626 282,608 Z" fill="url(#gauzeFold)" stroke="#484a3d" stroke-width="1.2"/>
+    <!-- Layer 2 (middle folded pleat) -->
+    <path d="M278,604 C372,626 476,612 568,582 L578,554 C484,584 380,596 286,576 Z" fill="#b8b29f" stroke="#5c5d4e" stroke-width="1.2"/>
+    <!-- Layer 3 (upper folded pleat) -->
+    <path d="M284,572 C376,592 480,578 572,548 L576,522 C482,550 380,564 290,544 Z" fill="#d4cebd" stroke="#757564" stroke-width="1.2"/>
+
+    <!-- Top sculpted pleated white cotton gauze panel -->
+    <path d="M292,542 C384,512 484,498 566,516 C578,542 578,574 562,606 C476,636 372,646 278,628 C270,598 276,568 292,542 Z" fill="url(#gauzeTop)" stroke="#8f8d7b" stroke-width="1.6"/>
+
+    <!-- Sculpted horizontal surgical mask accordion pleats with deep shadow creases -->
+    <path d="M284,568 C378,556 478,542 570,540" fill="none" stroke="#6f6d5c" stroke-width="2.6" opacity="0.65"/>
+    <path d="M284,566 C378,554 478,540 570,538" fill="none" stroke="#faf7ee" stroke-width="1.8" opacity="0.82"/>
+
+    <path d="M279,598 C374,588 476,574 568,572" fill="none" stroke="#636152" stroke-width="2.8" opacity="0.7"/>
+    <path d="M279,596 C374,586 476,572 568,570" fill="none" stroke="#f7f4ea" stroke-width="1.8" opacity="0.8"/>
+
+    <!-- Delicate woven open-mesh cotton gauze crosshatch texture -->
+    <g stroke="#8e8a78" stroke-width="0.7" opacity="0.28" fill="none">
+      <path d="M316,536 L306,632"/><path d="M344,528 L334,634"/><path d="M374,522 L364,634"/>
+      <path d="M404,516 L396,632"/><path d="M434,512 L428,628"/><path d="M464,510 L460,624"/>
+      <path d="M494,508 L492,618"/><path d="M524,510 L524,612"/><path d="M550,514 L550,606"/>
+      <path d="M288,552 C382,538 480,526 568,524"/>
+      <path d="M282,584 C376,572 476,558 568,556"/>
+      <path d="M278,614 C372,606 474,592 564,588"/>
+    </g>
+
+    <!-- Fine stitched perimeter seam dashes -->
+    <path d="M296,546 C384,518 480,504 560,520 C570,544 570,572 556,600 C474,628 374,638 284,622 C278,596 282,570 296,546 Z" fill="none" stroke="#5d7040" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.48"/>
+  </g>
+
+  <!-- 6. GLOWING GLASS MERCURY CLINICAL THERMOMETER (FRONT-CENTER DIAGONAL, ZERO NUMBERS) -->
+  <g id="mercury-thermometer" transform="translate(658,708) rotate(-8)">
+    <!-- Subtle glowing aura along glass prism -->
+    <rect x="-175" y="-11" width="350" height="22" rx="11" fill="#8ca366" opacity="0.16" filter="url(#softGlow)"/>
+    <!-- Tapered silver-mercury glass reservoir bulb on left -->
+    <path d="M-174,-4 C-186,-4 -194,4 -174,6 L-144,6 L-144,-4 Z" fill="url(#mercurySilver)" stroke="#e6f0ec" stroke-width="1"/>
+    <!-- Prismatic glass body tube -->
+    <rect x="-146" y="-8" width="320" height="16" rx="8" fill="url(#thermoGlass)" stroke="#dce8d6" stroke-width="1.3"/>
+    <!-- White enamel backing strip inside tube -->
+    <rect x="-132" y="-3.5" width="292" height="7" rx="3" fill="#e6ebe3" opacity="0.72"/>
+    <!-- Gleaming silver mercury column inside (elevated fever level, pure visual) -->
+    <line x1="-144" y1="0" x2="88" y2="0" stroke="#7d8f8b" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="-144" y1="-0.8" x2="88" y2="-0.8" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- Subtle crimson reference tick mark & engraved graduation ticks (ZERO digits/letters) -->
+    <g stroke="#2a302b" stroke-width="1" opacity="0.72">
+      <line x1="-100" y1="-6" x2="-100" y2="-1"/>
+      <line x1="-80" y1="-6" x2="-80" y2="-2"/>
+      <line x1="-60" y1="-6" x2="-60" y2="-1"/>
+      <line x1="-40" y1="-6" x2="-40" y2="-2"/>
+      <line x1="-20" y1="-6" x2="-20" y2="-1"/>
+      <line x1="0" y1="-6" x2="0" y2="-2"/>
+      <line x1="20" y1="-6" x2="20" y2="-1"/>
+      <line x1="40" y1="-6" x2="40" y2="-2"/>
+      <line x1="60" y1="-6" x2="60" y2="-1"/>
+      <line x1="80" y1="-6" x2="80" y2="-2"/>
+      <line x1="100" y1="-6" x2="100" y2="-1"/>
+      <line x1="120" y1="-6" x2="120" y2="-2"/>
+    </g>
+    <line x1="28" y1="-6.5" x2="28" y2="2" stroke="#c9362e" stroke-width="1.8"/>
+    <!-- Crisp glass ridge specular reflection -->
+    <line x1="-138" y1="-5.2" x2="164" y2="-5.2" stroke="#ffffff" stroke-width="1.6" opacity="0.82" stroke-linecap="round"/>
+  </g>
+
+  <!-- 7. QUIET SUSPENDED MUSEUM DUST MOTES -->
+  <g id="atmosphere">
+    <g fill="#d7e0c6" opacity="0.62">
+      <circle cx="516" cy="184" r="1.5"/>
+      <circle cx="628" cy="168" r="1.4"/>
+      <circle cx="744" cy="196" r="1.7"/>
+      <circle cx="868" cy="212" r="1.3"/>
+      <circle cx="468" cy="256" r="1.4"/>
+      <circle cx="712" cy="264" r="1.5"/>
+      <circle cx="928" cy="276" r="1.4"/>
+      <circle cx="412" cy="332" r="1.3"/>
+      <circle cx="536" cy="316" r="1.5"/>
+      <circle cx="764" cy="342" r="1.4"/>
+      <circle cx="964" cy="368" r="1.6"/>
+      <circle cx="332" cy="408" r="1.4"/>
+      <circle cx="468" cy="422" r="1.5"/>
+      <circle cx="688" cy="412" r="1.3"/>
+      <circle cx="988" cy="462" r="1.4"/>
+      <circle cx="242" cy="484" r="1.2"/>
+      <circle cx="654" cy="516" r="1.4"/>
+      <circle cx="946" cy="554" r="1.5"/>
+      <circle cx="212" cy="642" r="1.3"/>
+      <circle cx="998" cy="634" r="1.2"/>
+    </g>
+    <g fill="#9ab56e" opacity="0.58" filter="url(#softGlow)">
+      <circle cx="604" cy="296" r="2.1"/>
+      <circle cx="792" cy="288" r="2"/>
+      <circle cx="496" cy="458" r="2.1"/>
+      <circle cx="732" cy="542" r="1.9"/>
+    </g>
+  </g>
+
+  <!-- 8. SEAMLESS MUSEUM CARD VIGNETTE -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

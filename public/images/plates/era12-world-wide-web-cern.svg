@@ -1,0 +1,351 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Obsidian Void Background -->
+    <radialGradient id="bgVoid" cx="54%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#111829"/>
+      <stop offset="44%" stop-color="#0a0c15"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="70%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.98"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro Overhead Spotlight -->
+    <linearGradient id="spotCone" x1="58%" y1="0%" x2="48%" y2="88%">
+      <stop offset="0%" stop-color="#a8ceff" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#3a70b8" stop-opacity="0.1"/>
+      <stop offset="82%" stop-color="#3a70b8" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Screen Radiant Halo -->
+    <radialGradient id="screenBloom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bfe0ff" stop-opacity="0.48"/>
+      <stop offset="38%" stop-color="#3a70b8" stop-opacity="0.24"/>
+      <stop offset="76%" stop-color="#1d3866" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark Slate Museum Plinth -->
+    <linearGradient id="slateTop" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#222734"/>
+      <stop offset="48%" stop-color="#151923"/>
+      <stop offset="100%" stop-color="#0e1118"/>
+    </linearGradient>
+    <linearGradient id="slateFrontLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171c28"/>
+      <stop offset="100%" stop-color="#0a0c12"/>
+    </linearGradient>
+    <linearGradient id="slateFrontRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111520"/>
+      <stop offset="100%" stop-color="#07080d"/>
+    </linearGradient>
+
+    <!-- Matte-Black Magnesium NeXT Cube Faces -->
+    <linearGradient id="magTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2d3445"/>
+      <stop offset="45%" stop-color="#1c202b"/>
+      <stop offset="100%" stop-color="#13161f"/>
+    </linearGradient>
+    <linearGradient id="magLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2430"/>
+      <stop offset="60%" stop-color="#12151d"/>
+      <stop offset="100%" stop-color="#0a0c12"/>
+    </linearGradient>
+    <linearGradient id="magRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151924"/>
+      <stop offset="65%" stop-color="#0c0e14"/>
+      <stop offset="100%" stop-color="#07080d"/>
+    </linearGradient>
+
+    <!-- Luminous Blank CRT Monitor Screen -->
+    <radialGradient id="crtGlow" cx="46%" cy="44%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="32%" stop-color="#e3f2ff"/>
+      <stop offset="68%" stop-color="#8cc2ff"/>
+      <stop offset="92%" stop-color="#3a70b8"/>
+      <stop offset="100%" stop-color="#1f4278"/>
+    </radialGradient>
+
+    <!-- Translucent Glass Web Node -->
+    <radialGradient id="glassNode" cx="34%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="32%" stop-color="#9ad0ff"/>
+      <stop offset="72%" stop-color="#3a70b8"/>
+      <stop offset="100%" stop-color="#162d54"/>
+    </radialGradient>
+
+    <!-- Sapphire Fiber Thread Gradients -->
+    <linearGradient id="fiberFadeUp" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#cfe8ff" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#5a9df0" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#3a70b8" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="fiberFadeLeft" x1="100%" y1="60%" x2="0%" y2="30%">
+      <stop offset="0%" stop-color="#d4ecff" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#4e8ee0" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#3a70b8" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="fiberFadeRight" x1="0%" y1="60%" x2="100%" y2="30%">
+      <stop offset="0%" stop-color="#d4ecff" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#4e8ee0" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#3a70b8" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="crispGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="heavyBloom" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Overhead Museum Spotlight Cone -->
+  <polygon points="360,0 920,0 1080,900 140,900" fill="url(#spotCone)"/>
+
+  <!-- Volumetric Sapphire Glow Behind Monitor & Web Canopy -->
+  <ellipse cx="660" cy="430" rx="340" ry="260" fill="url(#screenBloom)" filter="url(#heavyBloom)"/>
+
+  <!-- ========================================================= -->
+  <!-- RADIATING 3D SAPPHIRE GLASS HYPERTEXT WEB MESH (BACK)     -->
+  <!-- ========================================================= -->
+  <g fill="none" stroke-linecap="round">
+    <!-- Primary Radiating Fiber Threads arching from CRT screen into 3D space -->
+    <path d="M 655,445 C 580,320 470,220 325,180" stroke="url(#fiberFadeLeft)" stroke-width="1.8"/>
+    <path d="M 655,445 C 610,300 545,190 480,105" stroke="url(#fiberFadeUp)" stroke-width="2.1"/>
+    <path d="M 655,445 C 655,300 665,185 685,78" stroke="url(#fiberFadeUp)" stroke-width="2.3"/>
+    <path d="M 655,445 C 725,305 795,205 895,125" stroke="url(#fiberFadeRight)" stroke-width="2.1"/>
+    <path d="M 655,445 C 770,340 885,265 1035,235" stroke="url(#fiberFadeRight)" stroke-width="1.9"/>
+    <path d="M 655,445 C 795,400 925,375 1085,392" stroke="url(#fiberFadeRight)" stroke-width="1.6"/>
+    <path d="M 655,445 C 795,470 920,498 1060,552" stroke="url(#fiberFadeRight)" stroke-width="1.4"/>
+    <path d="M 655,445 C 520,375 385,325 220,312" stroke="url(#fiberFadeLeft)" stroke-width="1.6"/>
+    <path d="M 655,445 C 485,418 335,415 168,452" stroke="url(#fiberFadeLeft)" stroke-width="1.4"/>
+    <path d="M 655,445 C 555,275 495,175 435,148" stroke="url(#fiberFadeLeft)" stroke-width="1.3"/>
+    <path d="M 655,445 C 695,280 765,175 815,96" stroke="url(#fiberFadeUp)" stroke-width="1.5"/>
+    <path d="M 655,445 C 760,315 865,220 975,168" stroke="url(#fiberFadeRight)" stroke-width="1.4"/>
+
+    <!-- Fine Secondary Interconnecting Hypertext Mesh Lattice -->
+    <g stroke="#5ea2f5" stroke-opacity="0.34" stroke-width="1">
+      <path d="M 480,105 Q 585,118 685,78"/>
+      <path d="M 685,78 Q 785,112 895,125"/>
+      <path d="M 895,125 Q 975,175 1035,235"/>
+      <path d="M 325,180 Q 415,155 480,105"/>
+      <path d="M 220,312 Q 280,235 325,180"/>
+      <path d="M 410,252 Q 520,198 638,186"/>
+      <path d="M 638,186 Q 765,192 872,226"/>
+      <path d="M 872,226 Q 948,295 985,382"/>
+      <path d="M 312,340 Q 438,278 552,258"/>
+      <path d="M 552,258 Q 682,248 798,278"/>
+      <path d="M 798,278 Q 892,332 952,418"/>
+      <path d="M 410,252 L 552,258 L 638,186 L 798,278 L 872,226"/>
+      <path d="M 312,340 L 410,252 L 495,190 L 638,186"/>
+      <path d="M 758,162 L 872,226 L 975,168"/>
+      <path d="M 798,278 L 938,315 L 1035,235"/>
+      <path d="M 262,422 L 312,340 L 220,312"/>
+      <path d="M 892,475 L 952,418 L 1045,442"/>
+    </g>
+  </g>
+
+  <!-- Glowing Translucent Sapphire Glass Nodes at Web Intersections -->
+  <g filter="url(#crispGlow)">
+    <circle cx="480" cy="105" r="5.5" fill="url(#glassNode)"/>
+    <circle cx="685" cy="78" r="6" fill="url(#glassNode)"/>
+    <circle cx="895" cy="125" r="5.5" fill="url(#glassNode)"/>
+    <circle cx="1035" cy="235" r="5" fill="url(#glassNode)"/>
+    <circle cx="638" cy="186" r="7" fill="url(#glassNode)"/>
+    <circle cx="495" cy="190" r="5.2" fill="url(#glassNode)"/>
+    <circle cx="410" cy="252" r="6.2" fill="url(#glassNode)"/>
+    <circle cx="552" cy="258" r="6.5" fill="url(#glassNode)"/>
+    <circle cx="798" cy="278" r="6.8" fill="url(#glassNode)"/>
+    <circle cx="872" cy="226" r="5.8" fill="url(#glassNode)"/>
+    <circle cx="758" cy="162" r="4.8" fill="url(#glassNode)"/>
+    <circle cx="938" cy="315" r="5.2" fill="url(#glassNode)"/>
+    <circle cx="952" cy="418" r="5.5" fill="url(#glassNode)"/>
+    <circle cx="312" cy="340" r="5.5" fill="url(#glassNode)"/>
+    <circle cx="220" cy="312" r="4.6" fill="url(#glassNode)"/>
+    <circle cx="325" cy="180" r="4.8" fill="url(#glassNode)"/>
+    <circle cx="892" cy="475" r="4.4" fill="url(#glassNode)"/>
+    <circle cx="262" cy="422" r="4.2" fill="url(#glassNode)"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- SCULPTED DARK SLATE MUSEUM PLINTH                         -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Soft Ground Ambient Shadow -->
+    <ellipse cx="595" cy="775" rx="430" ry="52" fill="#030408" opacity="0.9" filter="url(#heavyBloom)"/>
+    <!-- Slate Slab Top Surface -->
+    <polygon points="155,665 605,570 1045,665 595,776" fill="url(#slateTop)" stroke="#2e3b52" stroke-width="1.3"/>
+    <!-- Slate Front-Left Beveled Edge -->
+    <polygon points="155,665 595,776 595,804 155,692" fill="url(#slateFrontLeft)"/>
+    <!-- Slate Front-Right Beveled Edge -->
+    <polygon points="595,776 1045,665 1045,692 595,804" fill="url(#slateFrontRight)"/>
+    <!-- Subtle Cobalt Light Reflection on Slate from Monitor Screen -->
+    <ellipse cx="660" cy="656" rx="190" ry="44" fill="#3a70b8" opacity="0.22" filter="url(#heavyBloom)"/>
+    <ellipse cx="660" cy="656" rx="95" ry="20" fill="#8cc4ff" opacity="0.16" filter="url(#softGlow)"/>
+    <!-- Rim highlight along slate front-top bevel -->
+    <polyline points="155,665 595,776 1045,665" fill="none" stroke="#4f82c9" stroke-width="1.1" opacity="0.45"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- HERO ARTIFACT 1: MATTE-BLACK MAGNESIUM NeXT CUBE          -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Cast Shadow beneath NeXT Cube -->
+    <polygon points="278,645 432,612 505,658 358,704" fill="#030408" opacity="0.82" filter="url(#softGlow)"/>
+
+    <!-- NeXT Cube Isometric 1-Foot Magnesium Monolith -->
+    <!-- Top Face -->
+    <polygon points="392,402 512,442 400,486 280,444" fill="url(#magTop)" stroke="#4e7ec4" stroke-width="1.1"/>
+    <!-- Left Front Face (with iconic optical drive slot & vents) -->
+    <polygon points="280,444 400,486 400,672 280,626" fill="url(#magLeft)" stroke="#2c3a54" stroke-width="1"/>
+    <!-- Right Side Face (facing monitor glow) -->
+    <polygon points="400,486 512,442 512,624 400,672" fill="url(#magRight)" stroke="#3a70b8" stroke-width="1.2"/>
+
+    <!-- Subtle Magnesium Chamfer & Specular Edge Rim -->
+    <polyline points="280,444 400,486 512,442" fill="none" stroke="#8abcf7" stroke-width="1.4" opacity="0.72"/>
+    <line x1="400" y1="486" x2="400" y2="672" stroke="#5c93de" stroke-width="1.3" opacity="0.62"/>
+    <line x1="512" y1="442" x2="512" y2="624" stroke="#6aa4f2" stroke-width="1.6" opacity="0.78" filter="url(#crispGlow)"/>
+
+    <!-- Optical Drive Horizontal Slot & Eject Bezel on Left Front Face -->
+    <polygon points="298,488 382,518 382,528 298,498" fill="#06070c" stroke="#364663" stroke-width="0.9"/>
+    <line x1="302" y1="493" x2="378" y2="520" stroke="#020305" stroke-width="2.5"/>
+    <!-- Recessed Lower Bay Groove -->
+    <polygon points="298,536 382,566 382,571 298,541" fill="#090b11" stroke="#263147" stroke-width="0.7"/>
+    <!-- Subtle Geometric Vent Slits near bottom left -->
+    <g stroke="#080a10" stroke-width="2">
+      <line x1="296" y1="596" x2="332" y2="610"/>
+      <line x1="296" y1="604" x2="332" y2="618"/>
+      <line x1="296" y1="612" x2="332" y2="626"/>
+    </g>
+    <!-- Subtle geometric emblem recess (pure abstract diamond, zero text) -->
+    <polygon points="364,616 376,621 372,633 360,628" fill="#1b2638" stroke="#4f88d6" stroke-width="0.9"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- HERO ARTIFACT 2: NeXT MEGAPIXEL DISPLAY MONITOR           -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Cast Shadow beneath Monitor Base -->
+    <ellipse cx="676" cy="645" rx="112" ry="26" fill="#030408" opacity="0.88" filter="url(#softGlow)"/>
+
+    <!-- Sculpted Trapezoidal Pedestal Base -->
+    <polygon points="586,626 742,612 764,644 598,660" fill="#171b26" stroke="#3c5278" stroke-width="1"/>
+    <polygon points="586,626 598,660 598,672 586,638" fill="#0e1118"/>
+    <polygon points="598,660 764,644 764,655 598,672" fill="#0a0c12"/>
+    <!-- Cylindrical Tilt Neck -->
+    <rect x="652" y="574" width="44" height="58" rx="6" fill="url(#magLeft)" stroke="#3f5b85" stroke-width="1"/>
+    <ellipse cx="674" cy="628" rx="22" ry="7" fill="#0d1018"/>
+
+    <!-- Deep CRT Rear Housing (angled in 3D behind screen) -->
+    <polygon points="784,358 846,396 840,540 778,564" fill="#0d1018" stroke="#304568" stroke-width="1"/>
+    <polygon points="544,344 784,358 846,396 626,386" fill="#1b202d" stroke="#4a6fa8" stroke-width="1"/>
+
+    <!-- Front Matte-Black Chamfered Monitor Frame -->
+    <polygon points="534,344 794,358 788,582 528,566" fill="url(#magLeft)" stroke="#5b90db" stroke-width="1.5"/>
+    <!-- Inner Recessed Bezel Shadow -->
+    <polygon points="552,364 776,376 771,554 547,540" fill="#090c14" stroke="#2c446b" stroke-width="1.2"/>
+
+    <!-- CRISP LUMINOUS BLANK GLOWING CRT SCREEN (zero text, zero icons) -->
+    <polygon points="562,374 766,385 762,542 558,530" fill="url(#crtGlow)" filter="url(#softGlow)"/>
+    <polygon points="562,374 766,385 762,542 558,530" fill="url(#crtGlow)"/>
+    <!-- Subtle Curved Glass Specular Sweep -->
+    <path d="M 564,376 L 672,382 C 635,432 605,478 560,515 Z" fill="#ffffff" opacity="0.22"/>
+    <!-- Thin Inner Sapphire Rim around Screen -->
+    <polygon points="562,374 766,385 762,542 558,530" fill="none" stroke="#eaf6ff" stroke-width="1.6" opacity="0.9"/>
+
+    <!-- Tiny Power Indicator Jewel on Bottom Bezel -->
+    <circle cx="754" cy="564" r="2.6" fill="#70b5ff" filter="url(#crispGlow)"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- FOREGROUND ARTIFACT 3: MINIMALIST KEYBOARD & MOUSE        -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Keyboard Cast Shadow -->
+    <polygon points="484,696 710,664 756,698 525,738" fill="#030408" opacity="0.85" filter="url(#softGlow)"/>
+    <!-- Keyboard Wedge Body -->
+    <polygon points="486,688 706,658 748,690 526,725" fill="url(#magTop)" stroke="#4c7bc4" stroke-width="1"/>
+    <polygon points="486,688 526,725 526,736 486,699" fill="#0e1118"/>
+    <polygon points="526,725 748,690 748,700 526,736" fill="#090b10"/>
+    <!-- Sculpted Key Row Relief Grooves (zero letters) -->
+    <g stroke="#080a10" stroke-width="1.6" opacity="0.85">
+      <line x1="510" y1="690" x2="698" y2="665"/>
+      <line x1="518" y1="697" x2="708" y2="672"/>
+      <line x1="526" y1="704" x2="718" y2="679"/>
+      <line x1="534" y1="712" x2="728" y2="686"/>
+    </g>
+    <g stroke="#5586cc" stroke-width="0.7" opacity="0.38">
+      <line x1="510" y1="689" x2="698" y2="664"/>
+      <line x1="518" y1="696" x2="708" y2="671"/>
+      <line x1="526" y1="703" x2="718" y2="678"/>
+    </g>
+
+    <!-- Sculpted Black Mouse -->
+    <ellipse cx="792" cy="676" rx="22" ry="12" transform="rotate(-12 792 676)" fill="#030408" opacity="0.8" filter="url(#crispGlow)"/>
+    <path d="M 772,670 C 774,658 796,654 810,662 C 815,666 814,676 806,680 C 792,684 772,680 772,670 Z" fill="url(#magTop)" stroke="#5588d4" stroke-width="1"/>
+    <line x1="786" y1="658" x2="792" y2="668" stroke="#080a10" stroke-width="1.2"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- FOREGROUND RADIATING LUMINOUS GLASS THREADS FROM SCREEN   -->
+  <!-- ========================================================= -->
+  <g fill="none" stroke-linecap="round" filter="url(#crispGlow)">
+    <path d="M 656,450 C 625,380 580,315 552,258" stroke="#d8eeff" stroke-width="2" opacity="0.88"/>
+    <path d="M 672,445 C 712,375 758,322 798,278" stroke="#d8eeff" stroke-width="2" opacity="0.88"/>
+    <path d="M 642,456 C 562,388 485,318 410,252" stroke="#9ecfff" stroke-width="1.6" opacity="0.78"/>
+    <path d="M 664,436 C 655,342 646,262 638,186" stroke="#c8e7ff" stroke-width="1.8" opacity="0.84"/>
+    <path d="M 684,458 C 765,392 848,348 938,315" stroke="#96c9ff" stroke-width="1.5" opacity="0.72"/>
+    <path d="M 632,464 C 525,416 420,378 312,340" stroke="#7cb8ff" stroke-width="1.4" opacity="0.68"/>
+    <path d="M 682,472 C 770,452 862,432 952,418" stroke="#7cb8ff" stroke-width="1.3" opacity="0.62"/>
+  </g>
+
+  <!-- Drifting Luminous Data & Dust Motes (24 motes, clear of top-left pill) -->
+  <g>
+    <circle cx="535" cy="148" r="1.8" fill="#d9eeff" opacity="0.85"/>
+    <circle cx="602" cy="112" r="1.4" fill="#82bdff" opacity="0.75"/>
+    <circle cx="728" cy="128" r="2.0" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="842" cy="176" r="1.5" fill="#9bcaff" opacity="0.8"/>
+    <circle cx="962" cy="198" r="1.8" fill="#d8eeff" opacity="0.75"/>
+    <circle cx="1015" cy="312" r="1.4" fill="#6ca8f5" opacity="0.7"/>
+    <circle cx="912" cy="365" r="2.1" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="1028" cy="485" r="1.3" fill="#8ec2ff" opacity="0.68"/>
+    <circle cx="852" cy="540" r="1.7" fill="#c4e2ff" opacity="0.72"/>
+    <circle cx="448" cy="198" r="1.6" fill="#9cc8ff" opacity="0.76"/>
+    <circle cx="362" cy="272" r="2.0" fill="#d8eeff" filter="url(#crispGlow)"/>
+    <circle cx="258" cy="368" r="1.5" fill="#7ab5ff" opacity="0.72"/>
+    <circle cx="195" cy="512" r="1.3" fill="#9ac5ff" opacity="0.62"/>
+    <circle cx="485" cy="336" r="1.9" fill="#ffffff" filter="url(#crispGlow)"/>
+    <circle cx="595" cy="298" r="1.5" fill="#b4dbff" opacity="0.82"/>
+    <circle cx="718" cy="238" r="1.8" fill="#d9eeff" opacity="0.85"/>
+    <circle cx="812" cy="348" r="1.4" fill="#85beff" opacity="0.78"/>
+    <circle cx="888" cy="596" r="1.5" fill="#6fa8f5" opacity="0.6"/>
+    <circle cx="242" cy="608" r="1.4" fill="#85bcff" opacity="0.58"/>
+    <circle cx="425" cy="742" r="1.3" fill="#a2ccff" opacity="0.55"/>
+    <circle cx="775" cy="748" r="1.5" fill="#7cb4ff" opacity="0.62"/>
+    <circle cx="635" cy="145" r="1.3" fill="#ffffff" opacity="0.78"/>
+    <circle cx="458" cy="378" r="1.4" fill="#9bc8ff" opacity="0.72"/>
+    <circle cx="762" cy="322" r="1.6" fill="#d9eeff" opacity="0.8"/>
+  </g>
+
+  <!-- Seamless Obsidian Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)"/>
+</svg>

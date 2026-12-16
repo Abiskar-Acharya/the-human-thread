@@ -1,0 +1,299 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="bgVoid" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#191410"/>
+      <stop offset="46%" stop-color="#0d0b0d"/>
+      <stop offset="82%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Overhead museum spotlight cone -->
+    <linearGradient id="spotCone" x1="48%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#dfbf90" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#6b5d4b" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Warm bronze #6b5d4b chiaroscuro aura -->
+    <radialGradient id="rimHalo" cx="50%" cy="48%" r="40%">
+      <stop offset="0%" stop-color="#c9a063" stop-opacity="0.28"/>
+      <stop offset="44%" stop-color="#6b5d4b" stop-opacity="0.22"/>
+      <stop offset="78%" stop-color="#30261e" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark English medieval oak council slab -->
+    <linearGradient id="oakTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#32251c"/>
+      <stop offset="48%" stop-color="#1e1611"/>
+      <stop offset="100%" stop-color="#100c0b"/>
+    </linearGradient>
+    <linearGradient id="oakEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#150f0c"/>
+      <stop offset="45%" stop-color="#281d15"/>
+      <stop offset="80%" stop-color="#140f0d"/>
+      <stop offset="100%" stop-color="#0b090a"/>
+    </linearGradient>
+
+    <!-- Thick textured cream calfskin vellum parchment -->
+    <linearGradient id="vellumSheet" x1="12%" y1="5%" x2="88%" y2="95%">
+      <stop offset="0%" stop-color="#f2e6cc"/>
+      <stop offset="32%" stop-color="#e2d0ad"/>
+      <stop offset="70%" stop-color="#bda57e"/>
+      <stop offset="100%" stop-color="#877150"/>
+    </linearGradient>
+    <linearGradient id="vellumCurl" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8a7250"/>
+      <stop offset="35%" stop-color="#ebdbb9"/>
+      <stop offset="75%" stop-color="#b89f76"/>
+      <stop offset="100%" stop-color="#4e3e29"/>
+    </linearGradient>
+
+    <!-- Crimson-burgundy royal beeswax great seal -->
+    <radialGradient id="waxSeal" cx="38%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#c9463e"/>
+      <stop offset="32%" stop-color="#8e211e"/>
+      <stop offset="70%" stop-color="#561111"/>
+      <stop offset="100%" stop-color="#2b0708"/>
+    </radialGradient>
+    <radialGradient id="waxRelief" cx="35%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#df6258"/>
+      <stop offset="50%" stop-color="#9e2a25"/>
+      <stop offset="100%" stop-color="#4f1010"/>
+    </radialGradient>
+
+    <!-- Medieval forged iron sword hilt & steel blade -->
+    <linearGradient id="forgedIron" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4bfb6"/>
+      <stop offset="35%" stop-color="#6e6a64"/>
+      <stop offset="72%" stop-color="#363331"/>
+      <stop offset="100%" stop-color="#171618"/>
+    </linearGradient>
+    <linearGradient id="steelBlade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#454448"/>
+      <stop offset="48%" stop-color="#dcd9d2"/>
+      <stop offset="52%" stop-color="#68666a"/>
+      <stop offset="100%" stop-color="#222124"/>
+    </linearGradient>
+
+    <!-- Goose-quill feather -->
+    <linearGradient id="quillFeather" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#e3d8c3"/>
+      <stop offset="100%" stop-color="#8f816a"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadowBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- 1. Obsidian void & warm spotlight -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <polygon points="410,0 770,0 1070,900 130,900" fill="url(#spotCone)"/>
+  <ellipse cx="585" cy="465" rx="430" ry="300" fill="url(#rimHalo)"/>
+
+  <!-- 2. Dark Medieval English Oak Council Table Plinth -->
+  <ellipse cx="600" cy="788" rx="460" ry="50" fill="#030306" opacity="0.92" filter="url(#shadowBlur)"/>
+  <g id="oak-table">
+    <polygon points="164,538 1036,538 1084,742 116,742" fill="url(#oakTop)" stroke="#5c4734" stroke-width="1.2"/>
+    <polygon points="116,742 1084,742 1064,786 136,786" fill="url(#oakEdge)"/>
+    <!-- Subtle oak plank seams & wrought-iron corner rivets -->
+    <g stroke="#140e0a" stroke-width="1.2" opacity="0.72">
+      <line x1="150" y1="600" x2="1050" y2="600"/>
+      <line x1="134" y1="668" x2="1066" y2="668"/>
+    </g>
+    <line x1="166" y1="538" x2="1034" y2="538" stroke="#8c7254" stroke-width="1.1" opacity="0.48"/>
+    <circle cx="176" cy="720" r="4" fill="#463e38" stroke="#7c7064" stroke-width="0.8"/>
+    <circle cx="1024" cy="720" r="4" fill="#463e38" stroke="#7c7064" stroke-width="0.8"/>
+  </g>
+
+  <!-- 3. LEFT-UPPER COMPANION: Turned Pewter Inkwell & Goose-Quill Pen -->
+  <g id="inkwell-and-quill">
+    <ellipse cx="268" cy="566" rx="46" ry="13" fill="#060404" opacity="0.82" filter="url(#shadowBlur)"/>
+    <!-- Turned dark pewter inkpot -->
+    <path d="M 234,558 L 302,558 L 292,504 L 244,504 Z" fill="url(#forgedIron)" stroke="#9e978c" stroke-width="1"/>
+    <ellipse cx="268" cy="558" rx="34" ry="8" fill="#3a3734" stroke="#857f76" stroke-width="0.9"/>
+    <ellipse cx="268" cy="504" rx="24" ry="6" fill="#5e5a54" stroke="#b8b1a6" stroke-width="1"/>
+    <ellipse cx="268" cy="504" rx="14" ry="3.6" fill="#0a090d"/>
+
+    <!-- Goose-quill feather pen resting gracefully beside parchment -->
+    <g transform="translate(274, 488) rotate(-32)">
+      <!-- Feather vane silhouette with delicate notched barbs -->
+      <path d="M -28,-16 C -10,-62 46,-116 118,-154 C 108,-118 82,-76 48,-44 C 24,-22 0,-6 -24,0 Z" fill="url(#quillFeather)" stroke="#bfb29a" stroke-width="0.9"/>
+      <!-- Delicate barbs & notch splits -->
+      <g stroke="#6b5d4b" stroke-width="0.9" opacity="0.55">
+        <line x1="22" y1="-48" x2="36" y2="-66"/>
+        <line x1="48" y1="-74" x2="64" y2="-94"/>
+        <line x1="74" y1="-102" x2="88" y2="-122"/>
+      </g>
+      <!-- Tapered translucent ivory quill shaft & dark ink-dipped nib -->
+      <path d="M -88,36 C -48,14 28,-54 114,-148" fill="none" stroke="#f5ebd6" stroke-width="4" stroke-linecap="round"/>
+      <path d="M -88,36 L -108,46 L -84,41 Z" fill="#181416" stroke="#7d6e58" stroke-width="0.8"/>
+    </g>
+  </g>
+
+  <!-- 4. HERO CENTERPIECE: 1215 Runnymede Calfskin Vellum Charter Scroll (ABSOLUTE ZERO READABLE LETTERS) -->
+  <g id="magna-carta-vellum">
+    <!-- Deep cast shadow beneath unrolled vellum scroll -->
+    <path d="M 332,272 L 806,256 L 844,616 L 344,638 Z" fill="#050404" opacity="0.82" filter="url(#shadowBlur)"/>
+
+    <!-- Top rolled vellum cylinder scroll -->
+    <path d="M 326,222 C 322,202 334,190 350,190 L 792,184 C 810,184 820,198 816,220 L 802,258 L 336,264 Z" fill="url(#vellumCurl)" stroke="#9e8762" stroke-width="1.2"/>
+    <!-- Spiral roll end cavities -->
+    <ellipse cx="338" cy="216" rx="12" ry="24" fill="#4f3e29" stroke="#d4be96" stroke-width="1"/>
+    <ellipse cx="338" cy="216" rx="6" ry="12" fill="#211810"/>
+    <ellipse cx="804" cy="212" rx="12" ry="24" fill="#4f3e29" stroke="#d4be96" stroke-width="1"/>
+    <ellipse cx="804" cy="212" rx="6" ry="12" fill="#211810"/>
+
+    <!-- Main thick undulating calfskin vellum charter body -->
+    <path d="M 336,254
+             L 802,248
+             C 808,364 826,488 836,596
+             C 716,608 468,616 346,606
+             C 340,492 330,368 336,254 Z"
+          fill="url(#vellumSheet)" stroke="#a38b65" stroke-width="1.4"/>
+
+    <!-- Folded bottom parchment turn-up (plica) holding the seal cords -->
+    <path d="M 346,568 C 468,578 716,570 834,558 L 836,598 C 716,610 468,618 346,608 Z" fill="#cfb991" stroke="#8c7451" stroke-width="1.1"/>
+    <!-- Fold shadow crease -->
+    <path d="M 346,568 C 468,578 716,570 834,558" fill="none" stroke="#6b5438" stroke-width="2" opacity="0.65"/>
+
+    <!-- Subtle aged drypoint ruling margins & purely abstract decorative ink line textures (ZERO LETTERS) -->
+    <rect x="378" y="278" width="406" height="270" fill="none" stroke="#8a7150" stroke-width="0.9" opacity="0.45"/>
+    <!-- Illuminated vermilion & gold decorative geometric corner emblem (pure geometry, no initial letter) -->
+    <g transform="translate(390, 290)">
+      <rect x="0" y="0" width="48" height="48" fill="#82221e" stroke="#d9b162" stroke-width="1.8"/>
+      <polygon points="24,6 42,24 24,42 6,24" fill="none" stroke="#f2d48c" stroke-width="1.5"/>
+      <circle cx="24" cy="24" r="7" fill="#e0b865"/>
+      <circle cx="24" cy="24" r="3" fill="#6b1a17"/>
+    </g>
+
+    <!-- Purely abstract fine horizontal aged parchment ruling strokes (non-textual wavy lines) -->
+    <g stroke="#54412c" stroke-width="1.4" stroke-linecap="round" opacity="0.48" fill="none">
+      <path d="M 454,300 Q 524,298 606,300 T 764,298"/>
+      <path d="M 454,316 Q 536,318 622,315 T 758,316"/>
+      <path d="M 454,332 Q 518,330 610,333 T 762,331"/>
+      <path d="M 392,354 Q 498,356 618,352 T 766,354"/>
+      <path d="M 392,370 Q 512,368 624,371 T 754,369"/>
+      <path d="M 392,386 Q 486,388 604,385 T 764,386"/>
+      <path d="M 392,402 Q 520,400 632,403 T 760,401"/>
+      <path d="M 392,418 Q 502,420 618,417 T 766,419"/>
+      <path d="M 392,434 Q 516,432 628,435 T 752,433"/>
+      <path d="M 392,450 Q 494,452 608,449 T 766,451"/>
+      <path d="M 392,466 Q 514,464 622,467 T 758,465"/>
+      <path d="M 392,482 Q 498,484 612,481 T 764,483"/>
+      <path d="M 392,498 Q 510,496 626,499 T 744,497"/>
+      <path d="M 392,514 Q 486,516 594,513 T 712,515"/>
+      <path d="M 392,530 Q 478,528 564,531 T 646,529"/>
+    </g>
+
+    <!-- Subtle warm patina crease & corner wear -->
+    <path d="M 564,252 L 574,568" stroke="#856d4c" stroke-width="1" opacity="0.24"/>
+    <path d="M 336,412 L 818,404" stroke="#856d4c" stroke-width="1" opacity="0.22"/>
+  </g>
+
+  <!-- 5. HERO FOREGROUND WEIGHT: Heavy Crimson-Burgundy Royal Beeswax Great Seal & Braided Silk Cords -->
+  <g id="royal-great-seal">
+    <!-- Braided crimson-and-gold silk cords looping from parchment plica eyelets to the wax seal -->
+    <circle cx="546" cy="588" r="4" fill="#3a291a"/>
+    <circle cx="584" cy="588" r="4" fill="#3a291a"/>
+    <path d="M 546,588 C 538,618 532,642 542,664" fill="none" stroke="#8c1f1c" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M 546,588 C 538,618 532,642 542,664" fill="none" stroke="#e0b868" stroke-width="1.6" stroke-dasharray="5,5"/>
+    <path d="M 584,588 C 590,618 584,642 572,664" fill="none" stroke="#8c1f1c" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M 584,588 C 590,618 584,642 572,664" fill="none" stroke="#e0b868" stroke-width="1.6" stroke-dasharray="5,5"/>
+    <!-- Braided tassel ends emerging beneath wax seal -->
+    <path d="M 548,742 C 536,758 518,766 502,772" fill="none" stroke="#7d1c1a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 568,742 C 578,756 594,764 612,768" fill="none" stroke="#7d1c1a" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Heavy cast shadow under thick beeswax disk -->
+    <ellipse cx="564" cy="698" rx="82" ry="54" fill="#060303" opacity="0.88" filter="url(#shadowBlur)"/>
+
+    <!-- Thick beveled 3D organic wax rim (side depth) -->
+    <ellipse cx="558" cy="694" rx="76" ry="54" fill="#38090a"/>
+    <!-- Main organic crimson-burgundy royal beeswax seal face -->
+    <path d="M 484,684
+             C 482,650 516,626 558,626
+             C 604,626 636,650 634,684
+             C 632,718 598,742 556,742
+             C 514,742 486,718 484,684 Z"
+          fill="url(#waxSeal)" stroke="#c94f47" stroke-width="1.4"/>
+    <!-- Raised embossed inner wax border ring -->
+    <ellipse cx="558" cy="684" rx="58" ry="41" fill="none" stroke="#df6b62" stroke-width="2.4" opacity="0.72"/>
+    <ellipse cx="558" cy="684" rx="50" ry="35" fill="url(#waxRelief)" stroke="#4d0d0e" stroke-width="1.6"/>
+
+    <!-- Embossed sculpted monarch-on-throne & crown wax relief (pure sculptural forms, ZERO TEXT) -->
+    <g fill="#d85c52" stroke="#520f10" stroke-width="0.9">
+      <!-- Crowned head & royal shoulders -->
+      <circle cx="558" cy="666" r="7"/>
+      <polygon points="550,660 554,653 558,658 562,653 566,660"/>
+      <!-- Draped royal mantle & throne -->
+      <path d="M 540,708 L 544,676 L 572,676 L 576,708 Z"/>
+      <!-- Tiny embossed scepter & sword held in hands -->
+      <line x1="534" y1="664" x2="538" y2="696" stroke="#ea7d73" stroke-width="2"/>
+      <circle cx="582" cy="682" r="5" fill="#ea7d73"/>
+    </g>
+    <!-- Glossy wax specular highlight on upper-left rim -->
+    <path d="M 502,658 C 516,642 544,634 574,636" fill="none" stroke="#f59a90" stroke-width="2.6" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- 6. RIGHT COMPANION: Medieval Iron Broadsword Hilt & Pommel resting on Dark Oak -->
+  <g id="medieval-sword-hilt" transform="translate(866, 616) rotate(32)">
+    <!-- Cast shadow on dark oak -->
+    <ellipse cx="14" cy="22" rx="164" ry="26" fill="#050404" opacity="0.86" filter="url(#shadowBlur)"/>
+
+    <!-- Upper steel broadsword blade extending toward upper-right -->
+    <polygon points="36,-14 206,-10 218,0 206,10 36,14" fill="url(#steelBlade)" stroke="#c8c4bc" stroke-width="1"/>
+    <!-- Central recessed blade fuller -->
+    <line x1="42" y1="0" x2="184" y2="0" stroke="#2c2b2e" stroke-width="3.2"/>
+    <line x1="44" y1="-10" x2="196" y2="-7" stroke="#f2efe8" stroke-width="1.2" opacity="0.7"/>
+
+    <!-- Straight forged-iron medieval crossguard (quillon) -->
+    <path d="M 16,-92 L 36,-86 L 40,86 L 16,92 L 10,82 L 12,-82 Z" fill="url(#forgedIron)" stroke="#b8b2a8" stroke-width="1.2"/>
+    <line x1="20" y1="-82" x2="20" y2="82" stroke="#e6e0d5" stroke-width="1.4" opacity="0.55"/>
+
+    <!-- Cord-and-leather wrapped sword grip -->
+    <rect x="-102" y="-13" width="114" height="26" rx="5" fill="#2c1c14" stroke="#6b503b" stroke-width="1.2"/>
+    <g stroke="#5e412d" stroke-width="2.2">
+      <line x1="-88" y1="-13" x2="-82" y2="13"/>
+      <line x1="-70" y1="-13" x2="-64" y2="13"/>
+      <line x1="-52" y1="-13" x2="-46" y2="13"/>
+      <line x1="-34" y1="-13" x2="-28" y2="13"/>
+      <line x1="-16" y1="-13" x2="-10" y2="13"/>
+    </g>
+
+    <!-- Heavy faceted forged-iron wheel pommel -->
+    <circle cx="-126" cy="0" r="30" fill="url(#forgedIron)" stroke="#c8c2b8" stroke-width="1.5"/>
+    <circle cx="-126" cy="0" r="18" fill="#2b2928" stroke="#a6a096" stroke-width="1.2"/>
+    <circle cx="-126" cy="0" r="6" fill="#9c8a6c"/>
+    <path d="M -146,-16 C -136,-24 -118,-26 -108,-18" fill="none" stroke="#f0ebe0" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  </g>
+
+  <!-- 7. Drifting warm candlelight dust motes (top-left clear) -->
+  <g id="dust-motes" fill="#f0d29c">
+    <circle cx="512" cy="146" r="1.7" opacity="0.58"/>
+    <circle cx="628" cy="138" r="1.5" opacity="0.5"/>
+    <circle cx="748" cy="162" r="1.9" opacity="0.62"/>
+    <circle cx="868" cy="226" r="1.6" opacity="0.52"/>
+    <circle cx="944" cy="316" r="1.8" opacity="0.56"/>
+    <circle cx="988" cy="436" r="1.5" opacity="0.48"/>
+    <circle cx="464" cy="212" r="1.4" opacity="0.48"/>
+    <circle cx="292" cy="306" r="1.6" opacity="0.5"/>
+    <circle cx="222" cy="422" r="1.4" opacity="0.42"/>
+    <circle cx="688" cy="214" r="2.1" opacity="0.68" filter="url(#softGlow)"/>
+    <circle cx="892" cy="388" r="1.7" opacity="0.55"/>
+    <circle cx="412" cy="648" r="1.5" opacity="0.5"/>
+    <circle cx="712" cy="662" r="1.8" opacity="0.58"/>
+    <circle cx="586" cy="228" r="1.5" opacity="0.52"/>
+    <circle cx="824" cy="296" r="1.6" opacity="0.54"/>
+    <circle cx="956" cy="512" r="1.4" opacity="0.46"/>
+  </g>
+</svg>

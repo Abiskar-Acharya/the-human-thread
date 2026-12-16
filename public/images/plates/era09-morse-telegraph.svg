@@ -1,0 +1,347 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="bgVoid" cx="56%" cy="48%" r="66%">
+      <stop offset="0%" stop-color="#221113"/>
+      <stop offset="35%" stop-color="#130b10"/>
+      <stop offset="70%" stop-color="#09080f"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="50%" cy="50%" r="58%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Warm brick-copper spotlight & electrical spark aura -->
+    <linearGradient id="spotCone" x1="78%" y1="0%" x2="36%" y2="85%">
+      <stop offset="0%" stop-color="#ff9966" stop-opacity="0.22"/>
+      <stop offset="40%" stop-color="#b04a3a" stop-opacity="0.12"/>
+      <stop offset="80%" stop-color="#b04a3a" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="sparkAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8d6" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#ffba5c" stop-opacity="0.48"/>
+      <stop offset="62%" stop-color="#b04a3a" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#b04a3a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Mahogany apparatus base & obsidian plinth -->
+    <linearGradient id="plinthTop" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#171219"/>
+      <stop offset="50%" stop-color="#24161a"/>
+      <stop offset="100%" stop-color="#0e0b12"/>
+    </linearGradient>
+    <linearGradient id="mahogBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#361614"/>
+      <stop offset="42%" stop-color="#5a241d"/>
+      <stop offset="78%" stop-color="#3a1614"/>
+      <stop offset="100%" stop-color="#1a0b0d"/>
+    </linearGradient>
+    <linearGradient id="mahogSide" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e0c0d"/>
+      <stop offset="45%" stop-color="#481c17"/>
+      <stop offset="85%" stop-color="#7c3328"/>
+      <stop offset="100%" stop-color="#2a1010"/>
+    </linearGradient>
+
+    <!-- Polished antique brass key hardware -->
+    <linearGradient id="brassMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#473016"/>
+      <stop offset="26%" stop-color="#b8883c"/>
+      <stop offset="50%" stop-color="#ffe7a3"/>
+      <stop offset="74%" stop-color="#c4783c"/>
+      <stop offset="92%" stop-color="#b8533e"/>
+      <stop offset="100%" stop-color="#ffaa82"/>
+    </linearGradient>
+    <linearGradient id="brassBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff0bc"/>
+      <stop offset="35%" stop-color="#d49e4a"/>
+      <stop offset="75%" stop-color="#754920"/>
+      <stop offset="100%" stop-color="#3b2012"/>
+    </linearGradient>
+
+    <!-- Copper-wound electromagnetic coils -->
+    <linearGradient id="copperCoil" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2e120d"/>
+      <stop offset="24%" stop-color="#873524"/>
+      <stop offset="52%" stop-color="#d96b45"/>
+      <stop offset="72%" stop-color="#ffa97a"/>
+      <stop offset="90%" stop-color="#9e3e2b"/>
+      <stop offset="100%" stop-color="#471812"/>
+    </linearGradient>
+
+    <!-- Dark ebony telegraph knob -->
+    <radialGradient id="ebonyKnob" cx="38%" cy="32%" r="64%">
+      <stop offset="0%" stop-color="#5c5358"/>
+      <stop offset="45%" stop-color="#231f24"/>
+      <stop offset="85%" stop-color="#0f0d12"/>
+      <stop offset="100%" stop-color="#5e2a23"/>
+    </radialGradient>
+
+    <!-- Blown-glass telegraph insulator -->
+    <linearGradient id="glassInsulator" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#608f94" stop-opacity="0.45"/>
+      <stop offset="26%" stop-color="#c7f2ee" stop-opacity="0.65"/>
+      <stop offset="56%" stop-color="#4b7b80" stop-opacity="0.22"/>
+      <stop offset="88%" stop-color="#ffad84" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#b04a3a" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="castBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="arcGlow" x="-90%" y="-90%" width="280%" height="280%">
+      <feGaussianBlur stdDeviation="5.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. Deep Obsidian Void & Electric Chiaroscuro Lighting -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <ellipse cx="690" cy="420" rx="420" ry="300" fill="url(#sparkAura)" opacity="0.34"/>
+  <polygon points="740,-20 1160,-20 770,830 220,830" fill="url(#spotCone)"/>
+
+  <!-- 2. Dark Reflective Obsidian Museum Plinth -->
+  <g id="obsidian-plinth">
+    <ellipse cx="600" cy="796" rx="486" ry="50" fill="#030307" opacity="0.92" filter="url(#castBlur)"/>
+    <polygon points="138,700 1062,700 1036,790 164,790" fill="#130d12"/>
+    <polygon points="222,582 978,582 1062,700 138,700" fill="url(#plinthTop)"/>
+    <line x1="142" y1="700" x2="1058" y2="700" stroke="#e07c5c" stroke-width="1.4" opacity="0.48"/>
+    <!-- Electric amber reflection on obsidian surface -->
+    <ellipse cx="746" cy="644" rx="180" ry="30" fill="#ffad5c" opacity="0.14" filter="url(#castBlur)"/>
+  </g>
+
+  <!-- 3. Ground Shadows -->
+  <g filter="url(#castBlur)" opacity="0.84">
+    <ellipse cx="524" cy="656" rx="280" ry="44" fill="#040206"/>
+    <ellipse cx="904" cy="638" rx="92" ry="24" fill="#040206"/>
+  </g>
+
+  <!-- 4. Antique Beveled Mahogany Apparatus Base Plate -->
+  <g id="mahogany-chassis">
+    <!-- Vertical side bevel -->
+    <polygon points="236,618 764,618 796,658 212,658" fill="url(#mahogSide)"/>
+    <polygon points="212,658 796,658 790,680 218,680" fill="#1c0b0d"/>
+    <!-- Top polished mahogany mounting deck -->
+    <polygon points="282,534 736,534 796,618 212,618" fill="url(#mahogBase)"/>
+    <!-- Crisp beveled rim highlight -->
+    <polyline points="214,618 794,618" stroke="#f09070" stroke-width="1.8" fill="none" opacity="0.62"/>
+    <polyline points="282,534 736,534 794,616" stroke="#c9614a" stroke-width="1.3" fill="none" opacity="0.45"/>
+    <!-- Corner brass mounting screws on mahogany deck -->
+    <circle cx="294" cy="548" r="5" fill="url(#brassMetal)"/>
+    <circle cx="722" cy="548" r="5" fill="url(#brassMetal)"/>
+    <circle cx="242" cy="604" r="5.5" fill="url(#brassMetal)"/>
+    <circle cx="766" cy="604" r="5.5" fill="url(#brassMetal)"/>
+  </g>
+
+  <!-- 5. Twin Copper-Wound Electromagnetic Telegraph Coils (Center-Right Hero) -->
+  <g id="electromagnet-coils">
+    <!-- Brass coil mounting yoke plate -->
+    <polygon points="562,542 716,542 738,576 552,576" fill="url(#brassMetal)"/>
+    <rect x="552" y="576" width="186" height="10" rx="2" fill="#5e391b"/>
+
+    <!-- Rear-left copper coil bobbin -->
+    <g transform="translate(602,482)">
+      <!-- Bottom brass flange -->
+      <ellipse cx="0" cy="64" rx="38" ry="12" fill="url(#brassMetal)"/>
+      <!-- Wound copper wire cylinder -->
+      <rect x="-32" y="-56" width="64" height="120" fill="url(#copperCoil)"/>
+      <!-- Fine horizontal copper wire winding grooves -->
+      <g stroke="#4a1911" stroke-width="1.3" opacity="0.65">
+        <line x1="-32" y1="-44" x2="32" y2="-44"/>
+        <line x1="-32" y1="-32" x2="32" y2="-32"/>
+        <line x1="-32" y1="-20" x2="32" y2="-20"/>
+        <line x1="-32" y1="-8" x2="32" y2="-8"/>
+        <line x1="-32" y1="4" x2="32" y2="4"/>
+        <line x1="-32" y1="16" x2="32" y2="16"/>
+        <line x1="-32" y1="28" x2="32" y2="28"/>
+        <line x1="-32" y1="40" x2="32" y2="40"/>
+        <line x1="-32" y1="52" x2="32" y2="52"/>
+      </g>
+      <!-- Specular highlight across copper wire windings -->
+      <rect x="4" y="-56" width="12" height="120" fill="#ffc499" opacity="0.32"/>
+      <!-- Top brass flange & iron pole core -->
+      <ellipse cx="0" cy="-56" rx="38" ry="12" fill="url(#brassMetal)"/>
+      <ellipse cx="0" cy="-58" rx="16" ry="5.5" fill="#4f4a52"/>
+    </g>
+
+    <!-- Front-right copper coil bobbin -->
+    <g transform="translate(688,494)">
+      <ellipse cx="0" cy="64" rx="38" ry="12" fill="url(#brassMetal)"/>
+      <rect x="-32" y="-56" width="64" height="120" fill="url(#copperCoil)"/>
+      <g stroke="#4a1911" stroke-width="1.3" opacity="0.65">
+        <line x1="-32" y1="-44" x2="32" y2="-44"/>
+        <line x1="-32" y1="-32" x2="32" y2="-32"/>
+        <line x1="-32" y1="-20" x2="32" y2="-20"/>
+        <line x1="-32" y1="-8" x2="32" y2="-8"/>
+        <line x1="-32" y1="4" x2="32" y2="4"/>
+        <line x1="-32" y1="16" x2="32" y2="16"/>
+        <line x1="-32" y1="28" x2="32" y2="28"/>
+        <line x1="-32" y1="40" x2="32" y2="40"/>
+        <line x1="-32" y1="52" x2="32" y2="52"/>
+      </g>
+      <rect x="6" y="-56" width="12" height="120" fill="#ffc89e" opacity="0.38"/>
+      <ellipse cx="0" cy="-56" rx="38" ry="12" fill="url(#brassMetal)"/>
+      <ellipse cx="0" cy="-58" rx="16" ry="5.5" fill="#5e5760"/>
+      <line x1="31" y1="-52" x2="31" y2="60" stroke="#ffad84" stroke-width="2.2" opacity="0.78"/>
+    </g>
+
+    <!-- Brass armature bridge suspended above electromagnetic cores -->
+    <path d="M 564,412 L 732,420 L 732,434 L 564,426 Z" fill="url(#brassBar)"/>
+    <circle cx="602" cy="421" r="6" fill="#fff0bd"/>
+    <circle cx="688" cy="425" r="6" fill="#fff0bd"/>
+  </g>
+
+  <!-- 6. Polished Brass Morse Telegraph Straight Key (Left-Center Hero) -->
+  <g id="morse-straight-key">
+    <!-- Brass sub-base mounting plate -->
+    <polygon points="274,562 536,562 554,598 258,598" fill="url(#brassMetal)"/>
+    <rect x="258" y="598" width="296" height="8" rx="2" fill="#4f2f16"/>
+
+    <!-- Knurled brass binding posts -->
+    <g transform="translate(524,548)">
+      <rect x="-10" y="-22" width="20" height="32" rx="3" fill="url(#brassMetal)"/>
+      <ellipse cx="0" cy="-22" rx="14" ry="5" fill="#ffe6a2"/>
+      <rect x="-14" y="-32" width="28" height="10" rx="3" fill="url(#brassMetal)"/>
+    </g>
+    <g transform="translate(556,584)">
+      <rect x="-9" y="-20" width="18" height="28" rx="3" fill="url(#brassMetal)"/>
+      <ellipse cx="0" cy="-20" rx="13" ry="4.5" fill="#ffe6a2"/>
+      <rect x="-13" y="-29" width="26" height="9" rx="3" fill="url(#brassMetal)"/>
+    </g>
+
+    <!-- Rear tension adjustment screw & fulcrum trunnion bridge -->
+    <rect x="466" y="486" width="14" height="84" rx="3" fill="url(#brassMetal)"/>
+    <ellipse cx="473" cy="484" rx="16" ry="5" fill="#ffe9a8"/>
+    <!-- Twin brass trunnion fulcrum pillars -->
+    <path d="M 386,574 L 398,494 L 424,494 L 434,574 Z" fill="url(#brassMetal)"/>
+    <circle cx="410" cy="508" r="10" fill="#4f2e17" stroke="#ffe7a3" stroke-width="2"/>
+    <!-- Spiral brass return spring underneath lever -->
+    <path d="M 442,566 Q 456,558 442,550 Q 456,542 442,534 Q 456,526 442,518"
+          stroke="#f5c973" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+
+    <!-- Platinum contact anvil beneath front key lever -->
+    <rect x="318" y="544" width="24" height="28" rx="3" fill="url(#brassMetal)"/>
+    <ellipse cx="330" cy="544" rx="10" ry="4" fill="#fff7d6"/>
+
+    <!-- Long Sculpted Brass Key Lever Arm (slightly poised to tap) -->
+    <path d="M 264,496 L 498,512 L 496,528 L 262,514 Z" fill="url(#brassBar)"/>
+    <line x1="266" y1="498" x2="496" y2="513" stroke="#fff6d4" stroke-width="2" opacity="0.88"/>
+    <!-- Lower platinum striker pin above contact anvil -->
+    <rect x="325" y="514" width="10" height="18" rx="2" fill="#e8e8f0"/>
+
+    <!-- Blazing Contact Spark jumping between key striker and anvil! -->
+    <circle cx="330" cy="536" r="28" fill="url(#sparkAura)"/>
+    <path d="M 330,530 L 326,536 L 334,539 L 330,545" stroke="#ffffff" stroke-width="3" fill="none" filter="url(#arcGlow)"/>
+    <circle cx="330" cy="538" r="4.5" fill="#ffffff" filter="url(#arcGlow)"/>
+
+    <!-- Turned Dark Ebony Finger Knob at left end of brass lever -->
+    <rect x="276" y="476" width="14" height="24" rx="2" fill="url(#brassMetal)"/>
+    <ellipse cx="283" cy="472" rx="46" ry="15" fill="url(#ebonyKnob)"/>
+    <ellipse cx="283" cy="468" rx="42" ry="12" fill="url(#ebonyKnob)" stroke="#755a56" stroke-width="1.2"/>
+    <path d="M 250,464 Q 283,456 316,464" stroke="#d99a86" stroke-width="1.6" opacity="0.55" fill="none"/>
+  </g>
+
+  <!-- 7. Glass-Insulated Copper Telegraph Wire & Crackling Electric Pulse Sparks (Right & Upper Sweeping Hero) -->
+  <g id="telegraph-wire-and-sparks">
+    <!-- Turned dark walnut insulator pin post on right -->
+    <rect x="886" y="532" width="32" height="106" rx="5" fill="url(#mahogBase)"/>
+    <ellipse cx="902" cy="638" rx="46" ry="14" fill="url(#mahogSide)"/>
+
+    <!-- Antique Blown-Glass Hemingray-style Telegraph Insulator Bell -->
+    <path d="M 862,542 C 862,504 872,462 902,462 C 932,462 942,504 942,542 C 942,554 862,554 862,542 Z"
+          fill="url(#glassInsulator)" stroke="#d9f7f2" stroke-width="1.4" stroke-opacity="0.65"/>
+    <!-- Molded wire groove around glass insulator waist -->
+    <path d="M 866,512 Q 902,524 938,512" stroke="#ffffff" stroke-width="2.4" fill="none" opacity="0.72"/>
+    <path d="M 868,522 Q 902,534 936,522" stroke="#365c61" stroke-width="2" fill="none" opacity="0.7"/>
+    <!-- Glass specular highlight -->
+    <path d="M 880,476 C 874,494 872,516 874,536" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.68" fill="none"/>
+
+    <!-- Coiled Copper Wire linking key -> electromagnet -> glass insulator -> leaping upward right -->
+    <path d="M 526,530 C 546,514 568,538 584,524" stroke="#e88254" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <!-- Spiraling copper pigtail wire between coils and glass insulator -->
+    <path d="M 718,548
+             C 748,548 746,518 764,518
+             C 782,518 776,554 796,554
+             C 816,554 810,516 832,516
+             C 850,516 852,520 868,514
+             Q 902,524 936,512
+             C 964,500 982,456 972,406
+             C 962,354 912,312 848,292"
+          stroke="#e88254" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <!-- Bright specular wire sheen -->
+    <path d="M 718,547 C 748,547 746,517 764,517 C 782,517 776,553 796,553 C 816,553 810,515 832,515 C 850,515 852,519 868,513 Q 902,523 936,511 C 964,499 982,455 972,405 C 962,353 912,311 848,291"
+          stroke="#ffd4a8" stroke-width="1.6" fill="none" opacity="0.82"/>
+
+    <!-- Glowing Amber-White Electrical Pulse Sparks leaping along wire & into darkness! -->
+    <g filter="url(#arcGlow)">
+      <!-- Radiant discharge node 1 (above coils) -->
+      <circle cx="696" cy="404" r="36" fill="url(#sparkAura)"/>
+      <polyline points="688,420 698,396 686,384 708,362 702,344 724,322"
+                stroke="#fff7d4" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+      <polyline points="698,396 722,386 738,370"
+                stroke="#ffba6b" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
+
+      <!-- Radiant discharge node 2 (jumping along coiled copper wire) -->
+      <circle cx="802" cy="524" r="32" fill="url(#sparkAura)"/>
+      <polyline points="776,522 794,506 806,520 826,498 846,512"
+                stroke="#fff9de" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+
+      <!-- Radiant discharge node 3 (blazing Morse lightning arc leaping from wire tip into obsidian dark) -->
+      <circle cx="848" cy="292" r="56" fill="url(#sparkAura)"/>
+      <polyline points="848,292 818,274 804,284 772,258 754,268 716,236 692,244 652,212"
+                stroke="#ffffff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="848,292 818,274 804,284 772,258 754,268 716,236 692,244 652,212"
+                stroke="#ffb95c" stroke-width="6.5" opacity="0.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Secondary branching lightning forks -->
+      <polyline points="804,284 790,312 768,324" stroke="#ffd896" stroke-width="2" fill="none"/>
+      <polyline points="772,258 784,228 766,204" stroke="#ffca7d" stroke-width="2" fill="none"/>
+      <polyline points="848,292 882,254 912,248 946,216" stroke="#ffe5ad" stroke-width="2.2" fill="none"/>
+
+      <!-- Luminous abstract Morse-style pulse beads (pure light energy streaks, zero text) -->
+      <circle cx="628" cy="202" r="4" fill="#fff7d6"/>
+      <line x1="582" y1="186" x2="608" y2="195" stroke="#ffe5a6" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="560" cy="178" r="3.5" fill="#ffca7d"/>
+      <line x1="964" y1="204" x2="990" y2="192" stroke="#ffd996" stroke-width="3.6" stroke-linecap="round"/>
+      <circle cx="1012" cy="182" r="3.5" fill="#ffae6b"/>
+    </g>
+  </g>
+
+  <!-- 8. Crackling Ember Sparks & Drifting Electric Motes (Top-left pill zone x:0..420 y:0..110 kept dark & clean) -->
+  <g id="electric-motes" filter="url(#arcGlow)">
+    <circle cx="748" cy="212" r="2.5" fill="#fff2c2" opacity="0.86"/>
+    <circle cx="826" cy="218" r="2.2" fill="#ffc478" opacity="0.82"/>
+    <circle cx="894" cy="296" r="2.6" fill="#ffe6a6" opacity="0.8"/>
+    <circle cx="962" cy="346" r="2.1" fill="#ffad6b" opacity="0.76"/>
+    <circle cx="1028" cy="396" r="2.0" fill="#f0825a" opacity="0.66"/>
+    <circle cx="1004" cy="282" r="1.9" fill="#ffd99c" opacity="0.68"/>
+    <circle cx="668" cy="284" r="2.3" fill="#ffcf8c" opacity="0.72"/>
+    <circle cx="598" cy="252" r="2.0" fill="#f08962" opacity="0.64"/>
+    <circle cx="534" cy="316" r="1.8" fill="#ffe2a8" opacity="0.62"/>
+    <circle cx="484" cy="378" r="2.1" fill="#e87454" opacity="0.58"/>
+    <circle cx="628" cy="368" r="1.9" fill="#fff0be" opacity="0.7"/>
+    <circle cx="758" cy="434" r="2.4" fill="#ffc87d" opacity="0.76"/>
+    <circle cx="842" cy="442" r="2.2" fill="#ffaa68" opacity="0.72"/>
+    <circle cx="984" cy="472" r="2.0" fill="#ffd29c" opacity="0.64"/>
+    <circle cx="384" cy="414" r="1.8" fill="#f5a270" opacity="0.58"/>
+    <circle cx="298" cy="442" r="2.0" fill="#ffca85" opacity="0.55"/>
+    <circle cx="468" cy="192" r="1.6" fill="#e87a58" opacity="0.48"/>
+    <circle cx="876" cy="154" r="1.7" fill="#ffe2a6" opacity="0.54"/>
+    <circle cx="716" cy="146" r="1.6" fill="#ffba78" opacity="0.5"/>
+  </g>
+
+  <!-- Seamless Obsidian Card Vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

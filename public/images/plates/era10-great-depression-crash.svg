@@ -1,0 +1,343 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="voidBg" cx="50%" cy="46%" r="66%">
+      <stop offset="0%" stop-color="#171612"/>
+      <stop offset="38%" stop-color="#0d0d0c"/>
+      <stop offset="74%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Somber overhead museum spotlight -->
+    <linearGradient id="spotCone" x1="52%" y1="0%" x2="48%" y2="88%">
+      <stop offset="0%" stop-color="#d6d7be" stop-opacity="0.16"/>
+      <stop offset="40%" stop-color="#768553" stop-opacity="0.08"/>
+      <stop offset="76%" stop-color="#5d7040" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Olive-umber rim halo -->
+    <radialGradient id="oliveUmberHalo" cx="50%" cy="44%" r="38%">
+      <stop offset="0%" stop-color="#7c8f54" stop-opacity="0.38"/>
+      <stop offset="44%" stop-color="#5d7040" stop-opacity="0.2"/>
+      <stop offset="78%" stop-color="#2e331e" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="58%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Parched Dust Bowl cracked clay earth -->
+    <linearGradient id="dustEarth" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#4e4332"/>
+      <stop offset="36%" stop-color="#322b21"/>
+      <stop offset="72%" stop-color="#1b1814"/>
+      <stop offset="100%" stop-color="#0a0a0e"/>
+    </linearGradient>
+
+    <linearGradient id="clayTileLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#61563f"/>
+      <stop offset="55%" stop-color="#3a3326"/>
+      <stop offset="100%" stop-color="#1e1b16"/>
+    </linearGradient>
+
+    <!-- Cast-iron ticker base & enameled pedestal -->
+    <linearGradient id="castIronBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111314"/>
+      <stop offset="28%" stop-color="#373c36"/>
+      <stop offset="54%" stop-color="#58634d"/>
+      <stop offset="78%" stop-color="#252827"/>
+      <stop offset="100%" stop-color="#0d0e11"/>
+    </linearGradient>
+
+    <!-- Antique machined ticker brass -->
+    <linearGradient id="tickerBrass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2dd9e"/>
+      <stop offset="34%" stop-color="#bd9649"/>
+      <stop offset="70%" stop-color="#705624"/>
+      <stop offset="100%" stop-color="#2e230e"/>
+    </linearGradient>
+
+    <linearGradient id="copperCoil" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4d2614"/>
+      <stop offset="38%" stop-color="#b8663b"/>
+      <stop offset="68%" stop-color="#d98758"/>
+      <stop offset="100%" stop-color="#3b1d0f"/>
+    </linearGradient>
+
+    <!-- Cracked bell-glass dome -->
+    <linearGradient id="bellGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dce8d5" stop-opacity="0.46"/>
+      <stop offset="18%" stop-color="#8ba17b" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="82%" stop-color="#9cb585" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e3eed9" stop-opacity="0.52"/>
+    </linearGradient>
+
+    <!-- Blank pale cream paper ticker tape -->
+    <linearGradient id="paperTapeLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2ead6"/>
+      <stop offset="48%" stop-color="#d4cab0"/>
+      <stop offset="100%" stop-color="#8f8772"/>
+    </linearGradient>
+
+    <linearGradient id="paperTapeShadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#aba28b"/>
+      <stop offset="55%" stop-color="#756e5c"/>
+      <stop offset="100%" stop-color="#3e3b31"/>
+    </linearGradient>
+
+    <!-- Tarnished silver coin -->
+    <radialGradient id="tarnishedSilver" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#e4e8e2"/>
+      <stop offset="36%" stop-color="#a2aba1"/>
+      <stop offset="72%" stop-color="#5d645b"/>
+      <stop offset="100%" stop-color="#272b28"/>
+    </radialGradient>
+
+    <linearGradient id="dustHaze" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5d7040" stop-opacity="0"/>
+      <stop offset="36%" stop-color="#8d8360" stop-opacity="0.18"/>
+      <stop offset="68%" stop-color="#6c7a4c" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#5d7040" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="blurLg" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="blurMd" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. OBSIDIAN VOID & SOMBER SPOTLIGHT -->
+  <rect width="1200" height="900" fill="url(#voidBg)"/>
+  <polygon points="480,-20 920,-20 1120,880 120,880" fill="url(#spotCone)"/>
+  <ellipse cx="520" cy="390" rx="390" ry="250" fill="url(#oliveUmberHalo)" filter="url(#blurLg)"/>
+
+  <!-- 2. PARCHED, SUN-CRACKED DUST BOWL EARTH DIORAMA ISLAND -->
+  <g id="dust-bowl-earth">
+    <ellipse cx="600" cy="778" rx="474" ry="62" fill="#030306" opacity="0.94" filter="url(#blurMd)"/>
+    <!-- Obsidian base rim under dry clay -->
+    <path d="M138,678 A464,96 0 0,0 1062,678 L1062,704 A464,96 0 0,1 138,704 Z" fill="#181715" stroke="#36382b" stroke-width="1"/>
+    <!-- Base parched earth elliptical island -->
+    <ellipse cx="600" cy="678" rx="464" ry="96" fill="url(#dustEarth)" stroke="#4c4734" stroke-width="1.4"/>
+
+    <!-- Sculpted sun-baked polygonal cracked mud plates separated by deep fissures -->
+    <g fill="url(#clayTileLit)" stroke="#0d0b0a" stroke-width="4.2" stroke-linejoin="round">
+      <!-- Left cracked plates -->
+      <polygon points="184,670 282,638 352,654 316,704 218,702"/>
+      <polygon points="288,634 384,610 448,634 358,654"/>
+      <polygon points="228,708 324,710 382,746 286,742"/>
+      <!-- Center cracked plates -->
+      <polygon points="364,658 468,642 544,672 478,718 332,706"/>
+      <polygon points="484,722 572,692 674,712 634,764 516,760"/>
+      <polygon points="392,748 480,724 510,762 422,762"/>
+      <!-- Right cracked plates -->
+      <polygon points="552,668 666,642 758,668 680,708"/>
+      <polygon points="688,712 770,672 878,694 812,746 644,762"/>
+      <polygon points="764,664 858,632 954,652 886,690"/>
+      <polygon points="888,694 962,656 1024,686 938,728 820,746"/>
+    </g>
+
+    <!-- Subtle raised curling dry clay highlights catching olive-umber rim light -->
+    <g fill="none" stroke="#857f5f" stroke-width="1.3" opacity="0.45">
+      <polyline points="218,702 316,704 352,654"/>
+      <polyline points="332,706 478,718 544,672"/>
+      <polyline points="516,760 634,764 674,712"/>
+      <polyline points="680,708 758,668 858,632"/>
+      <polyline points="812,746 878,694 954,652"/>
+    </g>
+
+    <!-- Cast ground shadows beneath ticker pedestal, tape mound, and coin -->
+    <ellipse cx="476" cy="642" rx="158" ry="38" fill="#040407" opacity="0.88" filter="url(#blurMd)"/>
+    <ellipse cx="674" cy="698" rx="146" ry="32" fill="#040407" opacity="0.72" filter="url(#blurMd)"/>
+    <ellipse cx="878" cy="706" rx="54" ry="16" fill="#040407" opacity="0.84" filter="url(#blurMd)"/>
+  </g>
+
+  <!-- 3. HERO ARTIFACT: WALL STREET BRASS & CAST-IRON STOCK TICKER UNDER CRACKED BELL DOME -->
+  <g id="stock-ticker">
+    <!-- A. HEAVY CAST-IRON PEDESTAL BASE -->
+    <!-- Stepped flared cast-iron foot -->
+    <path d="M352,638 C352,608 408,588 476,588 C544,588 600,608 600,638 C600,664 544,678 476,678 C408,678 352,664 352,638 Z" fill="url(#castIronBase)" stroke="#4f5944" stroke-width="1.6"/>
+    <ellipse cx="476" cy="596" rx="112" ry="26" fill="#232624" stroke="#7c8f5c" stroke-width="1.4"/>
+
+    <!-- Tapered black-enameled iron waist & brass mounting deck -->
+    <path d="M388,596 L402,516 L550,516 L564,596 C532,612 420,612 388,596 Z" fill="url(#castIronBase)" stroke="#3e4638" stroke-width="1.5"/>
+    <!-- Brass decorative ring molding & electrical binding posts -->
+    <ellipse cx="476" cy="516" rx="88" ry="22" fill="url(#tickerBrass)" stroke="#f5e3ad" stroke-width="1.4"/>
+    <ellipse cx="476" cy="512" rx="76" ry="18" fill="#181a18" stroke="#6c5424" stroke-width="1.6"/>
+    <!-- Left & right brass telegraph binding terminals on base -->
+    <g fill="url(#tickerBrass)" stroke="#2c220e" stroke-width="1">
+      <rect x="368" y="556" width="16" height="20" rx="3"/>
+      <circle cx="376" cy="554" r="6"/>
+      <rect x="568" y="556" width="16" height="20" rx="3"/>
+      <circle cx="576" cy="554" r="6"/>
+    </g>
+
+    <!-- B. PRECISION BRASS TICKER MECHANISM INSIDE BELL DOME -->
+    <g id="ticker-mechanism">
+      <!-- Twin copper-wound electromagnetic solenoid coils -->
+      <rect x="418" y="424" width="38" height="78" rx="4" fill="url(#copperCoil)" stroke="#3b1d0d" stroke-width="1.4"/>
+      <rect x="496" y="424" width="38" height="78" rx="4" fill="url(#copperCoil)" stroke="#3b1d0d" stroke-width="1.4"/>
+      <!-- Fine copper wire winding lines -->
+      <g stroke="#f0b084" stroke-width="0.9" opacity="0.45">
+        <line x1="420" y1="436" x2="454" y2="436"/><line x1="420" y1="448" x2="454" y2="448"/>
+        <line x1="420" y1="460" x2="454" y2="460"/><line x1="420" y1="472" x2="454" y2="472"/>
+        <line x1="420" y1="484" x2="454" y2="484"/><line x1="420" y1="494" x2="454" y2="494"/>
+        <line x1="498" y1="436" x2="532" y2="436"/><line x1="498" y1="448" x2="532" y2="448"/>
+        <line x1="498" y1="460" x2="532" y2="460"/><line x1="498" y1="472" x2="532" y2="472"/>
+        <line x1="498" y1="484" x2="532" y2="484"/><line x1="498" y1="494" x2="532" y2="494"/>
+      </g>
+      <!-- Brass coil top & bottom caps -->
+      <rect x="414" y="418" width="46" height="8" rx="2" fill="url(#tickerBrass)"/>
+      <rect x="492" y="418" width="46" height="8" rx="2" fill="url(#tickerBrass)"/>
+      <rect x="414" y="498" width="46" height="8" rx="2" fill="url(#tickerBrass)"/>
+      <rect x="492" y="498" width="46" height="8" rx="2" fill="url(#tickerBrass)"/>
+
+      <!-- Machined vertical brass side-frames & gear train -->
+      <rect x="454" y="318" width="12" height="186" rx="2" fill="url(#tickerBrass)" stroke="#403012" stroke-width="1.2"/>
+      <rect x="488" y="318" width="12" height="186" rx="2" fill="url(#tickerBrass)" stroke="#403012" stroke-width="1.2"/>
+      <!-- Top brass cross-bridge -->
+      <rect x="434" y="312" width="84" height="14" rx="3" fill="url(#tickerBrass)" stroke="#f6e3aa" stroke-width="1"/>
+
+      <!-- Upper brass printing type-wheel & escapement cog (abstract metallic teeth, ZERO letters) -->
+      <circle cx="476" cy="368" r="42" fill="none" stroke="url(#tickerBrass)" stroke-width="10"/>
+      <circle cx="476" cy="368" r="47" fill="none" stroke="#e8cf88" stroke-width="3" stroke-dasharray="4 4"/>
+      <circle cx="476" cy="368" r="14" fill="url(#tickerBrass)" stroke="#38290f" stroke-width="1.5"/>
+      <!-- Wheel spokes -->
+      <g stroke="url(#tickerBrass)" stroke-width="4.5">
+        <line x1="476" y1="330" x2="476" y2="406"/>
+        <line x1="438" y1="368" x2="514" y2="368"/>
+        <line x1="449" y1="341" x2="503" y2="395"/>
+        <line x1="503" y1="341" x2="449" y2="395"/>
+      </g>
+
+      <!-- Secondary meshing brass gear & ink roller -->
+      <circle cx="518" cy="396" r="22" fill="none" stroke="url(#tickerBrass)" stroke-width="6"/>
+      <circle cx="518" cy="396" r="25" fill="none" stroke="#c8a85c" stroke-width="2" stroke-dasharray="3 3"/>
+      <circle cx="436" cy="392" r="18" fill="#232622" stroke="#9e8246" stroke-width="2"/>
+
+      <!-- Top coiled blank paper tape supply reel inside dome -->
+      <ellipse cx="476" cy="278" rx="44" ry="14" fill="#d8cfb6" stroke="#8c836c" stroke-width="1.4"/>
+      <ellipse cx="476" cy="278" rx="16" ry="5" fill="#4f4222"/>
+
+      <!-- Brass paper output chute exiting right base rim -->
+      <polygon points="528,448 588,472 582,494 524,474" fill="url(#tickerBrass)" stroke="#36280f" stroke-width="1.3"/>
+    </g>
+
+    <!-- C. CRACKED ARCHED BELL-GLASS DOME -->
+    <g id="bell-glass-dome">
+      <!-- Glass dome outer silhouette -->
+      <path d="M364,512 L364,322 C364,232 414,190 476,190 C538,190 588,232 588,322 L588,512 A112,26 0 0,1 364,512 Z" fill="url(#bellGlass)" stroke="#dce8d4" stroke-width="2.2"/>
+      <!-- Curved museum specular reflection arcs on left glass wall -->
+      <path d="M384,486 L384,326 C384,264 416,222 454,210" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.4" stroke-linecap="round"/>
+      <path d="M400,480 L400,328 C400,278 424,242 456,228" fill="none" stroke="#eef6e6" stroke-width="2" opacity="0.52" stroke-linecap="round"/>
+      <!-- Right olive rim glass glint -->
+      <path d="M572,482 L572,326 C572,272 548,232 512,212" fill="none" stroke="#a6bf7c" stroke-width="3" opacity="0.46" stroke-linecap="round"/>
+
+      <!-- DRAMATIC BRANCHING CRACK FRACTURING THE BELL-GLASS DOME -->
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <!-- Dark refracted interior fissure line -->
+        <path d="M584,296 L552,326 L562,364 L526,406 L538,448 L516,496" stroke="#181c16" stroke-width="3.2" opacity="0.72"/>
+        <!-- Crisp bright white specular glass crack edge -->
+        <path d="M585,294 L553,324 L563,362 L527,404 L539,446 L517,494" stroke="#ffffff" stroke-width="1.7" opacity="0.92" filter="url(#softGlow)"/>
+        <!-- Secondary spiderweb crack forks -->
+        <path d="M553,324 L520,316 L496,332" stroke="#eef5e8" stroke-width="1.2" opacity="0.75"/>
+        <path d="M563,362 L586,378" stroke="#eef5e8" stroke-width="1.2" opacity="0.78"/>
+        <path d="M527,404 L492,418 L478,442" stroke="#dce8d4" stroke-width="1.1" opacity="0.65"/>
+        <path d="M539,446 L566,464" stroke="#eef5e8" stroke-width="1.1" opacity="0.7"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 4. ENDLESS TUMBLING RIBBON OF BLANK PALE PAPER TICKER TAPE (ZERO TEXT OR DIGITS!) -->
+  <g id="blank-ticker-tape">
+    <!-- Background lower crumpled tape coils resting in cracked earth -->
+    <path d="M572,482 C624,498 664,548 648,596 C632,644 714,666 774,638 C824,614 854,648 806,682 C754,718 652,708 588,738" fill="none" stroke="url(#paperTapeShadow)" stroke-width="26" stroke-linecap="round"/>
+    <!-- Mid-layer twisted tumbling tape ribbon -->
+    <path d="M574,478 C638,488 696,522 684,578 C672,628 606,642 634,682 C662,720 752,698 784,662 C808,634 756,608 712,634 C664,662 678,726 742,744" fill="none" stroke="url(#paperTapeLight)" stroke-width="22" stroke-linecap="round"/>
+    <!-- Foreground sharp folded cascade ribbons tumbling out of chute -->
+    <path d="M570,476 C608,494 624,542 598,588 C572,634 612,684 566,718 C524,748 456,734 412,756" fill="none" stroke="url(#paperTapeLight)" stroke-width="20" stroke-linecap="round"/>
+    <!-- Subtle ribbon edge creases & paper fold highlights (NO letters, NO numbers, NO symbols!) -->
+    <g fill="none" stroke="#fffaf0" stroke-width="1.5" opacity="0.72" stroke-linecap="round">
+      <path d="M576,472 C636,482 692,516 680,572"/>
+      <path d="M572,472 C608,490 622,538 596,584"/>
+      <path d="M634,676 C666,712 750,692 780,656"/>
+      <path d="M566,712 C526,740 460,728 418,748"/>
+    </g>
+    <g fill="none" stroke="#6c6452" stroke-width="1.4" opacity="0.58">
+      <path d="M568,486 C604,504 616,548 592,592"/>
+      <path d="M686,582 C674,634 612,648 638,686"/>
+    </g>
+    <!-- Loose torn paper tape curl resting near foreground fissure -->
+    <path d="M472,724 C498,708 532,718 548,742 L532,754 C518,736 496,728 476,738 Z" fill="url(#paperTapeLight)" stroke="#7c735f" stroke-width="1"/>
+  </g>
+
+  <!-- 5. SOLITARY TARNISHED SILVER COIN ON CRACKED CLAY (RIGHT FOREGROUND, ZERO TEXT) -->
+  <g id="tarnished-silver-coin" transform="translate(876,698) rotate(8)">
+    <!-- Coin thickness milled reeded edge -->
+    <path d="M-44,0 A44,24 0 0,0 44,0 L44,8 A44,24 0 0,1 -44,8 Z" fill="#4f564f" stroke="#222624" stroke-width="1.2"/>
+    <!-- Top oxidized tarnished silver face -->
+    <ellipse cx="0" cy="0" rx="44" ry="24" fill="url(#tarnishedSilver)" stroke="#d2dad0" stroke-width="1.5"/>
+    <!-- Inner raised coin rim ring -->
+    <ellipse cx="0" cy="-0.5" rx="36" ry="19" fill="none" stroke="#6a7368" stroke-width="1.3"/>
+    <ellipse cx="0" cy="-0.5" rx="34" ry="18" fill="none" stroke="#e4ebe2" stroke-width="0.9" opacity="0.65"/>
+    <!-- Subtle abstract embossed classical profile silhouette (pure relief geometry, zero text/digits) -->
+    <path d="M-12,8 C-14,-2 -6,-12 4,-11 C12,-10 14,-2 8,4 C12,6 14,9 10,11 C2,13 -8,12 -12,8 Z" fill="#828c80" stroke="#c8d2c6" stroke-width="0.8" opacity="0.72"/>
+    <!-- Tiny specular silver glint on rim -->
+    <path d="M-32,-10 Q-12,-20 14,-18" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.68" stroke-linecap="round"/>
+  </g>
+
+  <!-- 6. DUST BOWL HAZE & SUSPENDED SILT MOTES -->
+  <g id="atmosphere">
+    <ellipse cx="450" cy="642" rx="280" ry="24" fill="url(#dustHaze)" filter="url(#blurMd)"/>
+    <ellipse cx="780" cy="628" rx="260" ry="22" fill="url(#dustHaze)" filter="url(#blurMd)"/>
+
+    <g fill="#cfc9ad" opacity="0.62">
+      <circle cx="492" cy="156" r="1.5"/>
+      <circle cx="614" cy="142" r="1.7"/>
+      <circle cx="728" cy="176" r="1.4"/>
+      <circle cx="836" cy="212" r="1.6"/>
+      <circle cx="384" cy="242" r="1.3"/>
+      <circle cx="668" cy="238" r="1.5"/>
+      <circle cx="792" cy="276" r="1.4"/>
+      <circle cx="912" cy="296" r="1.6"/>
+      <circle cx="312" cy="342" r="1.4"/>
+      <circle cx="642" cy="348" r="1.5"/>
+      <circle cx="848" cy="382" r="1.3"/>
+      <circle cx="964" cy="412" r="1.5"/>
+      <circle cx="256" cy="448" r="1.3"/>
+      <circle cx="716" cy="454" r="1.6"/>
+      <circle cx="932" cy="496" r="1.4"/>
+      <circle cx="218" cy="548" r="1.2"/>
+      <circle cx="842" cy="564" r="1.5"/>
+      <circle cx="988" cy="586" r="1.4"/>
+      <circle cx="312" cy="602" r="1.3"/>
+      <circle cx="748" cy="596" r="1.4"/>
+      <circle cx="942" cy="642" r="1.3"/>
+      <circle cx="256" cy="672" r="1.2"/>
+    </g>
+    <g fill="#9db36e" opacity="0.58" filter="url(#softGlow)">
+      <circle cx="598" cy="264" r="2.2"/>
+      <circle cx="654" cy="396" r="2.1"/>
+      <circle cx="348" cy="412" r="1.9"/>
+      <circle cx="812" cy="512" r="2"/>
+    </g>
+  </g>
+
+  <!-- 7. SEAMLESS MUSEUM CARD VIGNETTE -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

@@ -1,0 +1,332 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Void -->
+    <radialGradient id="bgVoid" cx="54%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#19160e"/>
+      <stop offset="46%" stop-color="#0b0b10"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#08080e" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Warm Gold + Subtle Olive Chiaroscuro Spotlight Cone -->
+    <linearGradient id="spotCone" x1="66%" y1="0%" x2="46%" y2="85%">
+      <stop offset="0%" stop-color="#fae29c" stop-opacity="0.23"/>
+      <stop offset="38%" stop-color="#a8a968" stop-opacity="0.11"/>
+      <stop offset="78%" stop-color="#6b7a4b" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#6b7a4b" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Olive-Sage & Gold Backlight Aura -->
+    <radialGradient id="varnaAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b8a256" stop-opacity="0.42"/>
+      <stop offset="45%" stop-color="#6b7a4b" stop-opacity="0.22"/>
+      <stop offset="82%" stop-color="#3c4427" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Ground Cast Shadow -->
+    <radialGradient id="groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#020204" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#040407" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark Velvety Burial Earth Mound -->
+    <radialGradient id="burialEarthTop" cx="50%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#2a241d"/>
+      <stop offset="52%" stop-color="#1b1713"/>
+      <stop offset="86%" stop-color="#100e0c"/>
+      <stop offset="100%" stop-color="#09080a"/>
+    </radialGradient>
+
+    <!-- Hammered Pure-Gold Metallic Gradients (Varna 24k Gold) -->
+    <linearGradient id="pureGoldCyl" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c5612"/>
+      <stop offset="18%" stop-color="#f7da7c"/>
+      <stop offset="36%" stop-color="#fff6cc"/>
+      <stop offset="56%" stop-color="#dfaa36"/>
+      <stop offset="80%" stop-color="#8c5c10"/>
+      <stop offset="100%" stop-color="#3a2304"/>
+    </linearGradient>
+    <linearGradient id="pureGoldBand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4c4"/>
+      <stop offset="28%" stop-color="#f0c24b"/>
+      <stop offset="58%" stop-color="#b87e1b"/>
+      <stop offset="82%" stop-color="#f5d472"/>
+      <stop offset="100%" stop-color="#4e3107"/>
+    </linearGradient>
+    <radialGradient id="goldDisc" cx="38%" cy="34%" r="64%">
+      <stop offset="0%" stop-color="#fff7cf"/>
+      <stop offset="28%" stop-color="#f4cb5a"/>
+      <stop offset="62%" stop-color="#c28922"/>
+      <stop offset="88%" stop-color="#754b0c"/>
+      <stop offset="100%" stop-color="#3b2304"/>
+    </radialGradient>
+    <radialGradient id="goldBead" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#fff8d6"/>
+      <stop offset="32%" stop-color="#f2c44e"/>
+      <stop offset="72%" stop-color="#9e6814"/>
+      <stop offset="100%" stop-color="#422605"/>
+    </radialGradient>
+
+    <!-- Polished Dark Nephrite/Diorite Ceremonial Stone Axe-Head -->
+    <linearGradient id="stoneAxe" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#7c8f64"/>
+      <stop offset="22%" stop-color="#43523b"/>
+      <stop offset="54%" stop-color="#222b21"/>
+      <stop offset="84%" stop-color="#121713"/>
+      <stop offset="100%" stop-color="#090c0a"/>
+    </linearGradient>
+
+    <!-- Translucent Blood-Orange Carnelian Beads -->
+    <radialGradient id="carnelianBead" cx="34%" cy="30%" r="66%">
+      <stop offset="0%" stop-color="#ffaa7a"/>
+      <stop offset="28%" stop-color="#d94e22"/>
+      <stop offset="68%" stop-color="#871e0b"/>
+      <stop offset="100%" stop-color="#330703"/>
+    </radialGradient>
+
+    <filter id="goldGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="moteGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Void -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+
+  <!-- Warm Gold + Olive-Sage Rim Halo -->
+  <ellipse cx="600" cy="470" rx="420" ry="270" fill="url(#varnaAura)" filter="url(#softGlow)"/>
+
+  <!-- Chiaroscuro Spotlight Cone -->
+  <polygon points="710,-30 1130,-30 840,790 210,760" fill="url(#spotCone)"/>
+
+  <!-- Ground Cast Shadow -->
+  <ellipse cx="600" cy="738" rx="468" ry="104" fill="url(#groundShadow)"/>
+
+  <!-- Dark Velvety Burial Earth Plinth / Mound -->
+  <g id="burial-earth">
+    <ellipse cx="600" cy="586" rx="446" ry="178" fill="url(#burialEarthTop)"/>
+    <!-- Subtle Excavated Soil Contours & Olive-Gold Rim Edge -->
+    <path d="M168,570 C248,464 422,412 612,410 C796,408 958,460 1032,566" fill="none" stroke="#7c8a58" stroke-width="2" opacity="0.38"/>
+    <path d="M236,642 C368,694 532,718 712,708 C836,700 936,668 996,620" fill="none" stroke="#3c3227" stroke-width="2" opacity="0.35"/>
+    <path d="M280,520 C420,492 610,486 790,510" fill="none" stroke="#362d23" stroke-width="1.6" opacity="0.32"/>
+    <!-- Subtle Warm Gold Bounce Reflection on Dark Burial Earth -->
+    <ellipse cx="596" cy="534" rx="250" ry="92" fill="#e5b94c" opacity="0.06" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- HERO CENTERPIECE: Ceremonial Stone Axe with Gleaming Gold-Sheathed Handle (Varna Scepter) -->
+  <g id="ceremonial-scepter">
+    <!-- Cast Shadow on Burial Earth -->
+    <path d="M352,610 L862,388 L882,408 L374,634 Z" fill="#050404" opacity="0.86"/>
+    <ellipse cx="446" cy="482" rx="76" ry="38" transform="rotate(-24 446 482)" fill="#050404" opacity="0.82"/>
+
+    <!-- Scepter Assembly Rotated Solemnly Across Center -->
+    <g transform="translate(600,490) rotate(-24)">
+      <!-- Gold-Sheathed Ceremonial Cylindrical Handle (Segmented Pure Gold Sleeves) -->
+      <rect x="-252" y="-14" width="530" height="28" rx="10" fill="url(#pureGoldCyl)"/>
+      <!-- Embossed Raised Gold Collar Rings Along Handle -->
+      <rect x="-254" y="-16" width="18" height="32" rx="4" fill="url(#pureGoldBand)"/>
+      <rect x="-112" y="-16" width="14" height="32" rx="3" fill="url(#pureGoldBand)"/>
+      <rect x="34" y="-16" width="14" height="32" rx="3" fill="url(#pureGoldBand)"/>
+      <rect x="176" y="-16" width="14" height="32" rx="3" fill="url(#pureGoldBand)"/>
+      <rect x="262" y="-17" width="22" height="34" rx="6" fill="url(#pureGoldBand)"/>
+      <!-- Crisp Specular Highlight Strip Along Gold Shaft -->
+      <line x1="-238" y1="-5" x2="256" y2="-5" stroke="#fffbe0" stroke-width="3.2" stroke-linecap="round" opacity="0.88"/>
+      <!-- Subtle Hammered Repoussé Sheen Lines -->
+      <line x1="-102" y1="-14" x2="-102" y2="14" stroke="#5c3908" stroke-width="1.4" opacity="0.7"/>
+      <line x1="44" y1="-14" x2="44" y2="14" stroke="#5c3908" stroke-width="1.4" opacity="0.7"/>
+      <line x1="186" y1="-14" x2="186" y2="14" stroke="#5c3908" stroke-width="1.4" opacity="0.7"/>
+
+      <!-- Ceremonial Perforated Stone Axe-Head Mounted Near Upper-Left End -->
+      <g transform="translate(-142,0)">
+        <!-- Upper & Lower Gold Socket Mounting Collars -->
+        <rect x="-32" y="-22" width="64" height="44" rx="8" fill="url(#pureGoldBand)"/>
+        <!-- Polished Dark Green-Black Diorite/Nephrite Battle-Axe Blade -->
+        <path d="M-24,-18 C-34,-54 -56,-98 -74,-118 C-28,-132 32,-128 68,-108 C46,-76 32,-42 26,-18 Z" fill="url(#stoneAxe)"/>
+        <!-- Sharp Beveled Cutting Edge of Stone Axe -->
+        <path d="M-74,-118 C-28,-132 32,-128 68,-108 C42,-112 -18,-116 -64,-106 Z" fill="#899c70" opacity="0.65"/>
+        <path d="M-74,-118 C-28,-132 32,-128 68,-108" fill="none" stroke="#c8d9ab" stroke-width="2" opacity="0.8"/>
+        <!-- Polished Hammer-Butt Opposite the Blade -->
+        <path d="M-22,18 L-26,64 C-14,74 14,74 26,64 L22,18 Z" fill="url(#stoneAxe)"/>
+        <path d="M-20,22 L-22,60" fill="none" stroke="#8ea16f" stroke-width="2" opacity="0.6"/>
+        <!-- Gold Reinforcing Cap on Butt & Center Pin -->
+        <ellipse cx="0" cy="0" rx="18" ry="15" fill="url(#goldDisc)"/>
+        <ellipse cx="0" cy="0" rx="8" ry="6.5" fill="#fff6cc" opacity="0.7"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- LEFT MIDGROUND: Heavy Hammered Chalcolithic Pure-Gold Cuff Bangles -->
+  <g id="gold-bangles">
+    <!-- Cast Shadows -->
+    <ellipse cx="326" cy="562" rx="92" ry="44" fill="#040405" opacity="0.86"/>
+    <ellipse cx="268" cy="472" rx="76" ry="34" fill="#040405" opacity="0.8"/>
+
+    <!-- Back Bangle (Tilted Upright Leaning Slightly) -->
+    <g transform="translate(274,442) rotate(-14)">
+      <!-- Inner Back Arc of Gold Cuff -->
+      <path d="M-66,14 C-66,-34 66,-34 66,14 C66,38 38,54 0,54 C-38,54 -66,38 -66,14 Z" fill="none" stroke="#855810" stroke-width="22"/>
+      <!-- Front Gleaming Heavy Hammered Gold Band -->
+      <path d="M-66,10 C-66,-36 66,-36 66,10" fill="none" stroke="url(#pureGoldBand)" stroke-width="24" stroke-linecap="round"/>
+      <path d="M-66,10 C-66,46 28,58 58,28" fill="none" stroke="url(#pureGoldBand)" stroke-width="26" stroke-linecap="round"/>
+      <!-- Specular White-Gold Rim Arc -->
+      <path d="M-54,-8 C-26,-26 26,-26 54,-8" fill="none" stroke="#fff9d6" stroke-width="3.5" stroke-linecap="round" opacity="0.82"/>
+      <path d="M-46,32 C-18,46 18,46 44,32" fill="none" stroke="#fff5c4" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+    </g>
+
+    <!-- Front Hero Heavy Hammered Gold Bangle -->
+    <g transform="translate(332,534) rotate(8)">
+      <!-- Shadowed Inner Rim -->
+      <ellipse cx="0" cy="0" rx="82" ry="42" fill="none" stroke="#6b440a" stroke-width="24"/>
+      <!-- Outer Thick Hammered 24k Gold Ring -->
+      <path d="M-82,0 C-82,-42 82,-42 82,0 C82,42 -82,42 -82,0 Z" fill="none" stroke="url(#pureGoldBand)" stroke-width="22"/>
+      <!-- Open Cuff Gap Detail -->
+      <rect x="64" y="-12" width="28" height="16" fill="#181411" transform="rotate(-12 78 -4)"/>
+      <ellipse cx="68" cy="-14" rx="10" ry="7" fill="url(#goldDisc)"/>
+      <ellipse cx="78" cy="10" rx="10" ry="7" fill="url(#goldDisc)"/>
+      <!-- Crisp Specular Highlight Arcs -->
+      <path d="M-72,-10 C-42,-36 32,-36 62,-16" fill="none" stroke="#fffbe0" stroke-width="4" stroke-linecap="round" opacity="0.88"/>
+      <path d="M-64,22 C-28,40 28,40 62,22" fill="none" stroke="#ffe996" stroke-width="3.2" stroke-linecap="round" opacity="0.78"/>
+    </g>
+  </g>
+
+  <!-- RIGHT MIDGROUND: Circular Hammered Pure-Gold Applique Discs (Varna Grave 43) -->
+  <g id="gold-appliques">
+    <!-- Cast Shadows -->
+    <ellipse cx="838" cy="540" rx="68" ry="38" fill="#040405" opacity="0.84"/>
+    <ellipse cx="928" cy="492" rx="48" ry="26" fill="#040405" opacity="0.8"/>
+    <ellipse cx="754" cy="592" rx="46" ry="24" fill="#040405" opacity="0.82"/>
+
+    <!-- Large Primary Gold Applique Disc -->
+    <g transform="translate(836,528) scale(1, 0.58)">
+      <circle cx="0" cy="0" r="64" fill="url(#goldDisc)" stroke="#6e470b" stroke-width="3"/>
+      <circle cx="0" cy="0" r="46" fill="none" stroke="#fff4c4" stroke-width="2" opacity="0.65"/>
+      <!-- Embossed Central Dome Boss -->
+      <circle cx="0" cy="0" r="24" fill="url(#goldDisc)"/>
+      <ellipse cx="-7" cy="-8" rx="9" ry="6" fill="#fffbe0" opacity="0.82"/>
+      <!-- Four Tiny Perimeter Sewing Perforations -->
+      <circle cx="0" cy="-54" r="3.4" fill="#1b140d"/>
+      <circle cx="0" cy="54" r="3.4" fill="#1b140d"/>
+      <circle cx="-54" cy="0" r="3.4" fill="#1b140d"/>
+      <circle cx="54" cy="0" r="3.4" fill="#1b140d"/>
+    </g>
+
+    <!-- Upper-Right Secondary Gold Applique Disc -->
+    <g transform="translate(926,482) scale(1, 0.56)">
+      <circle cx="0" cy="0" r="44" fill="url(#goldDisc)" stroke="#633f09" stroke-width="2.5"/>
+      <circle cx="0" cy="0" r="30" fill="none" stroke="#fff3c0" stroke-width="1.8" opacity="0.6"/>
+      <circle cx="0" cy="0" r="16" fill="url(#goldDisc)"/>
+      <circle cx="-5" cy="-5" r="5" fill="#fffbe0" opacity="0.8"/>
+      <circle cx="0" cy="-36" r="2.8" fill="#1b140d"/>
+      <circle cx="0" cy="36" r="2.8" fill="#1b140d"/>
+      <circle cx="-36" cy="0" r="2.8" fill="#1b140d"/>
+      <circle cx="36" cy="0" r="2.8" fill="#1b140d"/>
+    </g>
+
+    <!-- Lower-Right Third Gold Applique Disc -->
+    <g transform="translate(752,582) scale(1, 0.56)">
+      <circle cx="0" cy="0" r="42" fill="url(#goldDisc)" stroke="#633f09" stroke-width="2.5"/>
+      <circle cx="0" cy="0" r="28" fill="none" stroke="#fff3c0" stroke-width="1.6" opacity="0.58"/>
+      <circle cx="0" cy="0" r="15" fill="url(#goldDisc)"/>
+      <circle cx="-4" cy="-5" r="4.5" fill="#fffbe0" opacity="0.82"/>
+      <circle cx="0" cy="-34" r="2.6" fill="#1b140d"/>
+      <circle cx="0" cy="34" r="2.6" fill="#1b140d"/>
+    </g>
+  </g>
+
+  <!-- FOREGROUND: Sweeping Ceremonial Necklace Strand of Carnelian & Pure Gold Beads -->
+  <g id="carnelian-gold-necklace">
+    <!-- Subtle Cord Shadow on Burial Earth -->
+    <path d="M358,632 C432,692 568,712 694,686 C762,672 824,644 866,608" fill="none" stroke="#050404" stroke-width="14" stroke-linecap="round" opacity="0.72"/>
+    <!-- Dark Woven Cord Thread -->
+    <path d="M358,624 C432,684 568,704 694,678 C762,664 824,636 866,600" fill="none" stroke="#47341e" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Alternating Carnelian & Rolled Gold Beads Along Graceful Arc -->
+    <g>
+      <ellipse cx="364" cy="628" rx="11" ry="8" transform="rotate(36 364 628)" fill="url(#goldBead)"/>
+      <ellipse cx="386" cy="642" rx="13" ry="9" transform="rotate(30 386 642)" fill="url(#carnelianBead)"/>
+      <ellipse cx="410" cy="655" rx="11" ry="8" transform="rotate(24 410 655)" fill="url(#goldBead)"/>
+      <ellipse cx="436" cy="666" rx="14" ry="9.5" transform="rotate(20 436 666)" fill="url(#carnelianBead)"/>
+      <ellipse cx="464" cy="675" rx="12" ry="8.5" transform="rotate(14 464 675)" fill="url(#goldBead)"/>
+      <ellipse cx="494" cy="683" rx="14" ry="10" transform="rotate(10 494 683)" fill="url(#carnelianBead)"/>
+      <ellipse cx="524" cy="688" rx="12.5" ry="9" transform="rotate(6 524 688)" fill="url(#goldBead)"/>
+      <ellipse cx="556" cy="692" rx="15" ry="10.5" transform="rotate(2 556 692)" fill="url(#carnelianBead)"/>
+      <!-- Center Pendant Gold Ring Bead -->
+      <circle cx="590" cy="693" r="14" fill="url(#goldBead)"/>
+      <circle cx="586" cy="688" r="4" fill="#fffbe0" opacity="0.88"/>
+      <ellipse cx="624" cy="691" rx="15" ry="10.5" transform="rotate(-4 624 691)" fill="url(#carnelianBead)"/>
+      <ellipse cx="656" cy="686" rx="12.5" ry="9" transform="rotate(-8 656 686)" fill="url(#goldBead)"/>
+      <ellipse cx="688" cy="679" rx="14" ry="10" transform="rotate(-12 688 679)" fill="url(#carnelianBead)"/>
+      <ellipse cx="718" cy="671" rx="12" ry="8.5" transform="rotate(-16 718 671)" fill="url(#goldBead)"/>
+      <ellipse cx="748" cy="661" rx="14" ry="9.5" transform="rotate(-20 748 661)" fill="url(#carnelianBead)"/>
+      <ellipse cx="776" cy="650" rx="11.5" ry="8" transform="rotate(-24 776 650)" fill="url(#goldBead)"/>
+      <ellipse cx="804" cy="637" rx="13" ry="9" transform="rotate(-28 804 637)" fill="url(#carnelianBead)"/>
+      <ellipse cx="830" cy="623" rx="11" ry="8" transform="rotate(-32 830 623)" fill="url(#goldBead)"/>
+      <ellipse cx="854" cy="608" rx="12" ry="8.5" transform="rotate(-36 854 608)" fill="url(#carnelianBead)"/>
+    </g>
+    <!-- Crisp Glint Pinpoints on Hero Beads -->
+    <g fill="#fffbe0" opacity="0.85">
+      <circle cx="432" cy="662" r="2.6"/><circle cx="490" cy="679" r="2.8"/><circle cx="552" cy="688" r="3"/>
+      <circle cx="620" cy="687" r="3"/><circle cx="684" cy="675" r="2.8"/><circle cx="744" cy="657" r="2.6"/>
+      <circle cx="520" cy="684" r="2.6"/><circle cx="652" cy="682" r="2.6"/>
+    </g>
+  </g>
+
+  <!-- Subtle Star-Glints on Gold Artifacts -->
+  <g fill="#fffbe0" filter="url(#goldGlow)" opacity="0.82">
+    <path d="M466,466 L469,455 L472,466 L483,469 L472,472 L469,483 L466,472 L455,469 Z"/>
+    <path d="M748,412 L750,404 L752,412 L760,414 L752,416 L750,424 L748,416 L740,414 Z"/>
+    <path d="M826,518 L828,510 L830,518 L838,520 L830,522 L828,530 L826,522 L818,520 Z"/>
+    <path d="M312,502 L314,494 L316,502 L324,504 L316,506 L314,514 L312,506 L304,504 Z"/>
+  </g>
+
+  <!-- Floating Warm Gold & Olive-Sage Dust Motes -->
+  <g filter="url(#moteGlow)">
+    <circle cx="484" cy="212" r="2.2" fill="#f7df92" opacity="0.65"/>
+    <circle cx="592" cy="176" r="2.4" fill="#fff2bd" opacity="0.58"/>
+    <circle cx="686" cy="218" r="1.9" fill="#a8bc7a" opacity="0.62"/>
+    <circle cx="772" cy="258" r="2.3" fill="#f5d882" opacity="0.56"/>
+    <circle cx="388" cy="264" r="1.8" fill="#97ac68" opacity="0.54"/>
+    <circle cx="854" cy="308" r="2.0" fill="#fae296" opacity="0.52"/>
+    <circle cx="322" cy="336" r="1.7" fill="#ebd284" opacity="0.5"/>
+    <circle cx="536" cy="272" r="2.1" fill="#fff0b5" opacity="0.58"/>
+    <circle cx="642" cy="296" r="1.6" fill="#a4b876" opacity="0.6"/>
+    <circle cx="732" cy="338" r="2.2" fill="#f5da86" opacity="0.55"/>
+    <circle cx="918" cy="368" r="1.8" fill="#9fb270" opacity="0.48"/>
+    <circle cx="256" cy="408" r="1.6" fill="#8fa362" opacity="0.46"/>
+    <circle cx="446" cy="348" r="1.5" fill="#fae296" opacity="0.52"/>
+    <circle cx="816" cy="396" r="1.9" fill="#f7de8e" opacity="0.54"/>
+    <circle cx="964" cy="436" r="1.7" fill="#a6b977" opacity="0.45"/>
+    <circle cx="564" cy="148" r="1.8" fill="#f2d682" opacity="0.48"/>
+    <circle cx="708" cy="164" r="1.5" fill="#9eb26f" opacity="0.46"/>
+    <circle cx="878" cy="242" r="1.6" fill="#eed27e" opacity="0.44"/>
+    <circle cx="412" cy="422" r="1.6" fill="#f7df92" opacity="0.5"/>
+    <circle cx="668" cy="432" r="1.8" fill="#fff2bd" opacity="0.52"/>
+  </g>
+
+  <!-- Seamless Outer Card Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

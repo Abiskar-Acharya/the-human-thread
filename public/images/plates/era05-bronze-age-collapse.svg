@@ -1,0 +1,308 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian void with faint smoky amber center -->
+    <radialGradient id="bg-void" cx="52%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#1c1511"/>
+      <stop offset="38%" stop-color="#0e0c10"/>
+      <stop offset="76%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#050509"/>
+    </radialGradient>
+
+    <!-- Dim smoldering chiaroscuro spotlight cone -->
+    <linearGradient id="spot-beam" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#e5b850" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#b89030" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Smoldering amber ash underglow -->
+    <radialGradient id="smolder-aura" cx="50%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#d89632" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#8a4b16" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark Ash & Scorched Earth Diorama Base -->
+    <linearGradient id="ash-mound" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#29262a"/>
+      <stop offset="45%" stop-color="#18161a"/>
+      <stop offset="85%" stop-color="#0d0c10"/>
+      <stop offset="100%" stop-color="#07070b"/>
+    </linearGradient>
+
+    <!-- Fractured Copper Oxhide Ingot Gradients -->
+    <linearGradient id="copper-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d9874e"/>
+      <stop offset="32%" stop-color="#a65732"/>
+      <stop offset="70%" stop-color="#69331c"/>
+      <stop offset="100%" stop-color="#36180d"/>
+    </linearGradient>
+    <linearGradient id="copper-side" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c3e22"/>
+      <stop offset="100%" stop-color="#281109"/>
+    </linearGradient>
+
+    <!-- Snapped Bronze Leaf-Shaped Sword Gradients -->
+    <linearGradient id="bronze-blade-lit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2cf72"/>
+      <stop offset="35%" stop-color="#b88b35"/>
+      <stop offset="78%" stop-color="#694e1c"/>
+      <stop offset="100%" stop-color="#2c210c"/>
+    </linearGradient>
+    <linearGradient id="bronze-blade-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c6028"/>
+      <stop offset="55%" stop-color="#3d3015"/>
+      <stop offset="100%" stop-color="#171209"/>
+    </linearGradient>
+
+    <!-- Fire-Blackened Cracked Clay Kiln Tablets -->
+    <linearGradient id="scorched-clay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8c5a38"/>
+      <stop offset="38%" stop-color="#4d3222"/>
+      <stop offset="76%" stop-color="#221916"/>
+      <stop offset="100%" stop-color="#100d0e"/>
+    </linearGradient>
+
+    <!-- Charred Carved Wooden Sea-Raider Galley Prow -->
+    <linearGradient id="charred-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5e432c"/>
+      <stop offset="32%" stop-color="#332318"/>
+      <stop offset="70%" stop-color="#1a1412"/>
+      <stop offset="100%" stop-color="#0b0a0d"/>
+    </linearGradient>
+    <linearGradient id="gold-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae199"/>
+      <stop offset="50%" stop-color="#b89030"/>
+      <stop offset="100%" stop-color="#5a3f0e"/>
+    </linearGradient>
+
+    <!-- Smoke & Filters -->
+    <linearGradient id="smoke-wisp" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#d49f46" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#8c6f46" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow-ember" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="smoke-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="shadow-blur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <radialGradient id="vignette" cx="50%" cy="50%" r="72%">
+      <stop offset="58%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050509" stop-opacity="0.93"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Obsidian background -->
+  <rect width="1200" height="900" fill="url(#bg-void)"/>
+
+  <!-- Dim overhead spotlight -->
+  <polygon points="480,0 740,0 1075,830 140,830" fill="url(#spot-beam)"/>
+  <ellipse cx="595" cy="545" rx="430" ry="225" fill="url(#smolder-aura)"/>
+
+  <!-- Thin Rising Smoke Wisps curling up from the collapse ash -->
+  <g fill="none" stroke="url(#smoke-wisp)" stroke-linecap="round" filter="url(#smoke-blur)">
+    <path d="M 395,525 C 365,435 435,365 402,255 C 385,195 415,135 405,85" stroke-width="22"/>
+    <path d="M 655,545 C 695,455 628,378 668,272 C 692,208 665,148 682,92" stroke-width="26"/>
+  </g>
+
+  <!-- Heavy ground cast shadow under ash diorama island -->
+  <ellipse cx="600" cy="788" rx="465" ry="72" fill="#020205" opacity="0.94" filter="url(#shadow-blur)"/>
+
+  <!-- Dark Volcanic Ash & Sculpted Rubble Diorama Plinth -->
+  <g id="ash-plinth">
+    <!-- Beveled dark stone base -->
+    <polygon points="150,712 1050,712 1020,768 180,768" fill="#0b0b10"/>
+    <polygon points="195,622 1005,622 1050,712 150,712" fill="url(#ash-mound)"/>
+    <line x1="150" y1="712" x2="1050" y2="712" stroke="url(#gold-rim)" stroke-width="1.4" opacity="0.48"/>
+    <!-- Undulating dark ash drifts mounded across diorama -->
+    <path d="M 162,704 C 245,628 380,618 495,652 C 618,608 755,612 878,656 C 945,638 1008,662 1038,708 Z" fill="#171519"/>
+    <path d="M 225,708 C 340,656 472,664 588,694 C 712,658 845,668 955,708 Z" fill="#100f13"/>
+    <!-- Faint smoldering amber-gold ash fissures -->
+    <g stroke="#e08928" stroke-linecap="round" filter="url(#glow-ember)" opacity="0.72">
+      <path d="M 358,698 Q 395,692 428,700" fill="none" stroke-width="2.5"/>
+      <path d="M 555,688 Q 598,678 638,688" fill="none" stroke-width="2.8"/>
+      <path d="M 735,696 Q 774,690 808,698" fill="none" stroke-width="2.2"/>
+    </g>
+  </g>
+
+  <!-- HERO 1 (RIGHT): BROKEN PROW OF A CARVED WOODEN SEA-RAIDER GALLEY (Medinet Habu Bird-Head Stempost) -->
+  <g id="sea-raider-prow">
+    <!-- Cast shadow onto ash mound -->
+    <ellipse cx="815" cy="642" rx="165" ry="28" fill="#030306" opacity="0.88" filter="url(#glow-ember)"/>
+
+    <!-- Splintered dark cedar ship ribs & fractured hull planking rising out of the ash -->
+    <path d="M 655,642 L 692,556 L 732,578 L 762,512 L 802,532 L 856,422 L 948,488 L 932,638 C 845,662 742,662 655,642 Z" fill="url(#charred-wood)" stroke="#8c6930" stroke-width="1.4"/>
+    <!-- Curved clinker-style cedar plank seams & bronze hull nails -->
+    <g fill="none" stroke="#110d0b" stroke-width="2.2">
+      <path d="M 678,618 C 758,612 848,582 938,522"/>
+      <path d="M 712,578 C 782,568 858,538 942,486"/>
+      <path d="M 762,526 C 818,512 878,482 935,442"/>
+    </g>
+    <!-- Exposed broken wooden hull rib timbers jutting left -->
+    <g fill="#2b1d14" stroke="#b89030" stroke-width="1" opacity="0.85">
+      <polygon points="692,556 668,512 682,506 710,552"/>
+      <polygon points="754,518 732,464 748,458 772,514"/>
+      <polygon points="814,478 796,424 812,418 832,474"/>
+    </g>
+
+    <!-- Towering Vertical Carved Wooden Sea-Raider Stempost & Bird-Head Finial -->
+    <path d="M 852,442 C 864,368 866,294 848,238 C 840,214 824,196 792,202 C 812,216 816,228 806,238 C 824,244 832,258 834,274 L 882,258 C 892,222 878,186 842,174 C 804,162 764,186 754,218 C 774,212 790,218 796,228 C 780,236 768,242 756,242 C 778,256 802,256 824,252 C 842,306 846,374 834,448 Z" fill="url(#charred-wood)" stroke="url(#gold-rim)" stroke-width="1.8"/>
+    <!-- Carved solar/warrior eye motif on the Sea-Raider bird prow -->
+    <circle cx="838" cy="206" r="6" fill="#140e0b" stroke="#f0cb6d" stroke-width="1.6"/>
+    <circle cx="838" cy="206" r="2.2" fill="#f5d57d"/>
+    <!-- Charred ember glow licking the broken prow base -->
+    <path d="M 672,638 C 708,622 738,634 762,618" fill="none" stroke="#e58c2e" stroke-width="2.4" opacity="0.72" filter="url(#glow-ember)"/>
+  </g>
+
+  <!-- HERO 2 (CENTER-LEFT): FRACTURED COPPER OXHIDE TRADE INGOT -->
+  <g id="oxhide-ingot" transform="translate(248, 438)">
+    <!-- Shadow -->
+    <ellipse cx="145" cy="176" rx="158" ry="26" fill="#030306" opacity="0.88" filter="url(#glow-ember)"/>
+
+    <!-- Main Left Larger Half of Four-Handled Copper Oxhide Ingot -->
+    <!-- Extruded lower thickness -->
+    <path d="M 18,48 C 44,72 48,118 14,166 C 64,152 132,148 188,162 L 198,140 L 182,92 L 204,48 C 142,56 76,54 18,48 Z" fill="url(#copper-side)" transform="translate(0,18)"/>
+    <!-- Main pillowy hammered copper top face -->
+    <path d="M 18,48 C 44,72 48,118 14,166 C 64,152 132,148 188,162 L 198,128 L 178,94 L 204,46 C 142,56 76,54 18,48 Z" fill="url(#copper-top)" stroke="#e5a468" stroke-width="1.6"/>
+    <!-- Verdigris green bronze-age oxidation patches & blistered cast copper dimples -->
+    <ellipse cx="78" cy="108" rx="28" ry="16" fill="#3a6b58" opacity="0.32"/>
+    <ellipse cx="145" cy="82" rx="18" ry="10" fill="#467a64" opacity="0.26"/>
+    <circle cx="96" cy="92" r="5" fill="#4f2312" opacity="0.65"/>
+    <circle cx="122" cy="128" r="6" fill="#4f2312" opacity="0.6"/>
+    <!-- Abstract hammered foundry stamp mark (pure geometric cross-trident, ZERO letters/text) -->
+    <path d="M 108,82 L 108,116 M 94,94 L 122,94 M 98,108 L 118,108" stroke="#2b1209" stroke-width="2.4" stroke-linecap="round" opacity="0.72"/>
+
+    <!-- Broken-off Right Corner Fragment of Oxhide Ingot shifted slightly apart in the ash -->
+    <g transform="translate(24, 14) rotate(8 210 100)">
+      <path d="M 206,46 L 180,94 L 200,128 L 190,162 C 232,164 268,168 292,174 C 266,124 266,78 296,42 C 266,46 236,46 206,46 Z" fill="url(#copper-side)" transform="translate(0,16)"/>
+      <path d="M 206,46 L 180,94 L 200,128 L 190,162 C 232,164 268,168 292,174 C 266,124 266,78 296,42 C 266,46 236,46 206,46 Z" fill="url(#copper-top)" stroke="#e5a468" stroke-width="1.5"/>
+      <!-- Gleaming raw snapped copper fracture seam -->
+      <polyline points="206,46 180,94 200,128 190,162" fill="none" stroke="#ffd28a" stroke-width="2.6" opacity="0.9"/>
+    </g>
+    <!-- Gleaming raw snapped fracture edge on main ingot half -->
+    <polyline points="204,46 178,94 198,128 188,162" fill="none" stroke="#ffd28a" stroke-width="2.4" opacity="0.88"/>
+  </g>
+
+  <!-- HERO 3 (FOREGROUND CENTER): SNAPPED BRONZE LEAF-SHAPED SWORD (Naue II Style) -->
+  <g id="snapped-bronze-sword">
+    <!-- Left Half: Flange-Hilted Bronze Handle + Snapped Upper Blade Half -->
+    <g transform="translate(492, 622) rotate(14)">
+      <!-- Cast shadow -->
+      <polygon points="-155,14 95,12 95,28 -155,26" fill="#030306" opacity="0.82"/>
+      <!-- Riveted bronze flange hilt -->
+      <path d="M -154,-16 C -144,-22 -134,-12 -128,-12 L -56,-11 C -46,-18 -34,-24 -24,-22 L -24,22 C -34,24 -46,18 -56,11 L -128,12 C -134,12 -144,22 -154,16 Z" fill="url(#bronze-blade-lit)" stroke="#291c08" stroke-width="1.4"/>
+      <!-- Bronze hilt rivets -->
+      <circle cx="-116" cy="0" r="3.4" fill="#fae199" stroke="#36240a" stroke-width="1"/>
+      <circle cx="-88" cy="0" r="3.4" fill="#fae199" stroke="#36240a" stroke-width="1"/>
+      <circle cx="-60" cy="0" r="3.4" fill="#fae199" stroke="#36240a" stroke-width="1"/>
+      <circle cx="-36" cy="-9" r="3" fill="#fae199" stroke="#36240a" stroke-width="1"/>
+      <circle cx="-36" cy="9" r="3" fill="#fae199" stroke="#36240a" stroke-width="1"/>
+      <!-- Snapped upper blade section -->
+      <path d="M -24,-15 C 18,-13 56,-14 96,-19 L 84,-4 L 98,10 L 86,18 C 52,14 16,13 -24,15 Z" fill="url(#bronze-blade-lit)" stroke="#f5d57d" stroke-width="1.3"/>
+      <path d="M -24,0 L 90,0 L 86,18 C 52,14 16,13 -24,15 Z" fill="url(#bronze-blade-dark)"/>
+      <!-- Gleaming jagged fracture cross-section -->
+      <polyline points="96,-19 84,-4 98,10 86,18" fill="none" stroke="#fff2bf" stroke-width="2.4"/>
+    </g>
+
+    <!-- Right Half: Detached Leaf-Shaped Sword Point Resting Angled in the Ash -->
+    <g transform="translate(718, 658) rotate(-11)">
+      <polygon points="-108,16 125,8 -102,28" fill="#030306" opacity="0.82"/>
+      <!-- Graceful swelling leaf-shaped bronze blade tip -->
+      <path d="M -98,-18 L -110,-4 L -96,10 L -108,18 C -42,24 42,20 128,0 C 42,-20 -42,-24 -98,-18 Z" fill="url(#bronze-blade-lit)" stroke="#f5d57d" stroke-width="1.3"/>
+      <path d="M -110,0 L 128,0 C 42,20 -42,24 -108,18 L -96,10 Z" fill="url(#bronze-blade-dark)"/>
+      <line x1="-102" y1="0" x2="118" y2="0" stroke="#fae199" stroke-width="1.6" opacity="0.85"/>
+      <!-- Gleaming broken metal edge -->
+      <polyline points="-98,-18 -110,-4 -96,10 -108,18" fill="none" stroke="#fff2bf" stroke-width="2.4"/>
+    </g>
+  </g>
+
+  <!-- HERO 4 (LOWER-LEFT & FOREGROUND): FIRE-BLACKENED CRACKED CLAY KILN TABLETS HALF-BURIED IN ASH -->
+  <g id="fire-baked-tablets">
+    <!-- Tablet 1 (Lower-left, cracked in two, fire-charred along bottom edge) -->
+    <g transform="translate(222, 608) rotate(-14)">
+      <polygon points="8,14 128,14 124,96 4,96" fill="#040407" opacity="0.82"/>
+      <!-- Main scorched terracotta tablet body -->
+      <path d="M 10,6 L 118,4 L 124,86 L 68,88 L 62,56 L 46,44 L 54,88 L 6,86 Z" fill="url(#scorched-clay)" stroke="#c88a54" stroke-width="1.4"/>
+      <!-- Deep charred fracture split -->
+      <polyline points="54,88 46,44 62,56 76,22 92,4" fill="none" stroke="#0c090a" stroke-width="3.2"/>
+      <!-- Abstract geometric ruled lines & tiny triangular wedge impressions (ZERO text/letters) -->
+      <g stroke="#24150d" stroke-width="1.1" opacity="0.85">
+        <line x1="16" y1="22" x2="110" y2="20"/>
+        <line x1="16" y1="38" x2="112" y2="36"/>
+        <line x1="16" y1="54" x2="114" y2="52"/>
+        <line x1="16" y1="70" x2="114" y2="68"/>
+      </g>
+      <g fill="#1c110b" opacity="0.85">
+        <polygon points="22,26 32,28 22,31"/>
+        <polygon points="38,26 42,35 39,35"/>
+        <polygon points="82,24 94,27 82,30"/>
+        <polygon points="24,42 36,45 24,48"/>
+        <polygon points="78,42 88,45 78,48"/>
+        <polygon points="24,58 34,62 24,65"/>
+        <polygon points="82,58 96,61 82,64"/>
+      </g>
+      <!-- Fire-charred soot patch on corner -->
+      <ellipse cx="102" cy="74" rx="28" ry="18" fill="#0b090a" opacity="0.72"/>
+    </g>
+
+    <!-- Tablet 2 (Foreground center-bottom, half-buried in dark ash) -->
+    <g transform="translate(558, 668) rotate(12)">
+      <path d="M 4,10 L 98,4 L 106,58 L 52,64 L 0,56 Z" fill="url(#scorched-clay)" stroke="#b8844c" stroke-width="1.3"/>
+      <polyline points="38,8 48,32 36,60" fill="none" stroke="#0d0a0b" stroke-width="2.8"/>
+      <g stroke="#26170f" stroke-width="1" opacity="0.8">
+        <line x1="12" y1="22" x2="90" y2="18"/>
+        <line x1="12" y1="36" x2="92" y2="32"/>
+        <line x1="12" y1="50" x2="94" y2="46"/>
+      </g>
+      <g fill="#1c110b">
+        <polygon points="18,26 28,28 18,31"/>
+        <polygon points="62,23 74,26 62,29"/>
+        <polygon points="20,40 30,43 20,46"/>
+        <polygon points="64,38 78,41 64,44"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 24 Drifting Smoldering Embers & Ash Flecks (keeping top-left x:0..420, y:0..110 clear) -->
+  <g filter="url(#glow-ember)">
+    <!-- Dim smoldering golden-orange embers -->
+    <circle cx="485" cy="542" r="2.1" fill="#f5a838" opacity="0.8"/>
+    <circle cx="578" cy="495" r="1.9" fill="#e58c2e" opacity="0.75"/>
+    <circle cx="662" cy="518" r="2.2" fill="#f5b842" opacity="0.82"/>
+    <circle cx="745" cy="458" r="1.8" fill="#e58c2e" opacity="0.72"/>
+    <circle cx="382" cy="498" r="1.7" fill="#f5a838" opacity="0.68"/>
+    <circle cx="622" cy="402" r="1.6" fill="#f2c45a" opacity="0.66"/>
+    <!-- Higher drifting ash motes catching burnished gold light -->
+    <circle cx="515" cy="148" r="2.0" fill="#d9b25e" opacity="0.54"/>
+    <circle cx="645" cy="162" r="1.8" fill="#d9b25e" opacity="0.5"/>
+    <circle cx="758" cy="135" r="2.1" fill="#e5bd59" opacity="0.56"/>
+    <circle cx="882" cy="195" r="1.9" fill="#d9b25e" opacity="0.52"/>
+    <circle cx="948" cy="285" r="2.2" fill="#e5bd59" opacity="0.54"/>
+    <circle cx="442" cy="252" r="1.7" fill="#c9a558" opacity="0.46"/>
+    <circle cx="348" cy="348" r="1.6" fill="#c9a558" opacity="0.44"/>
+    <circle cx="535" cy="312" r="1.8" fill="#d9b25e" opacity="0.5"/>
+    <circle cx="712" cy="268" r="1.7" fill="#e5bd59" opacity="0.54"/>
+    <circle cx="978" cy="412" r="1.8" fill="#c9a558" opacity="0.45"/>
+    <circle cx="242" cy="428" r="1.6" fill="#c9a558" opacity="0.42"/>
+    <circle cx="835" cy="368" r="1.5" fill="#f5b842" opacity="0.58"/>
+    <circle cx="312" cy="735" r="1.7" fill="#e58c2e" opacity="0.55"/>
+    <circle cx="492" cy="742" r="1.9" fill="#f5a838" opacity="0.6"/>
+    <circle cx="688" cy="745" r="1.8" fill="#f5a838" opacity="0.58"/>
+    <circle cx="888" cy="732" r="1.6" fill="#d9b25e" opacity="0.46"/>
+    <circle cx="595" cy="112" r="1.5" fill="#d9b25e" opacity="0.46"/>
+    <circle cx="812" cy="108" r="1.6" fill="#d9b25e" opacity="0.48"/>
+  </g>
+
+  <!-- Seamless obsidian vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

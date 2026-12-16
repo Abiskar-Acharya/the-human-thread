@@ -1,0 +1,338 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Arctic Twilight Void -->
+    <radialGradient id="voidBg" cx="56%" cy="54%" r="68%">
+      <stop offset="0%" stop-color="#19161b"/>
+      <stop offset="46%" stop-color="#0f0f17"/>
+      <stop offset="82%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Campfire Warm Ochre-Amber Illumination Aura -->
+    <radialGradient id="campfireAura" cx="72%" cy="68%" r="54%" fx="74%" fy="66%">
+      <stop offset="0%" stop-color="#ffaa48" stop-opacity="0.58"/>
+      <stop offset="26%" stop-color="#d47c2e" stop-opacity="0.34"/>
+      <stop offset="56%" stop-color="#9a7040" stop-opacity="0.14"/>
+      <stop offset="84%" stop-color="#402b18" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Cool Ice Age Night Backlight Behind Wolf -->
+    <radialGradient id="arcticRim" cx="38%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#5d7899" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#2c3b52" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Sculpted Frozen Tundra Plinth Island -->
+    <linearGradient id="tundraTop" x1="15%" y1="0%" x2="88%" y2="100%">
+      <stop offset="0%" stop-color="#292d38"/>
+      <stop offset="44%" stop-color="#362c28"/>
+      <stop offset="76%" stop-color="#5e4026"/>
+      <stop offset="100%" stop-color="#221916"/>
+    </linearGradient>
+
+    <linearGradient id="tundraCut" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#221e24"/>
+      <stop offset="52%" stop-color="#131218"/>
+      <stop offset="100%" stop-color="#08080d"/>
+    </linearGradient>
+
+    <linearGradient id="frostPatch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dce8f5" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#93a9bf" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#4d5d70" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <!-- Wolf-Dog Chiaroscuro Fur Gradients (Cool Slate Shadow -> Warm Ochre Firelight) -->
+    <linearGradient id="wolfBody" x1="8%" y1="12%" x2="94%" y2="80%">
+      <stop offset="0%" stop-color="#1d222e"/>
+      <stop offset="32%" stop-color="#2f3542"/>
+      <stop offset="62%" stop-color="#544b46"/>
+      <stop offset="86%" stop-color="#9a7040"/>
+      <stop offset="100%" stop-color="#d49e5c"/>
+    </linearGradient>
+
+    <linearGradient id="wolfHaunch" x1="0%" y1="0%" x2="100%" y2="90%">
+      <stop offset="0%" stop-color="#171b24"/>
+      <stop offset="55%" stop-color="#2a303d"/>
+      <stop offset="88%" stop-color="#5a493c"/>
+      <stop offset="100%" stop-color="#8c6338"/>
+    </linearGradient>
+
+    <linearGradient id="wolfChestRuff" x1="0%" y1="15%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#4e4744"/>
+      <stop offset="38%" stop-color="#967452"/>
+      <stop offset="74%" stop-color="#d4a062"/>
+      <stop offset="100%" stop-color="#f5ce8c"/>
+    </linearGradient>
+
+    <linearGradient id="wolfHead" x1="5%" y1="10%" x2="95%" y2="85%">
+      <stop offset="0%" stop-color="#262c38"/>
+      <stop offset="42%" stop-color="#4e4a49"/>
+      <stop offset="76%" stop-color="#a87c4c"/>
+      <stop offset="100%" stop-color="#e8b878"/>
+    </linearGradient>
+
+    <linearGradient id="wolfTail" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b202b"/>
+      <stop offset="50%" stop-color="#3a3d47"/>
+      <stop offset="85%" stop-color="#7c634a"/>
+      <stop offset="100%" stop-color="#b88852"/>
+    </linearGradient>
+
+    <!-- Campfire Flame & Coals -->
+    <radialGradient id="coalBed" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe096"/>
+      <stop offset="34%" stop-color="#ff8c2c"/>
+      <stop offset="72%" stop-color="#b53d12"/>
+      <stop offset="100%" stop-color="#36130a"/>
+    </radialGradient>
+
+    <linearGradient id="campfireFlame" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#fff8d6"/>
+      <stop offset="30%" stop-color="#ffc85c"/>
+      <stop offset="70%" stop-color="#e67322"/>
+      <stop offset="100%" stop-color="#9a3a10" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="smokeRibbon" x1="0%" y1="100%" x2="20%" y2="0%">
+      <stop offset="0%" stop-color="#c99f74" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#8b9ab0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#8b9ab0" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Edge Vignette -->
+    <radialGradient id="edgeVignette" cx="52%" cy="52%" r="60%">
+      <stop offset="52%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="84%" stop-color="#08080e" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.98"/>
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="fireBloom" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="smokeBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+
+    <filter id="castShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <!-- Obsidian Void Canvas -->
+  <rect width="1200" height="900" fill="url(#voidBg)"/>
+
+  <!-- Atmospheric Dual Lighting: Arctic Twilight Behind Wolf + Warm Campfire Right -->
+  <ellipse cx="450" cy="390" rx="340" ry="270" fill="url(#arcticRim)"/>
+  <ellipse cx="790" cy="590" rx="460" ry="340" fill="url(#campfireAura)"/>
+
+  <!-- Cast Ground Shadow Beneath Frozen Tundra Diorama Island -->
+  <ellipse cx="600" cy="792" rx="405" ry="50" fill="#020205" opacity="0.94" filter="url(#castShadow)"/>
+
+  <!-- SCULPTED FROST-CRUSTED TUNDRA DIORAMA ISLAND -->
+  <g id="tundra-plinth">
+    <!-- Underside Dark Permafrost Rock Cutaway -->
+    <path d="M 204 654 L 258 728 L 434 776 L 642 786 L 862 752 L 976 694 L 998 632 L 882 678 L 628 712 L 368 692 Z" fill="url(#tundraCut)"/>
+    <polygon points="204,654 368,692 434,776 258,728" fill="#151720"/>
+    <polygon points="368,692 628,712 642,786 434,776" fill="#0f1016"/>
+    <polygon points="628,712 882,678 862,752 642,786" fill="#1c1617"/>
+    <polygon points="882,678 998,632 976,694 862,752" fill="#261c19"/>
+
+    <!-- Top Frozen Earth Surface -->
+    <path d="M 204 654 C 242 596 346 558 518 552 C 702 544 888 572 998 632 L 882 678 L 628 712 L 368 692 Z" fill="url(#tundraTop)"/>
+
+    <!-- Frost-Crusted Snow Drifts on Cool Left Side & Perimeter -->
+    <path d="M 218 648 C 258 606 336 580 434 574 C 414 604 358 636 286 658 Z" fill="url(#frostPatch)"/>
+    <path d="M 284 670 C 354 652 448 654 532 674 C 464 692 368 692 284 670 Z" fill="url(#frostPatch)" opacity="0.68"/>
+    <path d="M 862 594 C 912 596 958 612 988 632 C 942 646 896 638 862 594 Z" fill="url(#frostPatch)" opacity="0.45"/>
+
+    <!-- Embedded Frosted Tundra Stones Behind Wolf -->
+    <path d="M 256 610 L 298 584 L 348 594 L 336 624 L 268 626 Z" fill="#242936" stroke="#6c829c" stroke-width="1" opacity="0.88"/>
+    <path d="M 288 588 L 328 588 L 346 594 L 306 602 Z" fill="#b8cce0" opacity="0.45"/>
+    <ellipse cx="598" cy="676" rx="22" ry="9" fill="#2b221e" stroke="#8c6338" stroke-width="1"/>
+  </g>
+
+  <!-- GLOWING PALEOLITHIC CAMPFIRE HEARTH (Right Foreground) -->
+  <g id="paleolithic-campfire">
+    <!-- Warm Floor Pool Around Hearth -->
+    <ellipse cx="788" cy="642" rx="168" ry="48" fill="url(#campfireAura)"/>
+
+    <!-- Hearth Shadow -->
+    <ellipse cx="788" cy="648" rx="94" ry="24" fill="#090606" opacity="0.82"/>
+
+    <!-- Back Ring of Frost-Rimmed Hearth Stones -->
+    <ellipse cx="722" cy="628" rx="20" ry="11" fill="#2e231e" stroke="#7c5634" stroke-width="1.2"/>
+    <ellipse cx="764" cy="618" rx="22" ry="10" fill="#362820" stroke="#9a7040" stroke-width="1.2"/>
+    <ellipse cx="814" cy="618" rx="22" ry="10" fill="#32251e" stroke="#8c6438" stroke-width="1.2"/>
+    <ellipse cx="856" cy="628" rx="19" ry="11" fill="#28201d" stroke="#6c4d30" stroke-width="1.1"/>
+
+    <!-- Glowing Bed of Orange-Gold Coals & Crossed Charred Logs -->
+    <ellipse cx="788" cy="638" rx="64" ry="18" fill="url(#coalBed)" filter="url(#softGlow)"/>
+    <path d="M 730 628 L 818 642 L 812 650 L 724 636 Z" fill="#1c1210" stroke="#9a5020" stroke-width="1.2"/>
+    <path d="M 848 624 L 762 644 L 768 652 L 854 632 Z" fill="#18100e" stroke="#b56024" stroke-width="1.2"/>
+    <path d="M 758 618 L 832 646 L 824 652 L 750 624 Z" fill="#241612" stroke="#d47a2e" stroke-width="1"/>
+
+    <!-- Vibrant Campfire Flame Tongues With Chiaroscuro Bloom -->
+    <g filter="url(#fireBloom)">
+      <!-- Main Central Flame -->
+      <path d="M 786 638 C 756 626 752 590 774 556 C 782 544 790 526 788 510 C 806 534 824 568 818 604 C 814 622 802 636 786 638 Z" fill="url(#campfireFlame)"/>
+      <!-- Left Secondary Flame Lick -->
+      <path d="M 766 636 C 746 624 744 598 758 576 C 768 588 778 612 772 634 Z" fill="url(#campfireFlame)" opacity="0.88"/>
+      <!-- Right Secondary Flame Lick -->
+      <path d="M 812 636 C 830 622 834 594 820 568 C 808 584 800 610 806 634 Z" fill="url(#campfireFlame)" opacity="0.84"/>
+      <!-- Incandescent Golden Core -->
+      <path d="M 788 636 C 774 624 774 598 788 572 C 802 596 804 622 788 636 Z" fill="#fff7d4"/>
+    </g>
+
+    <!-- Front Hearth Stones Catching Rich Ochre Rim Light -->
+    <ellipse cx="718" cy="648" rx="22" ry="12" fill="#291f1b" stroke="#c98f4c" stroke-width="1.4"/>
+    <ellipse cx="762" cy="658" rx="25" ry="12" fill="#30231d" stroke="#e0a458" stroke-width="1.5"/>
+    <ellipse cx="816" cy="658" rx="24" ry="12" fill="#2b201b" stroke="#d4964e" stroke-width="1.4"/>
+    <ellipse cx="858" cy="646" rx="21" ry="11" fill="#221b19" stroke="#8f6338" stroke-width="1.2"/>
+
+    <!-- Curling Campfire Smoke Ribbons -->
+    <g filter="url(#smokeBlur)">
+      <path d="M 788 518 C 768 456 824 402 804 334 C 788 278 836 226 818 174" fill="none" stroke="url(#smokeRibbon)" stroke-width="20" stroke-linecap="round"/>
+      <path d="M 812 528 C 836 472 798 418 828 362" fill="none" stroke="url(#smokeRibbon)" stroke-width="12" stroke-linecap="round" opacity="0.72"/>
+    </g>
+  </g>
+
+  <!-- HERO SUBJECT: SCULPTURAL PREHISTORIC WOLF-DOG SEATED ATTENTIVELY BY THE FIRE -->
+  <g id="prehistoric-wolf-dog">
+    <!-- Long Cast Shadow Stretching Left Away From Campfire -->
+    <ellipse cx="426" cy="646" rx="142" ry="30" fill="#07070c" opacity="0.86" filter="url(#softGlow)"/>
+
+    <!-- Thick Bushy Winter Tail Curled Gracefully Around Hind Paws -->
+    <path d="M 392 612 C 344 614 316 646 346 664 C 384 684 468 678 522 658 C 488 656 446 654 416 642 C 396 634 396 622 392 612 Z" fill="url(#wolfTail)"/>
+    <!-- Tail Fur Texture & Warm Edge Glint -->
+    <path d="M 346 664 C 384 682 464 676 518 658" fill="none" stroke="#c99356" stroke-width="2" opacity="0.58"/>
+    <path d="M 358 648 C 392 658 440 658 478 650" fill="none" stroke="#181c26" stroke-width="2.5" opacity="0.6"/>
+
+    <!-- Muscular Seated Hind Haunch & Tucked Rear Leg (Cool Night Shadow Side) -->
+    <path d="M 412 486 C 374 522 364 584 394 636 C 414 654 456 656 492 650 C 504 636 494 606 482 574 C 468 534 450 502 412 486 Z" fill="url(#wolfHaunch)"/>
+    <!-- Hind Paw Tucked Firmly on Frost -->
+    <path d="M 442 642 C 462 636 488 638 504 648 C 492 658 456 658 442 642 Z" fill="#3a3332" stroke="#9a7040" stroke-width="1.2"/>
+
+    <!-- Main Lean Torso, Back Spine & Shoulder Architecture -->
+    <path d="M 412 486 C 424 418 466 364 518 342 C 556 344 586 376 594 426 C 600 474 584 542 544 596 C 514 624 464 624 434 592 C 406 560 402 522 412 486 Z" fill="url(#wolfBody)"/>
+
+    <!-- Cool Ice-Rim Highlight Along Outer Back Spine Facing Arctic Night -->
+    <path d="M 404 516 C 414 446 448 386 498 352" fill="none" stroke="#8ea9c7" stroke-width="2.2" opacity="0.48"/>
+
+    <!-- Thick Layered Neck & Chest Fur Ruff Catching Rich Ochre-Gold Campfire Light -->
+    <path d="M 526 356 C 558 372 588 408 596 456 C 602 488 586 522 564 544 C 544 516 532 478 524 438 C 518 408 520 378 526 356 Z" fill="url(#wolfChestRuff)"/>
+    <!-- Sculpted Fur Ruff Locks Along Illuminated Chest -->
+    <path d="M 578 398 L 598 416 L 584 426 L 604 446 L 586 458 L 598 480 L 578 494 L 586 516 L 566 530" fill="none" stroke="#f5cf8e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.86"/>
+    <path d="M 548 396 C 562 426 566 462 558 504" fill="none" stroke="#634529" stroke-width="2.2" opacity="0.55"/>
+
+    <!-- Far Foreleg (Slightly Behind, Warm-Lit Front Edge) -->
+    <path d="M 556 496 L 582 628 C 588 638 604 640 612 634 C 608 622 598 614 594 598 L 576 490 Z" fill="#463830"/>
+    <path d="M 576 496 L 594 606 L 608 634" fill="none" stroke="#e6b674" stroke-width="2.4" opacity="0.85"/>
+
+    <!-- Near Foreleg (Strong Straight Leg Planted Attentively in Frozen Earth) -->
+    <path d="M 516 498 C 524 548 534 598 542 642 C 546 654 574 656 584 646 C 580 634 568 626 564 612 L 552 496 Z" fill="url(#wolfBody)"/>
+    <!-- Foreleg Warm Ochre Rim Highlight & Paw Toes -->
+    <path d="M 552 498 L 564 614 C 568 628 578 636 582 644" fill="none" stroke="#f2c47e" stroke-width="2.6" opacity="0.9"/>
+    <path d="M 556 644 L 564 650 M 568 642 L 576 648" stroke="#241a15" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- NOBLE SCULPTED WOLF-DOG HEAD (Three-Quarter Profile Facing the Firelight) -->
+    <g id="wolf-head">
+      <!-- Far Pointed Ear (Right) -->
+      <path d="M 548 294 L 568 232 C 574 226 582 232 584 244 L 582 302 Z" fill="#3a3332"/>
+      <path d="M 558 292 L 572 244 L 578 296 Z" fill="#c99356" opacity="0.72"/>
+      <path d="M 568 232 L 584 244 L 582 302" fill="none" stroke="#f5ce8c" stroke-width="1.8" opacity="0.85"/>
+
+      <!-- Main Cranium & Cheek Ruff -->
+      <path d="M 484 342 C 488 304 514 282 552 284 C 582 286 604 304 614 326 C 632 336 648 346 654 358 C 656 368 644 378 628 380 C 608 382 590 388 574 396 C 538 398 502 382 484 342 Z" fill="url(#wolfHead)"/>
+
+      <!-- Sculpted Cheek Fur Fringes Catching Ochre Light -->
+      <path d="M 552 384 L 572 396 L 588 382 L 604 384" fill="none" stroke="#e8b878" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M 512 362 C 532 374 558 378 584 372" fill="none" stroke="#262226" stroke-width="2.5" opacity="0.52"/>
+
+      <!-- Near Alert Triangular Ear (Left, Catching Both Cool Rim & Warm Inner Glow) -->
+      <path d="M 498 304 L 494 234 C 498 226 508 228 516 240 L 538 292 Z" fill="#252936"/>
+      <path d="M 508 292 L 506 248 L 528 288 Z" fill="#9a7040" opacity="0.78"/>
+      <path d="M 494 234 L 516 240 L 538 292" fill="none" stroke="#e8b878" stroke-width="1.6" opacity="0.72"/>
+      <path d="M 498 304 L 494 234" fill="none" stroke="#8ea9c7" stroke-width="1.5" opacity="0.5"/>
+
+      <!-- Elongated Muzzle Bridge, Dark Wet Nose & Calm Gentle Mouth Line -->
+      <path d="M 594 322 C 618 330 638 340 652 352" fill="none" stroke="#f5d49c" stroke-width="2.4" stroke-linecap="round" opacity="0.86"/>
+      <!-- Dark Wet Nose With Specular Glint -->
+      <path d="M 644 348 C 652 346 658 352 656 360 C 652 364 644 364 640 358 C 638 353 640 350 644 348 Z" fill="#141114"/>
+      <ellipse cx="650" cy="352" rx="3" ry="1.6" fill="#ffd996" opacity="0.88"/>
+      <!-- Calm Closed Jaw Line -->
+      <path d="M 604 372 C 622 374 638 372 648 366" fill="none" stroke="#1c1514" stroke-width="2.2" stroke-linecap="round"/>
+
+      <!-- EMOTIONAL HEART: CALM WATCHFUL EYES REFLECTING GLOWING CAMPFIRE EMBERS -->
+      <!-- Brow Ridge Shadow -->
+      <path d="M 564 324 C 578 318 594 322 604 330" fill="none" stroke="#241c1a" stroke-width="3" stroke-linecap="round"/>
+      <!-- Near Eye -->
+      <ellipse cx="584" cy="336" rx="8.5" ry="5.5" fill="#120c0a" transform="rotate(8 584 336)"/>
+      <ellipse cx="585" cy="336" rx="5.2" ry="4" fill="#c97d2c"/>
+      <circle cx="585" cy="336" r="2.6" fill="#140c08"/>
+      <!-- Glowing Campfire Ember Reflection Inside Wolf's Eye -->
+      <circle cx="588" cy="334.5" r="2" fill="#ffe6a3" filter="url(#softGlow)"/>
+      <circle cx="582.5" cy="337.5" r="0.9" fill="#ff9e42"/>
+
+      <!-- Subtle Far Eye Catching Firelight Glint -->
+      <ellipse cx="614" cy="338" rx="4.2" ry="3.2" fill="#140d0a"/>
+      <circle cx="615.5" cy="337.2" r="1.4" fill="#ffd688"/>
+    </g>
+  </g>
+
+  <!-- DRIFTING SNOW FLURRIES & RISING CAMPFIRE EMBERS MINGLING IN THE VOID -->
+  <g id="snow-and-embers">
+    <!-- Rising Warm Campfire Sparks -->
+    <circle cx="776" cy="502" r="2.4" fill="#ffd27a" opacity="0.88" filter="url(#softGlow)"/>
+    <circle cx="808" cy="474" r="2.0" fill="#ff983c" opacity="0.82"/>
+    <circle cx="754" cy="456" r="1.8" fill="#ffb85c" opacity="0.74"/>
+    <circle cx="834" cy="436" r="1.6" fill="#e67e2c" opacity="0.68"/>
+    <circle cx="792" cy="412" r="2.1" fill="#ffc96e" opacity="0.76"/>
+    <circle cx="852" cy="384" r="1.5" fill="#d4843c" opacity="0.58"/>
+    <circle cx="742" cy="378" r="1.4" fill="#c98642" opacity="0.52"/>
+    <circle cx="818" cy="334" r="1.6" fill="#e09a4e" opacity="0.54"/>
+    <circle cx="786" cy="284" r="1.3" fill="#b87d40" opacity="0.42"/>
+    <circle cx="868" cy="498" r="1.8" fill="#ffb252" opacity="0.68"/>
+
+    <!-- Soft Drifting Ice Age Snow Flurries Across Obsidian Void -->
+    <circle cx="312" cy="242" r="2.6" fill="#e4f0fc" opacity="0.58"/>
+    <circle cx="384" cy="196" r="1.8" fill="#d2e4f7" opacity="0.46"/>
+    <circle cx="246" cy="338" r="2.2" fill="#dceaf8" opacity="0.5"/>
+    <circle cx="446" cy="262" r="2.0" fill="#edf5ff" opacity="0.56"/>
+    <circle cx="344" cy="364" r="2.4" fill="#d8e8f8" opacity="0.62"/>
+    <circle cx="282" cy="456" r="1.9" fill="#c8ddf2" opacity="0.48"/>
+    <circle cx="394" cy="442" r="1.6" fill="#e4f0fc" opacity="0.52"/>
+    <circle cx="524" cy="192" r="2.1" fill="#dceaf8" opacity="0.48"/>
+    <circle cx="628" cy="228" r="1.9" fill="#e8f3ff" opacity="0.54"/>
+    <circle cx="696" cy="296" r="2.3" fill="#f0e6d8" opacity="0.56"/>
+    <circle cx="654" cy="418" r="1.8" fill="#f2dec4" opacity="0.58"/>
+    <circle cx="712" cy="468" r="1.5" fill="#f5d8b2" opacity="0.54"/>
+    <circle cx="918" cy="298" r="2.2" fill="#dceaf8" opacity="0.48"/>
+    <circle cx="956" cy="414" r="2.5" fill="#d4e4f5" opacity="0.46"/>
+    <circle cx="894" cy="542" r="1.8" fill="#ebd6bc" opacity="0.5"/>
+    <circle cx="234" cy="552" r="2.0" fill="#c8ddf2" opacity="0.44"/>
+    <circle cx="468" cy="164" r="1.5" fill="#c8ddf2" opacity="0.34"/>
+    <circle cx="854" cy="214" r="1.8" fill="#dceaf8" opacity="0.42"/>
+    <circle cx="604" cy="524" r="1.6" fill="#f2d6ae" opacity="0.52"/>
+    <circle cx="964" cy="528" r="1.7" fill="#d2e4f7" opacity="0.4"/>
+  </g>
+
+  <!-- Seamless Card Vignette -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

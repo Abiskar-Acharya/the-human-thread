@@ -1,0 +1,407 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="bg-void" cx="50%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#1b1611"/>
+      <stop offset="38%" stop-color="#0e0c10"/>
+      <stop offset="76%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#050509"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro museum spotlight cone -->
+    <linearGradient id="spot-beam" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#f2cd6e" stop-opacity="0.27"/>
+      <stop offset="48%" stop-color="#b89030" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Burnished gold rim aura behind Phoenician trade diorama -->
+    <radialGradient id="gold-aura" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#e5bd59" stop-opacity="0.38"/>
+      <stop offset="46%" stop-color="#b89030" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Lebanese Cedarwood Merchant Galley Hull -->
+    <linearGradient id="cedar-hull" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d48d4e"/>
+      <stop offset="32%" stop-color="#9c592a"/>
+      <stop offset="72%" stop-color="#5a2e14"/>
+      <stop offset="100%" stop-color="#291308"/>
+    </linearGradient>
+    <linearGradient id="cedar-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6b3919"/>
+      <stop offset="100%" stop-color="#210f06"/>
+    </linearGradient>
+
+    <!-- Billowing Linen Square Sail -->
+    <linearGradient id="linen-sail" x1="15%" y1="5%" x2="88%" y2="95%">
+      <stop offset="0%" stop-color="#fff6e0"/>
+      <stop offset="35%" stop-color="#e2d1b1"/>
+      <stop offset="75%" stop-color="#a89370"/>
+      <stop offset="100%" stop-color="#5c4d38"/>
+    </linearGradient>
+
+    <!-- Spiny Murex Shell & Glistening Tyrian Royal-Purple Dye -->
+    <linearGradient id="murex-shell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2e6cf"/>
+      <stop offset="42%" stop-color="#c9b492"/>
+      <stop offset="80%" stop-color="#7d6a51"/>
+      <stop offset="100%" stop-color="#423628"/>
+    </linearGradient>
+    <radialGradient id="tyrian-dye" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#a6307f"/>
+      <stop offset="40%" stop-color="#681652"/>
+      <stop offset="82%" stop-color="#38092c"/>
+      <stop offset="100%" stop-color="#1c0416"/>
+    </radialGradient>
+
+    <!-- Core-Formed Mediterranean Glass Amphorae -->
+    <linearGradient id="glass-teal" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#6dc2c4"/>
+      <stop offset="30%" stop-color="#287a82"/>
+      <stop offset="72%" stop-color="#13424a"/>
+      <stop offset="100%" stop-color="#091f24"/>
+    </linearGradient>
+    <linearGradient id="glass-amber" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#fae095"/>
+      <stop offset="38%" stop-color="#cc8d2b"/>
+      <stop offset="78%" stop-color="#6e420e"/>
+      <stop offset="100%" stop-color="#2e1804"/>
+    </linearGradient>
+
+    <!-- Carved Ivory Wax-Tablet Frame & Dark Beeswax Interior -->
+    <linearGradient id="ivory-frame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf2e2"/>
+      <stop offset="45%" stop-color="#d9cbb1"/>
+      <stop offset="85%" stop-color="#9c8d72"/>
+      <stop offset="100%" stop-color="#635845"/>
+    </linearGradient>
+    <linearGradient id="beeswax-bed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b2c19"/>
+      <stop offset="55%" stop-color="#21180d"/>
+      <stop offset="100%" stop-color="#120d07"/>
+    </linearGradient>
+
+    <!-- Reflective Obsidian Slate Museum Plinth -->
+    <linearGradient id="plinth-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#222026"/>
+      <stop offset="50%" stop-color="#131218"/>
+      <stop offset="100%" stop-color="#09090e"/>
+    </linearGradient>
+    <linearGradient id="gold-metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff2bf"/>
+      <stop offset="48%" stop-color="#d4a63a"/>
+      <stop offset="100%" stop-color="#63480f"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="glow-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadow-blur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <radialGradient id="vignette" cx="50%" cy="50%" r="72%">
+      <stop offset="58%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050509" stop-opacity="0.93"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Deep obsidian background -->
+  <rect width="1200" height="900" fill="url(#bg-void)"/>
+
+  <!-- Chiaroscuro museum spotlight beam -->
+  <polygon points="465,0 740,0 1075,830 140,830" fill="url(#spot-beam)"/>
+  <ellipse cx="595" cy="455" rx="420" ry="255" fill="url(#gold-aura)"/>
+
+  <!-- Ground cast shadow beneath obsidian museum plinth -->
+  <ellipse cx="600" cy="792" rx="465" ry="66" fill="#020205" opacity="0.94" filter="url(#shadow-blur)"/>
+
+  <!-- Reflective Dark Obsidian Slate Museum Plinth -->
+  <g id="museum-plinth">
+    <polygon points="145,722 1055,722 1028,776 172,776" fill="#0b0b11"/>
+    <polygon points="190,625 1010,625 1055,722 145,722" fill="url(#plinth-top)"/>
+    <line x1="145" y1="722" x2="1055" y2="722" stroke="url(#gold-metal)" stroke-width="1.6" opacity="0.6"/>
+    <!-- Subtle dark mirror reflections across plinth surface -->
+    <ellipse cx="575" cy="642" rx="220" ry="18" fill="#b89030" opacity="0.06" filter="url(#glow-soft)"/>
+    <ellipse cx="592" cy="686" rx="95" ry="16" fill="#040407" opacity="0.85"/>
+  </g>
+
+  <!-- HERO 1 (CENTER-BACK): SLEEK CEDARWOOD PHOENICIAN MERCHANT GALLEY MINIATURE (Hippos Prow) -->
+  <g id="phoenician-galley">
+    <!-- Bronze museum keel cradle stands supporting ship miniature -->
+    <polygon points="435,552 465,552 478,638 422,638" fill="#2c2112" stroke="url(#gold-metal)" stroke-width="1.2"/>
+    <polygon points="685,552 715,552 728,638 672,638" fill="#2c2112" stroke="url(#gold-metal)" stroke-width="1.2"/>
+    <ellipse cx="450" cy="638" rx="42" ry="8" fill="#050508" opacity="0.88"/>
+    <ellipse cx="700" cy="638" rx="42" ry="8" fill="#050508" opacity="0.88"/>
+
+    <!-- Rigging stays (fore & aft slender gold-lit ropes) -->
+    <g stroke="#d9b25e" stroke-width="1.4" opacity="0.62">
+      <line x1="572" y1="186" x2="342" y2="418"/>
+      <line x1="572" y1="186" x2="804" y2="412"/>
+      <line x1="428" y1="242" x2="375" y2="442"/>
+      <line x1="718" y1="242" x2="778" y2="438"/>
+    </g>
+
+    <!-- Central Cedar Mast & Yardarm -->
+    <rect x="566" y="178" width="12" height="288" rx="3" fill="url(#cedar-hull)" stroke="#e5bd59" stroke-width="1"/>
+    <!-- Curved horizontal yardarm spar -->
+    <path d="M 412,248 Q 572,226 734,248" fill="none" stroke="url(#cedar-hull)" stroke-width="9" stroke-linecap="round"/>
+    <path d="M 414,245 Q 572,223 732,245" fill="none" stroke="#f5d57d" stroke-width="1.4" opacity="0.78"/>
+
+    <!-- Billowing Ribbed Square Linen Sail with Brail Lines -->
+    <path d="M 426,248 C 402,318 408,384 432,426 C 482,402 528,412 572,402 C 618,412 664,402 714,426 C 736,384 742,318 718,248 C 622,232 522,232 426,248 Z" fill="url(#linen-sail)" stroke="#fae199" stroke-width="1.6"/>
+    <!-- Vertical sail brail ropes & subtle woven Tyrian-accent border hem (decorative trim) -->
+    <g fill="none" stroke="#857054" stroke-width="1.3" opacity="0.58">
+      <path d="M 480,242 C 464,308 468,368 486,408"/>
+      <path d="M 530,238 C 518,306 520,364 534,406"/>
+      <path d="M 614,238 C 626,306 624,364 610,406"/>
+      <path d="M 664,242 C 680,308 676,368 658,408"/>
+    </g>
+    <!-- Decorative Tyrian-crimson woven diamond band across sail middle -->
+    <path d="M 416,328 Q 572,308 728,328" fill="none" stroke="#6e1d57" stroke-width="6" opacity="0.62"/>
+    <path d="M 416,325 Q 572,305 728,325" fill="none" stroke="#e5bd59" stroke-width="1.3" opacity="0.72"/>
+
+    <!-- SLEEK LEBANESE CEDARWOOD MERCHANT HULL WITH ICONIC HORSE-HEAD (HIPPOS) PROW -->
+    <path d="M 304,352 C 322,340 342,348 344,368 C 334,378 338,398 358,434 L 782,434 C 814,412 832,374 846,326 C 858,348 854,386 838,426 C 814,492 764,558 692,566 L 456,566 C 384,558 332,492 318,424 C 312,396 296,386 286,384 C 284,368 292,358 304,352 Z" fill="url(#cedar-hull)" stroke="#f0cd74" stroke-width="1.8"/>
+
+    <!-- Carved cedar hull plank seams & keel band -->
+    <g fill="none" stroke="#2c1408" stroke-width="1.8" opacity="0.76">
+      <path d="M 332,458 C 460,478 688,478 818,458"/>
+      <path d="M 352,494 C 468,514 678,514 798,494"/>
+      <path d="M 382,530 C 482,548 664,548 766,530"/>
+    </g>
+
+    <!-- Carved Bronze Eye (Oculus) & Bridle on Hippos Horse-Head Prow -->
+    <circle cx="318" cy="368" r="4.5" fill="#fff0b5" stroke="#361d0a" stroke-width="1.2"/>
+    <path d="M 314,394 Q 332,402 346,392" fill="none" stroke="url(#gold-metal)" stroke-width="2.2"/>
+
+    <!-- Row of Miniature Round Burnished-Bronze Shields along Gunwale -->
+    <g fill="url(#gold-metal)" stroke="#2c1a08" stroke-width="1.2">
+      <circle cx="428" cy="442" r="11"/>
+      <circle cx="468" cy="446" r="11"/>
+      <circle cx="508" cy="448" r="11"/>
+      <circle cx="548" cy="449" r="11"/>
+      <circle cx="588" cy="449" r="11"/>
+      <circle cx="628" cy="448" r="11"/>
+      <circle cx="668" cy="446" r="11"/>
+      <circle cx="708" cy="442" r="11"/>
+    </g>
+
+    <!-- Miniature Bank of Cedar Oars tucked diagonally along lower hull -->
+    <g stroke="#d49c58" stroke-width="2.4" stroke-linecap="round" opacity="0.88">
+      <line x1="444" y1="484" x2="412" y2="578"/>
+      <line x1="482" y1="488" x2="452" y2="582"/>
+      <line x1="520" y1="490" x2="492" y2="584"/>
+      <line x1="558" y1="491" x2="532" y2="585"/>
+      <line x1="596" y1="491" x2="572" y2="585"/>
+      <line x1="634" y1="490" x2="612" y2="584"/>
+      <line x1="672" y1="488" x2="652" y2="582"/>
+      <line x1="710" y1="484" x2="692" y2="578"/>
+    </g>
+  </g>
+
+  <!-- HERO 2 (FOREGROUND LEFT): STACKED CORE-FORMED MEDITERRANEAN GLASS TRADE AMPHORAE -->
+  <g id="glass-amphorae">
+    <!-- Cast shadows -->
+    <ellipse cx="268" cy="688" rx="68" ry="14" fill="#030306" opacity="0.88"/>
+    <ellipse cx="352" cy="696" rx="58" ry="12" fill="#030306" opacity="0.86"/>
+
+    <!-- Upright Sea-Teal Core-Formed Glass Amphora on Bronze Ring Stand -->
+    <g transform="translate(262, 568)">
+      <!-- Bronze stand ring -->
+      <ellipse cx="0" cy="112" rx="26" ry="9" fill="none" stroke="url(#gold-metal)" stroke-width="3.5"/>
+      <!-- Twin glass handles -->
+      <path d="M -16,-62 C -46,-60 -46,-18 -28,-8" fill="none" stroke="#53a8ae" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 16,-62 C 46,-60 46,-18 28,-8" fill="none" stroke="#226870" stroke-width="6" stroke-linecap="round"/>
+      <!-- Sleek pointed-base amphora body -->
+      <path d="M -20,-86 L 20,-86 L 16,-54 C 42,-36 46,16 32,64 C 22,94 8,110 0,114 C -8,110 -22,94 -32,64 C -46,16 -42,-36 -16,-54 Z" fill="url(#glass-teal)" stroke="#9be0e2" stroke-width="1.4"/>
+      <!-- Flared golden glass lip rim -->
+      <ellipse cx="0" cy="-86" rx="24" ry="7" fill="url(#gold-metal)" stroke="#241a08" stroke-width="1"/>
+      <!-- Classic Phoenician feathered chevron golden glass trail inlays -->
+      <g fill="none" stroke="#f5d57d" stroke-width="2.2" opacity="0.85">
+        <path d="M -36,-10 L -24,-2 L -12,-10 L 0,-2 L 12,-10 L 24,-2 L 36,-10"/>
+        <path d="M -38,14 L -24,22 L -12,14 L 0,22 L 12,14 L 24,22 L 38,14"/>
+        <path d="M -34,38 L -22,46 L -10,38 L 2,46 L 14,38 L 26,46 L 34,38"/>
+      </g>
+      <!-- Crisp glassy specular streak -->
+      <path d="M -22,-42 C -30,-8 -28,38 -14,76" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity="0.52"/>
+    </g>
+
+    <!-- Resting Tilted Golden-Amber Glass Amphora leaning against the first -->
+    <g transform="translate(362, 654) rotate(58)">
+      <path d="M -14,-52 C -36,-50 -36,-14 -22,-6" fill="none" stroke="#f0c868" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 14,-52 C 36,-50 36,-14 22,-6" fill="none" stroke="#8c5a18" stroke-width="5" stroke-linecap="round"/>
+      <path d="M -16,-70 L 16,-70 L 13,-44 C 34,-28 36,14 25,54 C 17,78 6,90 0,94 C -6,90 -17,78 -25,54 C -36,14 -34,-28 -13,-44 Z" fill="url(#glass-amber)" stroke="#fae199" stroke-width="1.3"/>
+      <ellipse cx="0" cy="-70" rx="19" ry="5.5" fill="#fff0b5"/>
+      <!-- Feathered teal glass trails on amber amphora -->
+      <g fill="none" stroke="#6dc2c4" stroke-width="2" opacity="0.82">
+        <path d="M -28,0 L -18,7 L -8,0 L 2,7 L 12,0 L 22,7 L 28,0"/>
+        <path d="M -26,22 L -16,29 L -6,22 L 4,29 L 14,22 L 24,29"/>
+      </g>
+      <path d="M -16,-32 C -22,-4 -20,30 -10,60" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.5"/>
+    </g>
+  </g>
+
+  <!-- HERO 3 (FOREGROUND CENTER): SPIRALED SPINY MUREX SHELLS GLISTENING WITH TYRIAN ROYAL-PURPLE DYE -->
+  <g id="murex-shells">
+    <!-- Glistening Tyrian royal-purple dye puddle oozing beneath front shell onto dark obsidian -->
+    <ellipse cx="566" cy="692" rx="68" ry="14" fill="url(#tyrian-dye)" stroke="#b33d8e" stroke-width="1" opacity="0.92"/>
+    <ellipse cx="546" cy="690" rx="22" ry="4" fill="#d96ab5" opacity="0.38"/>
+
+    <!-- Rear Smaller Murex Shell -->
+    <g transform="translate(652, 622) rotate(18)">
+      <!-- Radiating calcified murex spines -->
+      <g stroke="#d9c6a4" stroke-width="2.6" stroke-linecap="round">
+        <line x1="-26" y1="-16" x2="-46" y2="-32"/>
+        <line x1="-10" y1="-28" x2="-16" y2="-52"/>
+        <line x1="12" y1="-26" x2="22" y2="-48"/>
+        <line x1="28" y1="-12" x2="48" y2="-24"/>
+        <line x1="24" y1="12" x2="44" y2="20"/>
+      </g>
+      <path d="M -42,8 C -36,-22 -8,-34 18,-26 C 36,-20 44,2 34,20 C 22,36 -18,32 -42,8 Z" fill="url(#murex-shell)" stroke="#f2e6cf" stroke-width="1.2"/>
+      <!-- Spiraled conical shell apex -->
+      <path d="M -42,8 L -64,14 L -38,-4 Z" fill="#a89476"/>
+      <ellipse cx="6" cy="4" rx="18" ry="12" fill="url(#tyrian-dye)" stroke="#d96ab5" stroke-width="1"/>
+    </g>
+
+    <!-- Main Hero Foreground Spiny Murex Shell -->
+    <g transform="translate(558, 646) rotate(-10)">
+      <!-- Sculpted calcified spines radiating from shell ribs -->
+      <g stroke="#e8d8b8" stroke-width="3.2" stroke-linecap="round">
+        <line x1="-38" y1="-20" x2="-66" y2="-40"/>
+        <line x1="-16" y1="-34" x2="-24" y2="-66"/>
+        <line x1="14" y1="-36" x2="26" y2="-68"/>
+        <line x1="40" y1="-20" x2="68" y2="-38"/>
+        <line x1="46" y1="6" x2="74" y2="12"/>
+        <line x1="-42" y1="16" x2="-68" y2="26"/>
+      </g>
+      <!-- Coiled spiny murex shell body + elongated siphonal canal -->
+      <path d="M -78,20 L -46,6 C -38,-30 -4,-44 28,-34 C 52,-26 62,4 48,28 C 32,50 -16,46 -46,24 L -78,20 Z" fill="url(#murex-shell)" stroke="#fae8c2" stroke-width="1.5"/>
+      <!-- Raised spiral growth ridges across shell dome -->
+      <path d="M -32,-12 C -12,-28 20,-28 40,-10" fill="none" stroke="#6b5842" stroke-width="2" opacity="0.72"/>
+      <path d="M -38,6 C -14,-10 22,-10 46,8" fill="none" stroke="#6b5842" stroke-width="2" opacity="0.72"/>
+      <!-- Glossy Glistening Tyrian Royal-Purple Dye inside the Shell Aperture -->
+      <ellipse cx="14" cy="14" rx="28" ry="16" fill="url(#tyrian-dye)" stroke="#c84da2" stroke-width="1.4"/>
+      <ellipse cx="6" cy="9" rx="11" ry="4.5" transform="rotate(-14 6 9)" fill="#f094d2" opacity="0.52"/>
+    </g>
+  </g>
+
+  <!-- HERO 4 (FOREGROUND RIGHT): CARVED IVORY WAX-TABLET DIPTYCH FRAMES & BRONZE STYLUS (ZERO READABLE TEXT) -->
+  <g id="ivory-wax-tablets" transform="translate(744, 548)">
+    <!-- Soft cast shadow onto plinth -->
+    <polygon points="10,148 256,162 232,68 4,58" fill="#030306" opacity="0.88" filter="url(#glow-soft)"/>
+
+    <!-- Left Hinged Ivory Wax-Tablet Leaf (tilted slightly upright) -->
+    <g transform="rotate(-12 65 80)">
+      <polygon points="10,20 116,12 126,136 20,144" fill="#706451" transform="translate(6,6)"/>
+      <polygon points="10,20 116,12 126,136 20,144" fill="url(#ivory-frame)" stroke="#fff7e2" stroke-width="1.5"/>
+      <!-- Recessed dark beeswax writing bed -->
+      <polygon points="22,32 104,26 112,124 30,130" fill="url(#beeswax-bed)" stroke="#5c4b34" stroke-width="1.4"/>
+      <!-- Purely abstract ruled guidelines & geometric tally notches in beeswax (ZERO letters, words, or digits) -->
+      <g stroke="#7d643d" stroke-width="1.1" opacity="0.62">
+        <line x1="30" y1="48" x2="98" y2="43"/>
+        <line x1="32" y1="68" x2="100" y2="63"/>
+        <line x1="34" y1="88" x2="102" y2="83"/>
+        <line x1="36" y1="108" x2="104" y2="103"/>
+      </g>
+      <!-- Abstract geometric tally strokes & wavy incised merchant marks -->
+      <g stroke="#c49d56" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.72">
+        <line x1="38" y1="42" x2="38" y2="52"/>
+        <line x1="46" y1="41" x2="46" y2="51"/>
+        <line x1="54" y1="41" x2="54" y2="51"/>
+        <circle cx="72" cy="45" r="4.5"/>
+        <path d="M 38,66 L 46,60 L 54,66 L 62,60"/>
+        <path d="M 74,64 L 90,62"/>
+        <line x1="40" y1="82" x2="48" y2="90"/>
+        <line x1="48" y1="82" x2="40" y2="90"/>
+        <circle cx="66" cy="85" r="4"/>
+        <path d="M 80,84 L 92,83"/>
+      </g>
+    </g>
+
+    <!-- Right Hinged Ivory Wax-Tablet Leaf -->
+    <g transform="translate(112, 16) rotate(10 60 72)">
+      <polygon points="8,14 118,22 108,144 -2,136" fill="#6b5f4c" transform="translate(6,6)"/>
+      <polygon points="8,14 118,22 108,144 -2,136" fill="url(#ivory-frame)" stroke="#fff7e2" stroke-width="1.5"/>
+      <!-- Recessed dark beeswax interior -->
+      <polygon points="20,28 106,34 98,130 12,124" fill="url(#beeswax-bed)" stroke="#5c4b34" stroke-width="1.4"/>
+      <!-- Purely abstract geometric ruled lines & wavy accounting marks (ZERO letters/text) -->
+      <g stroke="#7d643d" stroke-width="1.1" opacity="0.62">
+        <line x1="26" y1="46" x2="96" y2="51"/>
+        <line x1="24" y1="66" x2="94" y2="71"/>
+        <line x1="22" y1="86" x2="92" y2="91"/>
+        <line x1="20" y1="106" x2="90" y2="111"/>
+      </g>
+      <g stroke="#c49d56" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.72">
+        <path d="M 32,44 L 40,38 L 48,45"/>
+        <circle cx="64" cy="46" r="4"/>
+        <line x1="78" y1="42" x2="78" y2="52"/>
+        <line x1="84" y1="42" x2="84" y2="52"/>
+        <path d="M 30,64 L 54,66"/>
+        <path d="M 68,62 L 76,72 L 84,64"/>
+        <circle cx="38" cy="86" r="4.5"/>
+        <line x1="54" y1="82" x2="54" y2="92"/>
+        <line x1="62" y1="83" x2="62" y2="93"/>
+        <line x1="70" y1="84" x2="70" y2="94"/>
+      </g>
+    </g>
+
+    <!-- Twin Golden Hinge Rings joining the Ivory Diptych -->
+    <g fill="none" stroke="url(#gold-metal)" stroke-width="3.6">
+      <ellipse cx="122" cy="54" rx="10" ry="6"/>
+      <ellipse cx="120" cy="112" rx="10" ry="6"/>
+    </g>
+
+    <!-- Slender Chased Burnished-Bronze Stylus resting diagonally across the Ivory Frame -->
+    <g id="bronze-stylus" transform="translate(152, 96) rotate(-32)">
+      <!-- Drop shadow -->
+      <line x1="-102" y1="8" x2="108" y2="8" stroke="#050406" stroke-width="8" opacity="0.72" filter="url(#glow-soft)"/>
+      <!-- Flattened wax-smoothing spatula tail (right) + tapered pointed writing tip (left) -->
+      <path d="M -112,0 L -82,-4.5 L 74,-5.5 L 106,-11 L 112,0 L 106,11 L 74,5.5 L -82,4.5 Z" fill="url(#gold-metal)" stroke="#2c1f08" stroke-width="1.2"/>
+      <!-- Chased grip rings on bronze stylus -->
+      <g stroke="#362409" stroke-width="1.8">
+        <line x1="-22" y1="-5" x2="-22" y2="5"/>
+        <line x1="-12" y1="-5" x2="-12" y2="5"/>
+        <line x1="-2" y1="-5" x2="-2" y2="5"/>
+      </g>
+      <!-- Specular gold highlight -->
+      <line x1="-98" y1="-1.5" x2="96" y2="-3.5" stroke="#fff7d6" stroke-width="1.4" opacity="0.88"/>
+    </g>
+  </g>
+
+  <!-- 22 Floating Warm Golden Museum Dust Motes (keeping top-left x:0..420, y:0..110 clear) -->
+  <g fill="#f5d57d" filter="url(#glow-soft)">
+    <circle cx="478" cy="126" r="2.2" opacity="0.65"/>
+    <circle cx="638" cy="138" r="2.0" opacity="0.6"/>
+    <circle cx="752" cy="175" r="2.3" opacity="0.66"/>
+    <circle cx="848" cy="232" r="1.9" opacity="0.56"/>
+    <circle cx="432" cy="198" r="1.7" opacity="0.52"/>
+    <circle cx="912" cy="308" r="2.1" opacity="0.54"/>
+    <circle cx="348" cy="272" r="1.6" opacity="0.48"/>
+    <circle cx="952" cy="405" r="1.8" opacity="0.5"/>
+    <circle cx="235" cy="378" r="1.6" opacity="0.45"/>
+    <circle cx="888" cy="472" r="1.9" opacity="0.54"/>
+    <circle cx="205" cy="495" r="1.7" opacity="0.44"/>
+    <circle cx="985" cy="525" r="1.8" opacity="0.48"/>
+    <circle cx="472" cy="595" r="1.7" opacity="0.56"/>
+    <circle cx="672" cy="575" r="1.9" opacity="0.58"/>
+    <circle cx="765" cy="488" r="1.6" opacity="0.54"/>
+    <circle cx="388" cy="485" r="1.5" opacity="0.5"/>
+    <circle cx="578" cy="108" r="1.6" opacity="0.52"/>
+    <circle cx="715" cy="112" r="1.5" opacity="0.48"/>
+    <circle cx="312" cy="742" r="1.7" opacity="0.46"/>
+    <circle cx="628" cy="752" r="1.8" opacity="0.48"/>
+    <circle cx="892" cy="748" r="2.0" opacity="0.5"/>
+    <circle cx="525" cy="212" r="1.5" opacity="0.56"/>
+  </g>
+
+  <!-- Seamless obsidian vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

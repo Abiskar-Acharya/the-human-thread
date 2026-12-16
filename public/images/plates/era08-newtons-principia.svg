@@ -1,0 +1,317 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian void -->
+    <radialGradient id="np-bg" cx="52%" cy="48%" r="66%">
+      <stop offset="0%" stop-color="#1d1320"/>
+      <stop offset="44%" stop-color="#0f0b14"/>
+      <stop offset="80%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <!-- Chiaroscuro museum spotlight -->
+    <linearGradient id="np-spot" x1="50%" y1="0%" x2="52%" y2="86%">
+      <stop offset="0%" stop-color="#e8b8cc" stop-opacity="0.22"/>
+      <stop offset="38%" stop-color="#8a5068" stop-opacity="0.14"/>
+      <stop offset="76%" stop-color="#8a5068" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Mauve-rose rim backlight -->
+    <radialGradient id="np-rim-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c27494" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#8a5068" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#8a5068" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark sculpted slate museum plinth -->
+    <linearGradient id="np-slate-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221e2b"/>
+      <stop offset="52%" stop-color="#13111a"/>
+      <stop offset="100%" stop-color="#0a0a11"/>
+    </linearGradient>
+    <linearGradient id="np-slate-side" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090910"/>
+      <stop offset="32%" stop-color="#211928"/>
+      <stop offset="68%" stop-color="#2e1e2c"/>
+      <stop offset="100%" stop-color="#090910"/>
+    </linearGradient>
+
+    <!-- Optical crystal glass prism facets -->
+    <linearGradient id="np-glass-front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.46"/>
+      <stop offset="30%" stop-color="#d8e8ff" stop-opacity="0.24"/>
+      <stop offset="68%" stop-color="#8a5068" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#e8f2ff" stop-opacity="0.36"/>
+    </linearGradient>
+    <linearGradient id="np-glass-side" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2f8ff" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#6b80a6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#241c30" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <!-- Incoming crisp white beam of light -->
+    <linearGradient id="np-white-beam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#f7f4ff" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <!-- Jewel-like refracted spectral fan bands (fading smoothly into dark slate) -->
+    <linearGradient id="np-spec-red" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff5e6c" stop-opacity="0.88"/>
+      <stop offset="65%" stop-color="#c9364e" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#8a2038" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="np-spec-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffbb54" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#d48432" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#8a4c1c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="np-spec-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff07a" stop-opacity="0.82"/>
+      <stop offset="65%" stop-color="#c8b242" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#6b5e20" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="np-spec-emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5ce09e" stop-opacity="0.82"/>
+      <stop offset="65%" stop-color="#2c966b" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#164e3a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="np-spec-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#62c4ff" stop-opacity="0.82"/>
+      <stop offset="65%" stop-color="#2c7ec4" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#163c6e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="np-spec-violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c972b8" stop-opacity="0.82"/>
+      <stop offset="65%" stop-color="#8a5068" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#3c2038" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Burnished brass orbital gyroscope -->
+    <linearGradient id="np-brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fce5aa"/>
+      <stop offset="32%" stop-color="#d4a052"/>
+      <stop offset="66%" stop-color="#875c24"/>
+      <stop offset="100%" stop-color="#e5bc73"/>
+    </linearGradient>
+
+    <!-- Gleaming crimson-russet heirloom apple -->
+    <radialGradient id="np-apple" cx="34%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#f2846c"/>
+      <stop offset="28%" stop-color="#b83238"/>
+      <stop offset="66%" stop-color="#6e1824"/>
+      <stop offset="92%" stop-color="#360c14"/>
+      <stop offset="100%" stop-color="#22070e"/>
+    </radialGradient>
+
+    <!-- Closed antique leather-bound Principia folio -->
+    <linearGradient id="np-leather-cover" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64333d"/>
+      <stop offset="48%" stop-color="#3e1e26"/>
+      <stop offset="100%" stop-color="#1f0f15"/>
+    </linearGradient>
+    <linearGradient id="np-book-pages" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8d4b8"/>
+      <stop offset="50%" stop-color="#bfa284"/>
+      <stop offset="100%" stop-color="#7c6352"/>
+    </linearGradient>
+
+    <filter id="np-blur-lg" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="np-blur-sm" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="np-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep obsidian void -->
+  <rect width="1200" height="900" fill="url(#np-bg)"/>
+  <polygon points="440,0 820,0 1080,840 120,840" fill="url(#np-spot)"/>
+
+  <!-- Mauve-rose rim halo behind prism & gyroscope -->
+  <ellipse cx="600" cy="450" rx="410" ry="250" fill="url(#np-rim-halo)" filter="url(#np-blur-lg)"/>
+
+  <!-- Ground cast shadow under slate plinth -->
+  <ellipse cx="600" cy="774" rx="452" ry="60" fill="#030306" opacity="0.92" filter="url(#np-blur-sm)"/>
+
+  <!-- Sculpted dark slate diorama plinth -->
+  <g id="slate-plinth">
+    <path d="M 168,682 C 168,734 362,774 600,774 C 838,774 1032,734 1032,682 L 1032,710 C 1032,762 838,802 600,802 C 362,802 168,762 168,710 Z" fill="url(#np-slate-side)"/>
+    <ellipse cx="600" cy="682" rx="432" ry="92" fill="url(#np-slate-top)" stroke="#52374a" stroke-width="1.3"/>
+  </g>
+
+  <!-- CLOSED ANTIQUE LEATHER-BOUND FOLIO VOLUME (PRINCIPIA — ZERO TEXT, mid-right on slate) -->
+  <g id="leather-folio">
+    <!-- Cast shadow beneath book -->
+    <polygon points="562,672 868,588 994,656 690,746" fill="#040308" opacity="0.86" filter="url(#np-blur-sm)"/>
+    <!-- Bottom cover edge -->
+    <polygon points="564,658 854,580 976,642 686,728" fill="#221016" stroke="#5a343d" stroke-width="1"/>
+    <!-- Cream-gilded stacked page block -->
+    <polygon points="684,686 968,608 968,642 684,720" fill="url(#np-book-pages)"/>
+    <polygon points="572,624 684,686 684,720 572,658" fill="#a88c72"/>
+    <!-- Subtle page striations -->
+    <g stroke="#6c5244" stroke-width="0.8" opacity="0.55">
+      <line x1="686" y1="696" x2="966" y2="618"/>
+      <line x1="686" y1="704" x2="966" y2="626"/>
+      <line x1="686" y1="712" x2="966" y2="634"/>
+    </g>
+    <!-- Leather spine with 4 raised cords (upper-left edge of folio) -->
+    <path d="M 564,620 L 854,544 L 854,580 L 564,658 C 556,644 556,632 564,620 Z" fill="#2c151c" stroke="#7c4b56" stroke-width="1"/>
+    <!-- Top antique leather cover -->
+    <polygon points="564,620 854,544 976,604 686,686" fill="url(#np-leather-cover)" stroke="#a86d7b" stroke-width="1.2"/>
+    <!-- Pure geometric blind-tooled gold border & central diamond compass inlay (ZERO text!) -->
+    <polygon points="598,622 848,556 942,602 692,670" fill="none" stroke="url(#np-brass)" stroke-width="1.6" opacity="0.72"/>
+    <polygon points="614,622 844,562 924,602 696,662" fill="none" stroke="url(#np-brass)" stroke-width="0.9" opacity="0.5"/>
+    <!-- Embossed geometric centerpiece emblem (concentric ellipse + diamond, zero text) -->
+    <ellipse cx="770" cy="612" rx="44" ry="18" fill="none" stroke="url(#np-brass)" stroke-width="1.5" transform="rotate(-14 770 612)" opacity="0.78"/>
+    <polygon points="770,598 794,612 770,626 746,612" fill="none" stroke="url(#np-brass)" stroke-width="1.3" opacity="0.72"/>
+    <!-- Four gilded brass corner bosses -->
+    <polygon points="564,620 594,612 586,632" fill="url(#np-brass)"/>
+    <polygon points="854,544 832,550 866,562" fill="url(#np-brass)"/>
+    <polygon points="976,604 946,592 952,612" fill="url(#np-brass)"/>
+    <polygon points="686,686 664,672 710,678" fill="url(#np-brass)"/>
+  </g>
+
+  <!-- POISED BRASS ELLIPTICAL ORBITAL GYROSCOPE (Background right-center) -->
+  <g id="orbital-gyroscope">
+    <!-- Cast shadow of brass base on folio/slate -->
+    <ellipse cx="764" cy="542" rx="64" ry="18" fill="#040308" opacity="0.76" filter="url(#np-blur-sm)"/>
+    <!-- Turned brass pedestal base & spindle -->
+    <ellipse cx="764" cy="534" rx="52" ry="15" fill="url(#np-brass)" stroke="#5c3d19" stroke-width="1.2"/>
+    <rect x="758" y="458" width="12" height="74" rx="3" fill="url(#np-brass)" stroke="#5c3d19" stroke-width="0.9"/>
+
+    <!-- Outer vertical brass meridian gyroscope gimbal ring -->
+    <ellipse cx="764" cy="356" rx="116" ry="118" fill="none" stroke="url(#np-brass)" stroke-width="8"/>
+    <ellipse cx="764" cy="356" rx="120" ry="122" fill="none" stroke="#fff0c6" stroke-width="1.1" opacity="0.6"/>
+    <!-- Inner tilted Keplerian elliptical orbital ring -->
+    <ellipse cx="764" cy="356" rx="146" ry="52" fill="none" stroke="url(#np-brass)" stroke-width="5.5" transform="rotate(-24 764 356)"/>
+    <!-- Second orthogonal brass precession ring -->
+    <ellipse cx="764" cy="356" rx="108" ry="38" fill="none" stroke="url(#np-brass)" stroke-width="4" transform="rotate(32 764 356)" opacity="0.82"/>
+    <!-- Central golden gravitational focus sphere -->
+    <circle cx="752" cy="360" r="18" fill="url(#np-brass)" stroke="#fff2cc" stroke-width="1.2"/>
+    <!-- Orbiting tiny bronze-gold planet at aphelion on elliptical ring -->
+    <circle cx="888" cy="302" r="10" fill="url(#np-brass)" stroke="#fff4d4" stroke-width="1" filter="url(#np-glow)"/>
+    <!-- Top brass finial knob -->
+    <circle cx="764" cy="236" r="8" fill="url(#np-brass)" stroke="#5c3d19" stroke-width="1"/>
+  </g>
+
+  <!-- SPECTRAL LIGHT FAN & CRISP WHITE BEAM (passing through the crystal glass prism) -->
+  <g id="optical-spectrum">
+    <!-- Crisp incoming white beam from upper-left (keeps top-left pill zone 0..420, 0..110 clean & dark!) -->
+    <polygon points="184,234 494,394 484,412 172,250" fill="url(#np-white-beam)" filter="url(#np-blur-sm)" opacity="0.55"/>
+    <polygon points="182,238 492,398 486,408 176,246" fill="url(#np-white-beam)"/>
+
+    <!-- Subtle jewel-like dispersed spectral fan sweeping right across prism & dark slate -->
+    <g style="mix-blend-mode:screen" opacity="0.92">
+      <!-- Violet band (bottommost, highest refraction) -->
+      <polygon points="576,442 1044,672 1018,708 570,454" fill="url(#np-spec-violet)"/>
+      <!-- Cyan-Blue band -->
+      <polygon points="580,432 1068,634 1044,672 576,442" fill="url(#np-spec-cyan)"/>
+      <!-- Emerald-Green band -->
+      <polygon points="584,424 1086,596 1068,634 580,432" fill="url(#np-spec-emerald)"/>
+      <!-- Gold-Yellow band -->
+      <polygon points="588,416 1098,558 1086,596 584,424" fill="url(#np-spec-gold)"/>
+      <!-- Amber-Orange band -->
+      <polygon points="592,408 1106,520 1098,558 588,416" fill="url(#np-spec-amber)"/>
+      <!-- Crimson-Red band (topmost, least refraction) -->
+      <polygon points="596,400 1110,484 1106,520 592,408" fill="url(#np-spec-red)"/>
+    </g>
+    <!-- Soft spectral caustic bloom on dark slate & leather folio -->
+    <ellipse cx="816" cy="596" rx="180" ry="62" fill="#c4749c" opacity="0.16" filter="url(#np-blur-lg)"/>
+  </g>
+
+  <!-- RAZOR-CLEAR TRIANGULAR OPTICAL CRYSTAL GLASS PRISM (Center hero) -->
+  <g id="crystal-prism">
+    <!-- Cast crystal shadow with faint internal prismatic caustic on slate -->
+    <polygon points="418,622 628,622 692,664 468,664" fill="#040308" opacity="0.82" filter="url(#np-blur-sm)"/>
+    <polygon points="540,636 636,636 668,654 568,654" fill="#d994c4" opacity="0.22" filter="url(#np-blur-sm)"/>
+
+    <!-- Rear prism back-left oblique glass face -->
+    <polygon points="528,242 586,214 666,574 612,622" fill="url(#np-glass-side)" stroke="#e4f0ff" stroke-width="1.2" stroke-opacity="0.55"/>
+    <!-- Internal glass base plane visible through clear crystal -->
+    <polygon points="424,622 612,622 666,574 494,574" fill="#2c243a" opacity="0.45" stroke="#c8d8f2" stroke-width="0.9" stroke-opacity="0.5"/>
+    <!-- Internal refracted white-to-spectrum light ray inside crystal -->
+    <polygon points="484,404 594,400 572,452 480,414" fill="#ffffff" opacity="0.52" filter="url(#np-blur-sm)"/>
+    <polygon points="486,404 592,404 574,448 482,412" fill="#f7eeff" opacity="0.65"/>
+
+    <!-- Front crisp equilateral triangular crystal glass face -->
+    <polygon points="528,242 424,622 612,622" fill="url(#np-glass-front)" stroke="#ffffff" stroke-width="1.8" stroke-opacity="0.82"/>
+    <!-- Top-right specular bevel highlight plane -->
+    <polygon points="528,242 586,214 666,574 612,622" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.68"/>
+    <!-- Internal razor-sharp specular facet reflection streaks -->
+    <polygon points="528,256 492,404 522,404 540,286" fill="#ffffff" opacity="0.22"/>
+    <line x1="528" y1="242" x2="612" y2="622" stroke="#ffffff" stroke-width="2.4" opacity="0.86"/>
+    <line x1="528" y1="242" x2="424" y2="622" stroke="#e4f2ff" stroke-width="1.8" opacity="0.72"/>
+    <!-- Bright pinpoint star glint where white beam strikes crystal face -->
+    <g transform="translate(486, 405)" filter="url(#np-glow)">
+      <circle cx="0" cy="0" r="6" fill="#ffffff"/>
+      <line x1="-18" y1="0" x2="18" y2="0" stroke="#ffffff" stroke-width="1.4" opacity="0.85"/>
+      <line x1="0" y1="-18" x2="0" y2="18" stroke="#ffffff" stroke-width="1.4" opacity="0.85"/>
+    </g>
+    <!-- Secondary glint on exit face -->
+    <circle cx="585" cy="422" r="5" fill="#fff6e8" opacity="0.9" filter="url(#np-glow)"/>
+  </g>
+
+  <!-- GLEAMING CRIMSON-RUSSET HEIRLOOM APPLE (Foreground left on dark slate) -->
+  <g id="heirloom-apple">
+    <!-- Cast shadow beneath apple -->
+    <ellipse cx="326" cy="702" rx="74" ry="20" fill="#040308" opacity="0.9" filter="url(#np-blur-sm)"/>
+    <!-- Sculpted apple body with dimpled crown -->
+    <path d="M 324,598
+             C 298,582 260,598 258,638
+             C 256,676 284,708 314,708
+             C 320,708 324,704 328,704
+             C 332,704 336,708 344,708
+             C 374,708 398,676 396,638
+             C 394,598 358,582 324,598 Z"
+          fill="url(#np-apple)" stroke="#d97a82" stroke-width="1" stroke-opacity="0.58"/>
+    <!-- Subtle russet & golden heirloom skin speckles -->
+    <path d="M 278,618 C 288,606 306,602 316,608" fill="none" stroke="#ffd8b4" stroke-width="4" stroke-linecap="round" opacity="0.55" filter="url(#np-blur-sm)"/>
+    <ellipse cx="290" cy="624" rx="12" ry="18" fill="#ffe6d0" opacity="0.28" transform="rotate(24 290 624)"/>
+    <!-- Mauve-rose rim bounce light along lower right cheek -->
+    <path d="M 358,696 C 382,684 394,660 392,634" fill="none" stroke="#c77a98" stroke-width="2" opacity="0.62" stroke-linecap="round"/>
+    <!-- Top stem cavity shadow -->
+    <ellipse cx="326" cy="602" rx="14" ry="5" fill="#2b0c12" opacity="0.72"/>
+    <!-- Curved woody stem -->
+    <path d="M 326,602 C 326,584 334,568 346,562" fill="none" stroke="#5e3a28" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Crisp dark emerald-olive heirloom leaf -->
+    <path d="M 332,578 C 350,558 378,556 392,570 C 374,582 350,586 332,578 Z" fill="#3a5938" stroke="#8cb282" stroke-width="0.9"/>
+    <path d="M 334,578 Q 362,568 386,570" fill="none" stroke="#7da374" stroke-width="0.9" opacity="0.7"/>
+  </g>
+
+  <!-- 24 Luminous prism dust motes & optical sparkles -->
+  <g id="dust-motes">
+    <circle cx="486" cy="216" r="1.8" fill="#ffffff" opacity="0.72" filter="url(#np-glow)"/>
+    <circle cx="628" cy="184" r="2" fill="#e5b0c4" opacity="0.62" filter="url(#np-glow)"/>
+    <circle cx="752" cy="158" r="1.6" fill="#fce5aa" opacity="0.68"/>
+    <circle cx="888" cy="216" r="1.9" fill="#d994af" opacity="0.58"/>
+    <circle cx="964" cy="322" r="1.6" fill="#fce5aa" opacity="0.62"/>
+    <circle cx="998" cy="442" r="1.8" fill="#ffbb54" opacity="0.68" filter="url(#np-glow)"/>
+    <circle cx="932" cy="524" r="1.7" fill="#5ce09e" opacity="0.65"/>
+    <circle cx="882" cy="576" r="1.9" fill="#62c4ff" opacity="0.68" filter="url(#np-glow)"/>
+    <circle cx="826" cy="618" r="1.6" fill="#c972b8" opacity="0.68"/>
+    <circle cx="384" cy="312" r="1.6" fill="#ffffff" opacity="0.7"/>
+    <circle cx="296" cy="288" r="1.5" fill="#f7f4ff" opacity="0.65"/>
+    <circle cx="242" cy="436" r="1.7" fill="#d994af" opacity="0.48"/>
+    <circle cx="212" cy="558" r="1.5" fill="#c7829e" opacity="0.44"/>
+    <circle cx="418" cy="534" r="1.5" fill="#e5b0c4" opacity="0.56"/>
+    <circle cx="512" cy="672" r="1.6" fill="#fce5aa" opacity="0.58"/>
+    <circle cx="688" cy="726" r="1.5" fill="#c972b8" opacity="0.55"/>
+    <circle cx="1028" cy="558" r="1.7" fill="#62c4ff" opacity="0.56"/>
+    <circle cx="1054" cy="382" r="1.4" fill="#d994af" opacity="0.42"/>
+    <circle cx="648" cy="288" r="1.6" fill="#fce5aa" opacity="0.64"/>
+    <circle cx="446" cy="148" r="1.4" fill="#e5b0c4" opacity="0.45"/>
+    <circle cx="842" cy="442" r="1.5" fill="#ffbb54" opacity="0.62"/>
+    <circle cx="696" cy="488" r="1.6" fill="#fff07a" opacity="0.65"/>
+    <circle cx="348" cy="522" r="1.5" fill="#e5b0c4" opacity="0.52"/>
+    <circle cx="942" cy="664" r="1.5" fill="#d994af" opacity="0.5"/>
+  </g>
+</svg>

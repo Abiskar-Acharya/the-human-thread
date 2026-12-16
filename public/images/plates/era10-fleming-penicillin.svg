@@ -1,0 +1,318 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian museum void -->
+    <radialGradient id="voidBg" cx="52%" cy="48%" r="66%">
+      <stop offset="0%" stop-color="#131915"/>
+      <stop offset="38%" stop-color="#0b0f0d"/>
+      <stop offset="74%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Scientific macro overhead spotlight -->
+    <linearGradient id="spotCone" x1="54%" y1="0%" x2="50%" y2="88%">
+      <stop offset="0%" stop-color="#d4e4c4" stop-opacity="0.16"/>
+      <stop offset="38%" stop-color="#6b8a4b" stop-opacity="0.1"/>
+      <stop offset="74%" stop-color="#5d7040" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Olive-emerald rim aura -->
+    <radialGradient id="oliveEmeraldHalo" cx="52%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#589e72" stop-opacity="0.34"/>
+      <stop offset="42%" stop-color="#5d7040" stop-opacity="0.22"/>
+      <stop offset="76%" stop-color="#253622" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Vignette -->
+    <radialGradient id="edgeVignette" cx="50%" cy="50%" r="58%">
+      <stop offset="56%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#08080e" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Dark lab slate surface -->
+    <linearGradient id="slateSurface" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#222824"/>
+      <stop offset="48%" stop-color="#141717"/>
+      <stop offset="100%" stop-color="#090a0e"/>
+    </linearGradient>
+
+    <linearGradient id="slateEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0c10"/>
+      <stop offset="28%" stop-color="#2c3a29"/>
+      <stop offset="54%" stop-color="#5d7040"/>
+      <stop offset="80%" stop-color="#212922"/>
+      <stop offset="100%" stop-color="#090a0e"/>
+    </linearGradient>
+
+    <!-- Luminous translucent amber nutrient agar -->
+    <radialGradient id="amberAgar" cx="46%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#f2c464"/>
+      <stop offset="34%" stop-color="#c98e30"/>
+      <stop offset="72%" stop-color="#7c5319"/>
+      <stop offset="94%" stop-color="#4d3412"/>
+      <stop offset="100%" stop-color="#35240d"/>
+    </radialGradient>
+
+    <!-- Pristine luminous zone-of-inhibition halo inside agar -->
+    <radialGradient id="inhibitionHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4c4" stop-opacity="0.9"/>
+      <stop offset="48%" stop-color="#e3c674" stop-opacity="0.54"/>
+      <stop offset="78%" stop-color="#8db86c" stop-opacity="0.28"/>
+      <stop offset="92%" stop-color="#c4943a" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#7c5319" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Velvety emerald-teal Penicillium notatum mold colony -->
+    <radialGradient id="penicilliumCore" cx="46%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#174036"/>
+      <stop offset="34%" stop-color="#256d57"/>
+      <stop offset="64%" stop-color="#409673"/>
+      <stop offset="84%" stop-color="#8cc29f"/>
+      <stop offset="96%" stop-color="#edf4e8"/>
+      <stop offset="100%" stop-color="#dce8d5" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Crystal-clear borosilicate glass wall -->
+    <linearGradient id="glassWall" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d8ebd8" stop-opacity="0.58"/>
+      <stop offset="16%" stop-color="#729478" stop-opacity="0.24"/>
+      <stop offset="48%" stop-color="#e8f5e8" stop-opacity="0.14"/>
+      <stop offset="82%" stop-color="#98b88c" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#e2f2df" stop-opacity="0.62"/>
+    </linearGradient>
+
+    <linearGradient id="glassCaustic" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5d7040" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#d9ab50" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#8ec27e" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#5d7040" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Golden bacterial colony micro-domes -->
+    <radialGradient id="bactGold" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#fff8d4"/>
+      <stop offset="45%" stop-color="#e8b848"/>
+      <stop offset="100%" stop-color="#8c5e14"/>
+    </radialGradient>
+
+    <!-- Inoculating loop steel & ebonite handle -->
+    <linearGradient id="steelRod" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5e685c"/>
+      <stop offset="50%" stop-color="#e6eee2"/>
+      <stop offset="100%" stop-color="#3a423a"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="blurLg" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="blurMd" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="softGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. OBSIDIAN VOID & SCIENTIFIC SPOTLIGHT -->
+  <rect width="1200" height="900" fill="url(#voidBg)"/>
+  <polygon points="500,-20 940,-20 1120,880 120,880" fill="url(#spotCone)"/>
+  <ellipse cx="585" cy="495" rx="430" ry="260" fill="url(#oliveEmeraldHalo)" filter="url(#blurLg)"/>
+
+  <!-- 2. DARK LABORATORY SLATE STAGE & GLASS CAUSTICS -->
+  <g id="lab-slate">
+    <ellipse cx="600" cy="774" rx="472" ry="62" fill="#030306" opacity="0.94" filter="url(#blurMd)"/>
+    <ellipse cx="600" cy="676" rx="462" ry="118" fill="url(#slateSurface)" stroke="#2d382b" stroke-width="1.4"/>
+    <path d="M138,676 A462,118 0 0,0 1062,676 L1062,700 A462,118 0 0,1 138,700 Z" fill="url(#slateEdge)" opacity="0.88"/>
+
+    <!-- Deep shadow & glowing refracted amber-emerald caustic under petri dish -->
+    <ellipse cx="580" cy="642" rx="342" ry="128" fill="#040407" opacity="0.86" filter="url(#blurMd)"/>
+    <ellipse cx="580" cy="664" rx="318" ry="96" fill="url(#glassCaustic)" filter="url(#blurMd)"/>
+  </g>
+
+  <!-- 3. SLENDER LAB INOCULATING WIRE LOOP (RIGHT FOREGROUND SUPPORTING ARTIFACT) -->
+  <g id="inoculating-loop" transform="translate(888,696) rotate(-24)">
+    <!-- Dark ebonite knurled handle -->
+    <rect x="44" y="-8" width="168" height="16" rx="6" fill="#181c1a" stroke="#4c5c46" stroke-width="1.2"/>
+    <line x1="56" y1="-4" x2="200" y2="-4" stroke="#6f8464" stroke-width="1.8" opacity="0.5"/>
+    <!-- Brass chuck collet -->
+    <rect x="18" y="-6" width="28" height="12" rx="2" fill="#9c8044" stroke="#e4cb86" stroke-width="1"/>
+    <!-- Platinum-nichrome wire shaft & tiny calibrated loop -->
+    <line x1="-112" y1="0" x2="18" y2="0" stroke="url(#steelRod)" stroke-width="2.6"/>
+    <ellipse cx="-122" cy="0" rx="11" ry="6" fill="none" stroke="#dce8d6" stroke-width="2.2"/>
+  </g>
+
+  <!-- 4. HERO MACRO DIORAMA: FLEMING'S 1928 GLASS PETRI DISH -->
+  <g id="petri-dish">
+    <!-- A. BOTTOM GLASS DISH BASE & REFRACTED OUTER WALL -->
+    <!-- Bottom glass contact meniscus ring -->
+    <ellipse cx="578" cy="592" rx="314" ry="144" fill="#121814" stroke="#9eb896" stroke-width="2.4" opacity="0.78"/>
+    <!-- Translucent amber nutrient agar volume thickness -->
+    <path d="M276,536 L276,584 A302,138 0 0,0 880,584 L880,536 Z" fill="#634014" opacity="0.88"/>
+    <!-- Top surface of luminous translucent amber nutrient agar -->
+    <ellipse cx="578" cy="536" rx="302" ry="138" fill="url(#amberAgar)" stroke="#e6b85c" stroke-width="1.4"/>
+
+    <!-- Subtle inner agar radial gloss -->
+    <ellipse cx="578" cy="536" rx="294" ry="132" fill="none" stroke="#f5d98c" stroke-width="1.2" opacity="0.45"/>
+
+    <!-- B. DRAMATIC PRISTINE HALO OF INHIBITION (CLEARED RING AROUND PENICILLIUM) -->
+    <!-- Positioned slightly left-center of dish so bacterial colonies crowd the right/outer perimeter -->
+    <ellipse cx="526" cy="522" rx="176" ry="86" fill="url(#inhibitionHalo)" filter="url(#softGlow)"/>
+    <!-- Crisp scientific ring edge showing sharp lysis boundary -->
+    <ellipse cx="526" cy="522" rx="164" ry="80" fill="none" stroke="#fff3c4" stroke-width="1.6" stroke-dasharray="10 6" opacity="0.44"/>
+    <ellipse cx="526" cy="522" rx="146" ry="70" fill="none" stroke="#a6d68e" stroke-width="1.2" opacity="0.34"/>
+
+    <!-- C. GOLDEN BACTERIAL COLONIES (STAPHYLOCOCCUS) OUTSIDE THE INHIBITION HALO -->
+    <!-- Dense healthy golden colonies in the far outer & right regions -->
+    <g id="bacterial-colonies">
+      <!-- Right dense arc -->
+      <ellipse cx="754" cy="482" rx="13" ry="7" fill="url(#bactGold)"/>
+      <ellipse cx="786" cy="502" rx="15" ry="8" fill="url(#bactGold)"/>
+      <ellipse cx="816" cy="526" rx="14" ry="7.5" fill="url(#bactGold)"/>
+      <ellipse cx="764" cy="518" rx="12" ry="6.5" fill="url(#bactGold)"/>
+      <ellipse cx="792" cy="548" rx="16" ry="8.5" fill="url(#bactGold)"/>
+      <ellipse cx="742" cy="544" rx="11" ry="6" fill="url(#bactGold)"/>
+      <ellipse cx="834" cy="552" rx="12" ry="6.5" fill="url(#bactGold)"/>
+      <ellipse cx="776" cy="576" rx="14" ry="7.5" fill="url(#bactGold)"/>
+      <ellipse cx="808" cy="588" rx="11" ry="6" fill="url(#bactGold)"/>
+      <ellipse cx="734" cy="586" rx="13" ry="7" fill="url(#bactGold)"/>
+      <ellipse cx="708" cy="608" rx="15" ry="8" fill="url(#bactGold)"/>
+      <ellipse cx="758" cy="614" rx="12" ry="6.5" fill="url(#bactGold)"/>
+      <ellipse cx="672" cy="628" rx="14" ry="7.5" fill="url(#bactGold)"/>
+      <ellipse cx="628" cy="642" rx="13" ry="7" fill="url(#bactGold)"/>
+      <ellipse cx="722" cy="458" rx="12" ry="6.5" fill="url(#bactGold)"/>
+      <ellipse cx="766" cy="454" rx="11" ry="6" fill="url(#bactGold)"/>
+      <ellipse cx="688" cy="442" rx="13" ry="7" fill="url(#bactGold)"/>
+      <ellipse cx="642" cy="426" rx="12" ry="6.5" fill="url(#bactGold)"/>
+      <ellipse cx="732" cy="432" rx="10" ry="5.5" fill="url(#bactGold)"/>
+      <!-- Outer left & bottom rim colonies outside the cleared halo -->
+      <ellipse cx="576" cy="416" rx="11" ry="6" fill="url(#bactGold)"/>
+      <ellipse cx="524" cy="414" rx="12" ry="6.5" fill="url(#bactGold)"/>
+      <ellipse cx="472" cy="422" rx="10" ry="5.5" fill="url(#bactGold)"/>
+      <ellipse cx="424" cy="434" rx="11" ry="6" fill="url(#bactGold)"/>
+      <ellipse cx="362" cy="466" rx="12" ry="6.5" fill="url(#bactGold)"/>
+      <ellipse cx="322" cy="496" rx="13" ry="7" fill="url(#bactGold)"/>
+      <ellipse cx="308" cy="534" rx="14" ry="7.5" fill="url(#bactGold)"/>
+      <ellipse cx="326" cy="568" rx="13" ry="7" fill="url(#bactGold)"/>
+      <ellipse cx="358" cy="598" rx="12" ry="6.5" fill="url(#bactGold)"/>
+      <ellipse cx="404" cy="624" rx="14" ry="7.5" fill="url(#bactGold)"/>
+      <ellipse cx="456" cy="638" rx="13" ry="7" fill="url(#bactGold)"/>
+      <ellipse cx="512" cy="648" rx="15" ry="8" fill="url(#bactGold)"/>
+      <ellipse cx="572" cy="648" rx="14" ry="7.5" fill="url(#bactGold)"/>
+      <!-- Smaller scattered satellite colonies -->
+      <ellipse cx="844" cy="512" rx="8" ry="4.5" fill="url(#bactGold)"/>
+      <ellipse cx="822" cy="488" rx="9" ry="5" fill="url(#bactGold)"/>
+      <ellipse cx="798" cy="468" rx="8" ry="4.5" fill="url(#bactGold)"/>
+      <ellipse cx="662" cy="602" rx="9" ry="5" fill="url(#bactGold)"/>
+      <ellipse cx="698" cy="562" rx="8" ry="4.5" fill="url(#bactGold)" opacity="0.72"/>
+      <ellipse cx="712" cy="508" rx="7" ry="4" fill="url(#bactGold)" opacity="0.62"/>
+      <ellipse cx="696" cy="476" rx="8" ry="4.5" fill="url(#bactGold)" opacity="0.68"/>
+      <!-- Ghosted/lysed translucent micro-colonies right at the edge of the inhibition halo -->
+      <ellipse cx="678" cy="532" rx="6" ry="3.2" fill="#e6c87a" opacity="0.34"/>
+      <ellipse cx="666" cy="566" rx="6" ry="3.2" fill="#e6c87a" opacity="0.32"/>
+      <ellipse cx="634" cy="596" rx="6.5" ry="3.4" fill="#e6c87a" opacity="0.3"/>
+      <ellipse cx="648" cy="466" rx="6" ry="3.2" fill="#e6c87a" opacity="0.32"/>
+      <ellipse cx="364" cy="542" rx="6" ry="3.2" fill="#e6c87a" opacity="0.3"/>
+    </g>
+
+    <!-- D. HERO JEWEL: VELVETY EMERALD-TEAL PENICILLIUM NOTATUM MOLD COLONY -->
+    <g id="penicillium-colony" transform="translate(524,518)">
+      <!-- Outer soft snow-white hyphal velvet ring -->
+      <ellipse cx="0" cy="4" rx="78" ry="42" fill="#1b3024" opacity="0.55" filter="url(#softGlow)"/>
+      <path d="M-74,2 C-76,-22 -46,-40 0,-40 C48,-40 76,-20 74,2 C72,24 44,40 0,40 C-46,40 -72,24 -74,2 Z" fill="url(#penicilliumCore)" stroke="#eef5ea" stroke-width="2" opacity="0.96"/>
+
+      <!-- Scalloped velvety emerald-teal growth rings & radial spore furrows -->
+      <ellipse cx="0" cy="0" rx="56" ry="29" fill="none" stroke="#85cfa8" stroke-width="2" stroke-dasharray="6 4" opacity="0.72"/>
+      <ellipse cx="0" cy="0" rx="36" ry="18" fill="#1e5947" stroke="#5bb38b" stroke-width="1.6"/>
+      <ellipse cx="0" cy="-2" rx="18" ry="9" fill="#12362c" stroke="#7fd1a8" stroke-width="1.2"/>
+
+      <!-- Sculpted radial velvet colony folds -->
+      <g stroke="#92d6b4" stroke-width="1.3" opacity="0.56" stroke-linecap="round">
+        <line x1="0" y1="-2" x2="-58" y2="-16"/>
+        <line x1="0" y1="-2" x2="-38" y2="-30"/>
+        <line x1="0" y1="-2" x2="0" y2="-34"/>
+        <line x1="0" y1="-2" x2="40" y2="-28"/>
+        <line x1="0" y1="-2" x2="62" y2="-12"/>
+        <line x1="0" y1="-2" x2="58" y2="14"/>
+        <line x1="0" y1="-2" x2="34" y2="28"/>
+        <line x1="0" y1="-2" x2="-4" y2="32"/>
+        <line x1="0" y1="-2" x2="-40" y2="26"/>
+        <line x1="0" y1="-2" x2="-60" y2="10"/>
+      </g>
+
+      <!-- Tiny glistening amber exudate droplets ("penicillin tears") on mold surface -->
+      <g filter="url(#softGlow)">
+        <circle cx="-18" cy="-10" r="3.4" fill="#ffe794"/>
+        <circle cx="22" cy="-6" r="2.8" fill="#ffe794"/>
+        <circle cx="6" cy="10" r="3.1" fill="#ffe794"/>
+        <circle cx="-26" cy="8" r="2.4" fill="#fff2be"/>
+        <circle cx="34" cy="6" r="2.2" fill="#fff2be"/>
+      </g>
+    </g>
+
+    <!-- E. CRYSTAL-CLEAR BOROSILICATE GLASS PETRI DISH WALLS & OFFSET LID -->
+    <!-- Vertical transparent glass dish side wall -->
+    <path d="M264,512 L264,592 A314,144 0 0,0 892,592 L892,512 A314,144 0 0,1 264,512 Z" fill="url(#glassWall)" stroke="#d2e6d0" stroke-width="1.8"/>
+    <!-- Upper dish rim ellipse -->
+    <ellipse cx="578" cy="512" rx="314" ry="144" fill="none" stroke="#e4f2e0" stroke-width="3.2" opacity="0.82"/>
+    <ellipse cx="578" cy="512" rx="306" ry="139" fill="none" stroke="#6c8c68" stroke-width="1.4" opacity="0.65"/>
+
+    <!-- Slightly offset crystal glass petri dish lid resting ajar to upper-left (classic museum presentation) -->
+    <g id="petri-lid" transform="translate(-26,-54)">
+      <!-- Translucent lid skirt -->
+      <path d="M254,484 L254,518 A324,148 0 0,0 902,518 L902,484 A324,148 0 0,1 254,484 Z" fill="url(#glassWall)" opacity="0.58" stroke="#c8dec4" stroke-width="1.4"/>
+      <!-- Top crystal glass lid pane -->
+      <ellipse cx="578" cy="484" rx="324" ry="148" fill="#d8ecd4" opacity="0.08" stroke="#eef7eb" stroke-width="2.6"/>
+      <!-- Crisp curved museum spotlight specular reflections across lid glass -->
+      <path d="M326,422 C416,368 552,348 678,360" fill="none" stroke="#ffffff" stroke-width="4.2" opacity="0.58" stroke-linecap="round"/>
+      <path d="M354,432 C432,386 544,368 648,376" fill="none" stroke="#b6d9a6" stroke-width="2" opacity="0.45" stroke-linecap="round"/>
+      <path d="M778,566 C836,542 874,510 886,480" fill="none" stroke="#ffffff" stroke-width="2.8" opacity="0.45" stroke-linecap="round"/>
+    </g>
+
+    <!-- Front curved glass specular highlights on bottom dish wall -->
+    <path d="M326,574 L326,646" stroke="#ffffff" stroke-width="6" opacity="0.34" stroke-linecap="round"/>
+    <path d="M342,582 L342,652" stroke="#d9f0d5" stroke-width="2.2" opacity="0.52" stroke-linecap="round"/>
+    <path d="M838,572 L838,642" stroke="#a6cf96" stroke-width="4" opacity="0.38" stroke-linecap="round"/>
+  </g>
+
+  <!-- 5. LUMINOUS MICROSCOPIC SPORE & LIGHT MOTES -->
+  <g id="spore-motes">
+    <g fill="#d8ebd0" opacity="0.68">
+      <circle cx="496" cy="212" r="1.6"/>
+      <circle cx="588" cy="184" r="1.4"/>
+      <circle cx="694" cy="208" r="1.7"/>
+      <circle cx="798" cy="236" r="1.5"/>
+      <circle cx="436" cy="276" r="1.4"/>
+      <circle cx="542" cy="262" r="1.8"/>
+      <circle cx="654" cy="256" r="1.3"/>
+      <circle cx="868" cy="292" r="1.5"/>
+      <circle cx="364" cy="336" r="1.4"/>
+      <circle cx="484" cy="348" r="1.5"/>
+      <circle cx="752" cy="322" r="1.6"/>
+      <circle cx="928" cy="364" r="1.4"/>
+      <circle cx="294" cy="408" r="1.3"/>
+      <circle cx="964" cy="442" r="1.5"/>
+      <circle cx="232" cy="494" r="1.2"/>
+      <circle cx="988" cy="528" r="1.4"/>
+      <circle cx="268" cy="638" r="1.3"/>
+      <circle cx="942" cy="624" r="1.4"/>
+    </g>
+    <!-- Glowing emerald & golden antibiotic luminescence motes above colony -->
+    <g opacity="0.72" filter="url(#softGlow)">
+      <circle cx="516" cy="422" r="2.5" fill="#7ce0ae"/>
+      <circle cx="556" cy="392" r="2.2" fill="#7ce0ae"/>
+      <circle cx="482" cy="456" r="2" fill="#a5cf7e"/>
+      <circle cx="598" cy="436" r="2.2" fill="#f2cf72"/>
+      <circle cx="642" cy="382" r="1.9" fill="#9bc774"/>
+    </g>
+  </g>
+
+  <!-- 6. SEAMLESS MUSEUM CARD VIGNETTE -->
+  <rect width="1200" height="900" fill="url(#edgeVignette)" pointer-events="none"/>
+</svg>

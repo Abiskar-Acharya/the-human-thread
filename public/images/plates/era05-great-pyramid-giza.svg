@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian void -->
+    <radialGradient id="bg-obsidian" cx="52%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#1d1812"/>
+      <stop offset="38%" stop-color="#0f0d11"/>
+      <stop offset="76%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#050509"/>
+    </radialGradient>
+
+    <!-- Museum spotlight cone -->
+    <linearGradient id="spot-beam" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#f0cb6c" stop-opacity="0.28"/>
+      <stop offset="48%" stop-color="#b89030" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Radiant apex gold halo -->
+    <radialGradient id="apex-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff0b5" stop-opacity="0.68"/>
+      <stop offset="28%" stop-color="#d8aa42" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#b89030" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#b89030" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- White Tura limestone casing (sunlit left face) -->
+    <linearGradient id="tura-lit" x1="15%" y1="5%" x2="88%" y2="95%">
+      <stop offset="0%" stop-color="#fff8e8"/>
+      <stop offset="25%" stop-color="#efe5cf"/>
+      <stop offset="62%" stop-color="#d2c3a7"/>
+      <stop offset="92%" stop-color="#a69579"/>
+      <stop offset="100%" stop-color="#87755b"/>
+    </linearGradient>
+
+    <!-- Tura limestone casing (chiaroscuro right shadow face) -->
+    <linearGradient id="tura-shadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#695c4b"/>
+      <stop offset="32%" stop-color="#3c342b"/>
+      <stop offset="72%" stop-color="#1e1a18"/>
+      <stop offset="100%" stop-color="#0f0d10"/>
+    </linearGradient>
+
+    <!-- Gilded Electrum Pyramidion Capstone -->
+    <linearGradient id="electrum-lit" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#fff8d6"/>
+      <stop offset="35%" stop-color="#f2cb63"/>
+      <stop offset="72%" stop-color="#c99b34"/>
+      <stop offset="100%" stop-color="#8d6818"/>
+    </linearGradient>
+    <linearGradient id="electrum-shadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b89030"/>
+      <stop offset="50%" stop-color="#765614"/>
+      <stop offset="100%" stop-color="#382708"/>
+    </linearGradient>
+
+    <!-- Desert stone plinth -->
+    <linearGradient id="desert-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27211d"/>
+      <stop offset="48%" stop-color="#171416"/>
+      <stop offset="100%" stop-color="#0c0b10"/>
+    </linearGradient>
+    <linearGradient id="desert-edge-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#201a16"/>
+      <stop offset="100%" stop-color="#0a090d"/>
+    </linearGradient>
+    <linearGradient id="desert-edge-r" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121014"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </linearGradient>
+
+    <!-- Core granite masonry block colors for cutaway corner -->
+    <linearGradient id="granite-lit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b3835a"/>
+      <stop offset="55%" stop-color="#805739"/>
+      <stop offset="100%" stop-color="#533520"/>
+    </linearGradient>
+    <linearGradient id="granite-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5a3b26"/>
+      <stop offset="100%" stop-color="#281810"/>
+    </linearGradient>
+    <linearGradient id="granite-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d2a577"/>
+      <stop offset="100%" stop-color="#906643"/>
+    </linearGradient>
+
+    <!-- Gold rim stroke -->
+    <linearGradient id="gold-edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0b3"/>
+      <stop offset="50%" stop-color="#b89030"/>
+      <stop offset="100%" stop-color="#5a410f"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="glow-strong" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glow-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadow-soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+
+    <radialGradient id="vignette" cx="50%" cy="50%" r="72%">
+      <stop offset="58%" stop-color="#08080e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050509" stop-opacity="0.92"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Obsidian background -->
+  <rect width="1200" height="900" fill="url(#bg-obsidian)"/>
+
+  <!-- Chiaroscuro museum spotlight cone -->
+  <polygon points="510,0 710,0 1070,830 150,830" fill="url(#spot-beam)"/>
+
+  <!-- Radiant golden aura behind capstone apex -->
+  <circle cx="600" cy="215" r="245" fill="url(#apex-halo)"/>
+
+  <!-- Deep cast shadow beneath desert stone plinth -->
+  <ellipse cx="605" cy="765" rx="465" ry="90" fill="#020205" opacity="0.92" filter="url(#shadow-soft)"/>
+
+  <!-- Dark Desert Stone Plinth (Giza Plateau Diorama Base) -->
+  <g id="giza-plinth">
+    <!-- Left front thickness -->
+    <polygon points="145,622 612,792 612,824 145,654" fill="url(#desert-edge-l)"/>
+    <!-- Right front thickness -->
+    <polygon points="612,792 1055,612 1055,644 612,824" fill="url(#desert-edge-r)"/>
+    <!-- Top sculpted stone plateau -->
+    <polygon points="145,622 595,468 1055,612 612,792" fill="url(#desert-top)"/>
+
+    <!-- Subtle carved desert strata ridges on top plateau -->
+    <path d="M 210,636 Q 360,656 490,715" fill="none" stroke="#362c24" stroke-width="1.4" opacity="0.6"/>
+    <path d="M 740,705 Q 860,652 985,618" fill="none" stroke="#2c251f" stroke-width="1.3" opacity="0.5"/>
+    <!-- Subtle scale causeway & tiny ritual temple terrace blocks on lower right -->
+    <polygon points="758,698 830,668 852,676 780,706" fill="#2b231d" stroke="#b89030" stroke-width="0.7" stroke-opacity="0.35"/>
+    <polygon points="845,648 878,635 896,642 863,655" fill="#251f1a"/>
+
+    <!-- Long dramatic pyramid cast shadow extending right across desert stone -->
+    <polygon points="614,724 942,616 1020,624 720,746" fill="#040407" opacity="0.82"/>
+
+    <!-- Burnished gold hairline bevel on plinth -->
+    <polyline points="145,622 612,792 1055,612" fill="none" stroke="url(#gold-edge)" stroke-width="1.5" opacity="0.5"/>
+  </g>
+
+  <!-- THE GREAT PYRAMID OF GIZA -->
+  <g id="great-pyramid">
+    <!-- Sunlit Left Face (White Tura Limestone Casing) -->
+    <polygon points="600,152 248,622 614,726" fill="url(#tura-lit)"/>
+
+    <!-- Shadowed Right Face (Chiaroscuro Tura Limestone) -->
+    <polygon points="600,152 614,726 942,616" fill="url(#tura-shadow)"/>
+
+    <!-- Razor-fine horizontal Tura casing-stone seam reflections (left face) -->
+    <g stroke="#a8987b" stroke-width="0.8" opacity="0.34">
+      <line x1="538" y1="235" x2="603" y2="253"/>
+      <line x1="504" y1="280" x2="605" y2="308"/>
+      <line x1="470" y1="326" x2="606" y2="364"/>
+      <line x1="436" y1="371" x2="607" y2="419"/>
+      <line x1="402" y1="416" x2="608" y2="474"/>
+      <line x1="368" y1="462" x2="610" y2="530"/>
+      <line x1="334" y1="507" x2="611" y2="585"/>
+      <line x1="300" y1="552" x2="612" y2="640"/>
+      <line x1="266" y1="598" x2="540" y2="676"/>
+    </g>
+
+    <!-- Subtle horizontal stone seam hints on shadowed right face -->
+    <g stroke="#8c7548" stroke-width="0.7" opacity="0.16">
+      <line x1="603" y1="253" x2="660" y2="234"/>
+      <line x1="605" y1="308" x2="694" y2="278"/>
+      <line x1="606" y1="364" x2="727" y2="323"/>
+      <line x1="607" y1="419" x2="760" y2="368"/>
+      <line x1="608" y1="474" x2="794" y2="412"/>
+      <line x1="610" y1="530" x2="827" y2="457"/>
+      <line x1="611" y1="585" x2="860" y2="502"/>
+      <line x1="612" y1="640" x2="893" y2="546"/>
+      <line x1="680" y1="668" x2="924" y2="592"/>
+    </g>
+
+    <!-- Mirror sheen diagonal highlight across sunlit Tura casing -->
+    <polygon points="600,152 465,334 555,580 612,598" fill="#ffffff" opacity="0.11"/>
+
+    <!-- Central Ridge Crisp Specular Line -->
+    <line x1="600" y1="152" x2="614" y2="726" stroke="#fff7df" stroke-width="2" opacity="0.82"/>
+
+    <!-- Burnished Gold Rim-Light tracing outer silhouette slopes -->
+    <line x1="600" y1="152" x2="248" y2="622" stroke="#f5d57e" stroke-width="2.2" opacity="0.78"/>
+    <line x1="600" y1="152" x2="942" y2="616" stroke="url(#gold-edge)" stroke-width="2.6" opacity="0.92"/>
+
+    <!-- RADIANT GILDED ELECTRUM PYRAMIDION CAPSTONE -->
+    <g id="electrum-capstone">
+      <!-- Left lit electrum face -->
+      <polygon points="600,152 544,227 602,243" fill="url(#electrum-lit)"/>
+      <!-- Right shaded electrum face -->
+      <polygon points="600,152 602,243 655,225" fill="url(#electrum-shadow)"/>
+      <!-- Beveled horizontal base seam of capstone -->
+      <polyline points="544,227 602,243 655,225" fill="none" stroke="#fff3c4" stroke-width="1.6" opacity="0.9"/>
+      <!-- Glowing vertical ridge highlight -->
+      <line x1="600" y1="152" x2="602" y2="243" stroke="#fffbe8" stroke-width="2.2"/>
+      <!-- Starburst specular flare at very apex -->
+      <g filter="url(#glow-strong)">
+        <circle cx="600" cy="152" r="7" fill="#fff7d6" opacity="0.95"/>
+        <line x1="564" y1="152" x2="636" y2="152" stroke="#ffeaa3" stroke-width="2" opacity="0.85"/>
+        <line x1="600" y1="118" x2="600" y2="186" stroke="#ffeaa3" stroke-width="2" opacity="0.85"/>
+      </g>
+    </g>
+
+    <!-- TINY ARCHITECTURAL CUTAWAY CORNER REVEALING PRECISION CORE GRANITE MASONRY BLOCKS -->
+    <g id="granite-cutaway">
+      <!-- Deep dark recessed cutaway cavity -->
+      <polygon points="532,638 613,604 686,626 686,702 614,726 532,703" fill="#140d0a"/>
+
+      <!-- Row 1 (Upper inner granite blocks) -->
+      <polygon points="576,632 612,618 648,629 612,643" fill="url(#granite-top)"/>
+      <polygon points="576,632 612,643 612,664 576,653" fill="url(#granite-lit)"/>
+      <polygon points="612,643 648,629 648,650 612,664" fill="url(#granite-dark)"/>
+
+      <!-- Row 2 (Middle stepped granite blocks) -->
+      <!-- Left block -->
+      <polygon points="550,656 584,644 613,653 579,665" fill="url(#granite-top)"/>
+      <polygon points="550,656 579,665 579,686 550,677" fill="url(#granite-lit)"/>
+      <polygon points="579,665 613,653 613,674 579,686" fill="url(#granite-dark)"/>
+      <!-- Right block -->
+      <polygon points="613,653 644,641 672,650 641,662" fill="#a87c53"/>
+      <polygon points="613,653 641,662 641,683 613,674" fill="#6b462b"/>
+      <polygon points="641,662 672,650 672,671 641,683" fill="url(#granite-dark)"/>
+
+      <!-- Row 3 (Base granite masonry blocks) -->
+      <!-- Front-left block -->
+      <polygon points="534,680 568,668 594,676 560,688" fill="url(#granite-top)"/>
+      <polygon points="534,680 560,688 560,711 534,703" fill="url(#granite-lit)"/>
+      <polygon points="560,688 594,676 594,699 560,711" fill="url(#granite-dark)"/>
+      <!-- Front-center corner block -->
+      <polygon points="584,689 614,678 644,687 614,698" fill="#c7976b"/>
+      <polygon points="584,689 614,698 614,725 584,716" fill="url(#granite-lit)"/>
+      <polygon points="614,698 644,687 644,714 614,725" fill="url(#granite-dark)"/>
+      <!-- Front-right block -->
+      <polygon points="644,684 674,673 688,678 658,689" fill="#9a6f49"/>
+      <polygon points="644,684 658,689 658,711 644,706" fill="#5e3d26"/>
+      <polygon points="658,689 688,678 688,700 658,711" fill="#23140c"/>
+
+      <!-- Faint warm golden glow from tiny internal passage crevice -->
+      <polygon points="598,662 612,666 612,684 598,680" fill="#e5b94c" opacity="0.55" filter="url(#glow-soft)"/>
+
+      <!-- Crisp fractured limestone casing edge framing the cutaway -->
+      <polyline points="532,703 532,676 550,670 550,652 574,644 574,626 612,606 650,620 650,642 674,650 674,672 688,678 688,700" fill="none" stroke="#f2e6cf" stroke-width="2" opacity="0.82"/>
+    </g>
+  </g>
+
+  <!-- 24 Delicate Drifting Golden Desert Dust Motes (keeping top-left x:0..420, y:0..110 clear) -->
+  <g fill="#f5d57d" filter="url(#glow-soft)">
+    <circle cx="490" cy="148" r="2.1" opacity="0.65"/>
+    <circle cx="715" cy="145" r="2.4" opacity="0.72"/>
+    <circle cx="655" cy="112" r="1.6" opacity="0.52"/>
+    <circle cx="535" cy="195" r="1.8" opacity="0.6"/>
+    <circle cx="780" cy="215" r="2.0" opacity="0.58"/>
+    <circle cx="445" cy="252" r="1.7" opacity="0.5"/>
+    <circle cx="842" cy="295" r="2.2" opacity="0.62"/>
+    <circle cx="385" cy="342" r="1.8" opacity="0.48"/>
+    <circle cx="895" cy="382" r="1.9" opacity="0.55"/>
+    <circle cx="315" cy="435" r="1.6" opacity="0.45"/>
+    <circle cx="945" cy="465" r="2.1" opacity="0.52"/>
+    <circle cx="258" cy="525" r="1.5" opacity="0.42"/>
+    <circle cx="990" cy="552" r="1.8" opacity="0.48"/>
+    <circle cx="732" cy="312" r="1.5" opacity="0.55"/>
+    <circle cx="475" cy="180" r="1.4" opacity="0.48"/>
+    <circle cx="818" cy="452" r="1.6" opacity="0.5"/>
+    <circle cx="912" cy="692" r="2.0" opacity="0.54"/>
+    <circle cx="755" cy="755" r="1.8" opacity="0.46"/>
+    <circle cx="430" cy="735" r="1.9" opacity="0.48"/>
+    <circle cx="290" cy="685" r="1.5" opacity="0.4"/>
+    <circle cx="628" cy="95" r="1.5" opacity="0.45"/>
+    <circle cx="762" cy="180" r="1.4" opacity="0.5"/>
+    <circle cx="875" cy="520" r="1.6" opacity="0.45"/>
+    <circle cx="555" cy="128" r="1.7" opacity="0.58"/>
+  </g>
+
+  <!-- Seamless obsidian vignette -->
+  <rect width="1200" height="900" fill="url(#vignette)" pointer-events="none"/>
+</svg>

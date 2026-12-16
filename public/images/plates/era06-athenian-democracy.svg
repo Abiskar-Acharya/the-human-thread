@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Void -->
+    <radialGradient id="bg-void" cx="54%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#1a1729"/>
+      <stop offset="38%" stop-color="#100f1b"/>
+      <stop offset="72%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="rim-halo" cx="55%" cy="46%" r="40%">
+      <stop offset="0%" stop-color="#8878b0" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#685991" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="spot-cone" x1="60%" y1="0%" x2="45%" y2="85%">
+      <stop offset="0%" stop-color="#d2c8f0" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#8878b0" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8878b0" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Plinth Gradients -->
+    <linearGradient id="plinth-top" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#2b283d"/>
+      <stop offset="45%" stop-color="#1a1826"/>
+      <stop offset="100%" stop-color="#11101a"/>
+    </linearGradient>
+    <linearGradient id="plinth-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1928"/>
+      <stop offset="100%" stop-color="#0a0911"/>
+    </linearGradient>
+    <linearGradient id="plinth-r" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#272338"/>
+      <stop offset="55%" stop-color="#14131f"/>
+      <stop offset="100%" stop-color="#09080f"/>
+    </linearGradient>
+
+    <!-- Pentelic White Marble Gradients (Kleroterion & Doric Capital) -->
+    <linearGradient id="marble-face" x1="15%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#ebe6df"/>
+      <stop offset="35%" stop-color="#cec6bd"/>
+      <stop offset="72%" stop-color="#8b838a"/>
+      <stop offset="100%" stop-color="#4e4959"/>
+    </linearGradient>
+    <linearGradient id="marble-side" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9e96b0"/>
+      <stop offset="42%" stop-color="#5d586b"/>
+      <stop offset="100%" stop-color="#2a2736"/>
+    </linearGradient>
+    <linearGradient id="marble-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f1ec"/>
+      <stop offset="55%" stop-color="#d5cde0"/>
+      <stop offset="100%" stop-color="#958ab0"/>
+    </linearGradient>
+    <linearGradient id="flute-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#454152"/>
+      <stop offset="35%" stop-color="#ded8d0"/>
+      <stop offset="75%" stop-color="#a8a0ad"/>
+      <stop offset="100%" stop-color="#565063"/>
+    </linearGradient>
+
+    <!-- Bronze Voting Discs (Psephoi) & Pinakia -->
+    <radialGradient id="bronze-disc" cx="36%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#edd5a4"/>
+      <stop offset="28%" stop-color="#b58d52"/>
+      <stop offset="64%" stop-color="#694e2e"/>
+      <stop offset="88%" stop-color="#3c3732"/>
+      <stop offset="100%" stop-color="#a293c9"/>
+    </radialGradient>
+    <linearGradient id="bronze-token" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e3c894"/>
+      <stop offset="55%" stop-color="#8c693b"/>
+      <stop offset="100%" stop-color="#423222"/>
+    </linearGradient>
+
+    <!-- Terracotta Ostrakon Shards -->
+    <linearGradient id="terracotta-shard" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#d9875c"/>
+      <stop offset="45%" stop-color="#a35232"/>
+      <stop offset="85%" stop-color="#5a291a"/>
+      <stop offset="100%" stop-color="#8878b0"/>
+    </linearGradient>
+
+    <filter id="soft-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="shadow-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="glow-violet" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Obsidian Void Backdrop -->
+  <rect width="1200" height="900" fill="url(#bg-void)"/>
+  <polygon points="620,-20 970,-20 790,780 310,780" fill="url(#spot-cone)" filter="url(#soft-blur)"/>
+  <ellipse cx="615" cy="455" rx="430" ry="300" fill="url(#rim-halo)"/>
+
+  <!-- Subtle Architectural Proportion Guides (Civic Geometry) -->
+  <g stroke="#8878b0" fill="none" opacity="0.14">
+    <circle cx="620" cy="450" r="285" stroke-width="0.8" stroke-dasharray="5 9"/>
+    <line x1="250" y1="450" x2="980" y2="450" stroke-width="0.6" stroke-dasharray="3 10"/>
+  </g>
+
+  <!-- Dark Obsidian Museum Plinth -->
+  <g id="plinth">
+    <ellipse cx="600" cy="752" rx="445" ry="70" fill="#030306" opacity="0.93" filter="url(#soft-blur)"/>
+    <polygon points="600,764 985,664 985,704 600,806" fill="url(#plinth-r)"/>
+    <polygon points="215,664 600,764 600,806 215,704" fill="url(#plinth-l)"/>
+    <polygon points="600,564 985,664 600,764 215,664" fill="url(#plinth-top)"/>
+    <polyline points="215,664 600,564 985,664" fill="none" stroke="#9d8dc4" stroke-width="1.2" opacity="0.46"/>
+    <polyline points="215,664 600,764 985,664" fill="none" stroke="#b9abde" stroke-width="1.4" opacity="0.56"/>
+  </g>
+
+  <!-- Cast Contact Shadows -->
+  <g filter="url(#shadow-blur)" opacity="0.88">
+    <ellipse cx="470" cy="640" rx="135" ry="32" fill="#040408"/>
+    <ellipse cx="755" cy="616" rx="138" ry="36" fill="#040408"/>
+    <ellipse cx="592" cy="702" rx="95" ry="22" fill="#040408"/>
+    <ellipse cx="388" cy="698" rx="88" ry="20" fill="#040408"/>
+    <ellipse cx="786" cy="692" rx="84" ry="18" fill="#040408"/>
+  </g>
+
+  <!-- ARTIFACT 1: FLUTED DORIC MARBLE COLUMN CAPITAL (Right-Back Architectural Anchor) -->
+  <g id="doric-capital">
+    <!-- Fluted Column Drum Shaft -->
+    <path d="M 664,458 L 866,458 L 872,616 C 836,634 704,634 658,616 Z"
+          fill="url(#marble-face)" stroke="#bdb0e0" stroke-width="1.2" stroke-opacity="0.65"/>
+    <!-- Deep Vertical Doric Flutes with Sharp Arris Ridges -->
+    <g stroke="#3e394a" stroke-width="1">
+      <path d="M 674,458 L 668,618 C 680,624 692,624 700,620 L 704,458 Z" fill="url(#flute-light)"/>
+      <path d="M 704,458 L 700,620 C 714,626 728,626 738,623 L 740,458 Z" fill="url(#flute-light)"/>
+      <path d="M 740,458 L 738,623 C 754,628 770,628 780,623 L 780,458 Z" fill="url(#flute-light)"/>
+      <path d="M 780,458 L 780,623 C 794,626 808,626 820,620 L 818,458 Z" fill="url(#flute-light)"/>
+      <path d="M 818,458 L 820,620 C 834,624 846,620 856,614 L 852,458 Z" fill="url(#marble-side)"/>
+    </g>
+    <!-- Necking Rings (Annulets) -->
+    <path d="M 656,458 C 708,472 822,472 874,458 L 872,446 C 822,458 708,458 658,446 Z" fill="#cfc7c2" stroke="#534d63" stroke-width="1"/>
+    <!-- Flared Curved Echinus Cushion -->
+    <path d="M 622,402 L 908,402 C 898,426 884,442 872,448 C 820,460 710,460 658,448 C 646,442 632,426 622,402 Z"
+          fill="url(#marble-face)" stroke="#c7bce8" stroke-width="1.2" stroke-opacity="0.65"/>
+    <!-- Square Abacus Slab (Perspective Isometric) -->
+    <polygon points="765,332 932,366 765,402 598,366" fill="url(#marble-top)" stroke="#e4dcf7" stroke-width="1.2" stroke-opacity="0.72"/>
+    <polygon points="598,366 765,402 765,428 598,392" fill="url(#marble-face)" stroke="#9a90b0" stroke-width="0.9"/>
+    <polygon points="765,402 932,366 932,392 765,428" fill="url(#marble-side)" stroke="#b6a8db" stroke-width="1" stroke-opacity="0.65"/>
+    <!-- Subtle weathered fracture line on abacus corner -->
+    <path d="M 852,384 L 866,400 L 858,412" fill="none" stroke="#2c2838" stroke-width="1.3" opacity="0.75"/>
+  </g>
+
+  <!-- ARTIFACT 2: MARBLE KLEROTERION CITIZEN-LOTTERY SLAB (Center-Left Hero) -->
+  <g id="kleroterion">
+    <!-- Violet rim halo behind stele -->
+    <rect x="372" y="216" width="194" height="415" rx="16" fill="#8878b0" opacity="0.14" filter="url(#soft-blur)"/>
+
+    <!-- Side 3D Thickness of Marble Stele -->
+    <polygon points="552,232 584,248 584,634 552,648" fill="url(#marble-side)" stroke="#b8a8de" stroke-width="1.1" stroke-opacity="0.6"/>
+    <!-- Top Crown Moulding of Stele -->
+    <polygon points="374,232 552,232 584,248 402,248" fill="url(#marble-top)" stroke="#e5ddf7" stroke-width="1.1" stroke-opacity="0.7"/>
+    <!-- Front Carved Marble Face -->
+    <polygon points="374,232 552,232 552,648 374,648" fill="url(#marble-face)" stroke="#cfc4eb" stroke-width="1.3" stroke-opacity="0.7"/>
+
+    <!-- Pediment Crown Accent Moulding -->
+    <polygon points="366,220 560,220 552,238 374,238" fill="url(#marble-top)" stroke="#dcd3f2" stroke-width="1"/>
+
+    <!-- Side Bronze Funnel & Allotment Tube (for black/white randomization balls) -->
+    <path d="M 342,242 L 374,242 L 366,274 L 350,274 Z" fill="url(#bronze-token)" stroke="#e5d0a1" stroke-width="0.9"/>
+    <rect x="352" y="274" width="12" height="314" rx="4" fill="url(#bronze-token)" stroke="#2e2217" stroke-width="1"/>
+    <!-- Release Crank Pin at Bottom of Tube -->
+    <rect x="342" y="556" width="32" height="7" rx="2" fill="#d9be8c" stroke="#2d2014" stroke-width="0.9"/>
+    <!-- White & Black Allotment Balls (Kleroi) resting in small dish at foot -->
+    <ellipse cx="358" cy="614" rx="24" ry="8" fill="#2d2638" stroke="#998ac2" stroke-width="1"/>
+    <circle cx="348" cy="608" r="7" fill="#ece8e0" stroke="#787082" stroke-width="0.8"/>
+    <circle cx="362" cy="610" r="7" fill="#181622" stroke="#9d8ec4" stroke-width="0.9"/>
+    <circle cx="372" cy="605" r="6.5" fill="#e5dfd5" stroke="#787082" stroke-width="0.8"/>
+
+    <!-- Recessed Columns of Horizontal Allotment Slots (2 Columns x 11 Rows) -->
+    <g fill="#252130" stroke="#6f677d" stroke-width="0.8">
+      <!-- Left Column Slots -->
+      <rect x="394" y="264" width="60" height="10" rx="2"/>
+      <rect x="394" y="294" width="60" height="10" rx="2"/>
+      <rect x="394" y="324" width="60" height="10" rx="2"/>
+      <rect x="394" y="354" width="60" height="10" rx="2"/>
+      <rect x="394" y="384" width="60" height="10" rx="2"/>
+      <rect x="394" y="414" width="60" height="10" rx="2"/>
+      <rect x="394" y="444" width="60" height="10" rx="2"/>
+      <rect x="394" y="474" width="60" height="10" rx="2"/>
+      <rect x="394" y="504" width="60" height="10" rx="2"/>
+      <rect x="394" y="534" width="60" height="10" rx="2"/>
+      <rect x="394" y="564" width="60" height="10" rx="2"/>
+      <!-- Right Column Slots -->
+      <rect x="474" y="264" width="60" height="10" rx="2"/>
+      <rect x="474" y="294" width="60" height="10" rx="2"/>
+      <rect x="474" y="324" width="60" height="10" rx="2"/>
+      <rect x="474" y="354" width="60" height="10" rx="2"/>
+      <rect x="474" y="384" width="60" height="10" rx="2"/>
+      <rect x="474" y="414" width="60" height="10" rx="2"/>
+      <rect x="474" y="444" width="60" height="10" rx="2"/>
+      <rect x="474" y="474" width="60" height="10" rx="2"/>
+      <rect x="474" y="504" width="60" height="10" rx="2"/>
+      <rect x="474" y="534" width="60" height="10" rx="2"/>
+      <rect x="474" y="564" width="60" height="10" rx="2"/>
+    </g>
+
+    <!-- Slotted Bronze Citizen Pinakia Tickets Protruding from Several Slots -->
+    <g fill="url(#bronze-token)" stroke="#f2dea8" stroke-width="0.8" stroke-opacity="0.72">
+      <polygon points="396,266 452,266 446,277 390,277"/>
+      <polygon points="396,326 452,326 446,337 390,337"/>
+      <polygon points="396,356 452,356 446,367 390,367"/>
+      <polygon points="396,446 452,446 446,457 390,457"/>
+      <polygon points="396,506 452,506 446,517 390,517"/>
+      <polygon points="476,296 532,296 526,307 470,307"/>
+      <polygon points="476,356 532,356 526,367 470,367"/>
+      <polygon points="476,416 532,416 526,427 470,427"/>
+      <polygon points="476,476 532,476 526,487 470,487"/>
+      <polygon points="476,536 532,536 526,547 470,547"/>
+    </g>
+    <!-- Subtle Vertical Marble Seam -->
+    <line x1="464" y1="252" x2="464" y2="596" stroke="#6f677d" stroke-width="1" opacity="0.5"/>
+  </g>
+
+  <!-- ARTIFACT 3: TWO BRONZE JURY VOTING DISCS / PSEPHOI (Foreground-Center) -->
+  <g id="bronze-psephoi">
+    <!-- Disc 1: Solid-Axle Acquittal Ballot (Tilted Upright-ish) -->
+    <g transform="translate(556,684)">
+      <ellipse cx="0" cy="8" rx="46" ry="25" fill="#2d2015"/>
+      <ellipse cx="0" cy="0" rx="46" ry="25" fill="url(#bronze-disc)" stroke="#ebd8ab" stroke-width="1.2" stroke-opacity="0.72"/>
+      <ellipse cx="0" cy="0" rx="34" ry="18" fill="none" stroke="#533c22" stroke-width="1.2"/>
+      <ellipse cx="0" cy="0" rx="22" ry="11" fill="none" stroke="#d8bc86" stroke-width="0.9" opacity="0.7"/>
+      <!-- Solid Raised Bronze Axle Stem -->
+      <path d="M -8,0 L -8,-16 C -8,-20 8,-20 8,-16 L 8,0 C 8,4 -8,4 -8,0 Z" fill="url(#bronze-token)" stroke="#f0dba8" stroke-width="0.9"/>
+      <ellipse cx="0" cy="-16" rx="8" ry="4" fill="#ebd5a4" stroke="#5c4226" stroke-width="0.8"/>
+    </g>
+
+    <!-- Disc 2: Hollow-Axle Conviction Ballot (Resting beside it) -->
+    <g transform="translate(658,696)">
+      <ellipse cx="0" cy="8" rx="44" ry="24" fill="#2d2015"/>
+      <ellipse cx="0" cy="0" rx="44" ry="24" fill="url(#bronze-disc)" stroke="#cfc1ec" stroke-width="1.2" stroke-opacity="0.72"/>
+      <ellipse cx="0" cy="0" rx="32" ry="17" fill="none" stroke="#4d3820" stroke-width="1.2"/>
+      <ellipse cx="0" cy="0" rx="20" ry="10.5" fill="none" stroke="#d6b984" stroke-width="0.9" opacity="0.65"/>
+      <!-- Hollow Pierced Axle Hub -->
+      <path d="M -9,0 L -9,-15 C -9,-19 9,-19 9,-15 L 9,0 C 9,4 -9,4 -9,0 Z" fill="url(#bronze-token)" stroke="#e6d09c" stroke-width="0.9"/>
+      <ellipse cx="0" cy="-15" rx="9" ry="4.5" fill="#d9bc88" stroke="#4c351e" stroke-width="0.9"/>
+      <ellipse cx="0" cy="-15" rx="4.5" ry="2.2" fill="#0d0b14"/>
+    </g>
+  </g>
+
+  <!-- ARTIFACT 4: CURVED TERRACOTTA OSTRAKON SHARDS (No letters, strictly abstract potter grooves) -->
+  <g id="ostrakon-shards">
+    <!-- Left Shard -->
+    <path d="M 314,672 C 338,658 386,656 432,670 C 446,684 442,704 420,714 C 384,724 338,718 308,700 Z"
+          fill="url(#terracotta-shard)" stroke="#e6b08c" stroke-width="1.1" stroke-opacity="0.65"/>
+    <!-- Curved Wheel-Thrown Potter Grooves -->
+    <path d="M 326,682 C 358,672 396,674 426,684" fill="none" stroke="#4d2012" stroke-width="1.1" opacity="0.55"/>
+    <path d="M 322,694 C 356,686 394,688 424,698" fill="none" stroke="#f0b692" stroke-width="0.8" opacity="0.4"/>
+    <path d="M 328,706 C 358,700 392,702 418,708" fill="none" stroke="#4d2012" stroke-width="1" opacity="0.5"/>
+
+    <!-- Right Shard -->
+    <path d="M 738,674 C 770,660 816,662 844,678 C 852,694 836,708 806,712 C 774,716 742,706 730,692 Z"
+          fill="url(#terracotta-shard)" stroke="#c7b6e3" stroke-width="1" stroke-opacity="0.6"/>
+    <path d="M 748,684 C 776,676 812,678 834,688" fill="none" stroke="#4d2012" stroke-width="1.1" opacity="0.55"/>
+    <path d="M 744,696 C 774,690 808,692 828,700" fill="none" stroke="#f0b692" stroke-width="0.8" opacity="0.38"/>
+  </g>
+
+  <!-- Floating Atmospheric Dust Motes (top-left 0..420, 0..110 kept clear) -->
+  <g fill="#dad2f5" filter="url(#glow-violet)">
+    <circle cx="514" cy="134" r="1.8" opacity="0.65"/>
+    <circle cx="638" cy="112" r="2.2" opacity="0.72"/>
+    <circle cx="764" cy="158" r="1.6" opacity="0.58"/>
+    <circle cx="884" cy="182" r="1.9" opacity="0.5"/>
+    <circle cx="946" cy="284" r="1.5" opacity="0.45"/>
+    <circle cx="462" cy="176" r="1.4" opacity="0.58"/>
+    <circle cx="598" cy="218" r="2.1" opacity="0.68"/>
+    <circle cx="708" cy="242" r="1.5" opacity="0.56"/>
+    <circle cx="842" cy="264" r="1.7" opacity="0.52"/>
+    <circle cx="964" cy="412" r="1.8" opacity="0.42"/>
+    <circle cx="932" cy="542" r="1.4" opacity="0.38"/>
+    <circle cx="298" cy="316" r="1.6" opacity="0.44"/>
+    <circle cx="256" cy="448" r="1.8" opacity="0.4"/>
+    <circle cx="288" cy="566" r="1.4" opacity="0.42"/>
+    <circle cx="624" cy="346" r="1.6" opacity="0.66"/>
+    <circle cx="614" cy="496" r="1.5" opacity="0.58"/>
+    <circle cx="642" cy="602" r="1.7" opacity="0.6"/>
+    <circle cx="518" cy="798" r="1.4" opacity="0.32"/>
+    <circle cx="718" cy="806" r="1.5" opacity="0.34"/>
+    <circle cx="868" cy="744" r="1.3" opacity="0.3"/>
+  </g>
+</svg>

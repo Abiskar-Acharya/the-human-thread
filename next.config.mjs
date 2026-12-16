@@ -1,8 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   transpilePackages: ['three'],
-  // All event images are served locally from public/images/events
-  images: {},
+  // Event visuals are served locally from public/images/cards-3d and public/images/plates
+  images: {
+    dangerouslyAllowSVG: true,
+    contentDispositionType: 'inline',
+  },
 };
 
 export default nextConfig;

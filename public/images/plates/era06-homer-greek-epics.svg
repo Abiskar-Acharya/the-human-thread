@@ -1,0 +1,397 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep Obsidian Void & Chiaroscuro Lighting -->
+    <radialGradient id="bg-void" cx="54%" cy="46%" r="65%" fx="54%" fy="42%">
+      <stop offset="0%" stop-color="#191628"/>
+      <stop offset="38%" stop-color="#0f0e1a"/>
+      <stop offset="72%" stop-color="#090910"/>
+      <stop offset="100%" stop-color="#08080e"/>
+    </radialGradient>
+
+    <radialGradient id="rim-halo" cx="52%" cy="48%" r="40%">
+      <stop offset="0%" stop-color="#8878b0" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#6b5c94" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="spot-cone" x1="58%" y1="0%" x2="46%" y2="85%">
+      <stop offset="0%" stop-color="#c4b8e6" stop-opacity="0.18"/>
+      <stop offset="45%" stop-color="#8878b0" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8878b0" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Dark Marble Plinth Gradients -->
+    <linearGradient id="plinth-top" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#2a273b"/>
+      <stop offset="35%" stop-color="#1b1926"/>
+      <stop offset="70%" stop-color="#13121c"/>
+      <stop offset="100%" stop-color="#1e1b2c"/>
+    </linearGradient>
+    <linearGradient id="plinth-front-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1824"/>
+      <stop offset="100%" stop-color="#0b0a12"/>
+    </linearGradient>
+    <linearGradient id="plinth-front-r" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#242034"/>
+      <stop offset="50%" stop-color="#14131e"/>
+      <stop offset="100%" stop-color="#09080f"/>
+    </linearGradient>
+
+    <!-- Tortoiseshell Soundbox Gradients -->
+    <radialGradient id="shell-body" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#c98b44"/>
+      <stop offset="28%" stop-color="#8a4c1f"/>
+      <stop offset="62%" stop-color="#4d2410"/>
+      <stop offset="88%" stop-color="#29120a"/>
+      <stop offset="100%" stop-color="#5c4e7a"/>
+    </radialGradient>
+    <radialGradient id="shell-scute" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#dfa75a" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#6e3514" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#220e07" stop-opacity="0.9"/>
+    </radialGradient>
+
+    <!-- Antler / Horn Lyre Arms -->
+    <linearGradient id="antler-l" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#e4dccb"/>
+      <stop offset="30%" stop-color="#b9a993"/>
+      <stop offset="68%" stop-color="#63564c"/>
+      <stop offset="100%" stop-color="#2c2426"/>
+    </linearGradient>
+    <linearGradient id="antler-r" x1="100%" y1="0%" x2="0%" y2="85%">
+      <stop offset="0%" stop-color="#d5ccf0"/>
+      <stop offset="25%" stop-color="#c9bca8"/>
+      <stop offset="65%" stop-color="#6e5f55"/>
+      <stop offset="100%" stop-color="#2b2324"/>
+    </linearGradient>
+    <linearGradient id="crossbar-wood" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c9b49a"/>
+      <stop offset="35%" stop-color="#7c5638"/>
+      <stop offset="80%" stop-color="#3c2618"/>
+      <stop offset="100%" stop-color="#1e120d"/>
+    </linearGradient>
+    <linearGradient id="gold-string" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2e4bd" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#d4aa62" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#9e8ec4" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <!-- Corinthian Bronze Helmet Gradients -->
+    <radialGradient id="bronze-dome" cx="35%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#e8d09e"/>
+      <stop offset="22%" stop-color="#b58d52"/>
+      <stop offset="52%" stop-color="#6c5132"/>
+      <stop offset="78%" stop-color="#352d2a"/>
+      <stop offset="93%" stop-color="#5a6e66"/>
+      <stop offset="100%" stop-color="#a798cf"/>
+    </radialGradient>
+    <linearGradient id="bronze-cheek" x1="15%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#cfa96c"/>
+      <stop offset="35%" stop-color="#7b5c37"/>
+      <stop offset="72%" stop-color="#3c342e"/>
+      <stop offset="92%" stop-color="#476058"/>
+      <stop offset="100%" stop-color="#9788be"/>
+    </linearGradient>
+    <linearGradient id="crest-plume" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#c4b3e3"/>
+      <stop offset="18%" stop-color="#8f3b3c"/>
+      <stop offset="55%" stop-color="#4e1c24"/>
+      <stop offset="88%" stop-color="#210d14"/>
+      <stop offset="100%" stop-color="#140910"/>
+    </linearGradient>
+    <linearGradient id="crest-holder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ebd5a4"/>
+      <stop offset="50%" stop-color="#8c693b"/>
+      <stop offset="100%" stop-color="#38291d"/>
+    </linearGradient>
+
+    <!-- Aged Papyrus Scroll Gradients -->
+    <linearGradient id="papyrus-sheet" x1="0%" y1="15%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#9a825c"/>
+      <stop offset="18%" stop-color="#dfd0b0"/>
+      <stop offset="48%" stop-color="#ccb68d"/>
+      <stop offset="76%" stop-color="#9c825c"/>
+      <stop offset="100%" stop-color="#5c4b37"/>
+    </linearGradient>
+    <linearGradient id="papyrus-curl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#54422c"/>
+      <stop offset="35%" stop-color="#e5d7b8"/>
+      <stop offset="70%" stop-color="#997f59"/>
+      <stop offset="100%" stop-color="#3e3022"/>
+    </linearGradient>
+
+    <!-- Carved Wooden Greek Warship Prow -->
+    <linearGradient id="cedar-hull" x1="0%" y1="0%" x2="100%" y2="90%">
+      <stop offset="0%" stop-color="#b88456"/>
+      <stop offset="35%" stop-color="#74492b"/>
+      <stop offset="75%" stop-color="#3a2114"/>
+      <stop offset="100%" stop-color="#23140f"/>
+    </linearGradient>
+    <linearGradient id="bronze-ram" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e6cf9b"/>
+      <stop offset="45%" stop-color="#8f6c3c"/>
+      <stop offset="100%" stop-color="#372f29"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="soft-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="shadow-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="glow-violet" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Obsidian Void Backdrop -->
+  <rect width="1200" height="900" fill="url(#bg-void)"/>
+
+  <!-- Atmospheric Spotlight & Violet Rim Halo (top-left kept uncluttered and dark) -->
+  <polygon points="620,-20 960,-20 790,780 300,780" fill="url(#spot-cone)" filter="url(#soft-blur)"/>
+  <ellipse cx="600" cy="460" rx="430" ry="310" fill="url(#rim-halo)"/>
+
+  <!-- Subtle Celestial Arcs behind Hero (Classical Clarity) -->
+  <g opacity="0.16" fill="none" stroke="#8878b0">
+    <circle cx="610" cy="460" r="295" stroke-width="0.9" stroke-dasharray="4 10"/>
+    <ellipse cx="610" cy="460" rx="345" ry="125" transform="rotate(-14 610 460)" stroke-width="0.8"/>
+  </g>
+
+  <!-- Sculpted Dark Marble Museum Plinth -->
+  <g id="marble-plinth">
+    <!-- Deep ambient shadow on floor -->
+    <ellipse cx="600" cy="748" rx="445" ry="72" fill="#030306" opacity="0.92" filter="url(#soft-blur)"/>
+    <!-- Plinth right side bevel -->
+    <polygon points="600,762 985,664 985,704 600,806" fill="url(#plinth-front-r)"/>
+    <!-- Plinth left side bevel -->
+    <polygon points="215,664 600,762 600,806 215,704" fill="url(#plinth-front-l)"/>
+    <!-- Plinth top dark marble plane -->
+    <polygon points="600,564 985,664 600,762 215,664" fill="url(#plinth-top)"/>
+    <!-- Subtle marble veins -->
+    <path d="M 330,660 Q 430,636 520,668 T 720,645 T 890,664" fill="none" stroke="#8878b0" stroke-width="1" opacity="0.16"/>
+    <path d="M 410,702 Q 530,680 650,712 T 835,682" fill="none" stroke="#d4cae8" stroke-width="0.7" opacity="0.1"/>
+    <!-- Crisp slate-lavender rim catch along beveled edges -->
+    <polyline points="215,664 600,564 985,664" fill="none" stroke="#9e8ec6" stroke-width="1.3" opacity="0.45"/>
+    <polyline points="215,664 600,762 985,664" fill="none" stroke="#b5a6db" stroke-width="1.4" opacity="0.55"/>
+    <line x1="600" y1="762" x2="600" y2="806" stroke="#6f6096" stroke-width="1" opacity="0.4"/>
+  </g>
+
+  <!-- Ground Contact Shadows beneath Artifacts -->
+  <g filter="url(#shadow-blur)" opacity="0.88">
+    <ellipse cx="475" cy="642" rx="130" ry="30" fill="#040408"/>
+    <ellipse cx="722" cy="624" rx="126" ry="32" fill="#040408"/>
+    <ellipse cx="430" cy="696" rx="135" ry="22" fill="#040408"/>
+    <ellipse cx="775" cy="698" rx="115" ry="20" fill="#040408"/>
+  </g>
+
+  <!-- ARTIFACT 1: SEVEN-STRINGED TORTOISESHELL & ANTLER LYRE (Center-Left Hero) -->
+  <g id="homeric-lyre">
+    <!-- Violet rim backlight behind lyre -->
+    <ellipse cx="472" cy="430" rx="135" ry="185" fill="#8878b0" opacity="0.13" filter="url(#soft-blur)"/>
+
+    <!-- Left Curved Antler Arm -->
+    <path d="M 412,512 C 362,462 342,388 358,318 C 368,274 396,238 408,214 C 414,202 402,196 394,208 C 370,242 338,284 334,344 C 328,424 358,488 398,532 Z"
+          fill="url(#antler-l)" stroke="#cfc4e8" stroke-width="1.1" stroke-opacity="0.55"/>
+    <!-- Left Antler natural ridges -->
+    <path d="M 347,360 C 354,358 361,360 366,363 M 349,392 C 356,390 364,392 370,396 M 359,428 C 367,425 375,427 381,431"
+          fill="none" stroke="#362c28" stroke-width="1.5" opacity="0.6"/>
+
+    <!-- Right Curved Antler Arm -->
+    <path d="M 538,512 C 588,462 608,388 592,318 C 582,274 554,238 542,214 C 536,202 548,196 556,208 C 580,242 612,284 616,344 C 622,424 592,488 552,532 Z"
+          fill="url(#antler-r)" stroke="#dbd2f2" stroke-width="1.3" stroke-opacity="0.72"/>
+    <!-- Right Antler natural ridges -->
+    <path d="M 603,360 C 596,358 589,360 584,363 M 601,392 C 594,390 586,392 580,396 M 591,428 C 583,425 575,427 569,431"
+          fill="none" stroke="#382d29" stroke-width="1.5" opacity="0.6"/>
+
+    <!-- Carved Wooden Crossbar (Zygon) -->
+    <rect x="342" y="256" width="266" height="19" rx="7" fill="url(#crossbar-wood)" stroke="#c5b7e6" stroke-width="1" stroke-opacity="0.6"/>
+    <!-- Decorative bronze end-caps on crossbar -->
+    <rect x="336" y="254" width="16" height="23" rx="4" fill="url(#crest-holder)"/>
+    <rect x="598" y="254" width="16" height="23" rx="4" fill="url(#crest-holder)"/>
+
+    <!-- Seven Tuning Collars / Pegs (Kollopes) -->
+    <g fill="#d6be93" stroke="#3a291a" stroke-width="1">
+      <rect x="415" y="248" width="9" height="31" rx="3"/>
+      <rect x="434" y="248" width="9" height="31" rx="3"/>
+      <rect x="453" y="248" width="9" height="31" rx="3"/>
+      <rect x="472" y="248" width="9" height="31" rx="3"/>
+      <rect x="491" y="248" width="9" height="31" rx="3"/>
+      <rect x="510" y="248" width="9" height="31" rx="3"/>
+      <rect x="529" y="248" width="9" height="31" rx="3"/>
+    </g>
+
+    <!-- Tortoiseshell Soundbox (Chelys) -->
+    <path d="M 384,538 C 378,480 416,442 475,442 C 534,442 572,480 566,538 C 562,598 525,642 475,644 C 425,642 388,598 384,538 Z"
+          fill="url(#shell-body)" stroke="#b3a3db" stroke-width="1.4" stroke-opacity="0.65"/>
+
+    <!-- Sculpted Tortoiseshell Hexagonal Scutes -->
+    <g stroke="#291208" stroke-width="1.6" fill="url(#shell-scute)">
+      <polygon points="475,462 505,478 505,512 475,528 445,512 445,478"/>
+      <polygon points="475,528 508,544 504,582 475,598 446,582 442,544"/>
+      <polygon points="445,478 445,512 414,524 396,502 412,474"/>
+      <polygon points="505,478 538,474 554,502 536,524 505,512"/>
+      <polygon points="442,544 446,582 422,594 396,568 412,534"/>
+      <polygon points="508,544 538,534 554,568 528,594 504,582"/>
+    </g>
+    <!-- Specular curved highlight across shell dome -->
+    <path d="M 412,486 C 438,460 492,456 524,476" fill="none" stroke="#f0d49c" stroke-width="3" stroke-linecap="round" opacity="0.38" filter="url(#glow-violet)"/>
+
+    <!-- Hide Belly Rim & Tailpiece Bridge -->
+    <rect x="412" y="542" width="126" height="10" rx="4" fill="#d9c6a3" stroke="#3c2614" stroke-width="1.2"/>
+    <path d="M 438,608 L 512,608 L 496,634 L 454,634 Z" fill="url(#crest-holder)" stroke="#291a0d" stroke-width="1"/>
+
+    <!-- Seven Taut Luminous Strings -->
+    <g stroke="url(#gold-string)" stroke-width="1.45" opacity="0.92">
+      <line x1="419.5" y1="275" x2="448" y2="612"/>
+      <line x1="438.5" y1="275" x2="457" y2="612"/>
+      <line x1="457.5" y1="275" x2="466" y2="612"/>
+      <line x1="476.5" y1="275" x2="475" y2="612"/>
+      <line x1="495.5" y1="275" x2="484" y2="612"/>
+      <line x1="514.5" y1="275" x2="493" y2="612"/>
+      <line x1="533.5" y1="275" x2="502" y2="612"/>
+    </g>
+    <!-- Subtle luminous glint on middle strings -->
+    <line x1="476.5" y1="330" x2="475.5" y2="430" stroke="#fff6e0" stroke-width="1.2" opacity="0.65" filter="url(#glow-violet)"/>
+  </g>
+
+  <!-- ARTIFACT 2: PATINATED BRONZE CRESTED CORINTHIAN HELMET (Right-Center) -->
+  <g id="corinthian-helmet">
+    <!-- Sweeping Horsehair Crest (Lophos) -->
+    <path d="M 672,334 C 668,266 714,228 776,242 C 846,258 886,328 892,418 C 896,472 886,522 868,566 C 856,514 854,460 842,412 C 826,352 794,316 742,306 C 712,300 688,312 672,334 Z"
+          fill="url(#crest-plume)" stroke="#b7a7de" stroke-width="1.4" stroke-opacity="0.72"/>
+    <!-- Individual horsehair flow striations -->
+    <g fill="none" stroke="#d5c6f0" stroke-opacity="0.24" stroke-width="1">
+      <path d="M 696,294 C 750,264 816,288 854,368 C 874,414 878,468 872,522"/>
+      <path d="M 718,284 C 774,268 832,304 862,386 C 878,432 880,486 870,544"/>
+      <path d="M 744,282 C 796,282 842,324 868,408"/>
+    </g>
+
+    <!-- Bronze Crest Holder Stem -->
+    <path d="M 684,352 C 716,320 772,322 802,366 L 784,382 C 760,348 720,344 694,368 Z"
+          fill="url(#crest-holder)" stroke="#e6d6f5" stroke-width="0.9" stroke-opacity="0.5"/>
+
+    <!-- Helmet Skullcap Dome -->
+    <path d="M 622,456 C 618,376 672,334 736,338 C 796,342 838,390 834,462 C 832,508 824,548 840,584 C 814,606 770,618 728,616 L 622,456 Z"
+          fill="url(#bronze-dome)" stroke="#bdb0e0" stroke-width="1.3" stroke-opacity="0.7"/>
+
+    <!-- Brow Ridge & Carination Line -->
+    <path d="M 620,456 C 660,444 726,442 784,458" fill="none" stroke="#f0dba8" stroke-width="2.2" opacity="0.65"/>
+    <path d="M 620,460 C 660,448 726,446 784,462" fill="none" stroke="#2c2118" stroke-width="2" opacity="0.8"/>
+
+    <!-- Deep Shadowed Interior of Helmet -->
+    <path d="M 626,466 L 656,612 C 686,620 726,620 752,606 L 732,468 Z" fill="#09080f"/>
+
+    <!-- Left Cheek Guard (Closer, dramatic contour) -->
+    <path d="M 622,456 C 636,462 652,474 654,494 C 642,502 630,502 624,494 L 622,522 C 626,568 654,604 688,618 C 696,614 698,592 694,562 C 688,524 676,506 664,498 C 674,476 668,462 650,456 Z"
+          fill="url(#bronze-cheek)" stroke="#d9ca9e" stroke-width="1.1" stroke-opacity="0.6"/>
+
+    <!-- Nasal Guard -->
+    <path d="M 650,456 L 672,456 L 664,536 L 653,536 Z" fill="url(#crest-holder)" stroke="#2b1e14" stroke-width="1"/>
+
+    <!-- Right Cheek Guard & Neck Guard Sweep -->
+    <path d="M 672,456 C 688,456 710,466 712,488 C 694,498 678,496 672,488 L 676,518 C 686,554 704,598 730,618 C 768,616 814,604 842,582 C 824,548 824,504 824,462 C 790,452 728,448 672,456 Z"
+          fill="url(#bronze-cheek)" stroke="#b3a4d8" stroke-width="1.2" stroke-opacity="0.68"/>
+
+    <!-- Subtle Verdigris Patina Accents -->
+    <path d="M 756,386 C 774,394 794,420 798,448 C 782,438 766,416 756,386 Z" fill="#5e877b" opacity="0.28"/>
+    <path d="M 762,556 C 784,562 806,576 822,582 C 804,594 776,592 758,576 Z" fill="#5e877b" opacity="0.32"/>
+
+    <!-- Crisp Specular Highlight on Dome -->
+    <ellipse cx="694" cy="396" rx="34" ry="18" transform="rotate(-24 694 396)" fill="#fff2d1" opacity="0.28" filter="url(#soft-blur)"/>
+  </g>
+
+  <!-- ARTIFACT 3: UNROLLED BLANK AGED PAPYRUS SCROLL (Foreground-Left) -->
+  <g id="papyrus-scroll">
+    <!-- Left Rolled Cylinder -->
+    <path d="M 304,650 C 296,652 292,668 298,682 C 304,696 318,700 328,696 L 368,668 C 358,672 346,664 342,650 C 338,638 344,626 352,622 Z"
+          fill="url(#papyrus-curl)" stroke="#c7b8e6" stroke-width="0.9" stroke-opacity="0.5"/>
+    <!-- Wooden Umbilicus Knob (Left) -->
+    <ellipse cx="308" cy="675" rx="7" ry="11" transform="rotate(-22 308 675)" fill="#4d2c1b" stroke="#b39264" stroke-width="1"/>
+
+    <!-- Unrolled Blank Flowing Papyrus Sheet (strictly zero text) -->
+    <path d="M 328,696 C 378,708 446,716 516,704 C 546,698 566,688 584,680 L 542,638 C 516,650 472,664 416,658 C 386,654 364,644 352,622 L 328,696 Z"
+          fill="url(#papyrus-sheet)" stroke="#d8c8a2" stroke-width="1" stroke-opacity="0.65"/>
+
+    <!-- Natural Organic Papyrus Cross-Fiber Texture Lines -->
+    <g stroke="#785d3c" stroke-width="0.7" opacity="0.32" fill="none">
+      <path d="M 358,648 C 412,666 476,668 544,652"/>
+      <path d="M 352,662 C 410,680 478,682 554,664"/>
+      <path d="M 346,676 C 408,694 480,694 566,674"/>
+      <path d="M 342,688 C 408,704 482,704 574,682"/>
+    </g>
+
+    <!-- Right Curled Scroll End -->
+    <path d="M 542,638 C 556,632 574,640 582,656 C 588,670 586,684 574,692 C 562,698 546,690 542,676 C 538,664 544,650 554,646 Z"
+          fill="url(#papyrus-curl)" stroke="#d8c9f0" stroke-width="0.9" stroke-opacity="0.55"/>
+    <ellipse cx="566" cy="672" rx="6" ry="9" transform="rotate(-18 566 672)" fill="#3b2214" stroke="#b99c6e" stroke-width="0.9"/>
+  </g>
+
+  <!-- ARTIFACT 4: MINIATURE CARVED WOODEN GREEK WARSHIP PROW (Foreground-Right) -->
+  <g id="greek-warship-prow">
+    <!-- Main Curved Cedar Hull & Upward Volute Stempost -->
+    <path d="M 664,668 C 710,676 768,674 818,658 C 844,650 864,630 874,606 C 880,592 872,578 860,582 C 850,586 850,598 858,602 C 850,620 832,634 806,638 C 760,646 708,642 668,632 Z"
+          fill="url(#cedar-hull)" stroke="#bdaee2" stroke-width="1" stroke-opacity="0.58"/>
+    <!-- Lower Keel & Planking Detail -->
+    <path d="M 672,674 C 722,686 780,686 832,674 L 844,662 C 792,672 728,674 666,662 Z"
+          fill="#2d190f" stroke="#6b4528" stroke-width="0.9"/>
+    <!-- Bronze Triple-Pronged Naval Ram (Embolon) -->
+    <path d="M 822,674 L 884,664 L 876,656 L 886,650 L 832,654 Z"
+          fill="url(#bronze-ram)" stroke="#e6d6b0" stroke-width="0.9" stroke-opacity="0.7"/>
+    <!-- Carved Apotropaic Ship's Eye (Ophthalmos) -->
+    <ellipse cx="814" cy="650" rx="11" ry="5.5" transform="rotate(-12 814 650)" fill="#e8dfc8" stroke="#362113" stroke-width="1.2"/>
+    <circle cx="816" cy="650" r="3.5" fill="#1d1828"/>
+    <circle cx="817" cy="649" r="1.2" fill="#e6dff5"/>
+    <!-- Tiny Row of Carved Oar Ports -->
+    <g fill="#160c08" stroke="#8f633e" stroke-width="0.7">
+      <circle cx="696" cy="656" r="2.8"/>
+      <circle cx="714" cy="659" r="2.8"/>
+      <circle cx="732" cy="661" r="2.8"/>
+      <circle cx="750" cy="661" r="2.8"/>
+      <circle cx="768" cy="660" r="2.8"/>
+    </g>
+    <!-- Mini Oars Resting on Plinth -->
+    <g stroke="#9d7348" stroke-width="1.3" stroke-linecap="round" opacity="0.82">
+      <line x1="696" y1="658" x2="674" y2="692"/>
+      <line x1="714" y1="661" x2="694" y2="696"/>
+      <line x1="732" y1="663" x2="714" y2="698"/>
+      <line x1="750" y1="663" x2="736" y2="698"/>
+    </g>
+  </g>
+
+  <!-- Floating Atmospheric Dust Motes & Starlight Specks (keeping top-left 0..420, 0..110 clear) -->
+  <g fill="#d7cdf2" filter="url(#glow-violet)">
+    <circle cx="520" cy="148" r="1.8" opacity="0.65"/>
+    <circle cx="635" cy="122" r="2.2" opacity="0.75"/>
+    <circle cx="745" cy="176" r="1.5" opacity="0.55"/>
+    <circle cx="842" cy="142" r="2.0" opacity="0.5"/>
+    <circle cx="918" cy="240" r="1.6" opacity="0.45"/>
+    <circle cx="468" cy="194" r="1.4" opacity="0.6"/>
+    <circle cx="585" cy="212" r="2.4" opacity="0.7"/>
+    <circle cx="692" cy="228" r="1.3" opacity="0.5"/>
+    <circle cx="810" cy="218" r="1.9" opacity="0.62"/>
+    <circle cx="312" cy="274" r="1.7" opacity="0.42"/>
+    <circle cx="268" cy="396" r="1.5" opacity="0.38"/>
+    <circle cx="948" cy="374" r="2.1" opacity="0.48"/>
+    <circle cx="984" cy="486" r="1.4" opacity="0.36"/>
+    <circle cx="244" cy="518" r="1.8" opacity="0.4"/>
+    <circle cx="614" cy="348" r="1.6" opacity="0.72"/>
+    <circle cx="516" cy="382" r="1.3" opacity="0.58"/>
+    <circle cx="888" cy="592" r="1.7" opacity="0.5"/>
+    <circle cx="344" cy="574" r="1.4" opacity="0.46"/>
+    <circle cx="660" cy="792" r="1.5" opacity="0.35"/>
+    <circle cx="482" cy="816" r="1.3" opacity="0.3"/>
+  </g>
+  <!-- Warm Gold Dust Specks near Lyre Strings -->
+  <g fill="#f0d79e" opacity="0.6">
+    <circle cx="442" cy="344" r="1.4"/>
+    <circle cx="508" cy="316" r="1.6"/>
+    <circle cx="468" cy="412" r="1.2"/>
+    <circle cx="662" cy="310" r="1.5"/>
+    <circle cx="778" cy="208" r="1.3"/>
+  </g>
+</svg>

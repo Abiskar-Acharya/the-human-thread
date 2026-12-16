@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <!-- Deep obsidian Saharan night void -->
+    <radialGradient id="bgVoid" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#1b150d"/>
+      <stop offset="46%" stop-color="#0d0b0d"/>
+      <stop offset="82%" stop-color="#08080e"/>
+      <stop offset="100%" stop-color="#06060b"/>
+    </radialGradient>
+
+    <!-- Overhead museum spotlight cone -->
+    <linearGradient id="spotCone" x1="48%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#ebd093" stop-opacity="0.18"/>
+      <stop offset="48%" stop-color="#6b5d4b" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Opulent bronze-gold #6b5d4b rim-light halo -->
+    <radialGradient id="goldAura" cx="48%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#ffd56b" stop-opacity="0.38"/>
+      <stop offset="38%" stop-color="#9e7a41" stop-opacity="0.24"/>
+      <stop offset="72%" stop-color="#6b5d4b" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#08080e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Radiant hammered solid-gold royal orb -->
+    <radialGradient id="royalGoldOrb" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#fff8d1"/>
+      <stop offset="22%" stop-color="#f5ca5c"/>
+      <stop offset="56%" stop-color="#ba8428"/>
+      <stop offset="86%" stop-color="#684512"/>
+      <stop offset="100%" stop-color="#2c1b06"/>
+    </radialGradient>
+
+    <!-- Rough-cast Saharan gold ingot metal -->
+    <linearGradient id="goldBarTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffeca6"/>
+      <stop offset="35%" stop-color="#e3b146"/>
+      <stop offset="75%" stop-color="#9c6c1e"/>
+      <stop offset="100%" stop-color="#5c3c0e"/>
+    </linearGradient>
+    <linearGradient id="goldBarSide" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6b4814"/>
+      <stop offset="50%" stop-color="#a87624"/>
+      <stop offset="100%" stop-color="#3c2609"/>
+    </linearGradient>
+
+    <!-- Gleaming crystalline white Saharan salt slabs -->
+    <linearGradient id="saltTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#e8e2d5"/>
+      <stop offset="100%" stop-color="#aba393"/>
+    </linearGradient>
+    <linearGradient id="saltSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bfb7a6"/>
+      <stop offset="100%" stop-color="#6b6458"/>
+    </linearGradient>
+
+    <!-- Sculpted sun-baked Timbuktu earthen adobe (Sankore mosque) -->
+    <linearGradient id="adobeLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ad8a62"/>
+      <stop offset="42%" stop-color="#6b5239"/>
+      <stop offset="80%" stop-color="#38291c"/>
+      <stop offset="100%" stop-color="#1a120d"/>
+    </linearGradient>
+    <linearGradient id="adobeDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4e3b29"/>
+      <stop offset="60%" stop-color="#2b2017"/>
+      <stop offset="100%" stop-color="#140f0c"/>
+    </linearGradient>
+
+    <!-- Dark desert ironstone plinth -->
+    <linearGradient id="stoneTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2f2720"/>
+      <stop offset="50%" stop-color="#1c1817"/>
+      <stop offset="100%" stop-color="#0f0e12"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadowBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- 1. Deep obsidian Saharan void & opulent golden-bronze aura -->
+  <rect width="1200" height="900" fill="url(#bgVoid)"/>
+  <polygon points="410,0 770,0 1070,900 130,900" fill="url(#spotCone)"/>
+  <ellipse cx="560" cy="470" rx="440" ry="300" fill="url(#goldAura)"/>
+
+  <!-- 2. Sculpted Dark Desert Stone Plinth -->
+  <ellipse cx="600" cy="784" rx="455" ry="50" fill="#030306" opacity="0.92" filter="url(#shadowBlur)"/>
+  <g id="desert-stone-plinth">
+    <polygon points="174,644 1026,644 1068,738 132,738" fill="url(#stoneTop)" stroke="#66533e" stroke-width="1.2"/>
+    <polygon points="132,738 1068,738 1046,782 154,782" fill="#131012"/>
+    <line x1="176" y1="644" x2="1024" y2="644" stroke="#a6885b" stroke-width="1.2" opacity="0.5"/>
+    <!-- Subtle warm golden reflection pooled across the dark stone -->
+    <ellipse cx="556" cy="692" rx="280" ry="26" fill="#d4a042" opacity="0.16" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- 3. RIGHT BACKGROUND MINIATURE: Sculpted Earthen-Spired Silhouette of Timbuktu's Sankore Mosque -->
+  <g id="timbuktu-sankore-mosque">
+    <ellipse cx="838" cy="648" rx="144" ry="18" fill="#060404" opacity="0.82" filter="url(#shadowBlur)"/>
+    <!-- Crenellated adobe sanctuary courtyard wall -->
+    <polygon points="696,644 978,644 964,538 712,538" fill="url(#adobeDark)" stroke="#8c6e4c" stroke-width="1"/>
+    <!-- Vertical earthen buttress ribs & pointed Sahelian crenellations -->
+    <g fill="url(#adobeLit)" stroke="#b89468" stroke-width="0.9">
+      <polygon points="712,538 724,492 736,538"/>
+      <polygon points="752,538 764,498 776,538"/>
+      <polygon points="900,538 912,498 924,538"/>
+      <polygon points="938,538 950,492 962,538"/>
+    </g>
+    <!-- Iconic tapered pyramidal earthen minaret spire of Sankore Mosque -->
+    <polygon points="764,644 912,644 872,306 804,306" fill="url(#adobeLit)" stroke="#c9a574" stroke-width="1.3"/>
+    <!-- Shadowed left plane of minaret for sculptural 3D depth -->
+    <polygon points="764,644 838,644 838,306 804,306" fill="url(#adobeDark)" opacity="0.72"/>
+    <!-- Stepped earthen spire apex & ostrich-egg finial -->
+    <polygon points="804,306 872,306 854,264 822,264" fill="url(#adobeLit)" stroke="#dfc090" stroke-width="1.1"/>
+    <ellipse cx="838" cy="256" rx="8" ry="10" fill="#ebd5a7"/>
+    <!-- Recessed adobe archway doorway -->
+    <path d="M 818,644 L 818,592 A 20,22 0 0 1 858,592 L 858,644 Z" fill="#16100b" stroke="#9e7d56" stroke-width="1.2"/>
+    <!-- Signature projecting wooden toron scaffold timbers bristling from the earthen minaret -->
+    <g stroke="#d4b07e" stroke-width="2.4" stroke-linecap="round">
+      <line x1="786" y1="364" x2="802" y2="364"/>
+      <line x1="874" y1="364" x2="890" y2="364"/>
+      <line x1="780" y1="406" x2="798" y2="406"/>
+      <line x1="878" y1="406" x2="896" y2="406"/>
+      <line x1="774" y1="448" x2="794" y2="448"/>
+      <line x1="882" y1="448" x2="902" y2="448"/>
+      <line x1="768" y1="490" x2="790" y2="490"/>
+      <line x1="886" y1="490" x2="908" y2="490"/>
+      <line x1="814" y1="386" x2="824" y2="386"/>
+      <line x1="850" y1="386" x2="860" y2="386"/>
+      <line x1="810" y1="428" x2="822" y2="428"/>
+      <line x1="852" y1="428" x2="864" y2="428"/>
+      <line x1="806" y1="470" x2="818" y2="470"/>
+      <line x1="856" y1="470" x2="868" y2="470"/>
+    </g>
+  </g>
+
+  <!-- 4. LEFT COMPANION: Gleaming White Crystalline Saharan Salt Slabs (Taoudenni Caravan Trade) -->
+  <g id="saharan-salt-slabs">
+    <ellipse cx="294" cy="672" rx="108" ry="18" fill="#060404" opacity="0.82" filter="url(#shadowBlur)"/>
+    <!-- Bottom crystalline salt slab -->
+    <polygon points="196,618 338,590 402,626 260,658" fill="url(#saltTop)" stroke="#ffffff" stroke-width="1"/>
+    <polygon points="196,618 260,658 260,680 196,640" fill="url(#saltSide)"/>
+    <polygon points="260,658 402,626 402,648 260,680" fill="#8f887a"/>
+    <!-- Middle tilted salt slab -->
+    <polygon points="212,584 354,558 412,592 270,622" fill="url(#saltTop)" stroke="#ffffff" stroke-width="1.1"/>
+    <polygon points="212,584 270,622 270,642 212,604" fill="url(#saltSide)"/>
+    <polygon points="270,622 412,592 412,612 270,642" fill="#9c9586"/>
+    <!-- Top gleaming crystalline salt slab with mineral facets -->
+    <polygon points="224,552 362,528 416,560 278,588" fill="url(#saltTop)" stroke="#ffffff" stroke-width="1.2"/>
+    <polygon points="224,552 278,588 278,606 224,570" fill="url(#saltSide)"/>
+    <polygon points="278,588 416,560 416,578 278,606" fill="#a8a090"/>
+    <!-- Dark camel-leather caravan binding straps across the salt stack -->
+    <path d="M 272,542 L 326,576 L 326,664" fill="none" stroke="#452e1d" stroke-width="5"/>
+    <path d="M 328,532 L 382,566 L 382,652" fill="none" stroke="#452e1d" stroke-width="5"/>
+  </g>
+
+  <!-- 5. CENTER-RIGHT COMPANION: Stacked Rough-Cast Saharan Gold Ingots/Bars -->
+  <g id="saharan-gold-ingots">
+    <ellipse cx="732" cy="688" rx="134" ry="20" fill="#060404" opacity="0.86" filter="url(#shadowBlur)"/>
+
+    <!-- Back-left lower gold bar -->
+    <polygon points="628,638 712,618 762,646 678,668" fill="url(#goldBarTop)" stroke="#ffe89c" stroke-width="1"/>
+    <polygon points="628,638 678,668 678,694 628,664" fill="url(#goldBarSide)"/>
+    <polygon points="678,668 762,646 762,672 678,694" fill="#825718"/>
+
+    <!-- Front-right lower gold bar -->
+    <polygon points="712,652 798,630 852,660 766,684" fill="url(#goldBarTop)" stroke="#ffe89c" stroke-width="1.1"/>
+    <polygon points="712,652 766,684 766,710 712,678" fill="url(#goldBarSide)"/>
+    <polygon points="766,684 852,660 852,686 766,710" fill="#784f14"/>
+
+    <!-- Top stacked rough-cast Saharan gold ingot resting across the lower pair -->
+    <polygon points="672,606 762,584 812,612 722,636" fill="url(#goldBarTop)" stroke="#fff4c4" stroke-width="1.3"/>
+    <polygon points="672,606 722,636 722,662 672,632" fill="url(#goldBarSide)"/>
+    <polygon points="722,636 812,612 812,638 722,662" fill="#8c5f1b"/>
+    <!-- Hammered rough-cast gold texture dimples & specular edge glints -->
+    <g fill="#fff5c9" opacity="0.65">
+      <ellipse cx="722" cy="606" rx="8" ry="3" transform="rotate(-12 722 606)"/>
+      <ellipse cx="754" cy="602" rx="6" ry="2.4" transform="rotate(-12 754 602)"/>
+      <ellipse cx="776" cy="656" rx="7" ry="2.6" transform="rotate(-12 776 656)"/>
+    </g>
+
+    <!-- Scattered raw gold dust nuggets in foreground -->
+    <g fill="#f5ca5c" stroke="#fff3c4" stroke-width="0.7">
+      <polygon points="616,704 628,696 638,704 630,712"/>
+      <polygon points="646,712 656,706 664,714 652,718"/>
+      <polygon points="846,702 858,694 868,702 856,708"/>
+    </g>
+  </g>
+
+  <!-- 6. HERO CENTERPIECE: Radiant Hammered Solid-Gold Royal Orb & Slender Gilded Scepter -->
+  <g id="royal-orb-and-scepter">
+    <!-- Slender Gilded Malian Royal Scepter resting diagonally across dark stone -->
+    <g transform="translate(566, 628) rotate(-28)">
+      <!-- Scepter shadow -->
+      <ellipse cx="12" cy="18" rx="224" ry="12" fill="#050404" opacity="0.78" filter="url(#shadowBlur)"/>
+      <!-- Fluted solid-gold staff shaft -->
+      <rect x="-210" y="-7" width="400" height="14" rx="6" fill="url(#goldBarTop)" stroke="#fff0b8" stroke-width="1"/>
+      <line x1="-200" y1="-3" x2="180" y2="-3" stroke="#fff9db" stroke-width="2" opacity="0.82"/>
+      <!-- Ringed gold collars along shaft -->
+      <rect x="-126" y="-10" width="12" height="20" rx="3" fill="#e6b64c" stroke="#fff3c4" stroke-width="1"/>
+      <rect x="64" y="-10" width="12" height="20" rx="3" fill="#e6b64c" stroke="#fff3c4" stroke-width="1"/>
+      <rect x="156" y="-11" width="14" height="22" rx="3" fill="#e6b64c" stroke="#fff3c4" stroke-width="1"/>
+      <!-- Ornate lotus/fleur-de-lis gilded scepter finial head (right end) -->
+      <path d="M 170,-12 C 194,-32 224,-34 242,-16 C 224,-10 210,-6 196,-4 C 218,-2 246,-2 264,0 C 246,2 218,2 196,4 C 210,6 224,10 242,16 C 224,34 194,32 170,12 Z" fill="url(#goldBarTop)" stroke="#fff6cf" stroke-width="1.3"/>
+      <circle cx="206" cy="0" r="8" fill="#fff3c2" stroke="#8f6019" stroke-width="1.2"/>
+    </g>
+
+    <!-- Cast ground shadow under solid-gold Royal Orb -->
+    <ellipse cx="484" cy="672" rx="112" ry="22" fill="#050302" opacity="0.88" filter="url(#shadowBlur)"/>
+    <!-- Luminous halo radiating behind the hammered solid-gold orb -->
+    <circle cx="484" cy="536" r="146" fill="#ffcf5c" opacity="0.18" filter="url(#softGlow)"/>
+
+    <!-- Turned gold pedestal ring supporting the orb -->
+    <path d="M 426,668 L 542,668 L 524,634 L 444,634 Z" fill="url(#goldBarSide)" stroke="#f2cc72" stroke-width="1.2"/>
+    <ellipse cx="484" cy="668" rx="58" ry="12" fill="#7d5416" stroke="#f0c86c" stroke-width="1.2"/>
+
+    <!-- THE RADIANT HAMMERED SOLID-GOLD ROYAL ORB -->
+    <circle cx="484" cy="536" r="114" fill="url(#royalGoldOrb)" stroke="#ffe89e" stroke-width="1.8"/>
+
+    <!-- Subtle hammered repousse gold facets across sphere surface -->
+    <g fill="#fff2b8" opacity="0.18">
+      <ellipse cx="440" cy="484" rx="22" ry="14" transform="rotate(-24 440 484)"/>
+      <ellipse cx="478" cy="456" rx="18" ry="10" transform="rotate(-10 478 456)"/>
+      <ellipse cx="416" cy="526" rx="16" ry="22" transform="rotate(-14 416 526)"/>
+      <ellipse cx="526" cy="482" rx="16" ry="12" transform="rotate(20 526 482)"/>
+    </g>
+
+    <!-- Ornate equatorial & meridian chased gold filigree bands encircling the orb -->
+    <path d="M 371,536 Q 484,578 597,536" fill="none" stroke="#6b4510" stroke-width="14"/>
+    <path d="M 371,536 Q 484,578 597,536" fill="none" stroke="#ffdf85" stroke-width="9"/>
+    <path d="M 371,536 Q 484,578 597,536" fill="none" stroke="#8c5c17" stroke-width="2" stroke-dasharray="8,6"/>
+
+    <path d="M 484,422 Q 442,536 484,650" fill="none" stroke="#784e14" stroke-width="11"/>
+    <path d="M 484,422 Q 442,536 484,650" fill="none" stroke="#f7cf6c" stroke-width="7"/>
+    <path d="M 484,422 Q 442,536 484,650" fill="none" stroke="#8c5c17" stroke-width="1.8" stroke-dasharray="7,6"/>
+
+    <!-- Crowned golden apex finial atop the Royal Orb -->
+    <ellipse cx="484" cy="422" rx="26" ry="8" fill="#e6b64c" stroke="#fff2bc" stroke-width="1.2"/>
+    <path d="M 472,420 L 496,420 L 490,392 L 478,392 Z" fill="url(#goldBarTop)"/>
+    <polygon points="484,344 494,376 514,380 494,388 484,404 474,388 454,380 474,376" fill="url(#goldBarTop)" stroke="#fff7d1" stroke-width="1.3"/>
+    <circle cx="484" cy="380" r="6" fill="#fffce8" filter="url(#softGlow)"/>
+
+    <!-- Brilliant razor-crisp star specular glint on upper-left quadrant of the solid-gold orb -->
+    <g transform="translate(442, 476)" filter="url(#softGlow)">
+      <ellipse cx="0" cy="0" rx="18" ry="12" transform="rotate(-32)" fill="#fffbe0" opacity="0.88"/>
+      <path d="M 0,-28 L 4,-4 L 28,0 L 4,4 L 0,28 L -4,4 L -28,0 L -4,-4 Z" fill="#ffffff" opacity="0.92"/>
+    </g>
+  </g>
+
+  <!-- 7. Drifting Saharan golden dust motes & night star glints (top-left clear) -->
+  <g id="dust-motes" fill="#fae098">
+    <circle cx="514" cy="186" r="1.8" opacity="0.65"/>
+    <circle cx="598" cy="154" r="1.5" opacity="0.54"/>
+    <circle cx="688" cy="192" r="2.0" opacity="0.68"/>
+    <circle cx="776" cy="162" r="1.6" opacity="0.55"/>
+    <circle cx="912" cy="184" r="1.7" opacity="0.6"/>
+    <circle cx="984" cy="264" r="1.5" opacity="0.5"/>
+    <circle cx="634" cy="276" r="2.2" opacity="0.72" filter="url(#softGlow)"/>
+    <circle cx="464" cy="288" r="1.7" opacity="0.58"/>
+    <circle cx="364" cy="348" r="1.6" opacity="0.52"/>
+    <circle cx="294" cy="436" r="1.5" opacity="0.48"/>
+    <circle cx="228" cy="502" r="1.4" opacity="0.42"/>
+    <circle cx="548" cy="342" r="1.8" opacity="0.6"/>
+    <circle cx="694" cy="388" r="1.6" opacity="0.54"/>
+    <circle cx="624" cy="462" r="2.0" opacity="0.68"/>
+    <circle cx="964" cy="442" r="1.5" opacity="0.48"/>
+    <circle cx="424" cy="388" r="1.7" opacity="0.56"/>
+    <circle cx="584" cy="722" r="1.6" opacity="0.52"/>
+  </g>
+</svg>
