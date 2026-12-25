@@ -1,0 +1,41 @@
+{
+ "concept": "A silent, four-chapter miniature museum film tracing 7 million years of human history across four 12-second mirrored-loop tableaux—Fire, Stone, Instrument, and Signal—each staged as a tactile sculptural diorama on an obsidian plinth (#06060b) weighted to the lower third so generous nocturnal negative space frames 'The Human Thread' above while subtle camera push-ins, drifting particulates, and breathing chiaroscuro accents transition from warm amber through burnished gold and celestial violet-slate to cool blue-violet.",
+ "shots": [
+  {
+   "accent_hex": "#b8864f",
+   "era": "Deep Origins",
+   "id": "origins",
+   "motion": "An imperceptibly slow 12-second forward push-in with subtle horizontal parallax across the basalt ridge, seamlessly mirrored for an endless loop. Fine glowing embers and translucent woodsmoke ribbons drift lazily upward into the dark void while the warm amber hearth glow gently inhales and exhales across the stone textures.",
+   "poster_alt": "A tactile 3D miniature diorama of a fractured basalt outcrop and glowing stone hearth bathed in warm amber light against a deep obsidian background.",
+   "still_prompt": "A museum-grade 3D tactile miniature diorama in a deep obsidian studio void (#06060b), staging a 1:24 scale fractured basalt and raw terracotta outcrop resting on a matte black slate plinth, weighted to the lower third of a cinematic 16:9 frame. Nestled on the volcanic ledge is a sunken stone-ringed hearth glowing with charred hardwood embers, beside knapped flint hand-axes, obsidian shards, and raw ochre stones, with two tiny distant human silhouettes poised along the shadowed ridge. Captured from a low tabletop camera height with sculptural shallow depth of field in a luxury Smithsonian Octane miniature style. Dramatic chiaroscuro spotlighting in warm amber (#b8864f) rakes across rough mineral grain while subtle woodsmoke, drifting ash, and glowing sparks rise softly into generous dark negative space across the upper and center canvas. No text, letters, numerals, watermarks, UI frames, or borders.",
+   "title": "Origins"
+  },
+  {
+   "accent_hex": "#b89030",
+   "era": "Ancient Civilizations",
+   "id": "monument",
+   "motion": "A glacial 12-second push-in with a faint rightward parallax glide across the stepped sandstone terraces, easing smoothly into a mirrored loop. Fine golden dust motes and low mist drift slowly over the dark canal as burnished gold light softly ripples across the water and breathes across the fluted masonry.",
+   "poster_alt": "A miniature 3D diorama of a stepped sandstone and limestone ziggurat beside a dark reflective canal, lit in burnished gold within an obsidian void.",
+   "still_prompt": "A museum-grade 3D tactile miniature diorama in a deep obsidian studio void (#06060b), presenting a 1:200 scale stepped sandstone and carved limestone ziggurat atop a cleanly cut alluvial earth plinth, weighted to the lower third of a cinematic 16:9 frame. Terraced masonry stairs, weathered mudbrick courtyards, and uninscribed fluted columns border a shallow reflective canal of dark water, accented by tiny hammered bronze braziers and one minuscule distant silhouette on the lower causeway. Shot from a low tabletop camera height with sculptural depth of field in a Smithsonian Octane miniature aesthetic. Dramatic chiaroscuro museum spotlighting in burnished gold (#b89030) rakes across porous carved stone and water while fine golden desert dust and subtle mist drift gently below generous, calm obsidian darkness across the upper and center canvas. No text, letters, numerals, watermarks, UI frames, or borders.",
+   "title": "Monument"
+  },
+  {
+   "accent_hex": "#8878b0",
+   "era": "Classical World & Early Modern",
+   "id": "knowledge",
+   "motion": "A meditative 12-second forward push-in with gentle depth parallax past the brass armillary rings and rolled parchment, built for a seamless mirrored loop. Suspended dust motes and faint celestial specks drift slowly upward while cool violet-slate spotlighting and warm brass highlights softly wax and wane across the optical lens.",
+   "poster_alt": "A sculptural 3D miniature diorama of an unmarked antique brass armillary sphere, blank parchment scrolls, and an optical lens illuminated in soft violet-slate light against obsidian darkness.",
+   "still_prompt": "A museum-grade 3D tactile miniature diorama in a deep obsidian studio void (#06060b), featuring a 1:6 scale concentric antique brass armillary sphere mounted on a dark walnut and honed marble plinth, weighted to the lower third of a cinematic 16:9 frame. Its patinated brass rings are smooth and completely unmarked, surrounded at the base by blank uninscribed rolled parchment scrolls, a hand-ground glass lens, and fine brass calipers catching subtle specular glints. Shot from a low tabletop camera height with sculptural shallow depth of field in a Smithsonian Octane miniature style. Dramatic chiaroscuro spotlighting in celestial violet-slate (#8878b0) with soft warm rim reflections illuminates the metalwork while luminous dust motes and tiny starlight specks drift beneath calm, generous obsidian negative space across the upper and center canvas. No text, letters, numerals, watermarks, UI frames, or borders.",
+   "title": "Knowledge"
+  },
+  {
+   "accent_hex": "#7a4ab0",
+   "era": "Present Day",
+   "id": "thread",
+   "motion": "A hypnotic 12-second slow push-in with delicate micro-parallax through the arched optical glass filaments, designed for a fluid mirrored loop. Luminous signal motes and sparse starlight dust float lazily upward as cool blue-violet light pulses breathe gently along the woven threads and titanium nodes.",
+   "poster_alt": "A museum-grade 3D miniature diorama of a glowing woven optical-fiber and titanium lattice emerging from an obsidian plinth under cool blue-violet light.",
+   "still_prompt": "A museum-grade 3D tactile miniature diorama in a deep obsidian studio void (#06060b), showcasing a 1:10 scale sculptural lattice of woven optical quartz filaments, brushed titanium micro-nodes, and layered black silicon crystal emerging from a beveled obsidian plinth, weighted to the lower third of a cinematic 16:9 frame. Hair-thin glass threads arch across the miniature horizon like a luminous woven constellation, refracting quiet light pulses across polished mineral facets and fine metallic bridges. Shot from a low tabletop camera height with sculptural shallow depth of field in a National Geographic Blender miniature style. Dramatic chiaroscuro spotlighting in cool blue-violet (#7a4ab0) with subtle cobalt highlights illuminates the optical weave while luminous motes and sparse starlight dust drift softly into generous, calm obsidian negative space across the upper and center canvas. No text, letters, numerals, watermarks, UI frames, or borders.",
+   "title": "Thread"
+  }
+ ]
+}

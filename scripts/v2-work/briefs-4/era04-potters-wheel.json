@@ -1,0 +1,17 @@
+{
+ "accuracy_traps": [
+  "Spoked vertical wagon or chariot wheels instead of a horizontal potter's turntable: image models default to Bronze Age spoked chariot wheels whenever 'ancient wheel' is mentioned, whereas c. 3500 BCE wheels were heavy, solid horizontal baked-clay or stone potter's turntables (tournettes), and even the earliest vehicle wheels centuries later were solid plank discs.",
+  "Modern foot-operated kick-wheels or tall wooden pottery stands: early Mesopotamian tournettes were low, thick hand-turned clay discs (like the excavated Ur wheel with small peripheral holes for turning sticks) set directly over a short stone or hardwood pivot close to the earthen workshop floor.",
+  "Glazed, painted, or classical Mediterranean ceramic styles: Uruk-period Mesopotamian wheel-thrown vessels around 3500 BCE were utilitarian, unglazed matte buff-to-terracotta alluvial river clay, recognizable by fine horizontal concentric throwing ribs rather than painted decoration or glossy glazes.",
+  "Iron tools, sawn modern timber, or kiln-fired brick walls: a late fourth-millennium BCE Mesopotamian workshop used sun-dried mudbrick ledges, compacted earth floors, woven reed mats, coarse earthenware bowls, and shaping ribs of polished bone or flint."
+ ],
+ "alt": "3D diorama of an ancient Mesopotamian horizontal baked-clay potter's turntable shaping a wet ribbed terracotta jar above a cutaway mudbrick base showing its precision round pivot pin and basalt socket, surrounded by drying clay vessels and pottery tools under raking olive-sage light.",
+ "core_image": "A thick, solid horizontal baked-clay Mesopotamian potter's turntable (tournette) modeled on the excavated Ur potter's wheel, actively forming a wet concentric-ribbed Uruk terracotta jar atop a cutaway sun-dried mudbrick base that reveals its tight-fitting round hardwood pivot pin turning inside a hollowed basalt bearing socket.",
+ "scene": "A museum-grade 3D miniature diorama of an ancient Mesopotamian potter's workshop on an earthen plinth in a dark obsidian studio void, viewed from an elevated three-quarter angle. Dominating the center is a thick, heavy horizontal baked-clay potter's turntable modeled on the Ur wheel, its thickened rim pierced by small turning-stick holes. A clean front cutaway in the sun-dried mudbrick base reveals a smooth round hardwood pivot pin fitted with tight circular precision inside a hollowed basalt socket. Atop the clay disc rises a wet, glistening buff-terracotta jar with concentric finger-ribs. Nearby on woven reed matting sit a coarse earthenware slip bowl, three drying matte terracotta Uruk vessels, a polished bone shaping rib, and raw alluvial clay lumps, illuminated by dramatic raking olive-sage green spotlighting against deep obsidian dark.",
+ "what_happened": "Around 3500 BCE in Mesopotamia and the Pontic steppe, the first wheels were invented not for vehicles but as horizontal potter's turntables used to shape clay vessels. Mastering controlled rotation around a tight-fitting pivot laid the mechanical groundwork for the far more demanding wheel-and-axle system, which transformed land transport a few centuries later.",
+ "slug": "era04-potters-wheel",
+ "era_id": 4,
+ "raw_index": 52,
+ "title": "The Potter's Wheel Before the Vehicle Wheel",
+ "accent": "#6b7a4b"
+}

@@ -790,3 +790,607 @@ html.lenis body {
     display: none;
   }
 }
+
+/* ── Cinematic Walk (#film) — append-only styles, always dark void ── */
+.cin-section {
+  position: relative;
+  width: 100%;
+  background: #06060b;
+  color: #e8e4dd;
+  isolation: isolate;
+}
+
+.cin-runway {
+  height: 900vh;
+}
+
+@media (max-width: 767px) {
+  .cin-runway {
+    height: 700vh;
+  }
+}
+
+.cin-section-static {
+  min-height: 100dvh;
+}
+
+.cin-stage {
+  position: relative;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background: #06060b;
+  color: #e8e4dd;
+}
+
+.cin-sticky {
+  position: sticky;
+  top: 0;
+}
+
+.cin-stage-static {
+  position: relative;
+}
+
+.cin-canvas-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.cin-loading {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 45% at 50% 50%, rgba(184, 134, 79, 0.12), transparent 72%),
+    #06060b;
+}
+
+.cin-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(6, 6, 11, 0.52) 0%, transparent 18%, transparent 66%, rgba(6, 6, 11, 0.78) 100%),
+    radial-gradient(ellipse 90% 80% at 50% 50%, transparent 55%, rgba(6, 6, 11, 0.55) 100%);
+}
+
+/* WebGL fallback strip */
+.cin-fallback {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  padding: 2rem;
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 45%, rgba(184, 134, 79, 0.08), transparent 70%),
+    #06060b;
+}
+
+.cin-fallback-line {
+  width: min(76vw, 44rem);
+  height: 2px;
+  border-radius: 999px;
+  opacity: 0.9;
+}
+
+.cin-fallback-note {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(232, 228, 221, 0.62);
+  text-align: center;
+}
+
+/* Overlay shell */
+.cin-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+/* 2.39:1 Letterbox bars — ease in when pinned, ease out when released */
+.cin-letterbox {
+  position: absolute;
+  left: 0;
+  right: 0;
+  background: #06060b;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 5;
+}
+
+.cin-letterbox-top {
+  top: 0;
+  height: clamp(3.25rem, max(0px, calc((100dvh - 100vw / 2.39) / 2)), 6.25rem);
+  transform: translateY(-100%);
+  border-bottom: 1px solid rgba(232, 228, 221, 0.08);
+  display: flex;
+  align-items: flex-end;
+  pointer-events: auto;
+}
+
+.cin-letterbox-bottom {
+  bottom: 0;
+  height: clamp(2.5rem, max(0px, calc((100dvh - 100vw / 2.39) / 2)), 5.5rem);
+  transform: translateY(100%);
+  border-top: 1px solid rgba(232, 228, 221, 0.08);
+}
+
+.cin-overlay[data-pinned="true"] .cin-letterbox-top,
+.cin-overlay[data-pinned="true"] .cin-letterbox-bottom {
+  transform: translateY(0);
+}
+
+@media (max-width: 767px) {
+  .cin-letterbox-top {
+    height: 3.5rem;
+  }
+  .cin-letterbox-bottom {
+    height: 3.75rem;
+  }
+}
+
+.cin-topbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.4rem clamp(1rem, 3vw, 2.25rem);
+}
+
+.cin-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(232, 228, 221, 0.68);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cin-eyebrow-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.cin-skip {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0 0.85rem;
+  border-radius: 999px;
+  border: 1px solid rgba(232, 228, 221, 0.16);
+  background: rgba(6, 6, 11, 0.72);
+  color: rgba(232, 228, 221, 0.82);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.cin-skip:hover {
+  border-color: rgba(232, 228, 221, 0.42);
+  color: #e8e4dd;
+  background: rgba(20, 20, 30, 0.85);
+}
+
+.cin-skip:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px #b8864f;
+}
+
+/* Bottom-left era caption */
+.cin-caption-wrap {
+  position: absolute;
+  left: clamp(1rem, 3.2vw, 2.5rem);
+  bottom: clamp(4.75rem, 11vh, 6.75rem);
+  max-width: min(32rem, calc(100vw - 4.5rem));
+  z-index: 6;
+  pointer-events: none;
+}
+
+.cin-caption-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(232, 228, 221, 0.68);
+  margin-bottom: 0.35rem;
+}
+
+.cin-sep {
+  opacity: 0.4;
+}
+
+.cin-caption-title {
+  font-size: clamp(1.75rem, 3.8vw, 3.1rem);
+  font-style: italic;
+  line-height: 1.06;
+  color: #e8e4dd;
+  letter-spacing: -0.01em;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.65);
+}
+
+.cin-caption-tagline {
+  margin-top: 0.4rem;
+  font-size: clamp(0.84rem, 1.3vw, 0.98rem);
+  font-weight: 300;
+  line-height: 1.45;
+  color: rgba(232, 228, 221, 0.72);
+  max-width: 28rem;
+}
+
+/* Scroll cue */
+.cin-scroll-cue {
+  position: absolute;
+  right: clamp(2.8rem, 5vw, 4.5rem);
+  bottom: clamp(5.1rem, 11vh, 6.85rem);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(232, 228, 221, 0.52);
+  transition: opacity 0.45s ease;
+  z-index: 6;
+}
+
+.cin-scroll-cue[data-hidden="true"] {
+  opacity: 0;
+}
+
+@media (max-width: 767px) {
+  .cin-scroll-cue {
+    display: none;
+  }
+  .cin-hide-sm {
+    display: none;
+  }
+}
+
+/* Right progress rail */
+.cin-rail {
+  position: absolute;
+  right: clamp(0.5rem, 1.8vw, 1.5rem);
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: clamp(14rem, 48vh, 24rem);
+  z-index: 7;
+  pointer-events: auto;
+}
+
+.cin-rail-track {
+  position: absolute;
+  top: 0.45rem;
+  bottom: 0.45rem;
+  left: 50%;
+  width: 1px;
+  transform: translateX(-50%);
+  background: rgba(232, 228, 221, 0.18);
+  pointer-events: none;
+}
+
+.cin-rail-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  transition: height 0.25s ease, background-color 0.35s ease;
+}
+
+.cin-rail-tick {
+  position: relative;
+  width: 28px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.cin-rail-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(232, 228, 221, 0.32);
+  transition: transform 0.2s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cin-rail-tick[data-passed="true"] .cin-rail-dot {
+  background: var(--cin-accent, #b8864f);
+}
+
+.cin-rail-tick[data-active="true"] .cin-rail-dot {
+  transform: scale(1.75);
+  box-shadow: 0 0 10px var(--cin-accent, #b8864f);
+}
+
+.cin-rail-tick:focus-visible {
+  outline: none;
+}
+
+.cin-rail-tick:focus-visible .cin-rail-dot {
+  box-shadow: 0 0 0 2px var(--cin-accent, #b8864f);
+}
+
+/* Parallel accessible era chips */
+.cin-chips-wrap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.35rem;
+  z-index: 8;
+  display: flex;
+  justify-content: center;
+  padding: 0 clamp(0.75rem, 2.5vw, 2rem);
+  pointer-events: none;
+}
+
+.cin-chips {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 0.15rem 0.25rem;
+  pointer-events: auto;
+}
+
+.cin-chip {
+  flex-shrink: 0;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0 0.72rem;
+  border-radius: 999px;
+  border: 1px solid rgba(232, 228, 221, 0.14);
+  background: rgba(6, 6, 11, 0.78);
+  color: rgba(232, 228, 221, 0.68);
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.cin-chip:hover {
+  border-color: var(--cin-accent, #b8864f);
+  color: #e8e4dd;
+}
+
+.cin-chip[data-active="true"] {
+  border-color: var(--cin-accent, #b8864f);
+  background: rgba(18, 18, 28, 0.94);
+  color: #e8e4dd;
+  box-shadow: 0 0 18px color-mix(in srgb, var(--cin-accent, #b8864f) 32%, transparent);
+}
+
+.cin-chip:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--cin-accent, #b8864f);
+}
+
+.cin-chip-num {
+  color: var(--cin-accent, #b8864f);
+  font-weight: 600;
+}
+
+.cin-chip-name {
+  display: none;
+}
+
+.cin-chip[data-active="true"] .cin-chip-name {
+  display: inline;
+}
+
+.cin-chip-open {
+  margin-left: 0.15rem;
+  color: var(--cin-accent, #b8864f);
+  font-weight: 600;
+}
+
+/* 3D hover chip (drei <Html>, pointer-events: none) */
+.cin-hover-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+  padding: 0.42rem 0.72rem;
+  border-radius: 10px;
+  border: 1px solid rgba(232, 228, 221, 0.28);
+  background: rgba(6, 6, 11, 0.88);
+  color: #e8e4dd;
+  white-space: nowrap;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65);
+  pointer-events: none;
+}
+
+.cin-hover-chip-eyebrow {
+  font-family: var(--font-jetbrains), "JetBrains Mono", monospace;
+  font-size: 0.58rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.cin-hover-chip-title {
+  font-family: var(--font-playfair), "Playfair Display", serif;
+  font-style: italic;
+  font-size: 0.85rem;
+  line-height: 1.2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cin-letterbox,
+  .cin-rail-fill,
+  .cin-rail-dot,
+  .cin-chip,
+  .cin-skip,
+  .cin-scroll-cue {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ── Cinematic Walk Revision 1 — append-only overrides & poster backdrop ── */
+.cin-scrim {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(6, 6, 11, 0.34) 0%,
+      transparent 14%,
+      transparent 74%,
+      rgba(6, 6, 11, 0.58) 100%
+    ),
+    radial-gradient(
+      ellipse 46% 36% at 14% 86%,
+      rgba(6, 6, 11, 0.42) 0%,
+      transparent 72%
+    );
+}
+
+.cin-poster {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(
+      ellipse 78% 46% at 50% 62%,
+      color-mix(in srgb, var(--cin-accent, #b8864f) 34%, transparent) 0%,
+      transparent 70%
+    ),
+    linear-gradient(
+      180deg,
+      #14121d 0%,
+      #1c1824 46%,
+      color-mix(in srgb, var(--cin-accent, #b8864f) 28%, #18141c) 72%,
+      #131018 100%
+    );
+}
+
+.cin-poster-horizon {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 64%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    color-mix(in srgb, var(--cin-accent, #b8864f) 65%, transparent) 50%,
+    transparent 100%
+  );
+  opacity: 0.6;
+}
+
+.cin-poster-thread {
+  position: absolute;
+  left: 50%;
+  top: 64%;
+  bottom: 10%;
+  width: 2px;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--cin-accent, #b8864f) 80%, transparent) 0%,
+    transparent 100%
+  );
+  opacity: 0.5;
+}
+
+/* ── Cinematic Walk Revision 2 — caption footprint, scrim & mobile layout ── */
+.cin-scrim {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(6, 6, 11, 0.36) 0%,
+      transparent 16%,
+      transparent 72%,
+      rgba(6, 6, 11, 0.62) 100%
+    ),
+    radial-gradient(
+      ellipse 42% 30% at 12% 88%,
+      rgba(6, 6, 11, 0.56) 0%,
+      transparent 72%
+    );
+}
+
+.cin-caption-wrap {
+  left: clamp(1rem, 2.8vw, 2.25rem);
+  bottom: clamp(4.25rem, 9.5vh, 5.75rem);
+  max-width: min(34ch, 36vw);
+}
+
+.cin-caption-title {
+  font-size: clamp(1.5rem, 3.1vw, 2.55rem);
+  line-height: 1.05;
+}
+
+.cin-caption-tagline {
+  margin-top: 0.32rem;
+  font-size: clamp(0.78rem, 1.05vw, 0.9rem);
+  line-height: 1.38;
+  max-width: 34ch;
+  color: rgba(232, 228, 221, 0.78);
+}
+
+@media (max-height: 760px) {
+  .cin-caption-wrap {
+    bottom: 4.1rem;
+    max-width: min(32ch, 36vw);
+  }
+  .cin-caption-title {
+    font-size: clamp(1.35rem, 2.7vw, 2.1rem);
+  }
+  .cin-caption-tagline {
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .cin-caption-wrap {
+    left: 0.95rem;
+    bottom: 4.1rem;
+    max-width: min(32ch, calc(100vw - 3.5rem));
+  }
+  .cin-caption-meta {
+    font-size: 0.6rem;
+    letter-spacing: 0.16em;
+    margin-bottom: 0.22rem;
+  }
+  .cin-caption-title {
+    font-size: clamp(1.35rem, 6.2vw, 1.85rem);
+  }
+  .cin-caption-tagline {
+    font-size: 0.76rem;
+    line-height: 1.32;
+    max-width: 30ch;
+  }
+}

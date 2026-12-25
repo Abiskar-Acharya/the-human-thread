@@ -1,0 +1,17 @@
+{
+ "accuracy_traps": [
+  "Anachronistic Iron Age or medieval blacksmithing gear (brick blast furnaces, wooden-and-leather bellows, iron tongs, horned metal anvils, or steel weapons): instead, c. 5500 BCE Balkan smelting at Belovode used small, thick-walled clay-lined pit or terracotta shaft furnaces fed by lung-powered reed blowpipes with clay nozzles, paired with ground-stone hammers and flat limestone work slabs.",
+  "Large polished bronze swords, axes, helmets, or stamped ingots: early smelted copper was too soft for heavy work and was first made into tiny ornaments and small implements—irregular hammered tubular beads, miniature fishhooks, and slender awls—alongside knapped flint blades that still outperformed copper for cutting.",
+  "An ordinary open stick campfire: copper requires temperatures above 1,083°C, far hotter than a campfire, so the diorama must show an enclosed, heat-cracked clay furnace packed with dense, white-hot wood charcoal rather than open flames over logs.",
+  "Generic grey rock or gleaming gold nuggets as ore: early Balkan and Anatolian smelters specifically sought vivid green and blue-green carbonate ores like malachite, producing distinctive dark glassy smelting slag dotted with tiny bright reddish-copper prills."
+ ],
+ "alt": "3D diorama of a cutaway Neolithic clay charcoal furnace from Belovode smelting green malachite ore into glowing copper droplets and slag prills, beside tiny copper beads, a small hook, a pinched clay crucible, a stone hammer, and a flint blade lit in muted olive-green against a dark obsidian backdrop.",
+ "core_image": "A cutaway Neolithic clay-lined charcoal smelting furnace from Belovode, Serbia, reducing crushed emerald-green malachite stones into gleaming molten copper droplets and dark glassy slag prills, beside the earliest smelted copper beads, a miniature hook, a recasting crucible, and Neolithic stone tools.",
+ "scene": "A museum-grade 3D tactile miniature diorama in a three-quarter elevated macro view, centered on a cutaway Neolithic clay smelting furnace from Belovode on a dark Balkan earth plinth against deep obsidian void. Inside thick soot-blackened terracotta walls, dense glowing wood charcoal radiates white-hot heat through crushed emerald malachite ore, coaxing molten reddish copper droplets into dark glassy slag studded with bright copper prills. On a flat limestone slab beside the hearth rest five tiny hammered copper tubular beads, a small cast copper hook, a bent copper scrap inside a pinched clay crucible, raw banded green malachite stones, a reed blowpipe with a clay nozzle, a smooth stone ore hammer, and a knapped flint blade. Dramatic muted olive-green raking spotlighting sculpts every mineral grain and clay fissure beside warm ember glow.",
+ "what_happened": "Around 5500 BCE, Neolithic artisans in the Balkans (notably Belovode in Serbia), Anatolia, and the Iranian plateau independently learned to heat green copper ores above 1,083°C in charcoal-fueled furnaces to extract malleable metal. Though softer than stone and first crafted into beads and small ornaments, smelted copper could be melted down and recast when broken, turning waste into reusable raw material and laying the foundation for Bronze Age economies.",
+ "slug": "era04-first-smelted-copper",
+ "era_id": 4,
+ "raw_index": 26,
+ "title": "The First Smelted Metal",
+ "accent": "#6b7a4b"
+}

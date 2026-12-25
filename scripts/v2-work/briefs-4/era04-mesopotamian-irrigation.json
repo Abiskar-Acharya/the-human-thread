@@ -1,0 +1,17 @@
+{
+ "accuracy_traps": [
+  "Monumental stone masonry, baked-brick canals, Roman-style arches, or towering ziggurats — around 6000 BCE at Samarran sites like Choga Mami, irrigation consisted of modest hand-dug earthen channels with packed-silt embankments, simple mud-and-reed sluice weirs, and low rectangular unbaked mudbrick village houses.",
+  "Bronze or iron spades, wheeled carts, and ox-drawn plows — at c. 6000 BCE in Late Neolithic Mesopotamia, metallurgy and wheeled transport had not emerged; earthmoving used flint- or chert-bladed wooden hoes, digging sticks, and woven reed baskets.",
+  "Anachronistic cuneiform clay tablets or modern lettering — Sumerian cuneiform developed roughly 2,800 years later (c. 3200 BCE); any early administrative water or labor tracking at 6000 BCE would involve plain geometric unbaked clay tokens rather than inscribed writing.",
+  "Uniformly lush tropical riverbanks or New World crops like maize — early southern Mesopotamian plots sat on arid buff-ochre alluvial plains growing Near Eastern crops such as six-row barley and flax, and long-term arid irrigation visibly produced parched, cracked soils coated in white crystalline salt efflorescence."
+ ],
+ "alt": "3D diorama of an early Mesopotamian hand-dug irrigation canal and mud-and-reed sluice at Choga Mami dividing water between green upstream barley plots and cracked, white salt-encrusted downstream fields, flanked by flint-bladed hoes, reed baskets, clay tokens, and a small mudbrick house under olive-green light against a dark background.",
+ "core_image": "A cutaway earthen irrigation canal junction at Choga Mami (c. 6000 BCE) where a packed-mud and woven-reed sluice weir divides seasonal floodwater between lush dark-silt upstream barley plots and parched, white salt-crusted downstream fields, capturing both water-allocation control and the creeping toll of salinization.",
+ "scene": "A museum-grade 3D miniature cutaway diorama of the early Mesopotamian irrigation canal junction at Choga Mami, viewed from an elevated three-quarter angle against a deep obsidian void. At center, a modest hand-dug earthen feeder channel cuts through layered buff alluvial silt, where a packed mud and woven-reed sluice weir divides turbid resin floodwater into branching rectilinear field furrows. Upstream bunded plots glisten with wet dark earth sprouting fine six-row barley and flax, while downstream plots turn into cracked arid clay encrusted with chalky white crystalline salt deposits. Beside the raised spoil bank rest flint-bladed wooden hoes, woven reed baskets, tiny plain unbaked clay counting tokens, and a low rectangular mudbrick house, richly detailed in terracotta clay and mineral grit under dramatic muted olive-green raking spotlighting.",
+ "what_happened": "Around 6000 BCE at Mesopotamian sites such as Choga Mami in eastern Iraq, farmers dug the earliest earthen irrigation canals to divert seasonal river floodwaters onto fertile but arid alluvial plains. Coordinating canal maintenance and adjudicating upstream-versus-downstream water rights laid the administrative foundations for the first states, even as centuries of evaporation left toxic salt crusts that gradually ruined the soil.",
+ "slug": "era04-mesopotamian-irrigation",
+ "era_id": 4,
+ "raw_index": 18,
+ "title": "Irrigation and Its Consequences",
+ "accent": "#6b7a4b"
+}

@@ -10,6 +10,7 @@ import {
 } from "framer-motion";
 import AnimatedCounter from "./AnimatedCounter";
 import StarField from "./StarField";
+import HeroBackdrop from "./HeroBackdrop";
 import RevealText from "./RevealText";
 import ThemeToggle from "./ThemeToggle";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
@@ -52,7 +53,7 @@ export default function Hero() {
 
   const scrollToThread = () => {
     triggerHaptic("tap");
-    const el = document.getElementById("thread");
+    const el = document.getElementById("film");
     if (el) el.scrollIntoView({ behavior: "smooth" });
   };
 
@@ -62,6 +63,9 @@ export default function Hero() {
       onPointerMove={handlePointerMove}
       className="relative flex min-h-[100dvh] flex-col items-center justify-center overflow-hidden px-5 py-16 sm:px-8"
     >
+      {/* Silent looping deep-time film behind the hero (dark mode only) */}
+      <HeroBackdrop />
+
       {/* Mobile-accessible theme switch on the hero canvas */}
       <div className="absolute right-4 top-4 z-20 sm:right-6 sm:top-6">
         <ThemeToggle inline />

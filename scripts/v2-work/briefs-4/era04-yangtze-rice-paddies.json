@@ -1,0 +1,17 @@
+{
+ "accuracy_traps": [
+  "Terraced mountain rice paddies and dynastic tiled roofs: image models default to steep southern Chinese terraces and curved-eave architecture, whereas 8000–4000 BCE lower Yangtze sites (Shangshan, Kuahuqiao, Hemudu) were flat alluvial marshlands with low hand-packed mud bunds and simple timber stilt pilings.",
+  "Metal sickles, iron plows, water-buffalo yokes, or conical bamboo hats: anachronistic for Neolithic China; authentic early Yangtze cultivation used bone scapula spades (gusi) lashed with plant cord to wooden shafts, ground stone tools, and stone grinding slabs (mopan) and rollers.",
+  "Polished white milled rice or Near Eastern wheat sheaves: models often render modern white rice or golden wheat ears from generic agricultural priors; early domesticated Oryza rice must appear as drooping wetland panicles with plump, unmilled golden-tan to russet hulls and non-shattering spikelets alongside dark carbonized grains.",
+  "Glazed porcelain or Chinese calligraphy: models associating China with ceramics may generate wheel-thrown porcelain or painted characters; early Yangtze pottery was thick, hand-coiled, low-fired reddish-brown or charcoal-dark earthenware tempered with chopped rice husks and simple cord markings, with no glaze or script."
+ ],
+ "alt": "3D diorama of a Neolithic lower Yangtze wetland rice plot centered on a hand-coiled earthenware basin brimming with unmilled and carbonized rice grains beside arching non-shattering panicles, a lashed bone spade, a stone grinding slab, and timber stilt pilings lit in muted olive-moss green against deep obsidian.",
+ "core_image": "A cutaway lower Yangtze Neolithic wetland plot (evoking Shangshan, Kuahuqiao, and Hemudu) centered on a hand-coiled, rice-husk-tempered earthenware basin overflowing with plump unmilled and carbonized rice grains, framed by arching non-shattering rice panicles, a lashed bone scapula spade (gusi), a stone grinding slab, and wetland stilt pilings.",
+ "scene": "A museum-grade 3D miniature cutaway diorama of a Neolithic lower Yangtze wetland plot, viewed from an intimate three-quarter elevated macro angle. Centered on wet alluvial mud sits a hand-coiled reddish-brown earthenware basin of cord-marked, rice-husk-tempered clay, brimming with plump unmilled golden-tan rice grains and dark carbonized kernels. Heavy drooping rice panicles arch nearby, their large, thin-husked, non-shattering grains clinging tightly to slender spikelets above shallow marsh water held by low hand-packed mud bunds. Beside the basin lie a bone scapula spade lashed with braided cord to a wooden shaft, a worn stone grinding slab and roller, and timber stilt pilings rising from layered dark peat speckled with ancient husks. Dramatic muted olive-moss green raking spotlighting illuminates the damp silt, clay, and grains against deep obsidian dark.",
+ "what_happened": "Between roughly 8000 and 4000 BCE, Neolithic wetland communities in China's middle and lower Yangtze River valley independently domesticated rice—gradually selecting for larger, thinner-husked, non-shattering grains with no contact with Near Eastern farmers. This parallel agricultural revolution reshaped Asian waterways and produced the staple crop that today feeds more than 3.5 billion people, roughly half the world's population.",
+ "slug": "era04-yangtze-rice-paddies",
+ "era_id": 4,
+ "raw_index": 9,
+ "title": "Rice: A Second Revolution",
+ "accent": "#6b7a4b"
+}

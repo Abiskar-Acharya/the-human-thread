@@ -1,11 +1,14 @@
 import { curatedEras, TOTAL_CURATED_EVENTS } from "@/lib/curated-eras";
 import Hero from "@/components/Hero";
+import CinematicWalk from "@/components/cinema/CinematicWalk";
 import ThreadShell from "@/components/thread/ThreadShell";
 
 export default function Home() {
   return (
     <div id="top" className="relative">
       <Hero />
+
+      <CinematicWalk />
 
       <ThreadShell />
 
